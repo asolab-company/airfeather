@@ -3906,19 +3906,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerUnsafeUtility_BeginSample_mB5106
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33614
+// Method Definition Index: 33654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Vector2MagnitudeComparer_Compare_m00A47ECC67D2312D94F75CD0F12C518A256B0EE1 (Vector2MagnitudeComparer_tA43FC290103781CBCFFC2636F73C7B7922BDE79A* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_x, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:27>
 		float L_0;
 		L_0 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___0_x), NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:28>
 		float L_1;
 		L_1 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___1_y), NULL);
 		V_1 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:30>
 		float L_2 = V_0;
 		float L_3 = V_1;
 		if ((!(((float)L_2) < ((float)L_3))))
@@ -3927,11 +3929,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Vector2MagnitudeComparer_Compare_m00A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:31>
 		return (-1);
 	}
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:32>
 		float L_4 = V_0;
 		float L_5 = V_1;
 		if ((!(((float)L_4) > ((float)L_5))))
@@ -3940,11 +3944,13 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:33>
 		return 1;
 	}
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:34>
 		return 0;
 	}
 }
@@ -3964,19 +3970,21 @@ IL2CPP_EXTERN_C  int32_t Vector2MagnitudeComparer_Compare_m00A47ECC67D2312D94F75
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33615
+// Method Definition Index: 33655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Vector3MagnitudeComparer_Compare_m69190BF9C5DF909429B8AB7D535AC1A33E4A9A39 (Vector3MagnitudeComparer_t90E18878C78659AA821D3CA0375E7D844AF0DAFE* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_x, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:60>
 		float L_0;
 		L_0 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&___0_x), NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:61>
 		float L_1;
 		L_1 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&___1_y), NULL);
 		V_1 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:63>
 		float L_2 = V_0;
 		float L_3 = V_1;
 		if ((!(((float)L_2) < ((float)L_3))))
@@ -3985,11 +3993,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Vector3MagnitudeComparer_Compare_m691
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:64>
 		return (-1);
 	}
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:65>
 		float L_4 = V_0;
 		float L_5 = V_1;
 		if ((!(((float)L_4) > ((float)L_5))))
@@ -3998,11 +4008,13 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:66>
 		return 1;
 	}
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Comparers.cs:67>
 		return 0;
 	}
 }
@@ -4022,7 +4034,7 @@ IL2CPP_EXTERN_C  int32_t Vector3MagnitudeComparer_Compare_m69190BF9C5DF909429B8A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33616
+// Method Definition Index: 33656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateHelpers_InvokeCallbacksSafe_mB9E96D96541963161475D7B7E297C5DC5CDE8265 (CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* ___0_callbacks, ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___1_marker, String_t* ___2_callbackName, RuntimeObject* ___3_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4033,13 +4045,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateHelpers_InvokeCallbacksSafe_mB9E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	Exception_t* V_2 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:13>
 		CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* L_0 = ___0_callbacks;
 		int32_t L_1;
 		L_1 = CallbackArray_1_get_length_m270F067D47E83B3315AD0E53E82AAEBB9138C3B7(L_0, NULL);
@@ -4049,11 +4061,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DelegateHelpers_InvokeCallbacksSafe_mB9E
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:14>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:15>
 		AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 L_2;
 		L_2 = ProfilerMarker_Auto_m133FA724EB95D16187B37D2C8A501D7E989B1F8D_inline((&___1_marker), NULL);
 		V_0 = L_2;
@@ -4071,8 +4085,10 @@ FINALLY_0089:
 		try
 		{
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:17>
 				CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* L_3 = ___0_callbacks;
 				CallbackArray_1_LockForChanges_m28F6DEA6003F6D4C4CC4F975CC414FD3D6257A30(L_3, NULL);
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:18>
 				V_1 = 0;
 				goto IL_0078_1;
 			}
@@ -4082,12 +4098,14 @@ IL_001b_1:
 			}
 			try
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:22>
 				CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* L_4 = ___0_callbacks;
 				int32_t L_5 = V_1;
 				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6;
 				L_6 = CallbackArray_1_get_Item_m7478B3AEFF36EB2272B98E478677F4185FF934BC(L_4, L_5, CallbackArray_1_get_Item_m7478B3AEFF36EB2272B98E478677F4185FF934BC_RuntimeMethod_var);
 				NullCheck(L_6);
 				Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_6, NULL);
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:23>
 				goto IL_0074_1;
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -4104,10 +4122,13 @@ CATCH_002a_1:
 			{
 				{
 					Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:24>
 					V_2 = L_7;
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:26>
 					Exception_t* L_8 = V_2;
 					CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 					Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_8, NULL);
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:27>
 					RuntimeObject* L_9 = ___3_context;
 					if (!L_9)
 					{
@@ -4115,6 +4136,7 @@ CATCH_002a_1:
 					}
 				}
 				{
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:28>
 					Exception_t* L_10 = V_2;
 					NullCheck(L_10);
 					Type_t* L_11;
@@ -4133,6 +4155,7 @@ CATCH_002a_1:
 
 IL_0052_1:
 				{
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:30>
 					Exception_t* L_16 = V_2;
 					NullCheck(L_16);
 					Type_t* L_17;
@@ -4149,6 +4172,7 @@ IL_0052_1:
 
 IL_0072_1:
 				{
+					//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:31>
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					goto IL_0074_1;
 				}
@@ -4156,12 +4180,14 @@ IL_0072_1:
 
 IL_0074_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:18>
 				int32_t L_21 = V_1;
 				V_1 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 			}
 
 IL_0078_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:18>
 				int32_t L_22 = V_1;
 				CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* L_23 = ___0_callbacks;
 				int32_t L_24;
@@ -4172,8 +4198,10 @@ IL_0078_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:33>
 				CallbackArray_1_t346DB7B424423D4F14A14CFE2C0734F62447A529* L_25 = ___0_callbacks;
 				CallbackArray_1_UnlockForChanges_mE5F5824F68765B2E6128A35F7CA16EF09669430C(L_25, CallbackArray_1_UnlockForChanges_mE5F5824F68765B2E6128A35F7CA16EF09669430C_RuntimeMethod_var);
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:34>
 				goto IL_0097;
 			}
 		}
@@ -4189,6 +4217,7 @@ IL_0078_1:
 
 IL_0097:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DelegateHelpers.cs:35>
 		return;
 	}
 }
@@ -4200,34 +4229,36 @@ IL_0097:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33622
+// Method Definition Index: 33662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DisplayStringFormatAttribute_get_formatString_mCB36763A3E35FBFF23E0010B14CCB693A8414519 (DisplayStringFormatAttribute_t3C53E0C127ADC7CED74D9E4B13A6F1804577D89B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:15>
 		String_t* L_0 = __this->___U3CformatStringU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33623
+// Method Definition Index: 33663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DisplayStringFormatAttribute_set_formatString_mBAA0AC2BE26A8D0186624C1D8821D5D0C6110F74 (DisplayStringFormatAttribute_t3C53E0C127ADC7CED74D9E4B13A6F1804577D89B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:15>
 		String_t* L_0 = ___0_value;
 		__this->___U3CformatStringU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CformatStringU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 33624
+// Method Definition Index: 33664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DisplayStringFormatAttribute__ctor_mC349FD97DEB34649A75F8DBBFEE083263068F79A (DisplayStringFormatAttribute_t3C53E0C127ADC7CED74D9E4B13A6F1804577D89B* __this, String_t* ___0_formatString, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:17>
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:19>
 		String_t* L_0 = ___0_formatString;
 		DisplayStringFormatAttribute_set_formatString_mBAA0AC2BE26A8D0186624C1D8821D5D0C6110F74_inline(__this, L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:20>
 		return;
 	}
 }
@@ -4239,7 +4270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DisplayStringFormatAttribute__ctor_mC349
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33625
+// Method Definition Index: 33665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ExceptionHelpers_IsExceptionIndicatingBugInCode_m88A696849A8D6B475EE57C75B0B4CD832DBECB24 (Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4250,8 +4281,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ExceptionHelpers_IsExceptionIndicatingBu
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ExceptionHelpers.cs:11>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ExceptionHelpers.cs:12>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ExceptionHelpers.cs:13>
 		Exception_t* L_0 = ___0_exception;
 		if (((NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB*)IsInstClass((RuntimeObject*)L_0, NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var)))
 		{
@@ -4283,33 +4316,34 @@ IL_001a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33626
+// Method Definition Index: 33666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_mE761C8779BB6DC85BA1662DC9ECEC39D62ED9A56 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, int32_t ___0_code, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:31>
 		int32_t L_0 = ___0_code;
 		__this->___m_Code = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 33627
+// Method Definition Index: 33667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_mFE3A3F80C6900CD18CB9BDD3C9B604823F2E791F (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, Il2CppChar ___0_a, Il2CppChar ___1_b, Il2CppChar ___2_c, Il2CppChar ___3_d, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:43>
 		Il2CppChar L_0 = ___0_a;
 		Il2CppChar L_1 = ___1_b;
 		Il2CppChar L_2 = ___2_c;
 		Il2CppChar L_3 = ___3_d;
 		__this->___m_Code = ((int32_t)(((int32_t)(((int32_t)(((int32_t)((int32_t)L_0<<((int32_t)24)))|((int32_t)((int32_t)L_1<<((int32_t)16)))))|((int32_t)((int32_t)L_2<<8))))|(int32_t)L_3));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 33628
+// Method Definition Index: 33668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_m305163ED105CA8143DBB6D7D31A77124105B8201 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Il2CppChar V_1 = 0x0;
 	Il2CppChar V_2 = 0x0;
@@ -4319,7 +4353,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_m305163ED105CA8143DBB6D7D31
 	int32_t G_B11_0 = 0;
 	int32_t G_B14_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:53>
 		il2cpp_codegen_initobj(__this, sizeof(FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:55>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -4327,6 +4363,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_m305163ED105CA8143DBB6D7D31
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:56>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA185F0FDE2E3A93D140F407291AA8AA60D14D5DA)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FourCC__ctor_m305163ED105CA8143DBB6D7D31A77124105B8201_RuntimeMethod_var)));
@@ -4334,11 +4371,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FourCC__ctor_m305163ED105CA8143DBB6D7D31
 
 IL_0015:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:58>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:59>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) < ((int32_t)1)))
 		{
@@ -4355,6 +4394,7 @@ IL_0015:
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:60>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5C2F23CF9F134EF43685EA06DC853A0223731752)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA185F0FDE2E3A93D140F407291AA8AA60D14D5DA)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FourCC__ctor_m305163ED105CA8143DBB6D7D31A77124105B8201_RuntimeMethod_var)));
@@ -4362,11 +4402,13 @@ IL_0024:
 
 IL_0034:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:62>
 		String_t* L_7 = ___0_str;
 		NullCheck(L_7);
 		Il2CppChar L_8;
 		L_8 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_7, 0, NULL);
 		V_1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:63>
 		int32_t L_9 = V_0;
 		if ((((int32_t)L_9) > ((int32_t)1)))
 		{
@@ -4390,6 +4432,7 @@ IL_0044:
 IL_004b:
 	{
 		V_2 = G_B8_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:64>
 		int32_t L_12 = V_0;
 		if ((((int32_t)L_12) > ((int32_t)2)))
 		{
@@ -4413,6 +4456,7 @@ IL_0054:
 IL_005b:
 	{
 		V_3 = G_B11_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:65>
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_15) > ((int32_t)3)))
 		{
@@ -4436,29 +4480,31 @@ IL_0064:
 IL_006b:
 	{
 		V_4 = G_B14_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:67>
 		Il2CppChar L_18 = V_1;
 		Il2CppChar L_19 = V_2;
 		Il2CppChar L_20 = V_3;
 		Il2CppChar L_21 = V_4;
 		__this->___m_Code = ((int32_t)(((int32_t)(((int32_t)(((int32_t)((int32_t)L_18<<((int32_t)24)))|((int32_t)((int32_t)L_19<<((int32_t)16)))))|((int32_t)((int32_t)L_20<<8))))|(int32_t)L_21));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 33629
+// Method Definition Index: 33669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FourCC_op_Implicit_mC296B4E8C4929EACBB7066BB9856C116EE082A7B (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_fourCC, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:80>
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_0 = ___0_fourCC;
 		int32_t L_1 = L_0.___m_Code;
 		return L_1;
 	}
 }
-// Method Definition Index: 33630
+// Method Definition Index: 33670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61 (int32_t ___0_i, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:93>
 		int32_t L_0 = ___0_i;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -4466,7 +4512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C99
 		return L_1;
 	}
 }
-// Method Definition Index: 33631
+// Method Definition Index: 33671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FourCC_ToString_mF802C3309862E0B2A28E7D3A6F3BF49DCC2D5C49 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4476,8 +4522,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FourCC_ToString_mF802C3309862E0B2A2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB85181E60EE966C0723560A806A877B03B115702);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:102>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:103>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		int32_t L_2 = __this->___m_Code;
@@ -4524,11 +4571,11 @@ IL2CPP_EXTERN_C  String_t* FourCC_ToString_mF802C3309862E0B2A28E7D3A6F3BF49DCC2D
 	_returnValue = FourCC_ToString_mF802C3309862E0B2A28E7D3A6F3BF49DCC2D5C49(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33632
+// Method Definition Index: 33672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_Equals_m9B183615F19C23E5494CAD8C456F25C7F5297834 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:115>
 		int32_t L_0 = __this->___m_Code;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_1 = ___0_other;
 		int32_t L_2 = L_1.___m_Code;
@@ -4543,7 +4590,7 @@ IL2CPP_EXTERN_C  bool FourCC_Equals_m9B183615F19C23E5494CAD8C456F25C7F5297834_Ad
 	_returnValue = FourCC_Equals_m9B183615F19C23E5494CAD8C456F25C7F5297834_inline(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33633
+// Method Definition Index: 33673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_Equals_m7B31A102A2E86918022D1FA4D5AB89E0A7CEEB44 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4552,10 +4599,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_Equals_m7B31A102A2E86918022D1FA4D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:126>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -4563,11 +4610,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_Equals_m7B31A102A2E86918022D1FA4D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:127>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:128>
 		RuntimeObject* L_1 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_1, FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED_il2cpp_TypeInfo_var)))
 		{
@@ -4596,11 +4645,11 @@ IL2CPP_EXTERN_C  bool FourCC_Equals_m7B31A102A2E86918022D1FA4D5AB89E0A7CEEB44_Ad
 	_returnValue = FourCC_Equals_m7B31A102A2E86918022D1FA4D5AB89E0A7CEEB44(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33634
+// Method Definition Index: 33674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FourCC_GetHashCode_m257C85593E1E203C50D4FADCB73ED1D7E40A26C0 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:137>
 		int32_t L_0 = __this->___m_Code;
 		return L_0;
 	}
@@ -4613,11 +4662,11 @@ IL2CPP_EXTERN_C  int32_t FourCC_GetHashCode_m257C85593E1E203C50D4FADCB73ED1D7E40
 	_returnValue = FourCC_GetHashCode_m257C85593E1E203C50D4FADCB73ED1D7E40A26C0_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33635
+// Method Definition Index: 33675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_op_Equality_m3D556D9BE044419563A7F44DCA15F1EB30656D4C (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_left, FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:150>
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_0 = ___0_left;
 		int32_t L_1 = L_0.___m_Code;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_2 = ___1_right;
@@ -4625,11 +4674,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_op_Equality_m3D556D9BE044419563A7
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
-// Method Definition Index: 33636
+// Method Definition Index: 33676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_op_Inequality_m8E764B9EF56D488E40480A3E69230EF623C7B92B (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_left, FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:163>
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_0 = ___0_left;
 		int32_t L_1 = L_0.___m_Code;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_2 = ___1_right;
@@ -4637,22 +4686,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FourCC_op_Inequality_m8E764B9EF56D488E40
 		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33637
+// Method Definition Index: 33677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED FourCC_FromInt32_m32E03D3A987491D2E191C171F105CE75B71CA01C (int32_t ___0_i, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:170>
 		int32_t L_0 = ___0_i;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_1;
 		L_1 = FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33638
+// Method Definition Index: 33678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FourCC_ToInt32_m940F63A53451B147666C53C2306136358DDDEC35 (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_fourCC, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:176>
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_0 = ___0_fourCC;
 		int32_t L_1 = L_0.___m_Code;
 		return L_1;
@@ -4712,13 +4761,13 @@ IL2CPP_EXTERN_C void InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_ma
 	il2cpp_codegen_marshal_free_bstring(marshaled.___m_StringLowerCase);
 	marshaled.___m_StringLowerCase = NULL;
 }
-// Method Definition Index: 33673
+// Method Definition Index: 33713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InternedString_get_length_m4C5C8B69056154F3B5CF7D696A9D72803FC3FAFD (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	String_t* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:36>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -4740,12 +4789,12 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 33674
+// Method Definition Index: 33714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InternedString__ctor_m2E9672D46D84C82F705DE799CE8B6123EB95E935 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:67>
 		String_t* L_0 = ___0_text;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -4755,8 +4804,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InternedString__ctor_m2E9672D46D84C82F70
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:69>
 		__this->___m_StringOriginalCase = (String_t*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StringOriginalCase), (void*)(String_t*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:70>
 		__this->___m_StringLowerCase = (String_t*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StringLowerCase), (void*)(String_t*)NULL);
 		return;
@@ -4764,11 +4815,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InternedString__ctor_m2E9672D46D84C82F70
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:76>
 		String_t* L_2 = ___0_text;
 		String_t* L_3;
 		L_3 = String_Intern_m2FE19E8D8CE2641044033E0C7C4B64DC46A00318(L_2, NULL);
 		__this->___m_StringOriginalCase = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StringOriginalCase), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:77>
 		String_t* L_4 = ___0_text;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_5;
@@ -4780,28 +4833,29 @@ IL_0017:
 		L_7 = String_Intern_m2FE19E8D8CE2641044033E0C7C4B64DC46A00318(L_6, NULL);
 		__this->___m_StringLowerCase = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StringLowerCase), (void*)L_7);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 33675
+// Method Definition Index: 33715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_IsEmpty_mA88FAF2562BF41C57C00E68F5A4111B22CFF173B (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:88>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		return (bool)((((RuntimeObject*)(String_t*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
 	}
 }
-// Method Definition Index: 33676
+// Method Definition Index: 33716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* InternedString_ToLower_m38BACEAA62BB7555B631D016BA58B0313050BBBC (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:101>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		return L_0;
 	}
 }
-// Method Definition Index: 33677
+// Method Definition Index: 33717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_Equals_m1075C4917312C8AAB7FAB5BAACA085AADD6160DA (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4811,11 +4865,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_Equals_m1075C4917312C8AAB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:112>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_il2cpp_TypeInfo_var)))
 		{
@@ -4825,6 +4879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_Equals_m1075C4917312C8AAB
 	{
 		RuntimeObject* L_1 = ___0_obj;
 		V_0 = ((*(InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735*)UnBox(L_1, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:113>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_2 = V_0;
 		bool L_3;
 		L_3 = InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873EA0B8(__this, L_2, NULL);
@@ -4833,6 +4888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_Equals_m1075C4917312C8AAB
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:115>
 		RuntimeObject* L_4 = ___0_obj;
 		V_1 = ((String_t*)IsInstSealed((RuntimeObject*)L_4, String_t_il2cpp_TypeInfo_var));
 		String_t* L_5 = V_1;
@@ -4842,6 +4898,7 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:117>
 		String_t* L_6 = __this->___m_StringLowerCase;
 		if (L_6)
 		{
@@ -4849,6 +4906,7 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:118>
 		String_t* L_7 = V_1;
 		bool L_8;
 		L_8 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_7, NULL);
@@ -4857,6 +4915,7 @@ IL_0017:
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:119>
 		String_t* L_9 = __this->___m_StringLowerCase;
 		String_t* L_10 = V_1;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4872,6 +4931,7 @@ IL_0030:
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:122>
 		return (bool)0;
 	}
 }
@@ -4883,11 +4943,11 @@ IL2CPP_EXTERN_C  bool InternedString_Equals_m1075C4917312C8AAB7FAB5BAACA085AADD6
 	_returnValue = InternedString_Equals_m1075C4917312C8AAB7FAB5BAACA085AADD6160DA(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33678
+// Method Definition Index: 33718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873EA0B8 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:137>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_1 = ___0_other;
 		String_t* L_2 = L_1.___m_StringLowerCase;
@@ -4902,11 +4962,12 @@ IL2CPP_EXTERN_C  bool InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873
 	_returnValue = InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873EA0B8(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33679
+// Method Definition Index: 33719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InternedString_CompareTo_mCD593A3DFF28EC1FA419B5C8D0CC6C7A8409342B (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:142>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:143>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_1 = ___0_other;
 		String_t* L_2 = L_1.___m_StringLowerCase;
@@ -4923,11 +4984,11 @@ IL2CPP_EXTERN_C  int32_t InternedString_CompareTo_mCD593A3DFF28EC1FA419B5C8D0CC6
 	_returnValue = InternedString_CompareTo_mCD593A3DFF28EC1FA419B5C8D0CC6C7A8409342B(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33680
+// Method Definition Index: 33720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InternedString_GetHashCode_mD53C39966D8663D2289311ACD3AF516B8F51C9CC (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:152>
 		String_t* L_0 = __this->___m_StringLowerCase;
 		if (L_0)
 		{
@@ -4935,11 +4996,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t InternedString_GetHashCode_mD53C39966
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:153>
 		return 0;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:154>
 		String_t* L_1 = __this->___m_StringLowerCase;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -4955,13 +5018,13 @@ IL2CPP_EXTERN_C  int32_t InternedString_GetHashCode_mD53C39966D8663D2289311ACD3A
 	_returnValue = InternedString_GetHashCode_mD53C39966D8663D2289311ACD3AF516B8F51C9CC(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33681
+// Method Definition Index: 33721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* InternedString_ToString_mED327D67EF001C5EDFF284336F13C3E3F025993A (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	String_t* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:159>
 		String_t* L_0 = __this->___m_StringOriginalCase;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -4989,33 +5052,33 @@ IL2CPP_EXTERN_C  String_t* InternedString_ToString_mED327D67EF001C5EDFF284336F13
 	_returnValue = InternedString_ToString_mED327D67EF001C5EDFF284336F13C3E3F025993A(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33682
+// Method Definition Index: 33722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Equality_m0406355DC90197EF72482719BFC1F046822BABE9 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:164>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___1_b;
 		bool L_1;
 		L_1 = InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873EA0B8((&___0_a), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33683
+// Method Definition Index: 33723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Inequality_m18965E6A5E58BD2BBFA4480022D24D1BF4A4221B (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:169>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___1_b;
 		bool L_1;
 		L_1 = InternedString_Equals_m5D291A2CFFE2373F6AA2880B514DC4D5873EA0B8((&___0_a), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33684
+// Method Definition Index: 33724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Equality_mCF7615B71D1750E8601472328322181802481884 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, String_t* ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:174>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_a;
 		String_t* L_1 = L_0.___m_StringLowerCase;
 		String_t* L_2 = ___1_b;
@@ -5024,11 +5087,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Equality_mCF7615B71D17
 		return (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33685
+// Method Definition Index: 33725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Inequality_mA8C89F359509950F767DC1B29D1716F2BFB9E99E (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, String_t* ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:179>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_a;
 		String_t* L_1 = L_0.___m_StringLowerCase;
 		String_t* L_2 = ___1_b;
@@ -5037,11 +5100,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Inequality_mA8C89F3595
 		return (bool)((!(((uint32_t)L_3) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 33686
+// Method Definition Index: 33726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Equality_m0545E6E83AD5EA01D7C739901880CEED174DAC64 (String_t* ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:184>
 		String_t* L_0 = ___0_a;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_1 = ___1_b;
 		String_t* L_2 = L_1.___m_StringLowerCase;
@@ -5050,11 +5113,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Equality_m0545E6E83AD5
 		return (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33687
+// Method Definition Index: 33727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Inequality_m8B1242A36F677429F034497426BAFE2258368B37 (String_t* ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:189>
 		String_t* L_0 = ___0_a;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_1 = ___1_b;
 		String_t* L_2 = L_1.___m_StringLowerCase;
@@ -5063,11 +5126,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_Inequality_m8B1242A36F
 		return (bool)((!(((uint32_t)L_3) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 33688
+// Method Definition Index: 33728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_LessThan_m1D22C6C17002359906DB87DA4D9C0B557FAF224A (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_left, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:194>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:195>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_left;
 		String_t* L_1 = L_0.___m_StringLowerCase;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_2 = ___1_right;
@@ -5077,11 +5141,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_LessThan_m1D22C6C17002
 		return (bool)((((int32_t)L_4) < ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33689
+// Method Definition Index: 33729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_GreaterThan_mCED3E7C6F24D8CCC5B691AB1080E6058B302BB3C (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_left, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:200>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:201>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_left;
 		String_t* L_1 = L_0.___m_StringLowerCase;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_2 = ___1_right;
@@ -5091,11 +5156,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool InternedString_op_GreaterThan_mCED3E7C6F
 		return (bool)((((int32_t)L_4) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33690
+// Method Definition Index: 33730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* InternedString_op_Implicit_m99D80AAE853F54FA2EF2603D020C7454B608D2F6 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/InternedString.cs:211>
 		String_t* L_0;
 		L_0 = InternedString_ToString_mED327D67EF001C5EDFF284336F13C3E3F025993A((&___0_str), NULL);
 		return L_0;
@@ -5169,12 +5234,13 @@ IL2CPP_EXTERN_C void JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6_marsha
 	il2cpp_codegen_marshal_free_bstring(marshaled.___m_Text);
 	marshaled.___m_Text = NULL;
 }
-// Method Definition Index: 33691
+// Method Definition Index: 33731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JsonParser__ctor_m0A320E9D94FBBCD5FCC6429AC7C0616A9E47A148 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:21>
 		il2cpp_codegen_initobj(__this, sizeof(JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:23>
 		String_t* L_0 = ___0_json;
 		if (L_0)
 		{
@@ -5182,6 +5248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JsonParser__ctor_m0A320E9D94FBBCD5FCC642
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:24>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral43187C90BBB5DFB063A95733C9BD65ECD25A2E84)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonParser__ctor_m0A320E9D94FBBCD5FCC6429AC7C0616A9E47A148_RuntimeMethod_var)));
@@ -5189,29 +5256,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JsonParser__ctor_m0A320E9D94FBBCD5FCC642
 
 IL_0015:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:26>
 		String_t* L_2 = ___0_json;
 		__this->___m_Text = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Text), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:27>
 		String_t* L_3 = ___0_json;
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_3, NULL);
 		__this->___m_Length = L_4;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 33692
+// Method Definition Index: 33732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JsonParser_Reset_mF1CF9A42DB26707187F35231383849A1B9EE63CE (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:32>
 		__this->___m_Position = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:33>
 		__this->___m_MatchAnyElementInArray = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:34>
 		__this->___m_DryRun = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 33693
+// Method Definition Index: 33733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonParser_ToString_mD8C9A81BA0FF05288985638F0E21DBAED7E662FD (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5221,8 +5294,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonParser_ToString_mD8C9A81BA0FF05
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA3C48F920CA03FE8BCEF33375645725C40BA7ADD);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:39>
 		String_t* L_0 = __this->___m_Text;
 		if (!L_0)
 		{
@@ -5230,6 +5303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonParser_ToString_mD8C9A81BA0FF05
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:40>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = L_1;
 		RuntimeObject* L_3 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_2);
@@ -5245,6 +5319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonParser_ToString_mD8C9A81BA0FF05
 
 IL_002f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:41>
 		JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6 L_8 = (*(JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6*)__this);
 		JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6 L_9 = L_8;
 		RuntimeObject* L_10 = Box(JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6_il2cpp_TypeInfo_var, &L_9);
@@ -5261,15 +5336,15 @@ IL2CPP_EXTERN_C  String_t* JsonParser_ToString_mD8C9A81BA0FF05288985638F0E21DBAE
 	_returnValue = JsonParser_ToString_mD8C9A81BA0FF05288985638F0E21DBAED7E662FD(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33694
+// Method Definition Index: 33734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_NavigateToProperty_mABC16811411CAB28E453A3414AE7E747E914F2C0 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, String_t* ___0_path, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:53>
 		String_t* L_0 = ___0_path;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -5279,6 +5354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_NavigateToProperty_mABC168114
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:54>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFE79FF373808574898C82AC1320C55C1182FB75A)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonParser_NavigateToProperty_mABC16811411CAB28E453A3414AE7E747E914F2C0_RuntimeMethod_var)));
@@ -5286,13 +5362,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_NavigateToProperty_mABC168114
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:56>
 		String_t* L_3 = ___0_path;
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:57>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:59>
 		__this->___m_DryRun = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:60>
 		bool L_5;
 		L_5 = JsonParser_ParseToken_mFB1F5DC336328527853F6FD4EA9E41DEE0382B9A(__this, ((int32_t)123), NULL);
 		if (L_5)
@@ -5301,12 +5381,15 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:61>
 		return (bool)0;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:66>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:67>
 		int32_t L_6 = __this->___m_Position;
 		int32_t L_7 = __this->___m_Length;
 		if ((!(((uint32_t)L_6) == ((uint32_t)L_7))))
@@ -5315,11 +5398,13 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:68>
 		return (bool)0;
 	}
 
 IL_0048:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:69>
 		String_t* L_8 = __this->___m_Text;
 		int32_t L_9 = __this->___m_Position;
 		NullCheck(L_8);
@@ -5331,13 +5416,16 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:70>
 		return (bool)0;
 	}
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:71>
 		int32_t L_11 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_11, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:74>
 		int32_t L_12 = V_1;
 		V_2 = L_12;
 		goto IL_00a9;
@@ -5345,12 +5433,14 @@ IL_005f:
 
 IL_0071:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:77>
 		String_t* L_13 = ___0_path;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
 		Il2CppChar L_15;
 		L_15 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_13, L_14, NULL);
 		V_3 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:78>
 		Il2CppChar L_16 = V_3;
 		if ((((int32_t)L_16) == ((int32_t)((int32_t)47))))
 		{
@@ -5365,6 +5455,7 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:81>
 		String_t* L_18 = __this->___m_Text;
 		int32_t L_19 = __this->___m_Position;
 		NullCheck(L_18);
@@ -5377,14 +5468,17 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:84>
 		int32_t L_22 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_22, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:85>
 		int32_t L_23 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_00a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:75>
 		int32_t L_24 = V_1;
 		int32_t L_25 = V_0;
 		if ((((int32_t)L_24) < ((int32_t)L_25)))
@@ -5395,6 +5489,7 @@ IL_00a9:
 
 IL_00ad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:89>
 		int32_t L_26 = __this->___m_Position;
 		int32_t L_27 = __this->___m_Length;
 		if ((((int32_t)L_26) >= ((int32_t)L_27)))
@@ -5446,8 +5541,10 @@ IL_00ad:
 
 IL_00f3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:92>
 		int32_t L_39 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_39, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:93>
 		bool L_40;
 		L_40 = JsonParser_SkipToValue_m0F58382967511D7DCB9FB94F46284FAA9EA9BB03(__this, NULL);
 		if (L_40)
@@ -5456,11 +5553,13 @@ IL_00f3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:94>
 		return (bool)0;
 	}
 
 IL_010b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:97>
 		int32_t L_41 = V_1;
 		int32_t L_42 = V_0;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -5469,11 +5568,13 @@ IL_010b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:98>
 		return (bool)1;
 	}
 
 IL_0111:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:99>
 		String_t* L_43 = ___0_path;
 		int32_t L_44 = V_1;
 		NullCheck(L_43);
@@ -5485,8 +5586,10 @@ IL_0111:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:101>
 		int32_t L_46 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_46, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:102>
 		bool L_47;
 		L_47 = JsonParser_ParseToken_mFB1F5DC336328527853F6FD4EA9E41DEE0382B9A(__this, ((int32_t)123), NULL);
 		if (L_47)
@@ -5495,11 +5598,13 @@ IL_0111:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:103>
 		return (bool)0;
 	}
 
 IL_012f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:105>
 		String_t* L_48 = ___0_path;
 		int32_t L_49 = V_1;
 		NullCheck(L_48);
@@ -5511,8 +5616,10 @@ IL_012f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:107>
 		int32_t L_51 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_51, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:108>
 		int32_t L_52 = V_1;
 		int32_t L_53 = V_0;
 		if ((!(((uint32_t)L_52) == ((uint32_t)L_53))))
@@ -5521,6 +5628,7 @@ IL_012f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:109>
 		String_t* L_54 = ___0_path;
 		String_t* L_55;
 		L_55 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral83839DD0CC86491E9EE1A2CCF5148C9E932F5608)), L_54, NULL);
@@ -5531,6 +5639,7 @@ IL_012f:
 
 IL_015b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:110>
 		String_t* L_57 = ___0_path;
 		int32_t L_58 = V_1;
 		NullCheck(L_57);
@@ -5542,9 +5651,12 @@ IL_015b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:112>
 		__this->___m_MatchAnyElementInArray = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:113>
 		int32_t L_60 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_60, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:114>
 		int32_t L_61 = V_1;
 		int32_t L_62 = V_0;
 		if ((!(((uint32_t)L_61) == ((uint32_t)L_62))))
@@ -5553,11 +5665,13 @@ IL_015b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:115>
 		return (bool)1;
 	}
 
 IL_017a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:118>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_63 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_m8339D1A685E8D77CAC9D3260C06B38B5C7CA7742(L_63, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1F3D23A5BEE3026A90ECAAAA0DE7001031E6CEB2)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_63, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonParser_NavigateToProperty_mABC16811411CAB28E453A3414AE7E747E914F2C0_RuntimeMethod_var)));
@@ -5565,6 +5679,7 @@ IL_017a:
 
 IL_0185:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:126>
 		int32_t L_64 = V_2;
 		V_1 = L_64;
 		goto IL_0197;
@@ -5572,12 +5687,14 @@ IL_0185:
 
 IL_0189:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:128>
 		int32_t L_65 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_65, 1));
 	}
 
 IL_0197:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:127>
 		int32_t L_66 = __this->___m_Position;
 		int32_t L_67 = __this->___m_Length;
 		if ((((int32_t)L_66) >= ((int32_t)L_67)))
@@ -5599,6 +5716,7 @@ IL_0197:
 
 IL_01ba:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:129>
 		int32_t L_71 = __this->___m_Position;
 		int32_t L_72 = __this->___m_Length;
 		if ((((int32_t)L_71) == ((int32_t)L_72)))
@@ -5620,13 +5738,16 @@ IL_01ba:
 
 IL_01dd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:130>
 		return (bool)0;
 	}
 
 IL_01df:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:131>
 		int32_t L_76 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_76, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:132>
 		bool L_77;
 		L_77 = JsonParser_SkipToValue_m0F58382967511D7DCB9FB94F46284FAA9EA9BB03(__this, NULL);
 		if (!L_77)
@@ -5645,12 +5766,15 @@ IL_01df:
 
 IL_01fd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:133>
 		return (bool)0;
 	}
 
 IL_01ff:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:134>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:135>
 		int32_t L_79 = __this->___m_Position;
 		int32_t L_80 = __this->___m_Length;
 		if ((((int32_t)L_79) == ((int32_t)L_80)))
@@ -5683,17 +5807,20 @@ IL_01ff:
 
 IL_023d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:136>
 		return (bool)0;
 	}
 
 IL_023f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:137>
 		int32_t L_87 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_87, 1));
 	}
 
 IL_024d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:63>
 		int32_t L_88 = __this->___m_Position;
 		int32_t L_89 = __this->___m_Length;
 		if ((((int32_t)L_88) >= ((int32_t)L_89)))
@@ -5712,13 +5839,13 @@ IL_024d:
 
 IL_0262:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:141>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33695
+// Method Definition Index: 33735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_CurrentPropertyHasValueEqualTo_m38EF26F952E81A440FA57ED7D044C80D7FEFA5AD (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_expectedValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5726,9 +5853,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_CurrentPropertyHasValueEqualT
 	List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* V_3 = NULL;
 	int32_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:152>
 		int32_t L_0 = __this->___m_Position;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:153>
 		__this->___m_DryRun = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:154>
 		bool L_1;
 		L_1 = JsonParser_ParseValue_m236BB59EEC478306884BE3713D5BACDA2C595B59(__this, (&V_1), NULL);
 		if (L_1)
@@ -5737,16 +5867,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_CurrentPropertyHasValueEqualT
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:156>
 		int32_t L_2 = V_0;
 		__this->___m_Position = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:157>
 		return (bool)0;
 	}
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:159>
 		int32_t L_3 = V_0;
 		__this->___m_Position = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:162>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:163>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_4 = V_1;
 		int32_t L_5 = L_4.___type;
 		if ((!(((uint32_t)L_5) == ((uint32_t)5))))
@@ -5762,15 +5897,18 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:165>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_7 = V_1;
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_8 = L_7.___arrayValue;
 		V_3 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:166>
 		V_4 = 0;
 		goto IL_005c;
 	}
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:167>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_9 = V_3;
 		int32_t L_10 = V_4;
 		NullCheck(L_9);
@@ -5780,12 +5918,14 @@ IL_0047:
 		bool L_13;
 		L_13 = JsonValue_op_Equality_m6D5E835A0CD7FE0E05F2DAC1D10643D8C92C1966(L_11, L_12, NULL);
 		V_2 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:166>
 		int32_t L_14 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:166>
 		bool L_15 = V_2;
 		if (L_15)
 		{
@@ -5809,6 +5949,7 @@ IL_005c:
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:171>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_19 = V_1;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_20 = ___0_expectedValue;
 		bool L_21;
@@ -5818,16 +5959,18 @@ IL_006b:
 
 IL_0073:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:174>
 		bool L_22 = V_2;
 		return L_22;
 	}
 }
-// Method Definition Index: 33696
+// Method Definition Index: 33736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseToken_mFB1F5DC336328527853F6FD4EA9E41DEE0382B9A (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, Il2CppChar ___0_token, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:179>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:180>
 		int32_t L_0 = __this->___m_Position;
 		int32_t L_1 = __this->___m_Length;
 		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
@@ -5836,11 +5979,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseToken_mFB1F5DC3363285278
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:181>
 		return (bool)0;
 	}
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:183>
 		String_t* L_2 = __this->___m_Text;
 		int32_t L_3 = __this->___m_Position;
 		NullCheck(L_2);
@@ -5853,40 +5998,46 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:184>
 		return (bool)0;
 	}
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:186>
 		int32_t L_6 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:187>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:189>
 		int32_t L_7 = __this->___m_Position;
 		int32_t L_8 = __this->___m_Length;
 		return (bool)((((int32_t)L_7) < ((int32_t)L_8))? 1 : 0);
 	}
 }
-// Method Definition Index: 33697
+// Method Definition Index: 33737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseValue_m6E2E704D9C553F0F3C6951D3AE866C7F994570BD (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:194>
 		bool L_0;
 		L_0 = JsonParser_ParseValue_m236BB59EEC478306884BE3713D5BACDA2C595B59(__this, (&V_0), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33698
+// Method Definition Index: 33738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseValue_m236BB59EEC478306884BE3713D5BACDA2C595B59 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:199>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:201>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:202>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = __this->___m_Length;
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
@@ -5895,11 +6046,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseValue_m236BB59EEC4783068
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:203>
 		return (bool)0;
 	}
 
 IL_001d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:205>
 		String_t* L_3 = __this->___m_Text;
 		int32_t L_4 = __this->___m_Position;
 		NullCheck(L_3);
@@ -5965,6 +6118,7 @@ IL_0045:
 
 IL_0056:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:209>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_13 = ___0_result;
 		bool L_14;
 		L_14 = JsonParser_ParseStringValue_mFAB38802BB3A1B80C536D9491A3463CD2686DBCE(__this, L_13, NULL);
@@ -5974,11 +6128,13 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:210>
 		return (bool)1;
 	}
 
 IL_0061:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:213>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_15 = ___0_result;
 		bool L_16;
 		L_16 = JsonParser_ParseArrayValue_mD6183CDC9AC8805B9ECF20BA1697D06174A52CDE(__this, L_15, NULL);
@@ -5988,11 +6144,13 @@ IL_0061:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:214>
 		return (bool)1;
 	}
 
 IL_006c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:217>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_17 = ___0_result;
 		bool L_18;
 		L_18 = JsonParser_ParseObjectValue_mD938FE193A6A8FFAB96245A3B8F55F86D368FBBA(__this, L_17, NULL);
@@ -6002,11 +6160,13 @@ IL_006c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:218>
 		return (bool)1;
 	}
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:222>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_19 = ___0_result;
 		bool L_20;
 		L_20 = JsonParser_ParseBooleanValue_m29590E58A31FEA78BD1591F47B6B6668316765B3(__this, L_19, NULL);
@@ -6016,11 +6176,13 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:223>
 		return (bool)1;
 	}
 
 IL_0082:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:226>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_21 = ___0_result;
 		bool L_22;
 		L_22 = JsonParser_ParseNullValue_mB54108F3A3F924948B8464F238F2A11B939EFD8C(__this, L_21, NULL);
@@ -6030,11 +6192,13 @@ IL_0082:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:227>
 		return (bool)1;
 	}
 
 IL_008d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:230>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_23 = ___0_result;
 		bool L_24;
 		L_24 = JsonParser_ParseNumber_m0887BEB6E4B4FBD17F2ACC8CED46BE26928ED2D6(__this, L_23, NULL);
@@ -6044,27 +6208,31 @@ IL_008d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:231>
 		return (bool)1;
 	}
 
 IL_0098:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:235>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33699
+// Method Definition Index: 33739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseStringValue_mFAB38802BB3A1B80C536D9491A3463CD2686DBCE (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	Il2CppChar V_2 = 0x0;
 	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:240>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:242>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:243>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = __this->___m_Length;
 		if ((((int32_t)L_1) == ((int32_t)L_2)))
@@ -6086,27 +6254,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseStringValue_mFAB38802BB3
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:244>
 		return (bool)0;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:245>
 		int32_t L_6 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:247>
 		int32_t L_7 = __this->___m_Position;
 		V_0 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:248>
 		V_1 = (bool)0;
 		goto IL_00e1;
 	}
 
 IL_004e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:252>
 		String_t* L_8 = __this->___m_Text;
 		int32_t L_9 = __this->___m_Position;
 		NullCheck(L_8);
 		Il2CppChar L_10;
 		L_10 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_8, L_9, NULL);
 		V_2 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:253>
 		Il2CppChar L_11 = V_2;
 		if ((!(((uint32_t)L_11) == ((uint32_t)((int32_t)92)))))
 		{
@@ -6114,8 +6288,10 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:255>
 		int32_t L_12 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:256>
 		int32_t L_13 = __this->___m_Position;
 		int32_t L_14 = __this->___m_Length;
 		if ((((int32_t)L_13) == ((int32_t)L_14)))
@@ -6124,12 +6300,14 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:258>
 		V_1 = (bool)1;
 		goto IL_00d3;
 	}
 
 IL_0085:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:260>
 		Il2CppChar L_15 = V_2;
 		if ((!(((uint32_t)L_15) == ((uint32_t)((int32_t)34)))))
 		{
@@ -6137,8 +6315,14 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:262>
 		int32_t L_16 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_16, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:265>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:266>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:268>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_17 = ___0_result;
 		il2cpp_codegen_initobj((&V_3), sizeof(JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB));
 		String_t* L_18 = __this->___m_Text;
@@ -6166,17 +6350,20 @@ IL_0085:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)L_17)->___anyValue), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:269>
 		return (bool)1;
 	}
 
 IL_00d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:271>
 		int32_t L_26 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_00e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:250>
 		int32_t L_27 = __this->___m_Position;
 		int32_t L_28 = __this->___m_Length;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -6187,10 +6374,11 @@ IL_00e1:
 
 IL_00f2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:274>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33700
+// Method Definition Index: 33740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseArrayValue_mD6183CDC9AC8805B9ECF20BA1697D06174A52CDE (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6201,7 +6389,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseArrayValue_mD6183CDC9AC8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* V_0 = NULL;
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -6209,9 +6396,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseArrayValue_mD6183CDC9AC8
 	memset((&V_2), 0, sizeof(V_2));
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:279>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:281>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:282>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = __this->___m_Length;
 		if ((((int32_t)L_1) == ((int32_t)L_2)))
@@ -6233,13 +6423,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseArrayValue_mD6183CDC9AC8
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:283>
 		return (bool)0;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:284>
 		int32_t L_6 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:286>
 		int32_t L_7 = __this->___m_Position;
 		int32_t L_8 = __this->___m_Length;
 		if ((!(((uint32_t)L_7) == ((uint32_t)L_8))))
@@ -6248,11 +6441,13 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:287>
 		return (bool)0;
 	}
 
 IL_0050:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:288>
 		String_t* L_9 = __this->___m_Text;
 		int32_t L_10 = __this->___m_Position;
 		NullCheck(L_9);
@@ -6264,6 +6459,7 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:291>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_12 = ___0_result;
 		il2cpp_codegen_initobj((&V_1), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_1)->___type = 5;
@@ -6279,14 +6475,18 @@ IL_0050:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)L_12)->___anyValue), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:292>
 		int32_t L_14 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:293>
 		return (bool)1;
 	}
 
 IL_008c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:296>
 		V_0 = (List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A*)NULL;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:297>
 		bool L_15 = __this->___m_DryRun;
 		if (L_15)
 		{
@@ -6294,6 +6494,7 @@ IL_008c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:298>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_16 = (List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A*)il2cpp_codegen_object_new(List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A_il2cpp_TypeInfo_var);
 		List_1__ctor_m4927EB5635E5ACE121082D775C7DBD0B38A3ECF7(L_16, List_1__ctor_m4927EB5635E5ACE121082D775C7DBD0B38A3ECF7_RuntimeMethod_var);
 		V_0 = L_16;
@@ -6302,6 +6503,7 @@ IL_008c:
 
 IL_00a1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:302>
 		bool L_17;
 		L_17 = JsonParser_ParseValue_m236BB59EEC478306884BE3713D5BACDA2C595B59(__this, (&V_2), NULL);
 		if (L_17)
@@ -6310,11 +6512,13 @@ IL_00a1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:303>
 		return (bool)0;
 	}
 
 IL_00ad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:304>
 		bool L_18 = __this->___m_DryRun;
 		if (L_18)
 		{
@@ -6322,6 +6526,7 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:305>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_19 = V_0;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_20 = V_2;
 		NullCheck(L_19);
@@ -6330,7 +6535,9 @@ IL_00ad:
 
 IL_00bc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:306>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:307>
 		int32_t L_21 = __this->___m_Position;
 		int32_t L_22 = __this->___m_Length;
 		if ((!(((uint32_t)L_21) == ((uint32_t)L_22))))
@@ -6339,17 +6546,20 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:308>
 		return (bool)0;
 	}
 
 IL_00d2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:309>
 		String_t* L_23 = __this->___m_Text;
 		int32_t L_24 = __this->___m_Position;
 		NullCheck(L_23);
 		Il2CppChar L_25;
 		L_25 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_23, L_24, NULL);
 		V_3 = L_25;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:310>
 		Il2CppChar L_26 = V_3;
 		if ((!(((uint32_t)L_26) == ((uint32_t)((int32_t)93)))))
 		{
@@ -6357,8 +6567,10 @@ IL_00d2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:312>
 		int32_t L_27 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_27, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:313>
 		bool L_28 = __this->___m_DryRun;
 		if (L_28)
 		{
@@ -6366,6 +6578,7 @@ IL_00d2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:314>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_29 = ___0_result;
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_30 = V_0;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_31;
@@ -6385,11 +6598,13 @@ IL_00d2:
 
 IL_010b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:315>
 		return (bool)1;
 	}
 
 IL_010d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:317>
 		Il2CppChar L_32 = V_3;
 		if ((!(((uint32_t)L_32) == ((uint32_t)((int32_t)44)))))
 		{
@@ -6397,12 +6612,14 @@ IL_010d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:318>
 		int32_t L_33 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_33, 1));
 	}
 
 IL_0120:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:300>
 		int32_t L_34 = __this->___m_Position;
 		int32_t L_35 = __this->___m_Length;
 		if ((((int32_t)L_34) < ((int32_t)L_35)))
@@ -6411,13 +6628,13 @@ IL_0120:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:321>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33701
+// Method Definition Index: 33741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseObjectValue_mD938FE193A6A8FFAB96245A3B8F55F86D368FBBA (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_1;
@@ -6425,8 +6642,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseObjectValue_mD938FE193A6
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:326>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:328>
 		bool L_1;
 		L_1 = JsonParser_ParseToken_mFB1F5DC336328527853F6FD4EA9E41DEE0382B9A(__this, ((int32_t)123), NULL);
 		if (L_1)
@@ -6435,11 +6654,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseObjectValue_mD938FE193A6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:329>
 		return (bool)0;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:330>
 		int32_t L_2 = __this->___m_Position;
 		int32_t L_3 = __this->___m_Length;
 		if ((((int32_t)L_2) >= ((int32_t)L_3)))
@@ -6459,6 +6680,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:332>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_7 = ___0_result;
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 6;
@@ -6474,13 +6696,16 @@ IL_0013:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)L_7)->___anyValue), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:333>
 		int32_t L_9 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:334>
 		return (bool)1;
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:339>
 		bool L_10;
 		L_10 = JsonParser_ParseStringValue_mFAB38802BB3A1B80C536D9491A3463CD2686DBCE(__this, (&V_1), NULL);
 		if (L_10)
@@ -6489,11 +6714,13 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:340>
 		return (bool)0;
 	}
 
 IL_006f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:342>
 		bool L_11;
 		L_11 = JsonParser_SkipToValue_m0F58382967511D7DCB9FB94F46284FAA9EA9BB03(__this, NULL);
 		if (L_11)
@@ -6502,11 +6729,13 @@ IL_006f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:343>
 		return (bool)0;
 	}
 
 IL_0079:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:345>
 		bool L_12;
 		L_12 = JsonParser_ParseValue_m236BB59EEC478306884BE3713D5BACDA2C595B59(__this, (&V_2), NULL);
 		if (L_12)
@@ -6515,11 +6744,13 @@ IL_0079:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:346>
 		return (bool)0;
 	}
 
 IL_0085:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:348>
 		bool L_13 = __this->___m_DryRun;
 		if (L_13)
 		{
@@ -6527,6 +6758,7 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:349>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_14 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_14, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonParser_ParseObjectValue_mD938FE193A6A8FFAB96245A3B8F55F86D368FBBA_RuntimeMethod_var)));
@@ -6534,7 +6766,9 @@ IL_0085:
 
 IL_0093:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:351>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:352>
 		int32_t L_15 = __this->___m_Position;
 		int32_t L_16 = __this->___m_Length;
 		if ((((int32_t)L_15) >= ((int32_t)L_16)))
@@ -6554,6 +6788,7 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:354>
 		bool L_20 = __this->___m_DryRun;
 		if (L_20)
 		{
@@ -6561,6 +6796,7 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:355>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_21 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_21, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_21, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonParser_ParseObjectValue_mD938FE193A6A8FFAB96245A3B8F55F86D368FBBA_RuntimeMethod_var)));
@@ -6568,13 +6804,16 @@ IL_0093:
 
 IL_00ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:356>
 		int32_t L_22 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_22, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:357>
 		return (bool)1;
 	}
 
 IL_00da:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:337>
 		int32_t L_23 = __this->___m_Position;
 		int32_t L_24 = __this->___m_Length;
 		if ((((int32_t)L_23) < ((int32_t)L_24)))
@@ -6583,14 +6822,14 @@ IL_00da:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:361>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33702
+// Method Definition Index: 33742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseNumber_m0887BEB6E4B4FBD17F2ACC8CED46BE26928ED2D6 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	bool V_1 = false;
 	int64_t V_2 = 0;
@@ -6604,9 +6843,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseNumber_m0887BEB6E4B4FBD1
 	int32_t V_10 = 0;
 	float V_11 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:366>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:368>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:369>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = __this->___m_Length;
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
@@ -6615,18 +6857,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseNumber_m0887BEB6E4B4FBD1
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:370>
 		return (bool)0;
 	}
 
 IL_001d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:372>
 		V_0 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:373>
 		V_1 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:374>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:375>
 		V_3 = (0.0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:376>
 		V_4 = (10.0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:377>
 		V_5 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:380>
 		String_t* L_4 = __this->___m_Text;
 		int32_t L_5 = __this->___m_Position;
 		NullCheck(L_4);
@@ -6638,13 +6888,16 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:382>
 		V_0 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:383>
 		int32_t L_7 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0061:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:386>
 		int32_t L_8 = __this->___m_Position;
 		int32_t L_9 = __this->___m_Length;
 		if ((((int32_t)L_8) == ((int32_t)L_9)))
@@ -6669,17 +6922,20 @@ IL_0061:
 
 IL_0087:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:387>
 		return (bool)0;
 	}
 
 IL_0089:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:392>
 		String_t* L_14 = __this->___m_Text;
 		int32_t L_15 = __this->___m_Position;
 		NullCheck(L_14);
 		Il2CppChar L_16;
 		L_16 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_14, L_15, NULL);
 		V_6 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:393>
 		Il2CppChar L_17 = V_6;
 		if ((((int32_t)L_17) == ((int32_t)((int32_t)46))))
 		{
@@ -6687,6 +6943,7 @@ IL_0089:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:395>
 		Il2CppChar L_18 = V_6;
 		if ((((int32_t)L_18) < ((int32_t)((int32_t)48))))
 		{
@@ -6701,18 +6958,21 @@ IL_0089:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:397>
 		int64_t L_20 = V_2;
 		int64_t L_21 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)10),NULL));
 		Il2CppChar L_22 = V_6;
 		uint64_t L_23 = (il2cpp_codegen_conv<uint64_t,Il2CppChar,int32_t,false,false>(L_22,NULL));
 		int64_t L_24 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)48),NULL));
 		V_2 = ((int64_t)il2cpp_codegen_subtract(((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_multiply(L_20, L_21)), (int64_t)L_23)), L_24));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:398>
 		int32_t L_25 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_00ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:390>
 		int32_t L_26 = __this->___m_Position;
 		int32_t L_27 = __this->___m_Length;
 		if ((((int32_t)L_26) < ((int32_t)L_27)))
@@ -6723,6 +6983,7 @@ IL_00ca:
 
 IL_00d8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:402>
 		int32_t L_28 = __this->___m_Position;
 		int32_t L_29 = __this->___m_Length;
 		if ((((int32_t)L_28) >= ((int32_t)L_29)))
@@ -6742,9 +7003,12 @@ IL_00d8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:404>
 		V_1 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:405>
 		int32_t L_33 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_33, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:406>
 		int32_t L_34 = __this->___m_Position;
 		int32_t L_35 = __this->___m_Length;
 		if ((((int32_t)L_34) == ((int32_t)L_35)))
@@ -6769,17 +7033,20 @@ IL_00d8:
 
 IL_0137:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:407>
 		return (bool)0;
 	}
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:410>
 		String_t* L_40 = __this->___m_Text;
 		int32_t L_41 = __this->___m_Position;
 		NullCheck(L_40);
 		Il2CppChar L_42;
 		L_42 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_40, L_41, NULL);
 		V_7 = L_42;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:411>
 		Il2CppChar L_43 = V_7;
 		if ((((int32_t)L_43) < ((int32_t)((int32_t)48))))
 		{
@@ -6794,19 +7061,23 @@ IL_0139:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:413>
 		Il2CppChar L_45 = V_7;
 		double L_46 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_subtract((int32_t)L_45, ((int32_t)48))),NULL));
 		double L_47 = V_4;
 		double L_48 = V_3;
 		V_3 = ((double)il2cpp_codegen_add(((double)(L_46/L_47)), L_48));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:414>
 		double L_49 = V_4;
 		V_4 = ((double)il2cpp_codegen_multiply(L_49, (10.0)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:415>
 		int32_t L_50 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_50, 1));
 	}
 
 IL_0180:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:408>
 		int32_t L_51 = __this->___m_Position;
 		int32_t L_52 = __this->___m_Length;
 		if ((((int32_t)L_51) < ((int32_t)L_52)))
@@ -6817,6 +7088,7 @@ IL_0180:
 
 IL_018e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:419>
 		int32_t L_53 = __this->___m_Position;
 		int32_t L_54 = __this->___m_Length;
 		if ((((int32_t)L_53) >= ((int32_t)L_54)))
@@ -6849,9 +7121,12 @@ IL_018e:
 
 IL_01cc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:421>
 		int32_t L_61 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_61, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:422>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:423>
 		int32_t L_62 = __this->___m_Position;
 		int32_t L_63 = __this->___m_Length;
 		if ((((int32_t)L_62) >= ((int32_t)L_63)))
@@ -6871,7 +7146,9 @@ IL_01cc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:425>
 		V_8 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:426>
 		int32_t L_67 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_67, 1));
 		goto IL_0244;
@@ -6879,6 +7156,7 @@ IL_01cc:
 
 IL_0213:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:428>
 		int32_t L_68 = __this->___m_Position;
 		int32_t L_69 = __this->___m_Length;
 		if ((((int32_t)L_68) >= ((int32_t)L_69)))
@@ -6898,38 +7176,46 @@ IL_0213:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:430>
 		int32_t L_73 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_73, 1));
 	}
 
 IL_0244:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:433>
 		V_9 = 1;
 		goto IL_0282;
 	}
 
 IL_0249:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:436>
 		String_t* L_74 = __this->___m_Text;
 		int32_t L_75 = __this->___m_Position;
 		NullCheck(L_74);
 		Il2CppChar L_76;
 		L_76 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_74, L_75, NULL);
 		V_10 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_76, ((int32_t)48)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:437>
 		int32_t L_77 = V_5;
 		int32_t L_78 = V_9;
 		V_5 = ((int32_t)il2cpp_codegen_multiply(L_77, L_78));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:438>
 		int32_t L_79 = V_5;
 		int32_t L_80 = V_10;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_79, L_80));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:439>
 		int32_t L_81 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_multiply(L_81, ((int32_t)10)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:440>
 		int32_t L_82 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_82, 1));
 	}
 
 IL_0282:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:434>
 		int32_t L_83 = __this->___m_Position;
 		int32_t L_84 = __this->___m_Length;
 		if ((((int32_t)L_83) >= ((int32_t)L_84)))
@@ -6954,6 +7240,7 @@ IL_0282:
 
 IL_02a8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:443>
 		bool L_89 = V_8;
 		if (!L_89)
 		{
@@ -6961,12 +7248,14 @@ IL_02a8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:444>
 		int32_t L_90 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_multiply(L_90, (-1)));
 	}
 
 IL_02b2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:447>
 		bool L_91 = __this->___m_DryRun;
 		if (L_91)
 		{
@@ -6974,6 +7263,7 @@ IL_02b2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:449>
 		bool L_92 = V_1;
 		if (L_92)
 		{
@@ -6988,6 +7278,7 @@ IL_02b2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:451>
 		bool L_94 = V_0;
 		if (!L_94)
 		{
@@ -6995,6 +7286,7 @@ IL_02b2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:452>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_95 = ___0_result;
 		int64_t L_96 = V_2;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_97;
@@ -7015,6 +7307,7 @@ IL_02b2:
 
 IL_02d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:454>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_98 = ___0_result;
 		int64_t L_99 = V_2;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_100;
@@ -7035,6 +7328,7 @@ IL_02d3:
 
 IL_02e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:459>
 		bool L_101 = V_0;
 		if (!L_101)
 		{
@@ -7042,6 +7336,7 @@ IL_02e1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:460>
 		int64_t L_102 = V_2;
 		double L_103 = (il2cpp_codegen_conv<double,int64_t,int64_t,false,false>(L_102,NULL));
 		double L_104 = V_3;
@@ -7052,6 +7347,7 @@ IL_02e1:
 
 IL_02ee:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:462>
 		int64_t L_106 = V_2;
 		double L_107 = (il2cpp_codegen_conv<double,int64_t,int64_t,false,false>(L_106,NULL));
 		double L_108 = V_3;
@@ -7061,6 +7357,7 @@ IL_02ee:
 
 IL_02f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:463>
 		int32_t L_110 = V_5;
 		if (!L_110)
 		{
@@ -7068,6 +7365,7 @@ IL_02f5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:464>
 		float L_111 = V_11;
 		int32_t L_112 = V_5;
 		float L_113 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_112,NULL));
@@ -7078,6 +7376,7 @@ IL_02f5:
 
 IL_030b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:465>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_115 = ___0_result;
 		float L_116 = V_11;
 		double L_117 = (il2cpp_codegen_conv<double,float,float,false,false>(L_116,NULL));
@@ -7098,10 +7397,11 @@ IL_030b:
 
 IL_0319:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:469>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33703
+// Method Definition Index: 33743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseBooleanValue_m29590E58A31FEA78BD1591F47B6B6668316765B3 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7111,9 +7411,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseBooleanValue_m29590E58A3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:474>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:475>
 		bool L_0;
 		L_0 = JsonParser_SkipString_m0B8CF159A30067F47747588E892BA8A3A68E8426(__this, _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2, NULL);
 		if (!L_0)
@@ -7122,6 +7423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseBooleanValue_m29590E58A3
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:477>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_1 = ___0_result;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_2;
 		L_2 = JsonValue_op_Implicit_m524FB941B2168EE4CE6DB55871F7D7331FA5C9D2((bool)1, NULL);
@@ -7136,11 +7438,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseBooleanValue_m29590E58A3
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)L_1)->___anyValue), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:478>
 		return (bool)1;
 	}
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:481>
 		bool L_3;
 		L_3 = JsonParser_SkipString_m0B8CF159A30067F47747588E892BA8A3A68E8426(__this, _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB, NULL);
 		if (!L_3)
@@ -7149,6 +7453,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:483>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_4 = ___0_result;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_5;
 		L_5 = JsonValue_op_Implicit_m524FB941B2168EE4CE6DB55871F7D7331FA5C9D2((bool)0, NULL);
@@ -7163,17 +7468,20 @@ IL_0021:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)L_4)->___anyValue), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:484>
 		return (bool)1;
 	}
 
 IL_003c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:487>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_6 = ___0_result;
 		il2cpp_codegen_initobj(L_6, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:488>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33704
+// Method Definition Index: 33744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseNullValue_mB54108F3A3F924948B8464F238F2A11B939EFD8C (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7182,21 +7490,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_ParseNullValue_mB54108F3A3F92
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:493>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2* L_0 = ___0_result;
 		il2cpp_codegen_initobj(L_0, sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:494>
 		bool L_1;
 		L_1 = JsonParser_SkipString_m0B8CF159A30067F47747588E892BA8A3A68E8426(__this, _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33705
+// Method Definition Index: 33745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_SkipToValue_m0F58382967511D7DCB9FB94F46284FAA9EA9BB03 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:499>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:500>
 		int32_t L_0 = __this->___m_Position;
 		int32_t L_1 = __this->___m_Length;
 		if ((((int32_t)L_0) == ((int32_t)L_1)))
@@ -7218,30 +7528,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_SkipToValue_m0F58382967511D7D
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:501>
 		return (bool)0;
 	}
 
 IL_002b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:502>
 		int32_t L_5 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:503>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:504>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33706
+// Method Definition Index: 33746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_SkipString_m0B8CF159A30067F47747588E892BA8A3A68E8426 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:509>
 		JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:510>
 		String_t* L_0 = ___0_text;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:511>
 		int32_t L_2 = __this->___m_Position;
 		int32_t L_3 = V_0;
 		int32_t L_4 = __this->___m_Length;
@@ -7251,17 +7567,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_SkipString_m0B8CF159A30067F47
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:512>
 		return (bool)0;
 	}
 
 IL_001f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:513>
 		V_1 = 0;
 		goto IL_0045;
 	}
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:515>
 		String_t* L_5 = __this->___m_Text;
 		int32_t L_6 = __this->___m_Position;
 		int32_t L_7 = V_1;
@@ -7279,17 +7598,20 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:516>
 		return (bool)0;
 	}
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:513>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0045:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:513>
 		int32_t L_13 = V_1;
 		int32_t L_14 = V_0;
 		if ((((int32_t)L_13) < ((int32_t)L_14)))
@@ -7298,29 +7620,32 @@ IL_0045:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:519>
 		int32_t L_15 = __this->___m_Position;
 		int32_t L_16 = V_0;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_15, L_16));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:520>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33707
+// Method Definition Index: 33747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JsonParser_SkipWhitespace_m74A37C8E8B96B671528603EC755BEB43F0D9DBC4 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	{
 		goto IL_0010;
 	}
 
 IL_0002:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:526>
 		int32_t L_0 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_0, 1));
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:525>
 		int32_t L_1 = __this->___m_Position;
 		int32_t L_2 = __this->___m_Length;
 		if ((((int32_t)L_1) >= ((int32_t)L_2)))
@@ -7345,14 +7670,15 @@ IL_0010:
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:527>
 		return;
 	}
 }
-// Method Definition Index: 33708
+// Method Definition Index: 33748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonParser_get_isAtEnd_m3FCC32D42BF150894223ECB530345B69A1A28658 (JsonParser_tF738BE4FBF77CE449E21EA2CE18E937B6692B7E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:529>
 		int32_t L_0 = __this->___m_Position;
 		int32_t L_1 = __this->___m_Length;
 		return (bool)((((int32_t)((((int32_t)L_0) < ((int32_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -7418,15 +7744,15 @@ IL2CPP_EXTERN_C void JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_marsha
 {
 	Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshal_com_cleanup(marshaled.___text);
 }
-// Method Definition Index: 33709
+// Method Definition Index: 33749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonString_ToString_m1AD75A1BD9CCF84393B192AB42A4390A70D7944A (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:556>
 		bool L_0 = __this->___hasEscapes;
 		if (L_0)
 		{
@@ -7434,6 +7760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonString_ToString_m1AD75A1BD9CCF8
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:557>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_1 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		String_t* L_2;
 		L_2 = Substring_ToString_m321AF6BA186DB01349CE3C710F1EA773D38FEF6D(L_1, NULL);
@@ -7442,24 +7769,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonString_ToString_m1AD75A1BD9CCF8
 
 IL_001a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:559>
 		StringBuilder_t* L_3 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_3, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:560>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_4 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_5;
 		L_5 = Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline(L_4, NULL);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:561>
 		V_2 = 0;
 		goto IL_0063;
 	}
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:563>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_6 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_7 = V_2;
 		Il2CppChar L_8;
 		L_8 = Substring_get_Item_m278F3C7634F20487F36267C4BD49BC96DAE4CAC4(L_6, L_7, NULL);
 		V_3 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:564>
 		Il2CppChar L_9 = V_3;
 		if ((!(((uint32_t)L_9) == ((uint32_t)((int32_t)92)))))
 		{
@@ -7467,8 +7799,10 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:566>
 		int32_t L_10 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_10, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:567>
 		int32_t L_11 = V_2;
 		int32_t L_12 = V_1;
 		if ((((int32_t)L_11) == ((int32_t)L_12)))
@@ -7477,6 +7811,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:569>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_13 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_14 = V_2;
 		Il2CppChar L_15;
@@ -7486,17 +7821,20 @@ IL_0030:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:571>
 		StringBuilder_t* L_16 = V_0;
 		Il2CppChar L_17 = V_3;
 		NullCheck(L_16);
 		StringBuilder_t* L_18;
 		L_18 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_16, L_17, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:561>
 		int32_t L_19 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:561>
 		int32_t L_20 = V_2;
 		int32_t L_21 = V_1;
 		if ((((int32_t)L_20) < ((int32_t)L_21)))
@@ -7507,6 +7845,7 @@ IL_0063:
 
 IL_0067:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:573>
 		StringBuilder_t* L_22 = V_0;
 		NullCheck(L_22);
 		String_t* L_23;
@@ -7522,11 +7861,10 @@ IL2CPP_EXTERN_C  String_t* JsonString_ToString_m1AD75A1BD9CCF84393B192AB42A4390A
 	_returnValue = JsonString_ToString_m1AD75A1BD9CCF84393B192AB42A4390A70D7944A(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33710
+// Method Definition Index: 33750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m259C148AAF9F4FAE016AD6002BA4139BD3E11D0B (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* __this, JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___0_other, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -7534,6 +7872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m259C148AAF9F4FAE016AD
 	Il2CppChar V_4 = 0x0;
 	Il2CppChar V_5 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:578>
 		bool L_0 = __this->___hasEscapes;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_1 = ___0_other;
 		bool L_2 = L_1.___hasEscapes;
@@ -7543,6 +7882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m259C148AAF9F4FAE016AD
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:579>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_3 = __this->___text;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_4 = ___0_other;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_5 = L_4.___text;
@@ -7553,31 +7893,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m259C148AAF9F4FAE016AD
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:581>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_7 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_8;
 		L_8 = Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline(L_7, NULL);
 		V_0 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:582>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_9 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&(&___0_other)->___text);
 		int32_t L_10;
 		L_10 = Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline(L_9, NULL);
 		V_1 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:584>
 		V_2 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:584>
 		V_3 = 0;
 		goto IL_00b7;
 	}
 
 IL_0043:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:587>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_11 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_12 = V_2;
 		Il2CppChar L_13;
 		L_13 = Substring_get_Item_m278F3C7634F20487F36267C4BD49BC96DAE4CAC4(L_11, L_12, NULL);
 		V_4 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:588>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_14 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&(&___0_other)->___text);
 		int32_t L_15 = V_3;
 		Il2CppChar L_16;
 		L_16 = Substring_get_Item_m278F3C7634F20487F36267C4BD49BC96DAE4CAC4(L_14, L_15, NULL);
 		V_5 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:590>
 		Il2CppChar L_17 = V_4;
 		if ((!(((uint32_t)L_17) == ((uint32_t)((int32_t)92)))))
 		{
@@ -7585,8 +7932,10 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:592>
 		int32_t L_18 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:593>
 		int32_t L_19 = V_2;
 		int32_t L_20 = V_0;
 		if ((!(((uint32_t)L_19) == ((uint32_t)L_20))))
@@ -7595,11 +7944,13 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:594>
 		return (bool)0;
 	}
 
 IL_0070:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:595>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_21 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_22 = V_2;
 		Il2CppChar L_23;
@@ -7609,6 +7960,7 @@ IL_0070:
 
 IL_007e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:598>
 		Il2CppChar L_24 = V_5;
 		if ((!(((uint32_t)L_24) == ((uint32_t)((int32_t)92)))))
 		{
@@ -7616,8 +7968,10 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:600>
 		int32_t L_25 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:601>
 		int32_t L_26 = V_3;
 		int32_t L_27 = V_1;
 		if ((!(((uint32_t)L_26) == ((uint32_t)L_27))))
@@ -7626,11 +7980,13 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:602>
 		return (bool)0;
 	}
 
 IL_008e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:603>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_28 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&(&___0_other)->___text);
 		int32_t L_29 = V_3;
 		Il2CppChar L_30;
@@ -7640,6 +7996,7 @@ IL_008e:
 
 IL_009d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:606>
 		Il2CppChar L_31 = V_4;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Il2CppChar L_32;
@@ -7653,19 +8010,23 @@ IL_009d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:607>
 		return (bool)0;
 	}
 
 IL_00af:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:585>
 		int32_t L_35 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:585>
 		int32_t L_36 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_00b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:585>
 		int32_t L_37 = V_2;
 		int32_t L_38 = V_0;
 		if ((((int32_t)L_37) >= ((int32_t)L_38)))
@@ -7684,6 +8045,7 @@ IL_00b7:
 
 IL_00bf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:610>
 		int32_t L_41 = V_2;
 		int32_t L_42 = V_0;
 		if ((!(((uint32_t)L_41) == ((uint32_t)L_42))))
@@ -7710,7 +8072,7 @@ IL2CPP_EXTERN_C  bool JsonString_Equals_m259C148AAF9F4FAE016AD6002BA4139BD3E11D0
 	_returnValue = JsonString_Equals_m259C148AAF9F4FAE016AD6002BA4139BD3E11D0B(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33711
+// Method Definition Index: 33751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m87EA82B16D7472FF4DE2CB3EC605E8333F09CA28 (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7719,10 +8081,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_Equals_m87EA82B16D7472FF4DE2C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:615>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_il2cpp_TypeInfo_var)))
 		{
@@ -7751,12 +8113,12 @@ IL2CPP_EXTERN_C  bool JsonString_Equals_m87EA82B16D7472FF4DE2CB3EC605E8333F09CA2
 	_returnValue = JsonString_Equals_m87EA82B16D7472FF4DE2CB3EC605E8333F09CA28(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33712
+// Method Definition Index: 33752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JsonString_GetHashCode_m0F0377C9DCB21C60C06220AC07470F6FF66118C5 (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:622>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849* L_0 = (Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)(&__this->___text);
 		int32_t L_1;
 		L_1 = Substring_GetHashCode_m68743D4DB46190219FCBA41BACC476D7083D5986(L_0, NULL);
@@ -7775,35 +8137,35 @@ IL2CPP_EXTERN_C  int32_t JsonString_GetHashCode_m0F0377C9DCB21C60C06220AC07470F6
 	_returnValue = JsonString_GetHashCode_m0F0377C9DCB21C60C06220AC07470F6FF66118C5(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33713
+// Method Definition Index: 33753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_op_Equality_mC708C3CB7867A6D3914BE13117EA235A37AA2827 (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___0_left, JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:628>
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_0 = ___1_right;
 		bool L_1;
 		L_1 = JsonString_Equals_m259C148AAF9F4FAE016AD6002BA4139BD3E11D0B((&___0_left), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33714
+// Method Definition Index: 33754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonString_op_Inequality_m8186A2514DBF1D828105EFB05E46C41E9C042177 (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___0_left, JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:633>
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_0 = ___1_right;
 		bool L_1;
 		L_1 = JsonString_Equals_m259C148AAF9F4FAE016AD6002BA4139BD3E11D0B((&___0_left), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33715
+// Method Definition Index: 33755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB JsonString_op_Implicit_m8582B0BD013F021A6B6FA644F73947BC61E94BE8 (String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:638>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB));
 		String_t* L_0 = ___0_str;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_1;
@@ -7876,7 +8238,7 @@ IL2CPP_EXTERN_C void JsonValue_t01DB320267C848E729A400EF2345979978F851D2_marshal
 IL2CPP_EXTERN_C void JsonValue_t01DB320267C848E729A400EF2345979978F851D2_marshal_com_cleanup(JsonValue_t01DB320267C848E729A400EF2345979978F851D2_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 33716
+// Method Definition Index: 33756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_ToBoolean_m738AF635F5A47C27EB4010DA008D0DF3D8E0BC1C (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7886,9 +8248,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_ToBoolean_m738AF635F5A47C27EB4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:655>
 		int32_t L_0 = __this->___type;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -7918,12 +8280,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_ToBoolean_m738AF635F5A47C27EB4
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:657>
 		bool L_2 = __this->___boolValue;
 		return L_2;
 	}
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:658>
 		int64_t L_3 = __this->___integerValue;
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((!(((uint64_t)L_3) <= ((uint64_t)L_4)))? 1 : 0);
@@ -7931,6 +8295,7 @@ IL_0028:
 
 IL_0033:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:659>
 		double L_5 = __this->___realValue;
 		bool L_6;
 		L_6 = NumberHelpers_Approximately_mE629167A20513BA6F12F46340969A248EA4C8725_inline((0.0), L_5, NULL);
@@ -7939,6 +8304,7 @@ IL_0033:
 
 IL_0048:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:660>
 		String_t* L_7;
 		L_7 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B(__this, NULL);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7949,10 +8315,11 @@ IL_0048:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:662>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33717
+// Method Definition Index: 33757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t JsonValue_ToInteger_m422B3E6191BBE408D6BE18D417CCE108458AB290 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7962,9 +8329,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t JsonValue_ToInteger_m422B3E6191BBE408
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:667>
 		int32_t L_0 = __this->___type;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -7994,6 +8361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t JsonValue_ToInteger_m422B3E6191BBE408
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:669>
 		bool L_2 = __this->___boolValue;
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((!(((uint32_t)L_2) <= ((uint32_t)0)))? 1 : 0),NULL));
 		return L_3;
@@ -8001,12 +8369,14 @@ IL_0021:
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:670>
 		int64_t L_4 = __this->___integerValue;
 		return L_4;
 	}
 
 IL_0033:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:671>
 		double L_5 = __this->___realValue;
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,double,double,false,false>(L_5,NULL));
 		return L_6;
@@ -8014,6 +8384,7 @@ IL_0033:
 
 IL_003b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:672>
 		String_t* L_7;
 		L_7 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B(__this, NULL);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -8024,11 +8395,12 @@ IL_003b:
 
 IL_004d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:674>
 		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return L_9;
 	}
 }
-// Method Definition Index: 33718
+// Method Definition Index: 33758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double JsonValue_ToDouble_m40E320A31709875A68F4AD10D96451753DC0D3FB (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8038,9 +8410,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double JsonValue_ToDouble_m40E320A31709875A68
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:679>
 		int32_t L_0 = __this->___type;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -8070,6 +8442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double JsonValue_ToDouble_m40E320A31709875A68
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:681>
 		bool L_2 = __this->___boolValue;
 		double L_3 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(((!(((uint32_t)L_2) <= ((uint32_t)0)))? 1 : 0),NULL));
 		return L_3;
@@ -8077,6 +8450,7 @@ IL_0021:
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:682>
 		int64_t L_4 = __this->___integerValue;
 		double L_5 = (il2cpp_codegen_conv<double,int64_t,int64_t,false,false>(L_4,NULL));
 		return L_5;
@@ -8084,12 +8458,14 @@ IL_002c:
 
 IL_0034:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:683>
 		double L_6 = __this->___realValue;
 		return L_6;
 	}
 
 IL_003b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:684>
 		String_t* L_7;
 		L_7 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B(__this, NULL);
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -8101,10 +8477,11 @@ IL_003b:
 
 IL_004e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:686>
 		return (0.0);
 	}
 }
-// Method Definition Index: 33719
+// Method Definition Index: 33759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8131,7 +8508,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonValue_ToString_mCB50C1E9FCBE4DE
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
 	CHECKED_LOCAL(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	int32_t V_1 = 0;
 	Func_2_t2401365303BAEA06C3B858275C74EF4FBC90D95C* G_B11_0 = NULL;
@@ -8147,6 +8523,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonValue_ToString_mCB50C1E9FCBE4DE
 	Func_2_t6607247B3D14485113F4625701B75EA9FB3C7011* G_B15_0 = NULL;
 	Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* G_B15_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:691>
 		int32_t L_0 = __this->___type;
 		V_1 = L_0;
 		int32_t L_1 = V_1;
@@ -8192,11 +8569,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JsonValue_ToString_mCB50C1E9FCBE4DE
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:693>
 		return _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174;
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:694>
 		bool* L_2 = (bool*)(&__this->___boolValue);
 		CHECKED_LOCAL_INIT(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit,(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_3;
@@ -8206,6 +8585,7 @@ IL_0038:
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:695>
 		int64_t* L_4 = (int64_t*)(&__this->___integerValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_5;
@@ -8217,6 +8597,7 @@ IL_0044:
 
 IL_0055:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:696>
 		double* L_7 = (double*)(&__this->___realValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_8;
@@ -8228,6 +8609,7 @@ IL_0055:
 
 IL_0066:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:697>
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* L_10 = (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB*)(&__this->___stringValue);
 		String_t* L_11;
 		L_11 = JsonString_ToString_m1AD75A1BD9CCF84393B192AB42A4390A70D7944A(L_10, NULL);
@@ -8236,6 +8618,7 @@ IL_0066:
 
 IL_0078:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:699>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_12 = __this->___arrayValue;
 		if (L_12)
 		{
@@ -8243,11 +8626,13 @@ IL_0078:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:700>
 		return _stringLiteral5B4F028A4070094FCA4E7762E2C376A65E2D59C6;
 	}
 
 IL_0086:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:701>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_13 = __this->___arrayValue;
 		CHECKED_LOCAL_INIT(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_StaticInit,(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Func_2_t2401365303BAEA06C3B858275C74EF4FBC90D95C* L_14 = ((U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_il2cpp_TypeInfo_var))->___U3CU3E9__11_0;
@@ -8292,6 +8677,7 @@ IL_00b5:
 
 IL_00ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:703>
 		Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* L_22 = __this->___objectValue;
 		if (L_22)
 		{
@@ -8299,11 +8685,13 @@ IL_00ca:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:704>
 		return _stringLiteral9ED931619E39F59A8520C1E3B03FEA2E9A56FB60;
 	}
 
 IL_00d8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:705>
 		Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* L_23 = __this->___objectValue;
 		CHECKED_LOCAL_INIT(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_StaticInit,(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Func_2_t6607247B3D14485113F4625701B75EA9FB3C7011* L_24 = ((U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740_il2cpp_TypeInfo_var))->___U3CU3E9__11_1;
@@ -8334,6 +8722,7 @@ IL_00fd:
 		RuntimeObject* L_29;
 		L_29 = Enumerable_Select_TisKeyValuePair_2_t3B08CB565546FAA05345E98661ADF3C33916BDE8_TisString_t_mCEC082708568351E1762C959E0316A2A7868007E(G_B16_1, G_B16_0, Enumerable_Select_TisKeyValuePair_2_t3B08CB565546FAA05345E98661ADF3C33916BDE8_TisString_t_mCEC082708568351E1762C959E0316A2A7868007E_RuntimeMethod_var);
 		V_0 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:706>
 		RuntimeObject* L_30 = V_0;
 		String_t* L_31;
 		L_31 = String_Join_m8159F953B3D62AA54A0853A6E9573CDC0F63E158(_stringLiteralC18C9BB6DF0D5C60CE5A5D2D3D6111BEB6F8CCEB, L_30, NULL);
@@ -8344,6 +8733,7 @@ IL_00fd:
 
 IL_011e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:707>
 		RuntimeObject* L_33 = __this->___anyValue;
 		NullCheck(L_33);
 		String_t* L_34;
@@ -8353,6 +8743,7 @@ IL_011e:
 
 IL_012a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:709>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_35 = (*(JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)__this);
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_36 = L_35;
 		RuntimeObject* L_37 = Box(JsonValue_t01DB320267C848E729A400EF2345979978F851D2_il2cpp_TypeInfo_var, &L_36);
@@ -8369,13 +8760,17 @@ IL2CPP_EXTERN_C  String_t* JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD
 	_returnValue = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33720
+// Method Definition Index: 33760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_m524FB941B2168EE4CE6DB55871F7D7331FA5C9D2 (bool ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:714>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:715>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:716>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:717>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:718>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 1;
 		bool L_0 = ___0_val;
@@ -8384,13 +8779,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33721
+// Method Definition Index: 33761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_mB902B5F5A3C1D3534B4F26E73D9CA67678EEA1C4 (int64_t ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:723>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:724>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:725>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:726>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:727>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 3;
 		int64_t L_0 = ___0_val;
@@ -8399,13 +8798,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33722
+// Method Definition Index: 33762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_mE72F026E4B06F393EDFB13BA2B24E4E7B1E5AF0B (double ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:732>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:733>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:734>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:735>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:736>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 2;
 		double L_0 = ___0_val;
@@ -8414,15 +8817,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33723
+// Method Definition Index: 33763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_m5CED1A7A7550B510BE3873CABBB869BA219D06F3 (String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:741>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:742>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:744>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:745>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 4;
 		il2cpp_codegen_initobj((&V_1), sizeof(JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB));
@@ -8438,13 +8845,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_3;
 	}
 }
-// Method Definition Index: 33724
+// Method Definition Index: 33764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_m7B603F2A2FFE1EFFA123B06D7C41565DDDE53E50 (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:750>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:751>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:752>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:753>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:754>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 4;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_0 = ___0_str;
@@ -8454,13 +8865,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33725
+// Method Definition Index: 33765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_m580A57097A5B318A3E6F5FBD586BE9280C055E87 (List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:759>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:760>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:761>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:762>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:763>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 5;
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_0 = ___0_array;
@@ -8470,13 +8885,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33726
+// Method Definition Index: 33766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_mC5EC1C45C958D2CAAD8BF99A420EE28B03401E19 (Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:768>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:770>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:771>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:772>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 6;
 		Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* L_0 = ___0_obj;
@@ -8486,13 +8905,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33727
+// Method Definition Index: 33767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 JsonValue_op_Implicit_m785C8330B868069E1CF0879894A271A6D301089A (Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:777>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:778>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:779>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:780>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:781>
 		il2cpp_codegen_initobj((&V_0), sizeof(JsonValue_t01DB320267C848E729A400EF2345979978F851D2));
 		(&V_0)->___type = 7;
 		Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* L_0 = ___0_val;
@@ -8502,12 +8925,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978
 		return L_1;
 	}
 }
-// Method Definition Index: 33728
+// Method Definition Index: 33768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:787>
 		int32_t L_0 = __this->___type;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_1 = ___0_other;
 		int32_t L_2 = L_1.___type;
@@ -8517,6 +8940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m07C8103209811DF912BCDE
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:789>
 		int32_t L_3 = __this->___type;
 		V_0 = L_3;
 		int32_t L_4 = V_0;
@@ -8562,11 +8986,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m07C8103209811DF912BCDE
 
 IL_0040:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:791>
 		return (bool)1;
 	}
 
 IL_0042:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:792>
 		bool L_5 = __this->___boolValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_6 = ___0_other;
 		bool L_7 = L_6.___boolValue;
@@ -8575,6 +9001,7 @@ IL_0042:
 
 IL_0051:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:793>
 		int64_t L_8 = __this->___integerValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_9 = ___0_other;
 		int64_t L_10 = L_9.___integerValue;
@@ -8583,6 +9010,7 @@ IL_0051:
 
 IL_0060:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:794>
 		double L_11 = __this->___realValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_12 = ___0_other;
 		double L_13 = L_12.___realValue;
@@ -8593,6 +9021,7 @@ IL_0060:
 
 IL_0072:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:795>
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_15 = __this->___stringValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_16 = ___0_other;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_17 = L_16.___stringValue;
@@ -8603,6 +9032,7 @@ IL_0072:
 
 IL_0084:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:796>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_19 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_19, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_19, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56_RuntimeMethod_var)));
@@ -8610,6 +9040,7 @@ IL_0084:
 
 IL_008a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:797>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_20 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_20, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56_RuntimeMethod_var)));
@@ -8617,6 +9048,7 @@ IL_008a:
 
 IL_0090:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:798>
 		RuntimeObject* L_21 = __this->___anyValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_22 = ___0_other;
 		RuntimeObject* L_23 = L_22.___anyValue;
@@ -8628,11 +9060,13 @@ IL_0090:
 
 IL_00a2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:800>
 		return (bool)0;
 	}
 
 IL_00a4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:804>
 		RuntimeObject* L_25 = __this->___anyValue;
 		if (!L_25)
 		{
@@ -8640,6 +9074,7 @@ IL_00a4:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:805>
 		RuntimeObject* L_26 = __this->___anyValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_27 = ___0_other;
 		bool L_28;
@@ -8649,6 +9084,7 @@ IL_00a4:
 
 IL_00b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:806>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_29 = ___0_other;
 		RuntimeObject* L_30 = L_29.___anyValue;
 		if (!L_30)
@@ -8657,6 +9093,7 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:807>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_31 = ___0_other;
 		RuntimeObject* L_32 = L_31.___anyValue;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_33 = (*(JsonValue_t01DB320267C848E729A400EF2345979978F851D2*)__this);
@@ -8667,6 +9104,7 @@ IL_00b9:
 
 IL_00d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:809>
 		return (bool)0;
 	}
 }
@@ -8678,7 +9116,7 @@ IL2CPP_EXTERN_C  bool JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56
 	_returnValue = JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33729
+// Method Definition Index: 33769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m91074DE67E37B1A2C089964D36F82170A1177B95 (RuntimeObject* ___0_obj, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8696,7 +9134,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m91074DE67E37B1A2C08996
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
 	CHECKED_LOCAL(Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_StaticInit);
-	//<source_info:<no-source>:1>
 	Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* V_0 = NULL;
 	String_t* V_1 = NULL;
 	float V_2 = 0.0f;
@@ -8712,6 +9149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m91074DE67E37B1A2C08996
 	int32_t V_12 = 0;
 	int64_t V_13 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:814>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -8719,11 +9157,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m91074DE67E37B1A2C08996
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:815>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:817>
 		RuntimeObject* L_1 = ___0_obj;
 		V_0 = ((Regex_tE773142C2BE45C5D362B0F815AFF831707A51772*)IsInstClass((RuntimeObject*)L_1, Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var));
 		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_2 = V_0;
@@ -8733,6 +9173,7 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:818>
 		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_3 = V_0;
 		String_t* L_4;
 		L_4 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___1_value), NULL);
@@ -8744,6 +9185,7 @@ IL_0005:
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:819>
 		RuntimeObject* L_6 = ___0_obj;
 		V_1 = ((String_t*)IsInstSealed((RuntimeObject*)L_6, String_t_il2cpp_TypeInfo_var));
 		String_t* L_7 = V_1;
@@ -8753,6 +9195,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:821>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_8 = ___1_value;
 		int32_t L_9 = L_8.___type;
 		V_9 = L_9;
@@ -8783,6 +9226,7 @@ IL_0023:
 
 IL_0056:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:823>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_11 = ___1_value;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_12 = L_11.___stringValue;
 		String_t* L_13 = V_1;
@@ -8795,6 +9239,7 @@ IL_0056:
 
 IL_0068:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:824>
 		String_t* L_16 = V_1;
 		bool L_17;
 		L_17 = Int64_TryParse_m3FC0128C89CC2331239FC2A0A749BF33455F03D2(L_16, (&V_7), NULL);
@@ -8817,6 +9262,7 @@ IL_007d:
 
 IL_007f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:826>
 		String_t* L_21 = V_1;
 		bool L_22;
 		L_22 = Double_TryParse_m60AD55BC181D70F661BC2A2294E66B5466C3C018(L_21, (&V_8), NULL);
@@ -8841,6 +9287,7 @@ IL_0097:
 
 IL_0099:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:828>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_27 = ___1_value;
 		bool L_28 = L_27.___boolValue;
 		if (!L_28)
@@ -8849,6 +9296,7 @@ IL_0099:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:829>
 		String_t* L_29 = V_1;
 		bool L_30;
 		L_30 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_29, _stringLiteralE9BC8412F7672BEDC75EB21FA08240175E04E871, NULL);
@@ -8880,6 +9328,7 @@ IL_00c7:
 
 IL_00c9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:830>
 		String_t* L_35 = V_1;
 		bool L_36;
 		L_36 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_35, _stringLiteralDBB6CDA4D5A47DA899D30151C0C04DB0958C5C1F, NULL);
@@ -8911,6 +9360,7 @@ IL_00ef:
 
 IL_00f1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:833>
 		RuntimeObject* L_41 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_41, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -8920,6 +9370,7 @@ IL_00f1:
 	{
 		RuntimeObject* L_42 = ___0_obj;
 		V_2 = ((*(float*)UnBox(L_42, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:835>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_43 = ___1_value;
 		int32_t L_44 = L_43.___type;
 		if ((!(((uint32_t)L_44) == ((uint32_t)2))))
@@ -8928,6 +9379,7 @@ IL_00f1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:836>
 		float L_45 = V_2;
 		double L_46 = (il2cpp_codegen_conv<double,float,float,false,false>(L_45,NULL));
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_47 = ___1_value;
@@ -8939,6 +9391,7 @@ IL_00f1:
 
 IL_0117:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:837>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_50 = ___1_value;
 		int32_t L_51 = L_50.___type;
 		if ((!(((uint32_t)L_51) == ((uint32_t)4))))
@@ -8947,6 +9400,7 @@ IL_0117:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:838>
 		String_t* L_52;
 		L_52 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___1_value), NULL);
 		bool L_53;
@@ -8971,6 +9425,7 @@ IL_013f:
 
 IL_0141:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:840>
 		RuntimeObject* L_57 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_57, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -8980,6 +9435,7 @@ IL_0141:
 	{
 		RuntimeObject* L_58 = ___0_obj;
 		V_3 = ((*(double*)UnBox(L_58, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:842>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_59 = ___1_value;
 		int32_t L_60 = L_59.___type;
 		if ((!(((uint32_t)L_60) == ((uint32_t)2))))
@@ -8988,6 +9444,7 @@ IL_0141:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:843>
 		double L_61 = V_3;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_62 = ___1_value;
 		double L_63 = L_62.___realValue;
@@ -8998,6 +9455,7 @@ IL_0141:
 
 IL_0166:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:844>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_65 = ___1_value;
 		int32_t L_66 = L_65.___type;
 		if ((!(((uint32_t)L_66) == ((uint32_t)4))))
@@ -9006,6 +9464,8 @@ IL_0166:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:845>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:846>
 		String_t* L_67;
 		L_67 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___1_value), NULL);
 		bool L_68;
@@ -9030,6 +9490,7 @@ IL_018e:
 
 IL_0190:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:848>
 		RuntimeObject* L_72 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_72, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -9039,6 +9500,7 @@ IL_0190:
 	{
 		RuntimeObject* L_73 = ___0_obj;
 		V_4 = ((*(int32_t*)UnBox(L_73, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:850>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_74 = ___1_value;
 		int32_t L_75 = L_74.___type;
 		if ((!(((uint32_t)L_75) == ((uint32_t)3))))
@@ -9047,6 +9509,7 @@ IL_0190:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:851>
 		int32_t L_76 = V_4;
 		int64_t L_77 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_76,NULL));
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_78 = ___1_value;
@@ -9056,6 +9519,7 @@ IL_0190:
 
 IL_01b5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:852>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_80 = ___1_value;
 		int32_t L_81 = L_80.___type;
 		if ((!(((uint32_t)L_81) == ((uint32_t)4))))
@@ -9064,6 +9528,7 @@ IL_01b5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:853>
 		String_t* L_82;
 		L_82 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___1_value), NULL);
 		bool L_83;
@@ -9086,6 +9551,7 @@ IL_01db:
 
 IL_01dd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:855>
 		RuntimeObject* L_86 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_86, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -9095,6 +9561,7 @@ IL_01dd:
 	{
 		RuntimeObject* L_87 = ___0_obj;
 		V_5 = ((*(int64_t*)UnBox(L_87, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:857>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_88 = ___1_value;
 		int32_t L_89 = L_88.___type;
 		if ((!(((uint32_t)L_89) == ((uint32_t)3))))
@@ -9103,6 +9570,7 @@ IL_01dd:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:858>
 		int64_t L_90 = V_5;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_91 = ___1_value;
 		int64_t L_92 = L_91.___integerValue;
@@ -9111,6 +9579,7 @@ IL_01dd:
 
 IL_0201:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:859>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_93 = ___1_value;
 		int32_t L_94 = L_93.___type;
 		if ((!(((uint32_t)L_94) == ((uint32_t)4))))
@@ -9119,6 +9588,7 @@ IL_0201:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:860>
 		String_t* L_95;
 		L_95 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___1_value), NULL);
 		bool L_96;
@@ -9141,6 +9611,7 @@ IL_0227:
 
 IL_0229:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:862>
 		RuntimeObject* L_99 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_99, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -9150,6 +9621,7 @@ IL_0229:
 	{
 		RuntimeObject* L_100 = ___0_obj;
 		V_6 = ((*(bool*)UnBox(L_100, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:864>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_101 = ___1_value;
 		int32_t L_102 = L_101.___type;
 		if ((!(((uint32_t)L_102) == ((uint32_t)1))))
@@ -9158,6 +9630,7 @@ IL_0229:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:865>
 		bool L_103 = V_6;
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_104 = ___1_value;
 		bool L_105 = L_104.___boolValue;
@@ -9166,6 +9639,7 @@ IL_0229:
 
 IL_0250:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:866>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_106 = ___1_value;
 		int32_t L_107 = L_106.___type;
 		if ((!(((uint32_t)L_107) == ((uint32_t)4))))
@@ -9174,6 +9648,7 @@ IL_0250:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:868>
 		bool L_108 = V_6;
 		if (!L_108)
 		{
@@ -9181,6 +9656,8 @@ IL_0250:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:869>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:870>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_109 = ___1_value;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_110 = L_109.___stringValue;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_111;
@@ -9221,6 +9698,8 @@ IL_02a4:
 
 IL_02a6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:871>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:872>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_121 = ___1_value;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_122 = L_121.___stringValue;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_123;
@@ -9261,6 +9740,7 @@ IL_02ea:
 
 IL_02ec:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:877>
 		RuntimeObject* L_133 = ___0_obj;
 		if (!((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)IsInstClass((RuntimeObject*)L_133, Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var)))
 		{
@@ -9268,6 +9748,7 @@ IL_02ec:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:879>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_134 = ___1_value;
 		int32_t L_135 = L_134.___type;
 		if ((!(((uint32_t)L_135) == ((uint32_t)3))))
@@ -9276,6 +9757,7 @@ IL_02ec:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:880>
 		RuntimeObject* L_136 = ___0_obj;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int64_t L_137;
@@ -9287,6 +9769,7 @@ IL_02ec:
 
 IL_030c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:881>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_140 = ___1_value;
 		int32_t L_141 = L_140.___type;
 		if ((!(((uint32_t)L_141) == ((uint32_t)4))))
@@ -9295,6 +9778,7 @@ IL_030c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:882>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_142 = ___1_value;
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB L_143 = L_142.___stringValue;
 		RuntimeObject* L_144 = ___0_obj;
@@ -9314,10 +9798,11 @@ IL_030c:
 
 IL_0332:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:885>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33730
+// Method Definition Index: 33770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m4A516862648D99564D5FA05FC99DF63A275D2996 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9326,10 +9811,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_Equals_m4A516862648D99564D5FA0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonValue_t01DB320267C848E729A400EF2345979978F851D2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:890>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, JsonValue_t01DB320267C848E729A400EF2345979978F851D2_il2cpp_TypeInfo_var)))
 		{
@@ -9358,11 +9843,10 @@ IL2CPP_EXTERN_C  bool JsonValue_Equals_m4A516862648D99564D5FA05FC99DF63A275D2996
 	_returnValue = JsonValue_Equals_m4A516862648D99564D5FA05FC99DF63A275D2996(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33731
+// Method Definition Index: 33771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JsonValue_GetHashCode_m6D9DFCA9CF023D45025BB140C5A65CD21F291092 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t G_B2_0 = 0;
 	int32_t G_B1_0 = 0;
 	int32_t G_B3_0 = 0;
@@ -9376,20 +9860,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JsonValue_GetHashCode_m6D9DFCA9CF023D
 	int32_t G_B9_0 = 0;
 	int32_t G_B9_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:897>
 		int32_t L_0 = __this->___type;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:898>
 		bool* L_1 = (bool*)(&__this->___boolValue);
 		CHECKED_LOCAL_INIT(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit,(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_2;
 		L_2 = Boolean_GetHashCode_mEDB6904770C962BAF4510E5D24F08083C33900E3(L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:899>
 		double* L_3 = (double*)(&__this->___realValue);
 		int32_t L_4;
 		L_4 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline(L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:900>
 		int64_t* L_5 = (int64_t*)(&__this->___integerValue);
 		int32_t L_6;
 		L_6 = Int64_GetHashCode_mDB050BE2AC244D92B14D1DF725AAD279CDC48496(L_5, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:901>
 		JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB* L_7 = (JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB*)(&__this->___stringValue);
 		int32_t L_8;
 		L_8 = JsonString_GetHashCode_m0F0377C9DCB21C60C06220AC07470F6FF66118C5(L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:902>
 		List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* L_9 = __this->___arrayValue;
 		if (L_9)
 		{
@@ -9416,6 +9906,7 @@ IL_0065:
 
 IL_0070:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:903>
 		Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* L_12 = __this->___objectValue;
 		if (L_12)
 		{
@@ -9442,6 +9933,7 @@ IL_0082:
 
 IL_008d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:904>
 		RuntimeObject* L_15 = __this->___anyValue;
 		if (L_15)
 		{
@@ -9468,6 +9960,7 @@ IL_009f:
 
 IL_00aa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:905>
 		return ((int32_t)(G_B9_1^G_B9_0));
 	}
 }
@@ -9479,22 +9972,22 @@ IL2CPP_EXTERN_C  int32_t JsonValue_GetHashCode_m6D9DFCA9CF023D45025BB140C5A65CD2
 	_returnValue = JsonValue_GetHashCode_m6D9DFCA9CF023D45025BB140C5A65CD21F291092(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33732
+// Method Definition Index: 33772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_op_Equality_m6D5E835A0CD7FE0E05F2DAC1D10643D8C92C1966 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_left, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:911>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_0 = ___1_right;
 		bool L_1;
 		L_1 = JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56((&___0_left), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33733
+// Method Definition Index: 33773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_op_Inequality_mCBFD4AB072FA27B877CE1E2001E0ED6E1CE2B9C4 (JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_left, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:916>
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_0 = ___1_right;
 		bool L_1;
 		L_1 = JsonValue_Equals_m07C8103209811DF912BCDE31A9E4DEDA87DB4B56((&___0_left), L_0, NULL);
@@ -9509,7 +10002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JsonValue_op_Inequality_mCBFD4AB072FA27B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33734
+// Method Definition Index: 33774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mCDDE2A08EE00787DF44FEE408CEFE180347C0A0C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9527,7 +10020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mCDDE2A08EE00787DF44FEE40
 		return;
 	}
 }
-// Method Definition Index: 33735
+// Method Definition Index: 33775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mF5FDEAE943A79ACEDDBD71C7BB62786CC89BEAB6 (U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9536,17 +10029,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mF5FDEAE943A79ACEDDBD71C7B
 		return;
 	}
 }
-// Method Definition Index: 33736
+// Method Definition Index: 33776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToStringU3Eb__11_0_m99E92EFA116F96F9CEE6DA459E78B6C82569CFDC (U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:701>
 		String_t* L_0;
 		L_0 = JsonValue_ToString_mCB50C1E9FCBE4DE2DBFB1307A3E3B54DD87B8D8B((&___0_x), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33737
+// Method Definition Index: 33777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToStringU3Eb__11_1_mD596E1D76B6237AB4112E003D11D435F66C74FFF (U3CU3Ec_tDE78E61C4107E524195BB8E60CAB17643215F740* __this, KeyValuePair_2_t3B08CB565546FAA05345E98661ADF3C33916BDE8 ___0_pair, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9556,8 +10049,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToStringU3Eb__11_1_mD596
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral987DBAD62F58327E403CC7854409712A13BD33B8);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/JsonParser.cs:705>
 		String_t* L_0;
 		L_0 = KeyValuePair_2_get_Key_mA6B7939F0F23E60DD9D23F856D215FBA7BB004C3_inline((&___0_pair), NULL);
 		JsonValue_t01DB320267C848E729A400EF2345979978F851D2 L_1;
@@ -9577,11 +10070,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToStringU3Eb__11_1_mD596
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33738
+// Method Definition Index: 33778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_Compare_m4C23515A6E6176D5A8707158E9870721C5FD1C5B (void* ___0_ptr1, void* ___1_ptr2, BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C ___2_region, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:46>
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_0 = ___2_region;
 		uint32_t L_1 = L_0.___sizeInBits;
 		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
@@ -9590,6 +10083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_Compare_m4C23515A6E6176D5A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:47>
 		void* L_2 = ___0_ptr1;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_3 = ___2_region;
 		uint32_t L_4 = L_3.___bitOffset;
@@ -9605,6 +10099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_Compare_m4C23515A6E6176D5A
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:48>
 		void* L_10 = ___0_ptr1;
 		void* L_11 = ___1_ptr2;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_12 = ___2_region;
@@ -9617,11 +10112,11 @@ IL_0024:
 		return L_17;
 	}
 }
-// Method Definition Index: 33739
+// Method Definition Index: 33779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_ComputeFollowingByteOffset_m77FCDFA3728C66393DD46B2E7CE8503FA6CBF2BE (uint32_t ___0_byteOffset, uint32_t ___1_sizeInBits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:53>
 		uint32_t L_0 = ___0_byteOffset;
 		uint32_t L_1 = ___1_sizeInBits;
 		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add((int32_t)L_0, ((int32_t)((uint32_t)(int32_t)L_1/(uint32_t)(int32_t)8)))),NULL));
@@ -9631,16 +10126,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_ComputeFollowingByteOf
 		return L_5;
 	}
 }
-// Method Definition Index: 33740
+// Method Definition Index: 33780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteSingleBit_m6FB3C85EBB9DDA18339E225887E933F17A7408EB (void* ___0_ptr, uint32_t ___1_bitOffset, bool ___2_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:58>
 		uint32_t L_0 = ___1_bitOffset;
 		V_0 = ((int32_t)((uint32_t)L_0>>3));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:59>
 		uint32_t L_1 = ___1_bitOffset;
 		___1_bitOffset = ((int32_t)((int32_t)L_1&7));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:60>
 		bool L_2 = ___2_value;
 		if (!L_2)
 		{
@@ -9648,6 +10145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteSingleBit_m6FB3C85EBB
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:61>
 		void* L_3 = ___0_ptr;
 		uint32_t L_4 = V_0;
 		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_4,NULL));
@@ -9662,6 +10160,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteSingleBit_m6FB3C85EBB
 
 IL_001d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:63>
 		void* L_11 = ___0_ptr;
 		uint32_t L_12 = V_0;
 		uintptr_t L_13 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_12,NULL));
@@ -9671,19 +10170,22 @@ IL_001d:
 		uint8_t L_17 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((~((int32_t)(1<<((int32_t)((int32_t)L_16&((int32_t)31))))))),NULL));
 		uint8_t L_18 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(L_15&(int32_t)L_17)),NULL));
 		*(((int8_t*)L_14)) = ((int8_t)L_18);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 33741
+// Method Definition Index: 33781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_ReadSingleBit_m2195F4D85BE5077C89B8C6DBA2C5A2D25F83CD57 (void* ___0_ptr, uint32_t ___1_bitOffset, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:68>
 		uint32_t L_0 = ___1_bitOffset;
 		V_0 = ((int32_t)((uint32_t)L_0>>3));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:69>
 		uint32_t L_1 = ___1_bitOffset;
 		___1_bitOffset = ((int32_t)((int32_t)L_1&7));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:70>
 		void* L_2 = ___0_ptr;
 		uint32_t L_3 = V_0;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_3,NULL));
@@ -9692,10 +10194,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_ReadSingleBit_m2195F4D85BE
 		return (bool)((!(((uint32_t)((int32_t)(L_5&((int32_t)(1<<((int32_t)((int32_t)L_6&((int32_t)31)))))))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 33742
+// Method Definition Index: 33782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemCpyBitRegion_m604BFC3CFF0D881FEC370EA67967348ABF217D9B (void* ___0_destination, void* ___1_source, uint32_t ___2_bitOffset, uint32_t ___3_bitCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	uint8_t* V_1 = NULL;
 	uint32_t V_2 = 0;
@@ -9704,10 +10205,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemCpyBitRegion_m604BFC3CF
 	int32_t V_5 = 0;
 	int32_t V_6 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:75>
 		void* L_0 = ___0_destination;
 		V_0 = (uint8_t*)L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:76>
 		void* L_1 = ___1_source;
 		V_1 = (uint8_t*)L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:79>
 		uint32_t L_2 = ___2_bitOffset;
 		if ((!(((uint32_t)L_2) >= ((uint32_t)8))))
 		{
@@ -9715,22 +10219,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemCpyBitRegion_m604BFC3CF
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:81>
 		uint32_t L_3 = ___2_bitOffset;
 		V_4 = ((int32_t)((uint32_t)(int32_t)L_3/(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:82>
 		uint8_t* L_4 = V_0;
 		uint32_t L_5 = V_4;
 		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_5,NULL));
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_4, (intptr_t)L_6));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:83>
 		uint8_t* L_7 = V_1;
 		uint32_t L_8 = V_4;
 		uintptr_t L_9 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_8,NULL));
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_7, (intptr_t)L_9));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:84>
 		uint32_t L_10 = ___2_bitOffset;
 		___2_bitOffset = ((int32_t)((uint32_t)(int32_t)L_10%(uint32_t)(int32_t)8));
 	}
 
 IL_001e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:88>
 		uint32_t L_11 = ___2_bitOffset;
 		if ((!(((uint32_t)L_11) > ((uint32_t)0))))
 		{
@@ -9738,8 +10247,10 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:90>
 		uint32_t L_12 = ___2_bitOffset;
 		V_5 = ((int32_t)(((int32_t)255)<<((int32_t)((int32_t)L_12&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:91>
 		uint32_t L_13 = ___3_bitCount;
 		uint32_t L_14 = ___2_bitOffset;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_13, (int32_t)L_14))) < ((uint32_t)8))))
@@ -9748,6 +10259,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:92>
 		int32_t L_15 = V_5;
 		uint32_t L_16 = ___3_bitCount;
 		uint32_t L_17 = ___2_bitOffset;
@@ -9756,6 +10268,7 @@ IL_001e:
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:94>
 		uint8_t* L_18 = V_0;
 		uint8_t* L_19 = V_0;
 		int32_t L_20 = ((int32_t)*(L_19));
@@ -9765,6 +10278,7 @@ IL_0047:
 		int32_t L_24 = V_5;
 		uint8_t L_25 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(((int32_t)(L_20&((~L_21))))|((int32_t)(L_23&L_24))))&((int32_t)255))),NULL));
 		*(((int8_t*)L_18)) = ((int8_t)L_25);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:98>
 		uint32_t L_26 = ___3_bitCount;
 		uint32_t L_27 = ___2_bitOffset;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_26, (int32_t)L_27))) <= ((uint32_t)8))))
@@ -9773,15 +10287,19 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:99>
 		return;
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:101>
 		uint8_t* L_28 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_28, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:102>
 		uint8_t* L_29 = V_1;
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_29, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:104>
 		uint32_t L_30 = ___3_bitCount;
 		uint32_t L_31 = ___2_bitOffset;
 		___3_bitCount = ((int32_t)il2cpp_codegen_subtract((int32_t)L_30, ((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_31))));
@@ -9789,8 +10307,10 @@ IL_0063:
 
 IL_0072:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:108>
 		uint32_t L_32 = ___3_bitCount;
 		V_2 = ((int32_t)((uint32_t)(int32_t)L_32/(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:109>
 		uint32_t L_33 = V_2;
 		if ((!(((uint32_t)L_33) >= ((uint32_t)1))))
 		{
@@ -9798,6 +10318,7 @@ IL_0072:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:110>
 		uint8_t* L_34 = V_0;
 		uint8_t* L_35 = V_1;
 		uint32_t L_36 = V_2;
@@ -9807,8 +10328,10 @@ IL_0072:
 
 IL_0083:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:113>
 		uint32_t L_38 = ___3_bitCount;
 		V_3 = ((int32_t)((uint32_t)(int32_t)L_38%(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:114>
 		uint32_t L_39 = V_3;
 		if ((!(((uint32_t)L_39) > ((uint32_t)0))))
 		{
@@ -9816,16 +10339,20 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:116>
 		uint8_t* L_40 = V_0;
 		uint32_t L_41 = V_2;
 		uintptr_t L_42 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_41,NULL));
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_40, (intptr_t)L_42));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:117>
 		uint8_t* L_43 = V_1;
 		uint32_t L_44 = V_2;
 		uintptr_t L_45 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_44,NULL));
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_43, (intptr_t)L_45));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:120>
 		uint32_t L_46 = V_3;
 		V_6 = ((int32_t)(((int32_t)255)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_46))&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:122>
 		uint8_t* L_47 = V_0;
 		uint8_t* L_48 = V_0;
 		int32_t L_49 = ((int32_t)*(L_48));
@@ -9839,13 +10366,13 @@ IL_0083:
 
 IL_00b8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:124>
 		return;
 	}
 }
-// Method Definition Index: 33743
+// Method Definition Index: 33783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_MemCmpBitRegion_mC33AD9C5411D78003CC75D1D2E75707BAC1F4944 (void* ___0_ptr1, void* ___1_ptr2, uint32_t ___2_bitOffset, uint32_t ___3_bitCount, void* ___4_mask, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	uint8_t* V_1 = NULL;
 	uint8_t* V_2 = NULL;
@@ -9860,12 +10387,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_MemCmpBitRegion_mC33AD9C54
 	int32_t V_11 = 0;
 	int32_t V_12 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:139>
 		void* L_0 = ___0_ptr1;
 		V_0 = (uint8_t*)L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:140>
 		void* L_1 = ___1_ptr2;
 		V_1 = (uint8_t*)L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:141>
 		void* L_2 = ___4_mask;
 		V_2 = (uint8_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:144>
 		uint32_t L_3 = ___2_bitOffset;
 		if ((!(((uint32_t)L_3) >= ((uint32_t)8))))
 		{
@@ -9873,16 +10404,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_MemCmpBitRegion_mC33AD9C54
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:146>
 		uint32_t L_4 = ___2_bitOffset;
 		V_5 = ((int32_t)((uint32_t)(int32_t)L_4/(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:147>
 		uint8_t* L_5 = V_0;
 		uint32_t L_6 = V_5;
 		uintptr_t L_7 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_6,NULL));
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_5, (intptr_t)L_7));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:148>
 		uint8_t* L_8 = V_1;
 		uint32_t L_9 = V_5;
 		uintptr_t L_10 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_9,NULL));
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_8, (intptr_t)L_10));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:149>
 		uint8_t* L_11 = V_2;
 		uintptr_t L_12 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_11) == ((intptr_t)L_12)))
@@ -9891,6 +10426,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_MemCmpBitRegion_mC33AD9C54
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:150>
 		uint8_t* L_13 = V_2;
 		uint32_t L_14 = V_5;
 		uintptr_t L_15 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_14,NULL));
@@ -9899,12 +10435,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MemoryHelpers_MemCmpBitRegion_mC33AD9C54
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:151>
 		uint32_t L_16 = ___2_bitOffset;
 		___2_bitOffset = ((int32_t)((uint32_t)(int32_t)L_16%(uint32_t)(int32_t)8));
 	}
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:155>
 		uint32_t L_17 = ___2_bitOffset;
 		if ((!(((uint32_t)L_17) > ((uint32_t)0))))
 		{
@@ -9912,8 +10450,10 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:159>
 		uint32_t L_18 = ___2_bitOffset;
 		V_6 = ((int32_t)(((int32_t)255)<<((int32_t)((int32_t)L_18&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:160>
 		uint32_t L_19 = ___3_bitCount;
 		uint32_t L_20 = ___2_bitOffset;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_19, (int32_t)L_20))) < ((uint32_t)8))))
@@ -9922,6 +10462,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:161>
 		int32_t L_21 = V_6;
 		uint32_t L_22 = ___3_bitCount;
 		uint32_t L_23 = ___2_bitOffset;
@@ -9930,6 +10471,7 @@ IL_002c:
 
 IL_0055:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:163>
 		uint8_t* L_24 = V_2;
 		uintptr_t L_25 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_24) == ((intptr_t)L_25)))
@@ -9938,23 +10480,28 @@ IL_0055:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:165>
 		int32_t L_26 = V_6;
 		uint8_t* L_27 = V_2;
 		int32_t L_28 = ((int32_t)*(L_27));
 		V_6 = ((int32_t)(L_26&L_28));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:166>
 		uint8_t* L_29 = V_2;
 		V_2 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_29, 1));
 	}
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:169>
 		uint8_t* L_30 = V_0;
 		int32_t L_31 = ((int32_t)*(L_30));
 		int32_t L_32 = V_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:170>
 		uint8_t* L_33 = V_1;
 		int32_t L_34 = ((int32_t)*(L_33));
 		int32_t L_35 = V_6;
 		V_7 = ((int32_t)(L_34&L_35));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:172>
 		int32_t L_36 = V_7;
 		if ((((int32_t)((int32_t)(L_31&L_32))) == ((int32_t)L_36)))
 		{
@@ -9962,11 +10509,13 @@ IL_0065:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:173>
 		return (bool)0;
 	}
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:177>
 		uint32_t L_37 = ___3_bitCount;
 		uint32_t L_38 = ___2_bitOffset;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_37, (int32_t)L_38))) <= ((uint32_t)8))))
@@ -9975,15 +10524,19 @@ IL_0077:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:178>
 		return (bool)1;
 	}
 
 IL_007f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:180>
 		uint8_t* L_39 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_39, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:181>
 		uint8_t* L_40 = V_1;
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_40, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:183>
 		uint32_t L_41 = ___3_bitCount;
 		uint32_t L_42 = ___2_bitOffset;
 		___3_bitCount = ((int32_t)il2cpp_codegen_subtract((int32_t)L_41, ((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_42))));
@@ -9991,8 +10544,10 @@ IL_007f:
 
 IL_008e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:187>
 		uint32_t L_43 = ___3_bitCount;
 		V_3 = ((int32_t)((uint32_t)(int32_t)L_43/(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:188>
 		uint32_t L_44 = V_3;
 		if ((!(((uint32_t)L_44) >= ((uint32_t)1))))
 		{
@@ -10000,6 +10555,7 @@ IL_008e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:190>
 		uint8_t* L_45 = V_2;
 		uintptr_t L_46 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_45) == ((intptr_t)L_46)))
@@ -10008,23 +10564,28 @@ IL_008e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:194>
 		V_8 = 0;
 		goto IL_00c5;
 	}
 
 IL_00a0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:196>
 		uint8_t* L_47 = V_0;
 		int32_t L_48 = V_8;
 		int32_t L_49 = ((int32_t)*(((uint8_t*)il2cpp_codegen_add((intptr_t)L_47, L_48))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:197>
 		uint8_t* L_50 = V_1;
 		int32_t L_51 = V_8;
 		int32_t L_52 = ((int32_t)*(((uint8_t*)il2cpp_codegen_add((intptr_t)L_50, L_51))));
 		V_9 = (uint8_t)L_52;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:198>
 		uint8_t* L_53 = V_2;
 		int32_t L_54 = V_8;
 		int32_t L_55 = ((int32_t)*(((uint8_t*)il2cpp_codegen_add((intptr_t)L_53, L_54))));
 		V_10 = (uint8_t)L_55;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:200>
 		uint8_t L_56 = V_10;
 		uint8_t L_57 = V_9;
 		uint8_t L_58 = V_10;
@@ -10034,17 +10595,20 @@ IL_00a0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:201>
 		return (bool)0;
 	}
 
 IL_00bf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:194>
 		int32_t L_59 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_00c5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:194>
 		int32_t L_60 = V_8;
 		int64_t L_61 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_60,NULL));
 		uint32_t L_62 = V_3;
@@ -10060,6 +10624,7 @@ IL_00c5:
 
 IL_00ce:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:206>
 		uint8_t* L_64 = V_0;
 		uint8_t* L_65 = V_1;
 		uint32_t L_66 = V_3;
@@ -10072,13 +10637,16 @@ IL_00ce:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:207>
 		return (bool)0;
 	}
 
 IL_00db:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:212>
 		uint32_t L_69 = ___3_bitCount;
 		V_4 = ((int32_t)((uint32_t)(int32_t)L_69%(uint32_t)(int32_t)8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:213>
 		uint32_t L_70 = V_4;
 		if ((!(((uint32_t)L_70) > ((uint32_t)0))))
 		{
@@ -10086,16 +10654,20 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:215>
 		uint8_t* L_71 = V_0;
 		uint32_t L_72 = V_3;
 		uintptr_t L_73 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_72,NULL));
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_71, (intptr_t)L_73));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:216>
 		uint8_t* L_74 = V_1;
 		uint32_t L_75 = V_3;
 		uintptr_t L_76 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_75,NULL));
 		V_1 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_74, (intptr_t)L_76));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:219>
 		uint32_t L_77 = V_4;
 		V_11 = ((int32_t)(((int32_t)255)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_77))&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:221>
 		uint8_t* L_78 = V_2;
 		uintptr_t L_79 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_78) == ((intptr_t)L_79)))
@@ -10104,10 +10676,12 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:223>
 		uint8_t* L_80 = V_2;
 		uint32_t L_81 = V_3;
 		uintptr_t L_82 = (il2cpp_codegen_conv<uintptr_t,uint32_t,int32_t,false,false>(L_81,NULL));
 		V_2 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_80, (intptr_t)L_82));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:224>
 		int32_t L_83 = V_11;
 		uint8_t* L_84 = V_2;
 		int32_t L_85 = ((int32_t)*(L_84));
@@ -10116,13 +10690,16 @@ IL_00db:
 
 IL_010f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:227>
 		uint8_t* L_86 = V_0;
 		int32_t L_87 = ((int32_t)*(L_86));
 		int32_t L_88 = V_11;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:228>
 		uint8_t* L_89 = V_1;
 		int32_t L_90 = ((int32_t)*(L_89));
 		int32_t L_91 = V_11;
 		V_12 = ((int32_t)(L_90&L_91));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:230>
 		int32_t L_92 = V_12;
 		if ((((int32_t)((int32_t)(L_87&L_88))) == ((int32_t)L_92)))
 		{
@@ -10130,24 +10707,28 @@ IL_010f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:231>
 		return (bool)0;
 	}
 
 IL_0121:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:234>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33744
+// Method Definition Index: 33784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemSet_m1319FCA14114EECFA86D7495B95C335194AE61C3 (void* ___0_destination, int32_t ___1_numBytes, uint8_t ___2_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:239>
 		void* L_0 = ___0_destination;
 		V_0 = (uint8_t*)L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:240>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:245>
 		int32_t L_1;
 		L_1 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
 		if ((((int32_t)L_1) < ((int32_t)8)))
@@ -10161,6 +10742,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemSet_m1319FCA14114EECFA8
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:249>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:250>
 		uint8_t* L_2 = V_0;
 		int32_t L_3 = V_1;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,uint8_t*,intptr_t,false,false>(((uint8_t*)il2cpp_codegen_add((intptr_t)L_2, L_3)),NULL));
@@ -10181,14 +10764,17 @@ IL_000e:
 		uint8_t L_19 = ___2_value;
 		uint64_t L_20 = (il2cpp_codegen_conv<uint64_t,uint8_t,int32_t,false,false>(L_19,NULL));
 		*(((int64_t*)L_4)) = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((int64_t)L_6<<((int32_t)56)))|((int64_t)((int64_t)L_8<<((int32_t)48)))))|((int64_t)((int64_t)L_10<<((int32_t)40)))))|((int64_t)((int64_t)L_12<<((int32_t)32)))))|((int64_t)((int64_t)L_14<<((int32_t)24)))))|((int64_t)((int64_t)L_16<<((int32_t)16)))))|((int64_t)((int64_t)L_18<<8))))|(int64_t)L_20));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:251>
 		int32_t L_21 = ___1_numBytes;
 		___1_numBytes = ((int32_t)il2cpp_codegen_subtract(L_21, 8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:252>
 		int32_t L_22 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 8));
 	}
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:247>
 		int32_t L_23 = ___1_numBytes;
 		if ((((int32_t)L_23) >= ((int32_t)8)))
 		{
@@ -10201,6 +10787,7 @@ IL_0047:
 
 IL_004d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:259>
 		uint8_t* L_24 = V_0;
 		int32_t L_25 = V_1;
 		uintptr_t L_26 = (il2cpp_codegen_conv<uintptr_t,uint8_t*,intptr_t,false,false>(((uint8_t*)il2cpp_codegen_add((intptr_t)L_24, L_25)),NULL));
@@ -10209,14 +10796,17 @@ IL_004d:
 		uint8_t L_29 = ___2_value;
 		uint8_t L_30 = ___2_value;
 		*(((int32_t*)L_26)) = ((int32_t)(((int32_t)(((int32_t)(((int32_t)((int32_t)L_27<<((int32_t)24)))|((int32_t)((int32_t)L_28<<((int32_t)16)))))|((int32_t)((int32_t)L_29<<8))))|(int32_t)L_30));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:260>
 		int32_t L_31 = ___1_numBytes;
 		___1_numBytes = ((int32_t)il2cpp_codegen_subtract(L_31, 4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:261>
 		int32_t L_32 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_32, 4));
 	}
 
 IL_006a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:257>
 		int32_t L_33 = ___1_numBytes;
 		if ((((int32_t)L_33) >= ((int32_t)4)))
 		{
@@ -10229,18 +10819,22 @@ IL_006a:
 
 IL_0070:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:267>
 		uint8_t* L_34 = V_0;
 		int32_t L_35 = V_1;
 		uint8_t L_36 = ___2_value;
 		*(((int8_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_34, L_35)))) = ((int8_t)L_36);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:268>
 		int32_t L_37 = ___1_numBytes;
 		___1_numBytes = ((int32_t)il2cpp_codegen_subtract(L_37, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:269>
 		int32_t L_38 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 	}
 
 IL_007e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:265>
 		int32_t L_39 = ___1_numBytes;
 		if ((((int32_t)L_39) > ((int32_t)0)))
 		{
@@ -10248,25 +10842,30 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:272>
 		return;
 	}
 }
-// Method Definition Index: 33745
+// Method Definition Index: 33785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemCpyMasked_m1207671D9A6184B1BA3FCC108E379A39EEF72929 (void* ___0_destination, void* ___1_source, int32_t ___2_numBytes, void* ___3_mask, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	uint8_t* V_1 = NULL;
 	uint8_t* V_2 = NULL;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:284>
 		void* L_0 = ___1_source;
 		V_0 = (uint8_t*)L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:285>
 		void* L_1 = ___0_destination;
 		V_1 = (uint8_t*)L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:286>
 		void* L_2 = ___3_mask;
 		V_2 = (uint8_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:287>
 		V_3 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:292>
 		int32_t L_3;
 		L_3 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
 		if ((((int32_t)L_3) < ((int32_t)8)))
@@ -10280,6 +10879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_MemCpyMasked_m1207671D9A61
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:296>
 		uint8_t* L_4 = V_1;
 		int32_t L_5 = V_3;
 		uint8_t* L_6 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_4, L_5));
@@ -10288,6 +10888,7 @@ IL_0012:
 		int32_t L_9 = V_3;
 		int64_t L_10 = *(((int64_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_8, L_9))));
 		*(((int64_t*)L_6)) = ((int64_t)(L_7&((~L_10))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:297>
 		uint8_t* L_11 = V_1;
 		int32_t L_12 = V_3;
 		uint8_t* L_13 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_11, L_12));
@@ -10299,14 +10900,17 @@ IL_0012:
 		int32_t L_19 = V_3;
 		int64_t L_20 = *(((int64_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_18, L_19))));
 		*(((int64_t*)L_13)) = ((int64_t)(L_14|((int64_t)(L_17&L_20))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:298>
 		int32_t L_21 = ___2_numBytes;
 		___2_numBytes = ((int32_t)il2cpp_codegen_subtract(L_21, 8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:299>
 		int32_t L_22 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_22, 8));
 	}
 
 IL_0037:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:294>
 		int32_t L_23 = ___2_numBytes;
 		if ((((int32_t)L_23) >= ((int32_t)8)))
 		{
@@ -10319,6 +10923,7 @@ IL_0037:
 
 IL_003d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:306>
 		uint8_t* L_24 = V_1;
 		int32_t L_25 = V_3;
 		uint8_t* L_26 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_24, L_25));
@@ -10327,6 +10932,7 @@ IL_003d:
 		int32_t L_29 = V_3;
 		int32_t L_30 = ((int32_t)*(((uint32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_28, L_29)))));
 		*(((int32_t*)L_26)) = ((int32_t)(L_27&((~L_30))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:307>
 		uint8_t* L_31 = V_1;
 		int32_t L_32 = V_3;
 		uint8_t* L_33 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_31, L_32));
@@ -10338,14 +10944,17 @@ IL_003d:
 		int32_t L_39 = V_3;
 		int32_t L_40 = ((int32_t)*(((uint32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_38, L_39)))));
 		*(((int32_t*)L_33)) = ((int32_t)(L_34|((int32_t)(L_37&L_40))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:308>
 		int32_t L_41 = ___2_numBytes;
 		___2_numBytes = ((int32_t)il2cpp_codegen_subtract(L_41, 4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:309>
 		int32_t L_42 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_42, 4));
 	}
 
 IL_0062:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:304>
 		int32_t L_43 = ___2_numBytes;
 		if ((((int32_t)L_43) >= ((int32_t)4)))
 		{
@@ -10358,6 +10967,7 @@ IL_0062:
 
 IL_0068:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:317>
 		uint8_t* L_44 = V_1;
 		int32_t L_45 = V_3;
 		uint8_t* L_46 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_44, L_45));
@@ -10368,6 +10978,7 @@ IL_0068:
 		uint8_t L_51 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((~L_50)),NULL));
 		uint8_t L_52 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(L_47&(int32_t)L_51)),NULL));
 		*(((int8_t*)L_46)) = ((int8_t)L_52);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:318>
 		uint8_t* L_53 = V_1;
 		int32_t L_54 = V_3;
 		uint8_t* L_55 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_53, L_54));
@@ -10381,14 +10992,17 @@ IL_0068:
 		uint8_t L_63 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(L_59&L_62)),NULL));
 		uint8_t L_64 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(L_56|(int32_t)L_63)),NULL));
 		*(((int8_t*)L_55)) = ((int8_t)L_64);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:320>
 		int32_t L_65 = ___2_numBytes;
 		___2_numBytes = ((int32_t)il2cpp_codegen_subtract(L_65, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:321>
 		int32_t L_66 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_66, 1));
 	}
 
 IL_0091:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:313>
 		int32_t L_67 = ___2_numBytes;
 		if ((((int32_t)L_67) > ((int32_t)0)))
 		{
@@ -10396,19 +11010,20 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:324>
 		return;
 	}
 }
-// Method Definition Index: 33746
+// Method Definition Index: 33786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4 (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	uint32_t V_2 = 0;
 	uint32_t V_3 = 0;
 	uint32_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:335>
 		void* L_0 = ___0_ptr;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_1))))
@@ -10417,6 +11032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_ReadMultipleBitsAsUInt
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:336>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE493A589C92D423742E94550596D4C4E4B20CC33)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4_RuntimeMethod_var)));
@@ -10424,6 +11040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_ReadMultipleBitsAsUInt
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:337>
 		uint32_t L_3 = ___2_bitCount;
 		if ((!(((uint32_t)L_3) > ((uint32_t)((int32_t)32)))))
 		{
@@ -10431,6 +11048,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:338>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralEDF05D6B6E6126A0DECDC059BD62C0F5CE4939F7)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0763FE5EB1EAC35DDF3CD44B5645A71888066226)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4_RuntimeMethod_var)));
@@ -10438,6 +11056,7 @@ IL_0010:
 
 IL_0025:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:341>
 		uint32_t L_5 = ___1_bitOffset;
 		if ((!(((uint32_t)L_5) > ((uint32_t)((int32_t)32)))))
 		{
@@ -10445,20 +11064,25 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:343>
 		uint32_t L_6 = ___1_bitOffset;
 		V_0 = ((int32_t)((int32_t)L_6%((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:344>
 		uint32_t L_7 = ___1_bitOffset;
 		int32_t L_8 = V_0;
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_subtract((int32_t)L_7, L_8))/((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:345>
 		void* L_9 = ___0_ptr;
 		int32_t L_10 = V_1;
 		___0_ptr = ((void*)il2cpp_codegen_add((intptr_t)L_9, ((int32_t)il2cpp_codegen_multiply(L_10, 4))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:346>
 		int32_t L_11 = V_0;
 		___1_bitOffset = L_11;
 	}
 
 IL_0040:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:350>
 		uint32_t L_12 = ___1_bitOffset;
 		uint32_t L_13 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_12, (int32_t)L_13))) <= ((uint32_t)8))))
@@ -10467,18 +11091,23 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:352>
 		void* L_14 = ___0_ptr;
 		int32_t L_15 = ((int32_t)*(((uint8_t*)L_14)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:353>
 		uint32_t L_16 = ___1_bitOffset;
 		uint8_t L_17 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(L_15>>((int32_t)((int32_t)L_16&((int32_t)31))))),NULL));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:354>
 		uint32_t L_18 = ___2_bitCount;
 		V_2 = ((int32_t)((uint32_t)((int32_t)255)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_18))&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:355>
 		uint32_t L_19 = V_2;
 		return ((int32_t)((int32_t)L_17&(int32_t)L_19));
 	}
 
 IL_005e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:359>
 		uint32_t L_20 = ___1_bitOffset;
 		uint32_t L_21 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_20, (int32_t)L_21))) <= ((uint32_t)((int32_t)16)))))
@@ -10487,18 +11116,23 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:361>
 		void* L_22 = ___0_ptr;
 		int32_t L_23 = ((int32_t)*(((uint16_t*)L_22)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:362>
 		uint32_t L_24 = ___1_bitOffset;
 		uint16_t L_25 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(((int32_t)(L_23>>((int32_t)((int32_t)L_24&((int32_t)31))))),NULL));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:363>
 		uint32_t L_26 = ___2_bitCount;
 		V_3 = ((int32_t)((uint32_t)((int32_t)65535)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)16), (int32_t)L_26))&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:364>
 		uint32_t L_27 = V_3;
 		return ((int32_t)((int32_t)L_25&(int32_t)L_27));
 	}
 
 IL_007e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:368>
 		uint32_t L_28 = ___1_bitOffset;
 		uint32_t L_29 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_28, (int32_t)L_29))) <= ((uint32_t)((int32_t)32)))))
@@ -10507,26 +11141,30 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:370>
 		void* L_30 = ___0_ptr;
 		int32_t L_31 = ((int32_t)*(((uint32_t*)L_30)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:371>
 		uint32_t L_32 = ___1_bitOffset;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:372>
 		uint32_t L_33 = ___2_bitCount;
 		V_4 = ((int32_t)((uint32_t)(-1)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)32), (int32_t)L_33))&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:373>
 		uint32_t L_34 = V_4;
 		return ((int32_t)(((int32_t)((uint32_t)L_31>>((int32_t)((int32_t)L_32&((int32_t)31)))))&(int32_t)L_34));
 	}
 
 IL_009b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:376>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_35 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_m8339D1A685E8D77CAC9D3260C06B38B5C7CA7742(L_35, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB65E0CD2222920FEF0AACB2070F5069A00A0F5E8)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_35, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33747
+// Method Definition Index: 33787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574 (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, uint32_t ___3_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	uint8_t V_2 = 0x0;
@@ -10536,6 +11174,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteUIntAsMultipleBits_mC
 	uint32_t V_6 = 0;
 	uint32_t V_7 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:388>
 		void* L_0 = ___0_ptr;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_1))))
@@ -10544,6 +11183,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteUIntAsMultipleBits_mC
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:389>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE493A589C92D423742E94550596D4C4E4B20CC33)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574_RuntimeMethod_var)));
@@ -10551,6 +11191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteUIntAsMultipleBits_mC
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:390>
 		uint32_t L_3 = ___2_bitCount;
 		if ((!(((uint32_t)L_3) > ((uint32_t)((int32_t)32)))))
 		{
@@ -10558,6 +11199,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:391>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralD54CB7DB750CFD4A202F28E9FE615FE000E19EE4)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0763FE5EB1EAC35DDF3CD44B5645A71888066226)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574_RuntimeMethod_var)));
@@ -10565,6 +11207,7 @@ IL_0010:
 
 IL_0025:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:394>
 		uint32_t L_5 = ___1_bitOffset;
 		if ((!(((uint32_t)L_5) > ((uint32_t)((int32_t)32)))))
 		{
@@ -10572,20 +11215,25 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:396>
 		uint32_t L_6 = ___1_bitOffset;
 		V_0 = ((int32_t)((int32_t)L_6%((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:397>
 		uint32_t L_7 = ___1_bitOffset;
 		int32_t L_8 = V_0;
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_subtract((int32_t)L_7, L_8))/((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:398>
 		void* L_9 = ___0_ptr;
 		int32_t L_10 = V_1;
 		___0_ptr = ((void*)il2cpp_codegen_add((intptr_t)L_9, ((int32_t)il2cpp_codegen_multiply(L_10, 4))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:399>
 		int32_t L_11 = V_0;
 		___1_bitOffset = L_11;
 	}
 
 IL_0040:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:403>
 		uint32_t L_12 = ___1_bitOffset;
 		uint32_t L_13 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_12, (int32_t)L_13))) <= ((uint32_t)8))))
@@ -10594,16 +11242,20 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:405>
 		uint32_t L_14 = ___3_value;
 		uint8_t L_15 = (il2cpp_codegen_conv<uint8_t,uint32_t,int32_t,false,false>(L_14,NULL));
 		V_2 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:406>
 		uint8_t L_16 = V_2;
 		uint32_t L_17 = ___1_bitOffset;
 		uint8_t L_18 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_16<<((int32_t)((int32_t)L_17&((int32_t)31))))),NULL));
 		V_2 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:407>
 		uint32_t L_19 = ___2_bitCount;
 		uint32_t L_20 = ___1_bitOffset;
 		V_3 = ((~((int32_t)(((int32_t)((uint32_t)((int32_t)255)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, (int32_t)L_19))&((int32_t)31)))))<<((int32_t)((int32_t)L_20&((int32_t)31)))))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:408>
 		void* L_21 = ___0_ptr;
 		void* L_22 = ___0_ptr;
 		int32_t L_23 = ((int32_t)*(((uint8_t*)L_22)));
@@ -10611,11 +11263,13 @@ IL_0040:
 		uint8_t L_25 = V_2;
 		uint8_t L_26 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(L_23&(int32_t)L_24))|(int32_t)L_25)),NULL));
 		*(((int8_t*)L_21)) = ((int8_t)L_26);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:409>
 		return;
 	}
 
 IL_006e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:413>
 		uint32_t L_27 = ___1_bitOffset;
 		uint32_t L_28 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_27, (int32_t)L_28))) <= ((uint32_t)((int32_t)16)))))
@@ -10624,16 +11278,20 @@ IL_006e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:415>
 		uint32_t L_29 = ___3_value;
 		uint16_t L_30 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_29,NULL));
 		V_4 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:416>
 		uint16_t L_31 = V_4;
 		uint32_t L_32 = ___1_bitOffset;
 		uint16_t L_33 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_31<<((int32_t)((int32_t)L_32&((int32_t)31))))),NULL));
 		V_4 = L_33;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:417>
 		uint32_t L_34 = ___2_bitCount;
 		uint32_t L_35 = ___1_bitOffset;
 		V_5 = ((~((int32_t)(((int32_t)((uint32_t)((int32_t)65535)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)16), (int32_t)L_34))&((int32_t)31)))))<<((int32_t)((int32_t)L_35&((int32_t)31)))))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:418>
 		void* L_36 = ___0_ptr;
 		void* L_37 = ___0_ptr;
 		int32_t L_38 = ((int32_t)*(((uint16_t*)L_37)));
@@ -10641,11 +11299,13 @@ IL_006e:
 		uint16_t L_40 = V_4;
 		uint16_t L_41 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)(L_38&(int32_t)L_39))|(int32_t)L_40)),NULL));
 		*(((int16_t*)L_36)) = ((int16_t)L_41);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:419>
 		return;
 	}
 
 IL_00a4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:423>
 		uint32_t L_42 = ___1_bitOffset;
 		uint32_t L_43 = ___2_bitCount;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_add((int32_t)L_42, (int32_t)L_43))) <= ((uint32_t)((int32_t)32)))))
@@ -10654,35 +11314,41 @@ IL_00a4:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:425>
 		uint32_t L_44 = ___3_value;
 		V_6 = L_44;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:426>
 		uint32_t L_45 = V_6;
 		uint32_t L_46 = ___1_bitOffset;
 		V_6 = ((int32_t)((int32_t)L_45<<((int32_t)((int32_t)L_46&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:427>
 		uint32_t L_47 = ___2_bitCount;
 		uint32_t L_48 = ___1_bitOffset;
 		V_7 = ((~((int32_t)(((int32_t)((uint32_t)(-1)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)32), (int32_t)L_47))&((int32_t)31)))))<<((int32_t)((int32_t)L_48&((int32_t)31)))))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:428>
 		void* L_49 = ___0_ptr;
 		void* L_50 = ___0_ptr;
 		int32_t L_51 = ((int32_t)*(((uint32_t*)L_50)));
 		uint32_t L_52 = V_7;
 		uint32_t L_53 = V_6;
 		*(((int32_t*)L_49)) = ((int32_t)(((int32_t)(L_51&(int32_t)L_52))|(int32_t)L_53));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:429>
 		return;
 	}
 
 IL_00d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:432>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_54 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_m8339D1A685E8D77CAC9D3260C06B38B5C7CA7742(L_54, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral3ABFF555F317FC3F90BBC08DF52BDDE6D0E06A6C)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_54, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33748
+// Method Definition Index: 33788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MemoryHelpers_ReadTwosComplementMultipleBitsAsInt_m7C69264CDA47FD40FFB70454CB9A97DD75EC315D (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:446>
 		void* L_0 = ___0_ptr;
 		uint32_t L_1 = ___1_bitOffset;
 		uint32_t L_2 = ___2_bitCount;
@@ -10691,112 +11357,122 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MemoryHelpers_ReadTwosComplementMulti
 		return (int32_t)L_3;
 	}
 }
-// Method Definition Index: 33749
+// Method Definition Index: 33789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteIntAsTwosComplementMultipleBits_mB5981AEF6EEFF39BA3A1E2F444CAC2EA30C30AFC (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, int32_t ___3_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:459>
 		void* L_0 = ___0_ptr;
 		uint32_t L_1 = ___1_bitOffset;
 		uint32_t L_2 = ___2_bitCount;
 		int32_t L_3 = ___3_value;
 		MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574(L_0, L_1, L_2, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:460>
 		return;
 	}
 }
-// Method Definition Index: 33750
+// Method Definition Index: 33790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MemoryHelpers_ReadExcessKMultipleBitsAsInt_m18918D2FE78DD0B142D06EBC059494C038205072 (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:473>
 		void* L_0 = ___0_ptr;
 		uint32_t L_1 = ___1_bitOffset;
 		uint32_t L_2 = ___2_bitCount;
 		uint32_t L_3;
 		L_3 = MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4(L_0, L_1, L_2, NULL);
 		uint64_t L_4 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:474>
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_6 = ___2_bitCount;
 		int64_t L_7 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(2,NULL));
 		V_0 = ((int64_t)((uint64_t)(int64_t)((int64_t)(L_5<<((int32_t)((int32_t)L_6&((int32_t)63)))))/(uint64_t)(int64_t)L_7));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:475>
 		int64_t L_8 = V_0;
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_subtract((int64_t)L_4, L_8)),NULL));
 		return L_9;
 	}
 }
-// Method Definition Index: 33751
+// Method Definition Index: 33791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteIntAsExcessKMultipleBits_m5F15C1B3950C08D5B8A3B7CDB4270441DD7DDA20 (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, int32_t ___3_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:488>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_1 = ___2_bitCount;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(2,NULL));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:489>
 		int32_t L_3 = ___3_value;
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
 		V_0 = ((int64_t)il2cpp_codegen_add(((int64_t)((uint64_t)(int64_t)((int64_t)(L_0<<((int32_t)((int32_t)L_1&((int32_t)63)))))/(uint64_t)(int64_t)L_2)), L_4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:490>
 		void* L_5 = ___0_ptr;
 		uint32_t L_6 = ___1_bitOffset;
 		uint32_t L_7 = ___2_bitCount;
 		int64_t L_8 = V_0;
 		uint32_t L_9 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(L_8,NULL));
 		MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574(L_5, L_6, L_7, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:491>
 		return;
 	}
 }
-// Method Definition Index: 33752
+// Method Definition Index: 33792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float MemoryHelpers_ReadMultipleBitsAsNormalizedUInt_mC2F14071221F5D6F3E53F70423487C6A6BE177CA (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:503>
 		void* L_0 = ___0_ptr;
 		uint32_t L_1 = ___1_bitOffset;
 		uint32_t L_2 = ___2_bitCount;
 		uint32_t L_3;
 		L_3 = MemoryHelpers_ReadMultipleBitsAsUInt_m637377E693449AE1C39D0107AD24057FC1ACA1E4(L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:504>
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_5 = ___2_bitCount;
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_7 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_subtract(((int64_t)(L_4<<((int32_t)((int32_t)L_5&((int32_t)63))))), L_6)),NULL));
 		V_0 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:505>
 		uint32_t L_8 = V_0;
 		float L_9;
 		L_9 = NumberHelpers_UIntToNormalizedFloat_m7AC854D977290A07F9778706649DBE5CA4608189_inline(L_3, 0, L_8, NULL);
 		return L_9;
 	}
 }
-// Method Definition Index: 33753
+// Method Definition Index: 33793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_WriteNormalizedUIntAsMultipleBits_mB1DEDD83996F27AEAB22D55B93CCD43A1BC1525D (void* ___0_ptr, uint32_t ___1_bitOffset, uint32_t ___2_bitCount, float ___3_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:517>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_1 = ___2_bitCount;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_3 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_subtract(((int64_t)(L_0<<((int32_t)((int32_t)L_1&((int32_t)63))))), L_2)),NULL));
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:518>
 		float L_4 = ___3_value;
 		uint32_t L_5 = V_0;
 		uint32_t L_6;
 		L_6 = NumberHelpers_NormalizedFloatToUInt_m83A3FB82B0A6D8684366FE38FF074756D652A6AC_inline(L_4, 0, L_5, NULL);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:519>
 		void* L_7 = ___0_ptr;
 		uint32_t L_8 = ___1_bitOffset;
 		uint32_t L_9 = ___2_bitCount;
 		uint32_t L_10 = V_1;
 		MemoryHelpers_WriteUIntAsMultipleBits_mCD66D6AAF05226A6BF96602113AC1C76B37AD574(L_7, L_8, L_9, L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:520>
 		return;
 	}
 }
-// Method Definition Index: 33754
+// Method Definition Index: 33794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_SetBitsInBuffer_m288254F04A3D3817571CA517F22D5B36FB413406 (void* ___0_buffer, int32_t ___1_byteOffset, int32_t ___2_bitOffset, int32_t ___3_sizeInBits, bool ___4_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -10807,6 +11483,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_SetBitsInBuffer_m288254F04
 	int32_t G_B20_0 = 0;
 	uint8_t* G_B20_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:524>
 		void* L_0 = ___0_buffer;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_1))))
@@ -10815,6 +11492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_SetBitsInBuffer_m288254F04
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:525>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralECC1D48B6BB2E7B927244EEB11BCE99D76615A27)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC263EA29ADF3548CFEBC57B532EED28451A56C10)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_SetBitsInBuffer_m288254F04A3D3817571CA517F22D5B36FB413406_RuntimeMethod_var)));
@@ -10822,6 +11500,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryHelpers_SetBitsInBuffer_m288254F04
 
 IL_0015:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:526>
 		int32_t L_3 = ___3_sizeInBits;
 		if ((((int32_t)L_3) >= ((int32_t)0)))
 		{
@@ -10829,6 +11508,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:527>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC1AFC65BE2583BD07D830AD871E78B5B10E8C8C9)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFDB92930DB8178029CF3942AC114F0E09724E568)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_SetBitsInBuffer_m288254F04A3D3817571CA517F22D5B36FB413406_RuntimeMethod_var)));
@@ -10836,6 +11516,7 @@ IL_0015:
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:528>
 		int32_t L_5 = ___2_bitOffset;
 		if ((((int32_t)L_5) >= ((int32_t)0)))
 		{
@@ -10843,6 +11524,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:529>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2827257F729202A8D898EFBF55E3E8B46CCBDF4C)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral839ED47AB1A82E25028246BC8D7318A261BFF05C)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_SetBitsInBuffer_m288254F04A3D3817571CA517F22D5B36FB413406_RuntimeMethod_var)));
@@ -10850,6 +11532,7 @@ IL_0029:
 
 IL_003d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:530>
 		int32_t L_7 = ___1_byteOffset;
 		if ((((int32_t)L_7) >= ((int32_t)0)))
 		{
@@ -10857,6 +11540,7 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:531>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBB5CDAFD76F649736CB6FDF4120DDCD4B7F848E4)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7CBEDCD5FF6A0350179E0A1A9BEB1BCEC50F3773)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MemoryHelpers_SetBitsInBuffer_m288254F04A3D3817571CA517F22D5B36FB413406_RuntimeMethod_var)));
@@ -10864,6 +11548,7 @@ IL_003d:
 
 IL_0051:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:534>
 		int32_t L_9 = ___2_bitOffset;
 		if ((((int32_t)L_9) < ((int32_t)8)))
 		{
@@ -10871,22 +11556,28 @@ IL_0051:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:536>
 		int32_t L_10 = ___2_bitOffset;
 		V_2 = ((int32_t)(L_10/8));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:537>
 		int32_t L_11 = ___1_byteOffset;
 		int32_t L_12 = V_2;
 		___1_byteOffset = ((int32_t)il2cpp_codegen_add(L_11, L_12));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:538>
 		int32_t L_13 = ___2_bitOffset;
 		___2_bitOffset = ((int32_t)(L_13%8));
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:541>
 		void* L_14 = ___0_buffer;
 		int32_t L_15 = ___1_byteOffset;
 		V_0 = (uint8_t*)((void*)il2cpp_codegen_add((intptr_t)L_14, L_15));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:542>
 		int32_t L_16 = ___3_sizeInBits;
 		V_1 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:545>
 		int32_t L_17 = ___2_bitOffset;
 		if (!L_17)
 		{
@@ -10894,8 +11585,10 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:547>
 		int32_t L_18 = ___2_bitOffset;
 		V_3 = ((int32_t)(((int32_t)255)<<((int32_t)(L_18&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:548>
 		int32_t L_19 = V_1;
 		int32_t L_20 = ___2_bitOffset;
 		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_19, L_20))) >= ((int32_t)8)))
@@ -10904,6 +11597,7 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:550>
 		int32_t L_21 = V_3;
 		int32_t L_22 = V_1;
 		int32_t L_23 = ___2_bitOffset;
@@ -10912,6 +11606,7 @@ IL_0063:
 
 IL_008e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:553>
 		bool L_24 = ___4_value;
 		if (!L_24)
 		{
@@ -10919,6 +11614,7 @@ IL_008e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:554>
 		uint8_t* L_25 = V_0;
 		uint8_t* L_26 = L_25;
 		int32_t L_27 = ((int32_t)*(L_26));
@@ -10931,6 +11627,7 @@ IL_008e:
 
 IL_009c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:556>
 		uint8_t* L_31 = V_0;
 		uint8_t* L_32 = L_31;
 		int32_t L_33 = ((int32_t)*(L_32));
@@ -10942,8 +11639,10 @@ IL_009c:
 
 IL_00a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:557>
 		uint8_t* L_37 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_37, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:558>
 		int32_t L_38 = V_1;
 		int32_t L_39 = ___2_bitOffset;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_38, ((int32_t)il2cpp_codegen_subtract(8, L_39))));
@@ -10952,6 +11651,7 @@ IL_00a5:
 
 IL_00b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:564>
 		uint8_t* L_40 = V_0;
 		bool L_41 = ___4_value;
 		if (L_41)
@@ -10976,14 +11676,17 @@ IL_00b9:
 IL_00be:
 	{
 		*(((int8_t*)G_B20_1)) = ((int8_t)G_B20_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:565>
 		uint8_t* L_42 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_42, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:566>
 		int32_t L_43 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_43, 8));
 	}
 
 IL_00c7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:562>
 		int32_t L_44 = V_1;
 		if ((((int32_t)L_44) >= ((int32_t)8)))
 		{
@@ -10991,6 +11694,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:570>
 		int32_t L_45 = V_1;
 		if ((((int32_t)L_45) <= ((int32_t)0)))
 		{
@@ -10998,9 +11702,11 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:572>
 		int32_t L_46 = V_1;
 		uint8_t L_47 = (il2cpp_codegen_conv<uint8_t,int32_t,int32_t,false,false>(((int32_t)(((int32_t)255)>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, L_46))&((int32_t)31))))),NULL));
 		V_4 = L_47;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:573>
 		bool L_48 = ___4_value;
 		if (!L_48)
 		{
@@ -11008,6 +11714,7 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:574>
 		uint8_t* L_49 = V_0;
 		uint8_t* L_50 = L_49;
 		int32_t L_51 = ((int32_t)*(L_50));
@@ -11019,6 +11726,7 @@ IL_00c7:
 
 IL_00eb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:576>
 		uint8_t* L_54 = V_0;
 		uint8_t* L_55 = L_54;
 		int32_t L_56 = ((int32_t)*(L_55));
@@ -11030,10 +11738,11 @@ IL_00eb:
 
 IL_00f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:581>
 		return;
 	}
 }
-// Method Definition Index: 33756
+// Method Definition Index: 33796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_AlignNatural_m5A6E8B5387C9E221BB353EFFC899171DA982C4BA (uint32_t ___0_offset, uint32_t ___1_sizeInBytes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11043,14 +11752,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_AlignNatural_m5A6E8B53
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:592>
 		uint32_t L_0 = ___1_sizeInBytes;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_1;
 		L_1 = Math_Min_m66781C8F3800C6682369B449FFDB62FAD5E87121(8, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:593>
 		uint32_t L_2 = ___0_offset;
 		uint32_t L_3 = V_0;
 		uint32_t L_4;
@@ -11066,41 +11776,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t MemoryHelpers_AlignNatural_m5A6E8B53
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33757
+// Method Definition Index: 33797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BitRegion_get_isEmpty_mC3A6E466094BEA177ED90EB1C75DACB4CDF79A73 (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:13>
 		uint32_t L_0 = __this->___sizeInBits;
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33758
+// Method Definition Index: 33798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BitRegion__ctor_m1E84F3CB4EE2913D35504825FBEA1D09730141EA (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C* __this, uint32_t ___0_bitOffset, uint32_t ___1_sizeInBits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:17>
 		uint32_t L_0 = ___0_bitOffset;
 		__this->___bitOffset = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:18>
 		uint32_t L_1 = ___1_sizeInBits;
 		__this->___sizeInBits = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 33759
+// Method Definition Index: 33799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BitRegion__ctor_mAE0DA8673E801C54C88661E404E90955BC6BAAC4 (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C* __this, uint32_t ___0_byteOffset, uint32_t ___1_bitOffset, uint32_t ___2_sizeInBits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:23>
 		uint32_t L_0 = ___0_byteOffset;
 		uint32_t L_1 = ___1_bitOffset;
 		__this->___bitOffset = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply((int32_t)L_0, 8)), (int32_t)L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:24>
 		uint32_t L_2 = ___2_sizeInBits;
 		__this->___sizeInBits = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 33760
+// Method Definition Index: 33800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C BitRegion_Overlap_mE463BD05419F00FCB54C4DBC6232ED631ECDF70E (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C* __this, BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11110,7 +11824,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	uint32_t V_2 = 0;
@@ -11118,14 +11831,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D
 	BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:31>
 		uint32_t L_0 = __this->___bitOffset;
 		uint32_t L_1 = __this->___sizeInBits;
 		V_0 = ((int32_t)il2cpp_codegen_add((int32_t)L_0, (int32_t)L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:32>
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_2 = ___0_other;
 		uint32_t L_3 = L_2.___bitOffset;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_4 = ___0_other;
 		uint32_t L_5 = L_4.___sizeInBits;
 		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_3, (int32_t)L_5));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:34>
 		uint32_t L_6 = V_0;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_7 = ___0_other;
 		uint32_t L_8 = L_7.___bitOffset;
@@ -11145,6 +11861,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:35>
 		il2cpp_codegen_initobj((&V_4), sizeof(BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C));
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_11 = V_4;
 		return L_11;
@@ -11152,18 +11869,21 @@ IL_002e:
 
 IL_0039:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:37>
 		uint32_t L_12 = V_0;
 		uint32_t L_13 = V_1;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		uint32_t L_14;
 		L_14 = Math_Min_m66781C8F3800C6682369B449FFDB62FAD5E87121(L_12, L_13, NULL);
 		V_2 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:38>
 		uint32_t L_15 = __this->___bitOffset;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_16 = ___0_other;
 		uint32_t L_17 = L_16.___bitOffset;
 		uint32_t L_18;
 		L_18 = Math_Max_m6612C5AE2D40056418765878E8787E4828D2ADD7(L_15, L_17, NULL);
 		V_3 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/MemoryHelpers.cs:40>
 		uint32_t L_19 = V_3;
 		uint32_t L_20 = V_2;
 		uint32_t L_21 = V_3;
@@ -11239,47 +11959,47 @@ IL2CPP_EXTERN_C void NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01
 IL2CPP_EXTERN_C void NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_marshal_com_cleanup(NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 33773
+// Method Definition Index: 33813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_get_name_m192631DA1AC9E80863E085B954EC65185AB999BB (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:19>
 		String_t* L_0 = __this->___U3CnameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33774
+// Method Definition Index: 33814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NameAndParameters_set_name_m2801F82D305182583BDF540F3542136507DC8F6B (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:19>
 		String_t* L_0 = ___0_value;
 		__this->___U3CnameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CnameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 33775
+// Method Definition Index: 33815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 NameAndParameters_get_parameters_m95955C020AC036867502A12AA64D4EB5F5B61135 (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:20>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_0 = __this->___U3CparametersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33776
+// Method Definition Index: 33816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NameAndParameters_set_parameters_m503C9C51BCCF48E06523966533CA3F490E03D668 (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:20>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_0 = ___0_value;
 		__this->___U3CparametersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CparametersU3Ek__BackingField))->___m_Array), (void*)NULL);
 		return;
 	}
 }
-// Method Definition Index: 33777
+// Method Definition Index: 33817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToString_m8AD39CC89BF41DC919459E00C36B63F9D5F4E012 (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11297,7 +12017,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToString_m8AD39CC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -11308,6 +12027,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToString_m8AD39CC
 	RuntimeObject* G_B3_1 = NULL;
 	String_t* G_B3_2 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:24>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_0;
 		L_0 = NameAndParameters_get_parameters_m95955C020AC036867502A12AA64D4EB5F5B61135_inline(__this, NULL);
 		V_1 = L_0;
@@ -11319,6 +12039,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToString_m8AD39CC
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:25>
 		String_t* L_2;
 		L_2 = NameAndParameters_get_name_m192631DA1AC9E80863E085B954EC65185AB999BB_inline(__this, NULL);
 		return L_2;
@@ -11326,6 +12047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToString_m8AD39CC
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:26>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_3;
 		L_3 = NameAndParameters_get_parameters_m95955C020AC036867502A12AA64D4EB5F5B61135_inline(__this, NULL);
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_4 = L_3;
@@ -11366,6 +12088,7 @@ IL_0046:
 		String_t* L_13;
 		L_13 = String_Join_m557B6B554B87C1742FA0B128500073B421ED0BFD(G_B4_2, L_12, NULL);
 		V_0 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:27>
 		String_t* L_14;
 		L_14 = NameAndParameters_get_name_m192631DA1AC9E80863E085B954EC65185AB999BB_inline(__this, NULL);
 		String_t* L_15 = V_0;
@@ -11382,7 +12105,7 @@ IL2CPP_EXTERN_C  String_t* NameAndParameters_ToString_m8AD39CC89BF41DC919459E00C
 	_returnValue = NameAndParameters_ToString_m8AD39CC89BF41DC919459E00C36B63F9D5F4E012(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33778
+// Method Definition Index: 33818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToSerializableString_m1A191ACAC6302D855AF08114475ED07DA51D9984 (RuntimeObject* ___0_list, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11397,7 +12120,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToSerializableStr
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_StaticInit);
-	//<source_info:<no-source>:1>
 	Func_2_t09AF48FEC3B9AC62B07E878A1698C2EC521A5F8D* G_B4_0 = NULL;
 	RuntimeObject* G_B4_1 = NULL;
 	String_t* G_B4_2 = NULL;
@@ -11405,6 +12127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToSerializableStr
 	RuntimeObject* G_B3_1 = NULL;
 	String_t* G_B3_2 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:32>
 		RuntimeObject* L_0 = ___0_list;
 		if (L_0)
 		{
@@ -11412,12 +12135,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ToSerializableStr
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:33>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		return L_1;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:35>
 		RuntimeObject* L_2 = ___0_list;
 		CHECKED_LOCAL_INIT(U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_StaticInit,(U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Func_2_t09AF48FEC3B9AC62B07E878A1698C2EC521A5F8D* L_3 = ((U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3_il2cpp_TypeInfo_var))->___U3CU3E9__9_0;
@@ -11457,7 +12182,7 @@ IL_002e:
 		return L_10;
 	}
 }
-// Method Definition Index: 33779
+// Method Definition Index: 33819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 NameAndParameters_Create_m156577C663553579256929AF916AAEA774723CF3 (String_t* ___0_name, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11466,10 +12191,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToArray_TisNamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_m34F03DF9FCDD498A4663BE76234D42D4E99AE8B3_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:41>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:44>
 		il2cpp_codegen_initobj((&V_0), sizeof(NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01));
 		String_t* L_0 = ___0_name;
 		NameAndParameters_set_name_m2801F82D305182583BDF540F3542136507DC8F6B_inline((&V_0), L_0, NULL);
@@ -11484,7 +12213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 		return L_4;
 	}
 }
-// Method Definition Index: 33780
+// Method Definition Index: 33820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NameAndParameters_ParseMultiple_m384B03B3BA240D9C9EF0AFF872654E4AB384D171 (String_t* ___0_text, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11493,10 +12222,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NameAndParameters_ParseMultipl
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Empty_TisNameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_mB7EC334B328DC858AE56A03D0A9FCFA8124C1125_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:49>
 		V_0 = (List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43*)NULL;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:50>
 		String_t* L_0 = ___0_text;
 		bool L_1;
 		L_1 = NameAndParameters_ParseMultiple_mB740256AB833D91F04DA5BD484CE6BCE5CACBC2C(L_0, (&V_0), NULL);
@@ -11506,6 +12236,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NameAndParameters_ParseMultipl
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:51>
 		RuntimeObject* L_2;
 		L_2 = Enumerable_Empty_TisNameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_mB7EC334B328DC858AE56A03D0A9FCFA8124C1125_inline(Enumerable_Empty_TisNameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_mB7EC334B328DC858AE56A03D0A9FCFA8124C1125_RuntimeMethod_var);
 		return L_2;
@@ -11513,11 +12244,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NameAndParameters_ParseMultipl
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:52>
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 33781
+// Method Definition Index: 33821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NameAndParameters_ParseMultiple_mB740256AB833D91F04DA5BD484CE6BCE5CACBC2C (String_t* ___0_text, List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43** ___1_list, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11528,15 +12260,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NameAndParameters_ParseMultiple_mB740256
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:57>
 		String_t* L_0 = ___0_text;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_0, NULL);
 		___0_text = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:58>
 		String_t* L_2 = ___0_text;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -11546,11 +12279,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NameAndParameters_ParseMultiple_mB740256
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:59>
 		return (bool)0;
 	}
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:61>
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43** L_4 = ___1_list;
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* L_5 = *(L_4);
 		if (L_5)
@@ -11559,6 +12294,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:62>
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43** L_6 = ___1_list;
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* L_7 = (List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43*)il2cpp_codegen_object_new(List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43_il2cpp_TypeInfo_var);
 		List_1__ctor_m54679AACC475270264CAC43D2A0F43672A1D7082(L_7, List_1__ctor_m54679AACC475270264CAC43D2A0F43672A1D7082_RuntimeMethod_var);
@@ -11569,6 +12305,7 @@ IL_0012:
 
 IL_001f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:64>
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43** L_8 = ___1_list;
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* L_9 = *(L_8);
 		NullCheck(L_9);
@@ -11577,7 +12314,9 @@ IL_001f:
 
 IL_0026:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:66>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:67>
 		String_t* L_10 = ___0_text;
 		NullCheck(L_10);
 		int32_t L_11;
@@ -11588,6 +12327,7 @@ IL_0026:
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:70>
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43** L_12 = ___1_list;
 		List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* L_13 = *(L_12);
 		String_t* L_14 = ___0_text;
@@ -11599,6 +12339,7 @@ IL_0031:
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:69>
 		int32_t L_16 = V_0;
 		int32_t L_17 = V_1;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -11607,17 +12348,18 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:72>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33782
+// Method Definition Index: 33822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ParseName_m0D1CA5ADD50166A4895728F245A2AEE6B8F812C3 (String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:77>
 		String_t* L_0 = ___0_text;
 		if (L_0)
 		{
@@ -11625,6 +12367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ParseName_m0D1CA5
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:78>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBFCC6EE94F1B7AA05A04750903E25F93A7188AE0)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NameAndParameters_ParseName_m0D1CA5ADD50166A4895728F245A2AEE6B8F812C3_RuntimeMethod_var)));
@@ -11632,7 +12375,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NameAndParameters_ParseName_m0D1CA5
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:79>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:80>
 		String_t* L_2 = ___0_text;
 		NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 L_3;
 		L_3 = NameAndParameters_ParseNameAndParameters_m92C42E3F95E86C5EBB3E0D7A30C6DE154C6876A1(L_2, (&V_0), (bool)1, NULL);
@@ -11642,12 +12387,12 @@ IL_000e:
 		return L_4;
 	}
 }
-// Method Definition Index: 33783
+// Method Definition Index: 33823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 NameAndParameters_Parse_m00F845B5458F20E4C574DFB572A38F21A8D218A4 (String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:85>
 		String_t* L_0 = ___0_text;
 		if (L_0)
 		{
@@ -11655,6 +12400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:86>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBFCC6EE94F1B7AA05A04750903E25F93A7188AE0)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NameAndParameters_Parse_m00F845B5458F20E4C574DFB572A38F21A8D218A4_RuntimeMethod_var)));
@@ -11662,14 +12408,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:87>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:88>
 		String_t* L_2 = ___0_text;
 		NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 L_3;
 		L_3 = NameAndParameters_ParseNameAndParameters_m92C42E3F95E86C5EBB3E0D7A30C6DE154C6876A1(L_2, (&V_0), (bool)0, NULL);
 		return L_3;
 	}
 }
-// Method Definition Index: 33784
+// Method Definition Index: 33824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 NameAndParameters_ParseNameAndParameters_m92C42E3F95E86C5EBB3E0D7A30C6DE154C6876A1 (String_t* ___0_text, int32_t* ___1_index, bool ___2_nameOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11679,7 +12427,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	String_t* V_2 = NULL;
@@ -11689,6 +12436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 	memset((&V_5), 0, sizeof(V_5));
 	int32_t V_6 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:93>
 		String_t* L_0 = ___0_text;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -11699,6 +12447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NameAndParameters_t8F37102128EFD31CA57808AE6E
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:97>
 		int32_t* L_2 = ___1_index;
 		int32_t* L_3 = ___1_index;
 		int32_t L_4 = *(L_3);
@@ -11707,6 +12456,7 @@ IL_0009:
 
 IL_000f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:96>
 		int32_t* L_5 = ___1_index;
 		int32_t L_6 = *(L_5);
 		int32_t L_7 = V_0;
@@ -11733,6 +12483,7 @@ IL_000f:
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:100>
 		int32_t* L_13 = ___1_index;
 		int32_t L_14 = *(L_13);
 		V_1 = L_14;
@@ -11741,6 +12492,7 @@ IL_0023:
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:103>
 		String_t* L_15 = ___0_text;
 		int32_t* L_16 = ___1_index;
 		int32_t L_17 = *(L_16);
@@ -11748,6 +12500,7 @@ IL_0028:
 		Il2CppChar L_18;
 		L_18 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_15, L_17, NULL);
 		V_4 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:104>
 		Il2CppChar L_19 = V_4;
 		if ((((int32_t)L_19) == ((int32_t)((int32_t)40))))
 		{
@@ -11775,6 +12528,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:106>
 		int32_t* L_24 = ___1_index;
 		int32_t* L_25 = ___1_index;
 		int32_t L_26 = *(L_25);
@@ -11783,6 +12537,7 @@ IL_0028:
 
 IL_0056:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:101>
 		int32_t* L_27 = ___1_index;
 		int32_t L_28 = *(L_27);
 		int32_t L_29 = V_0;
@@ -11794,6 +12549,7 @@ IL_0056:
 
 IL_005b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:108>
 		int32_t* L_30 = ___1_index;
 		int32_t L_31 = *(L_30);
 		int32_t L_32 = V_1;
@@ -11803,6 +12559,7 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:109>
 		int32_t L_33 = V_1;
 		int32_t L_34 = L_33;
 		RuntimeObject* L_35 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_34);
@@ -11816,6 +12573,7 @@ IL_005b:
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:110>
 		String_t* L_39 = ___0_text;
 		int32_t L_40 = V_1;
 		int32_t* L_41 = ___1_index;
@@ -11825,6 +12583,7 @@ IL_007d:
 		String_t* L_44;
 		L_44 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_39, L_40, ((int32_t)il2cpp_codegen_subtract(L_42, L_43)), NULL);
 		V_2 = L_44;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:111>
 		bool L_45 = ___2_nameOnly;
 		if (!L_45)
 		{
@@ -11832,6 +12591,7 @@ IL_007d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:112>
 		il2cpp_codegen_initobj((&V_5), sizeof(NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01));
 		String_t* L_46 = V_2;
 		NameAndParameters_set_name_m2801F82D305182583BDF540F3542136507DC8F6B_inline((&V_5), L_46, NULL);
@@ -11841,6 +12601,7 @@ IL_007d:
 
 IL_009f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:116>
 		int32_t* L_48 = ___1_index;
 		int32_t* L_49 = ___1_index;
 		int32_t L_50 = *(L_49);
@@ -11849,6 +12610,7 @@ IL_009f:
 
 IL_00a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:115>
 		int32_t* L_51 = ___1_index;
 		int32_t L_52 = *(L_51);
 		int32_t L_53 = V_0;
@@ -11875,7 +12637,9 @@ IL_00a5:
 
 IL_00b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:119>
 		V_3 = (NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A*)NULL;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:120>
 		int32_t* L_59 = ___1_index;
 		int32_t L_60 = *(L_59);
 		int32_t L_61 = V_0;
@@ -11897,10 +12661,12 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:122>
 		int32_t* L_66 = ___1_index;
 		int32_t* L_67 = ___1_index;
 		int32_t L_68 = *(L_67);
 		*(L_66) = ((int32_t)il2cpp_codegen_add(L_68, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:123>
 		String_t* L_69 = ___0_text;
 		int32_t* L_70 = ___1_index;
 		int32_t L_71 = *(L_70);
@@ -11908,6 +12674,7 @@ IL_00b9:
 		int32_t L_72;
 		L_72 = String_IndexOf_m15B90A59047584420D227EE3A7EAC0C5EAF676F4(L_69, ((int32_t)41), L_71, NULL);
 		V_6 = L_72;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:124>
 		int32_t L_73 = V_6;
 		if ((!(((uint32_t)L_73) == ((uint32_t)(-1)))))
 		{
@@ -11915,6 +12682,7 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:125>
 		int32_t* L_74 = ___1_index;
 		int32_t L_75 = *(L_74);
 		int32_t L_76 = L_75;
@@ -11929,6 +12697,7 @@ IL_00b9:
 
 IL_0100:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:127>
 		String_t* L_81 = ___0_text;
 		int32_t* L_82 = ___1_index;
 		int32_t L_83 = *(L_82);
@@ -11938,9 +12707,11 @@ IL_0100:
 		NullCheck(L_81);
 		String_t* L_87;
 		L_87 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_81, L_83, ((int32_t)il2cpp_codegen_subtract(L_84, L_86)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:128>
 		NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* L_88;
 		L_88 = NamedValue_ParseMultiple_mC8E42688F072AECEBBEE37214D6A9812F124E1C6(L_87, NULL);
 		V_3 = L_88;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:129>
 		int32_t* L_89 = ___1_index;
 		int32_t L_90 = V_6;
 		*(L_89) = ((int32_t)il2cpp_codegen_add(L_90, 1));
@@ -11948,6 +12719,7 @@ IL_0100:
 
 IL_0119:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:132>
 		int32_t* L_91 = ___1_index;
 		int32_t L_92 = *(L_91);
 		int32_t L_93 = V_0;
@@ -11983,6 +12755,7 @@ IL_0119:
 
 IL_0136:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:133>
 		int32_t* L_102 = ___1_index;
 		int32_t* L_103 = ___1_index;
 		int32_t L_104 = *(L_103);
@@ -11991,6 +12764,7 @@ IL_0136:
 
 IL_013c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:135>
 		il2cpp_codegen_initobj((&V_5), sizeof(NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01));
 		String_t* L_105 = V_2;
 		NameAndParameters_set_name_m2801F82D305182583BDF540F3542136507DC8F6B_inline((&V_5), L_105, NULL);
@@ -12011,7 +12785,7 @@ IL_013c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33785
+// Method Definition Index: 33825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m5DC478D00AA1413FFBB2D4CC2247A9D042DED088 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12029,7 +12803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m5DC478D00AA1413FFBB2D4CC
 		return;
 	}
 }
-// Method Definition Index: 33786
+// Method Definition Index: 33826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m486D1911DD41BBA08431CC7989B715D329BE10F4 (U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12038,21 +12812,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m486D1911DD41BBA08431CC798
 		return;
 	}
 }
-// Method Definition Index: 33787
+// Method Definition Index: 33827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToStringU3Eb__8_0_m891F744655F5E4AF08248FDE383249741CE6330E (U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3* __this, NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:26>
 		String_t* L_0;
 		L_0 = NamedValue_ToString_m0F6EBEC30931F42BE8B23CCC87490C7142FF93EF((&___0_x), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33788
+// Method Definition Index: 33828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CToSerializableStringU3Eb__9_0_mD73F94DE54BCAB3405A82CA82418936A5613FD51 (U3CU3Ec_t8AD7C84FF9F1064C77B838F0D20F40B9543CBCC3* __this, NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:35>
 		String_t* L_0;
 		L_0 = NameAndParameters_ToString_m8AD39CC89BF41DC919459E00C36B63F9D5F4E012((&___0_x), NULL);
 		return L_0;
@@ -12110,52 +12884,52 @@ IL2CPP_EXTERN_C void NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_marsha
 	marshaled.___U3CnameU3Ek__BackingField = NULL;
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_marshal_com_cleanup(marshaled.___U3CvalueU3Ek__BackingField);
 }
-// Method Definition Index: 33789
+// Method Definition Index: 33829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:17>
 		String_t* L_0 = __this->___U3CnameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33790
+// Method Definition Index: 33830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NamedValue_set_name_mCF3BCACF7F87CF0C64AB3E4547BA5876ADF1940C (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:17>
 		String_t* L_0 = ___0_value;
 		__this->___U3CnameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CnameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 33791
+// Method Definition Index: 33831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 NamedValue_get_value_m511BD4B70448C88B98FE3CCC7483DA07AAC2BBAD (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:22>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = __this->___U3CvalueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33792
+// Method Definition Index: 33832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NamedValue_set_value_mD96CEA0EB28C32139F47AEF613FE40B6DD7A5D7D (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:22>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = ___0_value;
 		__this->___U3CvalueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 33793
+// Method Definition Index: 33833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NamedValue_get_type_mF2FBED751DA0516D66F46AB32C60DFFE8027380F (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:24>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0;
 		L_0 = NamedValue_get_value_m511BD4B70448C88B98FE3CCC7483DA07AAC2BBAD_inline(__this, NULL);
 		V_0 = L_0;
@@ -12164,15 +12938,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NamedValue_get_type_mF2FBED751DA0516D
 		return L_1;
 	}
 }
-// Method Definition Index: 33794
+// Method Definition Index: 33834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED NamedValue_ConvertTo_m24D11B4DFFD04FE9104E962E7BAD9AD744719C40 (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:32>
 		il2cpp_codegen_initobj((&V_0), sizeof(NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED));
 		String_t* L_0;
 		L_0 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
@@ -12188,7 +12966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683
 		return L_4;
 	}
 }
-// Method Definition Index: 33796
+// Method Definition Index: 33836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NamedValue_ToString_m0F6EBEC30931F42BE8B23CCC87490C7142FF93EF (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12198,8 +12976,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NamedValue_ToString_m0F6EBEC30931F4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0236BACCD260A20F0738D0E7EDBB60850D17B36A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:47>
 		String_t* L_0;
 		L_0 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
@@ -12219,11 +12997,12 @@ IL2CPP_EXTERN_C  String_t* NamedValue_ToString_m0F6EBEC30931F42BE8B23CCC87490C71
 	_returnValue = NamedValue_ToString_m0F6EBEC30931F42BE8B23CCC87490C7142FF93EF(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33797
+// Method Definition Index: 33837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_Equals_m5FADA66AE3D59B90A3711D5CC97E49E9C8D004FE (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:53>
 		String_t* L_0;
 		L_0 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
 		String_t* L_1;
@@ -12258,7 +13037,7 @@ IL2CPP_EXTERN_C  bool NamedValue_Equals_m5FADA66AE3D59B90A3711D5CC97E49E9C8D004F
 	_returnValue = NamedValue_Equals_m5FADA66AE3D59B90A3711D5CC97E49E9C8D004FE(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33798
+// Method Definition Index: 33838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_Equals_m86355FFFA5B5AC03EC1BE50F8896AD5C8AADBA75 (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12267,10 +13046,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_Equals_m86355FFFA5B5AC03EC1BE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:58>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -12278,11 +13057,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_Equals_m86355FFFA5B5AC03EC1BE
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:59>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:60>
 		RuntimeObject* L_1 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_1, NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED_il2cpp_TypeInfo_var)))
 		{
@@ -12311,14 +13092,14 @@ IL2CPP_EXTERN_C  bool NamedValue_Equals_m86355FFFA5B5AC03EC1BE50F8896AD5C8AADBA7
 	_returnValue = NamedValue_Equals_m86355FFFA5B5AC03EC1BE50F8896AD5C8AADBA75(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33799
+// Method Definition Index: 33839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NamedValue_GetHashCode_mEC04989699012042196140B1FF0FE7DD6A0237AD (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:67>
 		String_t* L_0;
 		L_0 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
 		if (L_0)
@@ -12343,11 +13124,13 @@ IL_000b:
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:68>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_3;
 		L_3 = NamedValue_get_value_m511BD4B70448C88B98FE3CCC7483DA07AAC2BBAD_inline(__this, NULL);
 		V_0 = L_3;
 		int32_t L_4;
 		L_4 = PrimitiveValue_GetHashCode_m01922EDADB35BFCE99223EA72C831D2876691E03((&V_0), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:69>
 		return ((int32_t)(((int32_t)il2cpp_codegen_multiply(G_B3_0, ((int32_t)397)))^L_4));
 	}
 }
@@ -12359,29 +13142,29 @@ IL2CPP_EXTERN_C  int32_t NamedValue_GetHashCode_mEC04989699012042196140B1FF0FE7D
 	_returnValue = NamedValue_GetHashCode_mEC04989699012042196140B1FF0FE7DD6A0237AD(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33800
+// Method Definition Index: 33840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_op_Equality_m0D5CBEF31C62ED538266F4F314FD36168D7984DE (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___0_left, NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:75>
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_0 = ___1_right;
 		bool L_1;
 		L_1 = NamedValue_Equals_m5FADA66AE3D59B90A3711D5CC97E49E9C8D004FE((&___0_left), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33801
+// Method Definition Index: 33841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NamedValue_op_Inequality_m032523739E63271BC9EC6341930F2CF51C2C150C (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___0_left, NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:80>
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_0 = ___1_right;
 		bool L_1;
 		L_1 = NamedValue_Equals_m5FADA66AE3D59B90A3711D5CC97E49E9C8D004FE((&___0_left), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33802
+// Method Definition Index: 33842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* NamedValue_ParseMultiple_mC8E42688F072AECEBBEE37214D6A9812F124E1C6 (String_t* ___0_parameterString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12391,7 +13174,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValueU5BU5D_tADD8F1373B88C55F68499688D72
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC18C9BB6DF0D5C60CE5A5D2D3D6111BEB6F8CCEB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -12399,6 +13181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValueU5BU5D_tADD8F1373B88C55F68499688D72
 	NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:85>
 		String_t* L_0 = ___0_parameterString;
 		if (L_0)
 		{
@@ -12406,6 +13189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValueU5BU5D_tADD8F1373B88C55F68499688D72
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:86>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAB6E3483767DC97FB906FC81A895DF7885AB011C)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NamedValue_ParseMultiple_mC8E42688F072AECEBBEE37214D6A9812F124E1C6_RuntimeMethod_var)));
@@ -12413,11 +13197,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValueU5BU5D_tADD8F1373B88C55F68499688D72
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:88>
 		String_t* L_2 = ___0_parameterString;
 		NullCheck(L_2);
 		String_t* L_3;
 		L_3 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_2, NULL);
 		___0_parameterString = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:89>
 		String_t* L_4 = ___0_parameterString;
 		bool L_5;
 		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
@@ -12427,11 +13213,13 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:90>
 		return (NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A*)NULL;
 	}
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:92>
 		String_t* L_6 = ___0_parameterString;
 		NullCheck(_stringLiteralC18C9BB6DF0D5C60CE5A5D2D3D6111BEB6F8CCEB);
 		Il2CppChar L_7;
@@ -12439,31 +13227,38 @@ IL_0020:
 		int32_t L_8;
 		L_8 = StringHelpers_CountOccurrences_mF1BB446EF34C10970969D34799E8D5F4AC2BA0B1(L_6, L_7, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:93>
 		int32_t L_9 = V_0;
 		NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* L_10 = (NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A*)(NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A*)SZArrayNew(NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A_il2cpp_TypeInfo_var, (uint32_t)L_9);
 		V_1 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:95>
 		V_2 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:96>
 		V_3 = 0;
 		goto IL_0058;
 	}
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:98>
 		String_t* L_11 = ___0_parameterString;
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_12;
 		L_12 = NamedValue_ParseParameter_mC658273CD2D431D70D3A7483551C0F4C2A20ACCF(L_11, (&V_2), NULL);
 		V_4 = L_12;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:99>
 		NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* L_13 = V_1;
 		int32_t L_14 = V_3;
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_15 = V_4;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED)L_15);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:96>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0058:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:96>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -12472,24 +13267,26 @@ IL_0058:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:102>
 		NamedValueU5BU5D_tADD8F1373B88C55F68499688D72C21A97F63303A* L_19 = V_1;
 		return L_19;
 	}
 }
-// Method Definition Index: 33803
+// Method Definition Index: 33843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED NamedValue_Parse_mC13996EA2EC415446288FB56DA09A8ABC189DE54 (String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:107>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:108>
 		String_t* L_0 = ___0_str;
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_1;
 		L_1 = NamedValue_ParseParameter_mC658273CD2D431D70D3A7483551C0F4C2A20ACCF(L_0, (&V_0), NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33804
+// Method Definition Index: 33844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED NamedValue_ParseParameter_mC658273CD2D431D70D3A7483551C0F4C2A20ACCF (String_t* ___0_parameterString, int32_t* ___1_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12499,7 +13296,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -12508,7 +13304,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683
 	int32_t V_4 = 0;
 	String_t* V_5 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:113>
 		il2cpp_codegen_initobj((&V_0), sizeof(NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:114>
 		String_t* L_0 = ___0_parameterString;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -12519,6 +13317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NamedValue_t1D89B1ACD11D2B5284666865014E67683
 
 IL_0011:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:118>
 		int32_t* L_2 = ___1_index;
 		int32_t* L_3 = ___1_index;
 		int32_t L_4 = *(L_3);
@@ -12527,6 +13326,7 @@ IL_0011:
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:117>
 		int32_t* L_5 = ___1_index;
 		int32_t L_6 = *(L_5);
 		int32_t L_7 = V_1;
@@ -12553,6 +13353,7 @@ IL_0017:
 
 IL_002b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:121>
 		int32_t* L_13 = ___1_index;
 		int32_t L_14 = *(L_13);
 		V_2 = L_14;
@@ -12561,6 +13362,7 @@ IL_002b:
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:124>
 		String_t* L_15 = ___0_parameterString;
 		int32_t* L_16 = ___1_index;
 		int32_t L_17 = *(L_16);
@@ -12568,6 +13370,7 @@ IL_0030:
 		Il2CppChar L_18;
 		L_18 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_15, L_17, NULL);
 		V_3 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:125>
 		Il2CppChar L_19 = V_3;
 		if ((((int32_t)L_19) == ((int32_t)((int32_t)61))))
 		{
@@ -12595,6 +13398,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:127>
 		int32_t* L_24 = ___1_index;
 		int32_t* L_25 = ___1_index;
 		int32_t L_26 = *(L_25);
@@ -12603,6 +13407,7 @@ IL_0030:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:122>
 		int32_t* L_27 = ___1_index;
 		int32_t L_28 = *(L_27);
 		int32_t L_29 = V_1;
@@ -12614,6 +13419,7 @@ IL_005a:
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:129>
 		String_t* L_30 = ___0_parameterString;
 		int32_t L_31 = V_2;
 		int32_t* L_32 = ___1_index;
@@ -12628,6 +13434,7 @@ IL_005f:
 
 IL_0073:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:133>
 		int32_t* L_36 = ___1_index;
 		int32_t* L_37 = ___1_index;
 		int32_t L_38 = *(L_37);
@@ -12636,6 +13443,7 @@ IL_0073:
 
 IL_0079:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:132>
 		int32_t* L_39 = ___1_index;
 		int32_t L_40 = *(L_39);
 		int32_t L_41 = V_1;
@@ -12662,6 +13470,7 @@ IL_0079:
 
 IL_008d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:135>
 		int32_t* L_47 = ___1_index;
 		int32_t L_48 = *(L_47);
 		int32_t L_49 = V_1;
@@ -12685,6 +13494,7 @@ IL_008d:
 
 IL_009e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:138>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_54;
 		L_54 = PrimitiveValue_op_Implicit_m88DA0724A750D2FC842CD51F66B615E4DE5003BD((bool)1, NULL);
 		NamedValue_set_value_mD96CEA0EB28C32139F47AEF613FE40B6DD7A5D7D_inline((&V_0), L_54, NULL);
@@ -12693,6 +13503,7 @@ IL_009e:
 
 IL_00ad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:142>
 		int32_t* L_55 = ___1_index;
 		int32_t* L_56 = ___1_index;
 		int32_t L_57 = *(L_56);
@@ -12702,6 +13513,7 @@ IL_00ad:
 
 IL_00b5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:146>
 		int32_t* L_58 = ___1_index;
 		int32_t* L_59 = ___1_index;
 		int32_t L_60 = *(L_59);
@@ -12710,6 +13522,7 @@ IL_00b5:
 
 IL_00bb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:145>
 		int32_t* L_61 = ___1_index;
 		int32_t L_62 = *(L_61);
 		int32_t L_63 = V_1;
@@ -12736,6 +13549,7 @@ IL_00bb:
 
 IL_00cf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:149>
 		int32_t* L_69 = ___1_index;
 		int32_t L_70 = *(L_69);
 		V_4 = L_70;
@@ -12744,6 +13558,7 @@ IL_00cf:
 
 IL_00d5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:152>
 		int32_t* L_71 = ___1_index;
 		int32_t* L_72 = ___1_index;
 		int32_t L_73 = *(L_72);
@@ -12752,6 +13567,8 @@ IL_00d5:
 
 IL_00db:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:150>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:151>
 		int32_t* L_74 = ___1_index;
 		int32_t L_75 = *(L_74);
 		int32_t L_76 = V_1;
@@ -12793,6 +13610,7 @@ IL_00db:
 
 IL_0104:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:156>
 		String_t* L_87 = ___0_parameterString;
 		int32_t L_88 = V_4;
 		int32_t* L_89 = ___1_index;
@@ -12802,6 +13620,7 @@ IL_0104:
 		String_t* L_92;
 		L_92 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_87, L_88, ((int32_t)il2cpp_codegen_subtract(L_90, L_91)), NULL);
 		V_5 = L_92;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:157>
 		String_t* L_93 = V_5;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_94;
 		L_94 = PrimitiveValue_FromString_m7EC9419F788AA87E359BAA1EE7E857FC86634258(L_93, NULL);
@@ -12810,6 +13629,7 @@ IL_0104:
 
 IL_0121:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:160>
 		int32_t* L_95 = ___1_index;
 		int32_t L_96 = *(L_95);
 		int32_t L_97 = V_1;
@@ -12834,6 +13654,7 @@ IL_0121:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:161>
 		int32_t* L_103 = ___1_index;
 		int32_t* L_104 = ___1_index;
 		int32_t L_105 = *(L_104);
@@ -12842,21 +13663,22 @@ IL_0121:
 
 IL_0141:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:163>
 		NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED L_106 = V_0;
 		return L_106;
 	}
 }
-// Method Definition Index: 33805
+// Method Definition Index: 33845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NamedValue_ApplyToObject_m9B5513EAC952611D46852EA28EEA151A1D870DBD (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, RuntimeObject* ___0_instance, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	FieldInfo_t* V_1 = NULL;
 	int32_t V_2 = 0;
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:168>
 		RuntimeObject* L_0 = ___0_instance;
 		if (L_0)
 		{
@@ -12864,6 +13686,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NamedValue_ApplyToObject_m9B5513EAC95261
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:169>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAA236E134566FACF682D16CDBC3E2C735E0EF19D)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NamedValue_ApplyToObject_m9B5513EAC952611D46852EA28EEA151A1D870DBD_RuntimeMethod_var)));
@@ -12871,11 +13694,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NamedValue_ApplyToObject_m9B5513EAC95261
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:171>
 		RuntimeObject* L_2 = ___0_instance;
 		NullCheck(L_2);
 		Type_t* L_3;
 		L_3 = il2cpp_codegen_object_get_type(L_2);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:174>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:175>
 		Type_t* L_4 = V_0;
 		String_t* L_5;
 		L_5 = NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline(__this, NULL);
@@ -12883,6 +13709,7 @@ IL_000e:
 		FieldInfo_t* L_6;
 		L_6 = VirtualFuncInvoker2< FieldInfo_t*, String_t*, int32_t >::Invoke(89, L_4, L_5, ((int32_t)53));
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:176>
 		FieldInfo_t* L_7 = V_1;
 		bool L_8;
 		L_8 = FieldInfo_op_Equality_mA38D84E1D9AA016F414CF2265C4B0DB1FEBBAB74(L_7, (FieldInfo_t*)NULL, NULL);
@@ -12892,6 +13719,8 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:177>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:178>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)5);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = L_9;
 		NullCheck(L_10);
@@ -12923,6 +13752,7 @@ IL_000e:
 
 IL_006d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:181>
 		FieldInfo_t* L_20 = V_1;
 		NullCheck(L_20);
 		Type_t* L_21;
@@ -12931,6 +13761,7 @@ IL_006d:
 		int32_t L_22;
 		L_22 = Type_GetTypeCode_m2CE476933AF4B381D7A52F4343B70E9878FDF466(L_21, NULL);
 		V_2 = L_22;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:182>
 		FieldInfo_t* L_23 = V_1;
 		RuntimeObject* L_24 = ___0_instance;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_25;
@@ -12944,6 +13775,7 @@ IL_006d:
 		L_28 = PrimitiveValue_ToObject_m7A6694A54B84F62E02E35C5ED78D8809BCD27979((&V_3), NULL);
 		NullCheck(L_23);
 		FieldInfo_SetValue_mD8C0DA3A1A0CFF073F971622BBDBAAB6688B4B6C(L_23, L_24, L_28, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:183>
 		return;
 	}
 }
@@ -12955,15 +13787,16 @@ IL_006d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33807
+// Method Definition Index: 33847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NumberHelpers_AlignToMultipleOf_m1DD6F7938F5F4EA99168EFE5AAD4604972F2FB6D (int32_t ___0_number, int32_t ___1_alignment, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:11>
 		int32_t L_0 = ___0_number;
 		int32_t L_1 = ___1_alignment;
 		V_0 = ((int32_t)(L_0%L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:12>
 		int32_t L_2 = V_0;
 		if (L_2)
 		{
@@ -12971,27 +13804,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NumberHelpers_AlignToMultipleOf_m1DD6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:13>
 		int32_t L_3 = ___0_number;
 		return L_3;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:15>
 		int32_t L_4 = ___0_number;
 		int32_t L_5 = ___1_alignment;
 		int32_t L_6 = V_0;
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_4, L_5)), L_6));
 	}
 }
-// Method Definition Index: 33808
+// Method Definition Index: 33848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NumberHelpers_AlignToMultipleOf_mA09DADDCE6E50FA990B046BD74822886B94BFA6D (int64_t ___0_number, int64_t ___1_alignment, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:21>
 		int64_t L_0 = ___0_number;
 		int64_t L_1 = ___1_alignment;
 		V_0 = ((int64_t)(L_0%L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:22>
 		int64_t L_2 = V_0;
 		if (L_2)
 		{
@@ -12999,27 +13835,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NumberHelpers_AlignToMultipleOf_mA09D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:23>
 		int64_t L_3 = ___0_number;
 		return L_3;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:25>
 		int64_t L_4 = ___0_number;
 		int64_t L_5 = ___1_alignment;
 		int64_t L_6 = V_0;
 		return ((int64_t)il2cpp_codegen_subtract(((int64_t)il2cpp_codegen_add(L_4, L_5)), L_6));
 	}
 }
-// Method Definition Index: 33809
+// Method Definition Index: 33849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_AlignToMultipleOf_m44B66C972BC1F508B9022564F265D1AA6A001AAE (uint32_t ___0_number, uint32_t ___1_alignment, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:31>
 		uint32_t L_0 = ___0_number;
 		uint32_t L_1 = ___1_alignment;
 		V_0 = ((int32_t)((uint32_t)(int32_t)L_0%(uint32_t)(int32_t)L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:32>
 		uint32_t L_2 = V_0;
 		if (L_2)
 		{
@@ -13027,19 +13866,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_AlignToMultipleOf_m44B
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:33>
 		uint32_t L_3 = ___0_number;
 		return L_3;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:35>
 		uint32_t L_4 = ___0_number;
 		uint32_t L_5 = ___1_alignment;
 		uint32_t L_6 = V_0;
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add((int32_t)L_4, (int32_t)L_5)), (int32_t)L_6));
 	}
 }
-// Method Definition Index: 33810
+// Method Definition Index: 33850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_mE629167A20513BA6F12F46340969A248EA4C8725 (double ___0_a, double ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13049,8 +13890,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_mE629167A205
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:41>
 		double L_0 = ___1_b;
 		double L_1 = ___0_a;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -13069,11 +13910,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_mE629167A205
 		return (bool)((((double)L_2) < ((double)L_8))? 1 : 0);
 	}
 }
-// Method Definition Index: 33811
+// Method Definition Index: 33851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NumberHelpers_IntToNormalizedFloat_m3408F5728855BD608C0C97289D09E6DE555AACF4 (int32_t ___0_value, int32_t ___1_minValue, int32_t ___2_maxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:47>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = ___1_minValue;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -13082,11 +13923,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NumberHelpers_IntToNormalizedFloat_m340
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:48>
 		return (0.0f);
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:49>
 		int32_t L_2 = ___0_value;
 		int32_t L_3 = ___2_maxValue;
 		if ((((int32_t)L_2) < ((int32_t)L_3)))
@@ -13095,11 +13938,13 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:50>
 		return (1.0f);
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:53>
 		int32_t L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_4,NULL));
 		int32_t L_6 = ___1_minValue;
@@ -13112,11 +13957,11 @@ IL_0014:
 		return L_12;
 	}
 }
-// Method Definition Index: 33812
+// Method Definition Index: 33852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NumberHelpers_NormalizedFloatToInt_m07742351B001F399A43269A404D561E1F8E96D1B (float ___0_value, int32_t ___1_intMinValue, int32_t ___2_intMaxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:59>
 		float L_0 = ___0_value;
 		if ((!(((float)L_0) <= ((float)(0.0f)))))
 		{
@@ -13124,12 +13969,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NumberHelpers_NormalizedFloatToInt_m0
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:60>
 		int32_t L_1 = ___1_intMinValue;
 		return L_1;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:61>
 		float L_2 = ___0_value;
 		if ((!(((float)L_2) >= ((float)(1.0f)))))
 		{
@@ -13137,12 +13984,14 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:62>
 		int32_t L_3 = ___2_intMaxValue;
 		return L_3;
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:63>
 		float L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		int32_t L_6 = ___2_intMaxValue;
@@ -13155,11 +14004,11 @@ IL_0014:
 		return L_12;
 	}
 }
-// Method Definition Index: 33813
+// Method Definition Index: 33853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NumberHelpers_UIntToNormalizedFloat_m7AC854D977290A07F9778706649DBE5CA4608189 (uint32_t ___0_value, uint32_t ___1_minValue, uint32_t ___2_maxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:69>
 		uint32_t L_0 = ___0_value;
 		uint32_t L_1 = ___1_minValue;
 		if ((!(((uint32_t)L_0) <= ((uint32_t)L_1))))
@@ -13168,11 +14017,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NumberHelpers_UIntToNormalizedFloat_m7A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:70>
 		return (0.0f);
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:71>
 		uint32_t L_2 = ___0_value;
 		uint32_t L_3 = ___2_maxValue;
 		if ((!(((uint32_t)L_2) >= ((uint32_t)L_3))))
@@ -13181,11 +14032,13 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:72>
 		return (1.0f);
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:74>
 		uint32_t L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_4,NULL));
 		double L_6 = (il2cpp_codegen_conv<double,double,double,false,false>(L_5,NULL));
@@ -13202,11 +14055,11 @@ IL_0014:
 		return L_16;
 	}
 }
-// Method Definition Index: 33814
+// Method Definition Index: 33854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_NormalizedFloatToUInt_m83A3FB82B0A6D8684366FE38FF074756D652A6AC (float ___0_value, uint32_t ___1_uintMinValue, uint32_t ___2_uintMaxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:80>
 		float L_0 = ___0_value;
 		if ((!(((float)L_0) <= ((float)(0.0f)))))
 		{
@@ -13214,12 +14067,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_NormalizedFloatToUInt_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:81>
 		uint32_t L_1 = ___1_uintMinValue;
 		return L_1;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:82>
 		float L_2 = ___0_value;
 		if ((!(((float)L_2) >= ((float)(1.0f)))))
 		{
@@ -13227,12 +14082,14 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:83>
 		uint32_t L_3 = ___2_uintMaxValue;
 		return L_3;
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:84>
 		float L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		uint32_t L_6 = ___2_uintMaxValue;
@@ -13248,27 +14105,30 @@ IL_0014:
 		return L_15;
 	}
 }
-// Method Definition Index: 33815
+// Method Definition Index: 33855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_RemapUIntBitsToNormalizeFloatToUIntBits_mDD56E2E1A556168DB48812DB49BCA170F33DC7A7 (uint32_t ___0_value, uint32_t ___1_inBitSize, uint32_t ___2_outBitSize, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:90>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_1 = ___1_inBitSize;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_3 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_subtract(((int64_t)(L_0<<((int32_t)((int32_t)L_1&((int32_t)63))))), L_2)),NULL));
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:91>
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_5 = ___2_outBitSize;
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_7 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_subtract(((int64_t)(L_4<<((int32_t)((int32_t)L_5&((int32_t)63))))), L_6)),NULL));
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:93>
 		uint32_t L_8 = ___0_value;
 		uint32_t L_9 = V_0;
 		float L_10;
 		L_10 = NumberHelpers_UIntToNormalizedFloat_m7AC854D977290A07F9778706649DBE5CA4608189_inline(L_8, 0, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:94>
 		uint32_t L_11 = V_1;
 		uint32_t L_12;
 		L_12 = NumberHelpers_NormalizedFloatToUInt_m83A3FB82B0A6D8684366FE38FF074756D652A6AC_inline(L_10, 0, L_11, NULL);
@@ -13283,25 +14143,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NumberHelpers_RemapUIntBitsToNormali
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33816
+// Method Definition Index: 33856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDeviceEventObservable__ctor_mB1C31FA7E513DB5D377B8F95AB66DBA80A0B2EFC (ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889* __this, RuntimeObject* ___0_source, Type_t* ___1_deviceType, InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* ___2_device, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:12>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:14>
 		RuntimeObject* L_0 = ___0_source;
 		__this->___m_Source = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Source), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:15>
 		Type_t* L_1 = ___1_deviceType;
 		__this->___m_DeviceType = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DeviceType), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:16>
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_2 = ___2_device;
 		__this->___m_Device = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Device), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 33817
+// Method Definition Index: 33857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ForDeviceEventObservable_Subscribe_m478F0C0639A1439EFC21B70553AC31A7D8432556 (ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889* __this, RuntimeObject* ___0_observer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13311,8 +14175,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ForDeviceEventObservable_Subsc
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IObservable_1_t6A88B15915275CE92411906C989057BD5C18C20A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:21>
 		RuntimeObject* L_0 = __this->___m_Source;
 		Type_t* L_1 = __this->___m_DeviceType;
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_2 = __this->___m_Device;
@@ -13333,33 +14197,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ForDeviceEventObservable_Subsc
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33818
+// Method Definition Index: 33858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice__ctor_m06C106C1F6C25A151D081C6E95036B949644C27D (ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E* __this, Type_t* ___0_deviceType, InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* ___1_device, RuntimeObject* ___2_observer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:30>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:32>
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_0 = ___1_device;
 		__this->___m_Device = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Device), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:33>
 		Type_t* L_1 = ___0_deviceType;
 		__this->___m_DeviceType = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DeviceType), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:34>
 		RuntimeObject* L_2 = ___2_observer;
 		__this->___m_Observer = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Observer), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 33819
+// Method Definition Index: 33859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnCompleted_m2336A2BBAD2244737E9B625386CBD59082492FA1 (ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 33820
+// Method Definition Index: 33860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnError_m31319CC442A62986154C491733D75112C8B9CF1F (ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E* __this, Exception_t* ___0_error, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13369,15 +14237,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnError_m31319CC442A62986154C4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:43>
 		Exception_t* L_0 = ___0_error;
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 33821
+// Method Definition Index: 33861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnNext_m84DA1DF865B5E459A1DAB9E1AE0D2F5A1883BF49 (ForDevice_t262FA471E18D6021E182BAE26D2AD560624CE35E* __this, InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13389,9 +14258,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnNext_m84DA1DF865B5E459A1DAB9
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit);
-	//<source_info:<no-source>:1>
 	InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:48>
 		Type_t* L_0 = __this->___m_DeviceType;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -13402,12 +14271,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnNext_m84DA1DF865B5E459A1DAB9
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:50>
 		int32_t L_2;
 		L_2 = InputEventPtr_get_deviceId_mD8B68EDC37D90A69EE67A47B3E17F4D80D4620D3((&___0_value), NULL);
 		CHECKED_LOCAL_INIT(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit,(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_3;
 		L_3 = InputSystem_GetDeviceById_mC5C12308F6B71C9AAD24CFBB984E5C3C79F6C099(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:51>
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_4 = V_0;
 		if (L_4)
 		{
@@ -13415,11 +14286,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForDevice_OnNext_m84DA1DF865B5E459A1DAB9
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:52>
 		return;
 	}
 
 IL_001f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:54>
 		Type_t* L_5 = __this->___m_DeviceType;
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_6 = V_0;
 		NullCheck(L_5);
@@ -13431,11 +14304,13 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:55>
 		return;
 	}
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:58>
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_8 = __this->___m_Device;
 		if (!L_8)
 		{
@@ -13455,15 +14330,18 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:59>
 		return;
 	}
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:61>
 		RuntimeObject* L_12 = __this->___m_Observer;
 		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_13 = ___0_value;
 		NullCheck(L_12);
 		InterfaceActionInvoker1< InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 >::Invoke(0, IObserver_1_tBA370B49C5227E7D5F575F4CE6A81A040CF7C5D5_il2cpp_TypeInfo_var, L_12, L_13);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/ForDeviceEventObservable.cs:62>
 		return;
 	}
 }
@@ -13475,7 +14353,7 @@ IL_004b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33826
+// Method Definition Index: 33866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Observable_ForDevice_mC07F2B5FE92912037B20F009A84A19A4710998FC (RuntimeObject* ___0_source, InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* ___1_device, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13484,8 +14362,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Observable_ForDevice_mC07F2B5F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/Observable.cs:148>
 		RuntimeObject* L_0 = ___0_source;
 		if (L_0)
 		{
@@ -13493,6 +14371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Observable_ForDevice_mC07F2B5F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/Observable.cs:149>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral66F9618FDA792CAB23AF2D7FFB50AB2D3E393DC5)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Observable_ForDevice_mC07F2B5FE92912037B20F009A84A19A4710998FC_RuntimeMethod_var)));
@@ -13500,6 +14379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Observable_ForDevice_mC07F2B5F
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Observables/Observable.cs:150>
 		RuntimeObject* L_2 = ___0_source;
 		InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* L_3 = ___1_device;
 		ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889* L_4 = (ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889*)il2cpp_codegen_object_new(ForDeviceEventObservable_t8A72659C906D6280192E680AF251425A67A7D889_il2cpp_TypeInfo_var);
@@ -13515,11 +14395,11 @@ IL_000e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33868
+// Method Definition Index: 33908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PredictiveParser_ExpectSingleChar_mBC652F6547A1588C13BA3A9066A801E818CE12CA (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_str, Il2CppChar ___1_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:9>
 		int32_t L_0 = __this->___m_Position;
 		Il2CppChar* L_1;
 		L_1 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_0), ((&___0_str))->____length);
@@ -13531,6 +14411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PredictiveParser_ExpectSingleChar_mBC652
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:10>
 		Il2CppChar L_4 = ___1_c;
 		Il2CppChar L_5 = L_4;
 		RuntimeObject* L_6 = Box(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var, &L_5);
@@ -13548,23 +14429,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PredictiveParser_ExpectSingleChar_mBC652
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:12>
 		int32_t L_13 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:13>
 		return;
 	}
 }
-// Method Definition Index: 33869
+// Method Definition Index: 33909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PredictiveParser_ExpectInt_m8BCAD0C431D1C562C80A4C9B3A68A8C8C83C4AA6 (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:17>
 		int32_t L_0 = __this->___m_Position;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:19>
 		V_1 = 1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:20>
 		int32_t L_1 = V_0;
 		Il2CppChar* L_2;
 		L_2 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_1), ((&___0_str))->____length);
@@ -13575,23 +14460,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PredictiveParser_ExpectInt_m8BCAD0C43
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:22>
 		V_1 = (-1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:23>
 		int32_t L_4 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:26>
 		V_2 = 0;
 	}
 
 IL_001e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:29>
 		int32_t L_5 = V_0;
 		Il2CppChar* L_6;
 		L_6 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_5), ((&___0_str))->____length);
 		int32_t L_7 = ((int32_t)*(((uint16_t*)L_6)));
 		V_3 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:30>
 		Il2CppChar L_8 = V_3;
 		if ((((int32_t)L_8) < ((int32_t)((int32_t)48))))
 		{
@@ -13606,11 +14496,14 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:32>
 		int32_t L_10 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_multiply(L_10, ((int32_t)10)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:33>
 		int32_t L_11 = V_2;
 		Il2CppChar L_12 = V_3;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_11, ((int32_t)il2cpp_codegen_subtract((int32_t)L_12, ((int32_t)48)))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:34>
 		int32_t L_13 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 		goto IL_001e;
@@ -13618,6 +14511,7 @@ IL_001e:
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:40>
 		int32_t L_14 = __this->___m_Position;
 		int32_t L_15 = V_0;
 		if ((!(((uint32_t)L_14) == ((uint32_t)L_15))))
@@ -13626,6 +14520,7 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:41>
 		int32_t L_16 = __this->___m_Position;
 		int32_t L_17 = L_16;
 		RuntimeObject* L_18 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_17);
@@ -13640,22 +14535,25 @@ IL_0044:
 
 IL_0075:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:43>
 		int32_t L_22 = V_0;
 		__this->___m_Position = L_22;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:44>
 		int32_t L_23 = V_2;
 		int32_t L_24 = V_1;
 		return ((int32_t)il2cpp_codegen_multiply(L_23, L_24));
 	}
 }
-// Method Definition Index: 33870
+// Method Definition Index: 33910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 PredictiveParser_ExpectString_mB9D2D4DB64514E11C5BA9A06FB9FC2F69F423FCB (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Il2CppChar V_1 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:49>
 		int32_t L_0 = __this->___m_Position;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:50>
 		int32_t L_1 = V_0;
 		Il2CppChar* L_2;
 		L_2 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_1), ((&___0_str))->____length);
@@ -13666,6 +14564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCB
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:51>
 		int32_t L_4 = __this->___m_Position;
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_5);
@@ -13680,20 +14579,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCB
 
 IL_003c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:53>
 		int32_t L_10 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_004a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:57>
 		int32_t L_11 = __this->___m_Position;
 		Il2CppChar* L_12;
 		L_12 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_11), ((&___0_str))->____length);
 		int32_t L_13 = ((int32_t)*(((uint16_t*)L_12)));
 		V_1 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:58>
 		Il2CppChar L_14 = V_1;
 		uint16_t L_15 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_14|((int32_t)32))),NULL));
 		V_1 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:59>
 		Il2CppChar L_16 = V_1;
 		if ((((int32_t)L_16) < ((int32_t)((int32_t)97))))
 		{
@@ -13708,13 +14611,16 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:61>
 		int32_t L_18 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_18, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:62>
 		goto IL_004a;
 	}
 
 IL_0079:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:69>
 		int32_t L_19 = __this->___m_Position;
 		Il2CppChar* L_20;
 		L_20 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_19), ((&___0_str))->____length);
@@ -13725,6 +14631,7 @@ IL_0079:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:70>
 		int32_t L_22 = __this->___m_Position;
 		int32_t L_23 = L_22;
 		RuntimeObject* L_24 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_23);
@@ -13739,6 +14646,7 @@ IL_0079:
 
 IL_00b3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:72>
 		int32_t L_28 = __this->___m_Position;
 		int32_t L_29 = V_0;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_subtract(L_28, L_29))) == ((uint32_t)1))))
@@ -13747,6 +14655,7 @@ IL_00b3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:73>
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_30;
 		L_30 = ReadOnlySpan_1_get_Empty_mD21E73543F21952EEC2C85604B0A17A3BCEC7F7D(NULL);
 		return L_30;
@@ -13754,21 +14663,24 @@ IL_00b3:
 
 IL_00c4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:75>
 		int32_t L_31 = V_0;
 		int32_t L_32 = __this->___m_Position;
 		int32_t L_33 = V_0;
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_34;
 		L_34 = ReadOnlySpan_1_Slice_mDEEA4C304B13C8F7A63BC3D60B62FF17BBEE282B_inline((&___0_str), ((int32_t)il2cpp_codegen_add(L_31, 1)), ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_32, L_33)), 1)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:77>
 		int32_t L_35 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_35, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:78>
 		return L_34;
 	}
 }
-// Method Definition Index: 33871
+// Method Definition Index: 33911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PredictiveParser_AcceptSingleChar_m2200F1C4ED06F07D4981D5A2F4D2F96D3CEC2002 (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_str, Il2CppChar ___1_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:83>
 		int32_t L_0 = __this->___m_Position;
 		Il2CppChar* L_1;
 		L_1 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_0), ((&___0_str))->____length);
@@ -13780,30 +14692,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PredictiveParser_AcceptSingleChar_m2200F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:84>
 		return (bool)0;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:86>
 		int32_t L_4 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_4, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:87>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33872
+// Method Definition Index: 33912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PredictiveParser_AcceptString_m786D5F348A934235EFADF3946E405D24E0A22BC1 (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_input, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1* ___1_output, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	Il2CppChar V_2 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:92>
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1* L_0 = ___1_output;
 		il2cpp_codegen_initobj(L_0, sizeof(ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:93>
 		int32_t L_1 = __this->___m_Position;
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:94>
 		int32_t L_2 = V_0;
 		V_1 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:95>
 		int32_t L_3 = V_1;
 		Il2CppChar* L_4;
 		L_4 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_input))->____pointer))->value, (L_3), ((&___0_input))->____length);
@@ -13814,25 +14732,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PredictiveParser_AcceptString_m786D5F348
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:96>
 		return (bool)0;
 	}
 
 IL_001f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:98>
 		int32_t L_6 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
 	}
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:102>
 		int32_t L_7 = V_1;
 		Il2CppChar* L_8;
 		L_8 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_input))->____pointer))->value, (L_7), ((&___0_input))->____length);
 		int32_t L_9 = ((int32_t)*(((uint16_t*)L_8)));
 		V_2 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:103>
 		Il2CppChar L_10 = V_2;
 		uint16_t L_11 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(((int32_t)((int32_t)L_10|((int32_t)32))),NULL));
 		V_2 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:104>
 		Il2CppChar L_12 = V_2;
 		if ((((int32_t)L_12) < ((int32_t)((int32_t)97))))
 		{
@@ -13847,13 +14770,16 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:106>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:107>
 		goto IL_0023;
 	}
 
 IL_0043:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:114>
 		int32_t L_15 = V_1;
 		Il2CppChar* L_16;
 		L_16 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_input))->____pointer))->value, (L_15), ((&___0_input))->____length);
@@ -13864,11 +14790,13 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:115>
 		return (bool)0;
 	}
 
 IL_0052:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:118>
 		int32_t L_18 = __this->___m_Position;
 		int32_t L_19 = V_0;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_subtract(L_18, L_19))) == ((uint32_t)1))))
@@ -13877,6 +14805,7 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:119>
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1* L_20 = ___1_output;
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 L_21;
 		L_21 = ReadOnlySpan_1_get_Empty_mD21E73543F21952EEC2C85604B0A17A3BCEC7F7D(NULL);
@@ -13886,6 +14815,7 @@ IL_0052:
 
 IL_006a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:121>
 		ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1* L_22 = ___1_output;
 		int32_t L_23 = V_0;
 		int32_t L_24 = V_1;
@@ -13897,17 +14827,19 @@ IL_006a:
 
 IL_007f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:123>
 		int32_t L_27 = V_1;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_27, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:124>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33873
+// Method Definition Index: 33913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PredictiveParser_AcceptInt_m4C94C20DE615EA781A1554037E625DCD5CD77986 (PredictiveParser_t33E75D237A7F855FDFDD50AA2DDDBBB65DE94248* __this, ReadOnlySpan_1_t59614EA6E51A945A32B02AB17FBCBDF9A5C419C1 ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:130>
 		int32_t L_0 = __this->___m_Position;
 		Il2CppChar* L_1;
 		L_1 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_0), ((&___0_str))->____length);
@@ -13918,17 +14850,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PredictiveParser_AcceptInt_m4C94C20DE615
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:131>
 		int32_t L_3 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:135>
 		int32_t L_4 = __this->___m_Position;
 		Il2CppChar* L_5;
 		L_5 = il2cpp_span_get_item((Il2CppChar*)((Il2CppByReference*)&(((&___0_str))->____pointer))->value, (L_4), ((&___0_str))->____length);
 		int32_t L_6 = ((int32_t)*(((uint16_t*)L_5)));
 		V_0 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:136>
 		Il2CppChar L_7 = V_0;
 		if ((((int32_t)L_7) < ((int32_t)((int32_t)48))))
 		{
@@ -13943,6 +14878,7 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:137>
 		int32_t L_9 = __this->___m_Position;
 		__this->___m_Position = ((int32_t)il2cpp_codegen_add(L_9, 1));
 		goto IL_0020;
@@ -13950,6 +14886,7 @@ IL_0020:
 
 IL_0049:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PredictiveParser.cs:141>
 		return;
 	}
 }
@@ -14083,183 +15020,218 @@ IL2CPP_EXTERN_C void PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_ma
 IL2CPP_EXTERN_C void PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_marshal_com_cleanup(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 33874
+// Method Definition Index: 33914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t* PrimitiveValue_get_valuePtr_mC4D0147F33F8DFB6EDDBEC0379B5DA14CAECA860 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:35>
 		void* L_0;
 		L_0 = il2cpp_codegen_unsafe_cast(__this);
 		return (uint8_t*)(((void*)il2cpp_codegen_add((intptr_t)L_0, 4)));
 	}
 }
-// Method Definition Index: 33875
+// Method Definition Index: 33915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:42>
 		int32_t L_0 = __this->___m_Type;
 		return L_0;
 	}
 }
-// Method Definition Index: 33876
+// Method Definition Index: 33916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_get_isEmpty_m5EB7E528CDE36950BBE170CE82D1DB78D45E4347 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:49>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33877
+// Method Definition Index: 33917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m5E397D2F1982DB0D98C5A7B90779C77F0F18E69D (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:56>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:58>
 		__this->___m_Type = 3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:59>
 		bool L_0 = ___0_value;
 		__this->___m_BoolValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:60>
 		return;
 	}
 }
-// Method Definition Index: 33878
+// Method Definition Index: 33918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m11F6D92B8EE6F1A6100626EB0DC5279B11A24091 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, Il2CppChar ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:67>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:69>
 		__this->___m_Type = 4;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:70>
 		Il2CppChar L_0 = ___0_value;
 		__this->___m_CharValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 33879
+// Method Definition Index: 33919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m8912405DDD67AE6BD7C3AEFC0CCE6763685BFEF4 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, uint8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:78>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:80>
 		__this->___m_Type = 6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:81>
 		uint8_t L_0 = ___0_value;
 		__this->___m_ByteValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:82>
 		return;
 	}
 }
-// Method Definition Index: 33880
+// Method Definition Index: 33920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m0840C90CF0388B516CA19F4E3D7EE4A4EA4002B7 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, int8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:89>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:91>
 		__this->___m_Type = 5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:92>
 		int8_t L_0 = ___0_value;
 		__this->___m_SByteValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 33881
+// Method Definition Index: 33921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m5A885836261C9EDF048EF197F0590181140A3211 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, int16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:100>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:102>
 		__this->___m_Type = 7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:103>
 		int16_t L_0 = ___0_value;
 		__this->___m_ShortValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 33882
+// Method Definition Index: 33922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_mD492CA654AEBBB0F6EC8E47F79F30EFCD605057C (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, uint16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:111>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:113>
 		__this->___m_Type = 8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:114>
 		uint16_t L_0 = ___0_value;
 		__this->___m_UShortValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 33883
+// Method Definition Index: 33923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_mCEA5ABEF86F4126EA7B799076BBE342DE9BEDCBA (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:122>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:124>
 		__this->___m_Type = ((int32_t)9);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:125>
 		int32_t L_0 = ___0_value;
 		__this->___m_IntValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 33884
+// Method Definition Index: 33924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_mAD83AEB23A8D29DE6983041857D76058C9AA0FF0 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, uint32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:133>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:135>
 		__this->___m_Type = ((int32_t)10);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:136>
 		uint32_t L_0 = ___0_value;
 		__this->___m_UIntValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:137>
 		return;
 	}
 }
-// Method Definition Index: 33885
+// Method Definition Index: 33925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m40FF7BAD4F8F3EA5246D5969F8F473337A8EBCBB (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:144>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:146>
 		__this->___m_Type = ((int32_t)11);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:147>
 		int64_t L_0 = ___0_value;
 		__this->___m_LongValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 33886
+// Method Definition Index: 33926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m281D9596586E25F1A5EC68A194CEACE26ABEA8E6 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, uint64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:155>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:157>
 		__this->___m_Type = ((int32_t)12);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:158>
 		uint64_t L_0 = ___0_value;
 		__this->___m_ULongValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:159>
 		return;
 	}
 }
-// Method Definition Index: 33887
+// Method Definition Index: 33927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m180FCA3F3070CB12B6C06990A5D214F8BBCE7246 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:166>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:168>
 		__this->___m_Type = ((int32_t)13);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:169>
 		float L_0 = ___0_value;
 		__this->___m_FloatValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:170>
 		return;
 	}
 }
-// Method Definition Index: 33888
+// Method Definition Index: 33928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrimitiveValue__ctor_m7F8ED2A1E9AC81A4FD68FD3EAFF2F92BBF14F9B8 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, double ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:177>
 		il2cpp_codegen_initobj(__this, sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:179>
 		__this->___m_Type = ((int32_t)14);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:180>
 		double L_0 = ___0_value;
 		__this->___m_DoubleValue = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:181>
 		return;
 	}
 }
-// Method Definition Index: 33889
+// Method Definition Index: 33929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_ConvertTo_m3C9A743C61C05379F24963C048A79434034322FC (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, int32_t ___0_type, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -14334,6 +15306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:214>
 		bool L_1;
 		L_1 = PrimitiveValue_ToBoolean_m6F7A1CB501C4530A966319D958B44ABA1AA34C51(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_2;
@@ -14343,6 +15316,7 @@ IL_0047:
 
 IL_0054:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:215>
 		Il2CppChar L_3;
 		L_3 = PrimitiveValue_ToChar_mB699C9A6DE30BFCB8A5DCEDF1A0AAA1903AABBB3(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_4;
@@ -14352,6 +15326,7 @@ IL_0054:
 
 IL_0061:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:216>
 		uint8_t L_5;
 		L_5 = PrimitiveValue_ToByte_m0E28F3584D4F827AF13CF803DA08AF4258042931(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_6;
@@ -14361,6 +15336,7 @@ IL_0061:
 
 IL_006e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:217>
 		int8_t L_7;
 		L_7 = PrimitiveValue_ToSByte_mB92487C21FA8DDD6586E283F3D8E5E4F2ED6CF0B(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_8;
@@ -14370,6 +15346,7 @@ IL_006e:
 
 IL_007b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:218>
 		int16_t L_9;
 		L_9 = PrimitiveValue_ToInt16_mA3480BA85FE00C8F86EEB7346BF589786706739D(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_10;
@@ -14379,6 +15356,7 @@ IL_007b:
 
 IL_0088:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:219>
 		int32_t L_11;
 		L_11 = PrimitiveValue_ToInt32_m5CCE1FB7974A378503F69C5E47060A8B7BEAC40C(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_12;
@@ -14388,6 +15366,7 @@ IL_0088:
 
 IL_0095:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:220>
 		int64_t L_13;
 		L_13 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_14;
@@ -14397,6 +15376,7 @@ IL_0095:
 
 IL_00a2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:221>
 		int16_t L_15;
 		L_15 = PrimitiveValue_ToInt16_mA3480BA85FE00C8F86EEB7346BF589786706739D(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_16;
@@ -14406,6 +15386,7 @@ IL_00a2:
 
 IL_00af:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:222>
 		int32_t L_17;
 		L_17 = PrimitiveValue_ToInt32_m5CCE1FB7974A378503F69C5E47060A8B7BEAC40C(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_18;
@@ -14415,6 +15396,7 @@ IL_00af:
 
 IL_00bc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:223>
 		uint64_t L_19;
 		L_19 = PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C72C1B96B4FC4(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_20;
@@ -14424,6 +15406,7 @@ IL_00bc:
 
 IL_00c9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:224>
 		float L_21;
 		L_21 = PrimitiveValue_ToSingle_mB1DAF285A066B17850C7B390FC83099289D0CF1B(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_22;
@@ -14433,6 +15416,7 @@ IL_00c9:
 
 IL_00d6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:225>
 		double L_23;
 		L_23 = PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167F2083BA17(__this, (RuntimeObject*)NULL, NULL);
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_24;
@@ -14442,6 +15426,7 @@ IL_00d6:
 
 IL_00e3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:226>
 		il2cpp_codegen_initobj((&V_0), sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_25 = V_0;
 		return L_25;
@@ -14449,6 +15434,7 @@ IL_00e3:
 
 IL_00ed:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:229>
 		int32_t L_26 = ___0_type;
 		int32_t L_27 = L_26;
 		RuntimeObject* L_28 = Box(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeCode_tBEF9BE86C8BCF5A6B82F3381219738D27804EF79_il2cpp_TypeInfo_var)), &L_27);
@@ -14459,12 +15445,12 @@ IL_00ed:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_30, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PrimitiveValue_ConvertTo_m3C9A743C61C05379F24963C048A79434034322FC_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33890
+// Method Definition Index: 33930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726C4632 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:245>
 		int32_t L_0 = __this->___m_Type;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1 = ___0_other;
 		int32_t L_2 = L_1.___m_Type;
@@ -14474,18 +15460,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_Equals_m29FF95BFD594A6047
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:246>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:248>
 		double* L_3 = (double*)(&__this->___m_DoubleValue);
 		void* L_4;
 		L_4 = il2cpp_codegen_unsafe_cast(L_3);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:249>
 		double* L_5 = (double*)(&(&___0_other)->___m_DoubleValue);
 		void* L_6;
 		L_6 = il2cpp_codegen_unsafe_cast(L_5);
 		V_0 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:251>
 		void* L_7 = V_0;
 		int64_t L_8 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(8,NULL));
 		int32_t L_9;
@@ -14501,7 +15491,7 @@ IL2CPP_EXTERN_C  bool PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726
 	_returnValue = PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726C4632(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 33891
+// Method Definition Index: 33931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_Equals_m9A81043E9DFE2F4D6769DB950ADC43DC2A3E5395 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14510,10 +15500,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_Equals_m9A81043E9DFE2F4D6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:266>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -14521,11 +15511,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_Equals_m9A81043E9DFE2F4D6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:267>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:268>
 		RuntimeObject* L_1 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_1, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_il2cpp_TypeInfo_var)))
 		{
@@ -14535,6 +15527,7 @@ IL_0005:
 	{
 		RuntimeObject* L_2 = ___0_obj;
 		V_0 = ((*(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4*)UnBox(L_2, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:269>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_3 = V_0;
 		bool L_4;
 		L_4 = PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726C4632(__this, L_3, NULL);
@@ -14543,6 +15536,9 @@ IL_0005:
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:271>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:272>
 		RuntimeObject* L_5 = ___0_obj;
 		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_5, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -14629,6 +15625,7 @@ IL_001c:
 
 IL_007c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:273>
 		RuntimeObject* L_17 = ___0_obj;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_18;
 		L_18 = PrimitiveValue_FromObject_m8614FFABB7D5DAF218397AB3C2254089477C8786(L_17, NULL);
@@ -14639,6 +15636,7 @@ IL_007c:
 
 IL_0089:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:274>
 		return (bool)0;
 	}
 }
@@ -14650,46 +15648,50 @@ IL2CPP_EXTERN_C  bool PrimitiveValue_Equals_m9A81043E9DFE2F4D6769DB950ADC43DC2A3
 	_returnValue = PrimitiveValue_Equals_m9A81043E9DFE2F4D6769DB950ADC43DC2A3E5395(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 33892
+// Method Definition Index: 33932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_op_Equality_m8BE927DD619CED4B244E4454A09ED72993A9C3D4 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___0_left, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:286>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = ___1_right;
 		bool L_1;
 		L_1 = PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726C4632((&___0_left), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 33893
+// Method Definition Index: 33933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_op_Inequality_m4C4ABB96914553024D64CF91BDDB4DAA07B0B694 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___0_left, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:298>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = ___1_right;
 		bool L_1;
 		L_1 = PrimitiveValue_Equals_m29FF95BFD594A6047C7AB91E3D78D357726C4632((&___0_left), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33894
+// Method Definition Index: 33934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PrimitiveValue_GetHashCode_m01922EDADB35BFCE99223EA72C831D2876691E03 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double* V_0 = NULL;
 	double* V_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:308>
 		double* L_0 = (double*)(&__this->___m_DoubleValue);
 		V_1 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:309>
 		double* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (double*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:311>
 		int32_t* L_3 = (int32_t*)(&__this->___m_Type);
 		int32_t L_4;
 		L_4 = Int32_GetHashCode_m253D60FF7527A483E91004B7A2366F13E225E295(L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:312>
 		double* L_5 = V_0;
 		int32_t L_6;
 		L_6 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((double*)L_5, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:313>
 		return ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_4, ((int32_t)397)))^L_6));
 	}
 }
@@ -14701,7 +15703,7 @@ IL2CPP_EXTERN_C  int32_t PrimitiveValue_GetHashCode_m01922EDADB35BFCE99223EA72C8
 	_returnValue = PrimitiveValue_GetHashCode_m01922EDADB35BFCE99223EA72C831D2876691E03(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33895
+// Method Definition Index: 33935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PrimitiveValue_ToString_m3AD34182DDDE3E163FD2CEE48FBB477C2A58B707 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14714,9 +15716,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PrimitiveValue_ToString_m3AD34182DD
 	}
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:330>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -14779,6 +15781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PrimitiveValue_ToString_m3AD34182DD
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:334>
 		bool L_2 = __this->___m_BoolValue;
 		if (L_2)
 		{
@@ -14796,6 +15799,7 @@ IL_0052:
 
 IL_0058:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:336>
 		Il2CppChar* L_3 = (Il2CppChar*)(&__this->___m_CharValue);
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_4;
@@ -14807,6 +15811,7 @@ IL_0058:
 
 IL_0073:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:338>
 		uint8_t* L_6 = (uint8_t*)(&__this->___m_ByteValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_7;
@@ -14821,6 +15826,7 @@ IL_0073:
 
 IL_0089:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:340>
 		int8_t* L_10 = (int8_t*)(&__this->___m_SByteValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_11;
@@ -14835,6 +15841,7 @@ IL_0089:
 
 IL_009f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:342>
 		int16_t* L_14 = (int16_t*)(&__this->___m_ShortValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_15;
@@ -14849,6 +15856,7 @@ IL_009f:
 
 IL_00b5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:344>
 		uint16_t* L_18 = (uint16_t*)(&__this->___m_UShortValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_19;
@@ -14863,6 +15871,7 @@ IL_00b5:
 
 IL_00cb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:346>
 		int32_t* L_22 = (int32_t*)(&__this->___m_IntValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_23;
@@ -14877,6 +15886,7 @@ IL_00cb:
 
 IL_00e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:348>
 		uint32_t* L_26 = (uint32_t*)(&__this->___m_UIntValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_27;
@@ -14891,6 +15901,7 @@ IL_00e1:
 
 IL_00f7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:350>
 		int64_t* L_30 = (int64_t*)(&__this->___m_LongValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_31;
@@ -14905,6 +15916,7 @@ IL_00f7:
 
 IL_010d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:352>
 		uint64_t* L_34 = (uint64_t*)(&__this->___m_ULongValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_35;
@@ -14919,6 +15931,7 @@ IL_010d:
 
 IL_0123:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:354>
 		float* L_38 = (float*)(&__this->___m_FloatValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_39;
@@ -14933,6 +15946,7 @@ IL_0123:
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:356>
 		double* L_42 = (double*)(&__this->___m_DoubleValue);
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_43;
@@ -14947,6 +15961,7 @@ IL_0139:
 
 IL_014f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:358>
 		String_t* L_46 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		return L_46;
 	}
@@ -14959,7 +15974,7 @@ IL2CPP_EXTERN_C  String_t* PrimitiveValue_ToString_m3AD34182DDDE3E163FD2CEE48FBB
 	_returnValue = PrimitiveValue_ToString_m3AD34182DDDE3E163FD2CEE48FBB477C2A58B707(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33896
+// Method Definition Index: 33936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromString_m7EC9419F788AA87E359BAA1EE7E857FC86634258 (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14974,7 +15989,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -14982,6 +15996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 	String_t* V_3 = NULL;
 	int64_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:374>
 		String_t* L_0 = ___0_value;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -14991,6 +16006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:375>
 		il2cpp_codegen_initobj((&V_1), sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_2 = V_1;
 		return L_2;
@@ -14998,6 +16014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:378>
 		String_t* L_3 = ___0_value;
 		NullCheck(L_3);
 		bool L_4;
@@ -15008,6 +16025,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:379>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		PrimitiveValue__ctor_m5E397D2F1982DB0D98C5A7B90779C77F0F18E69D((&L_5), (bool)1, NULL);
@@ -15016,6 +16034,7 @@ IL_0012:
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:380>
 		String_t* L_6 = ___0_value;
 		NullCheck(L_6);
 		bool L_7;
@@ -15026,6 +16045,7 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:381>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_8;
 		memset((&L_8), 0, sizeof(L_8));
 		PrimitiveValue__ctor_m5E397D2F1982DB0D98C5A7B90779C77F0F18E69D((&L_8), (bool)0, NULL);
@@ -15034,6 +16054,8 @@ IL_0027:
 
 IL_003c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:384>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:385>
 		String_t* L_9 = ___0_value;
 		NullCheck(L_9);
 		bool L_10;
@@ -15076,6 +16098,7 @@ IL_003c:
 
 IL_006e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:387>
 		String_t* L_17 = ___0_value;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_18;
@@ -15088,6 +16111,7 @@ IL_006e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:388>
 		double L_20 = V_2;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_21;
 		memset((&L_21), 0, sizeof(L_21));
@@ -15097,6 +16121,7 @@ IL_006e:
 
 IL_0089:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:392>
 		String_t* L_22 = ___0_value;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_23;
@@ -15109,6 +16134,7 @@ IL_0089:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:394>
 		int64_t L_25 = V_0;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_26;
 		memset((&L_26), 0, sizeof(L_26));
@@ -15118,6 +16144,7 @@ IL_0089:
 
 IL_00a0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:398>
 		String_t* L_27 = ___0_value;
 		NullCheck(L_27);
 		int32_t L_28;
@@ -15128,11 +16155,13 @@ IL_00a0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:400>
 		String_t* L_29 = ___0_value;
 		NullCheck(L_29);
 		String_t* L_30;
 		L_30 = String_TrimStart_m69C2400B208C8F3D1DE6A3E24B4A1095F2B8EDEA(L_29, NULL);
 		V_3 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:401>
 		String_t* L_31 = V_3;
 		NullCheck(L_31);
 		bool L_32;
@@ -15143,6 +16172,7 @@ IL_00a0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:402>
 		String_t* L_33 = V_3;
 		NullCheck(L_33);
 		String_t* L_34;
@@ -15152,6 +16182,7 @@ IL_00a0:
 
 IL_00cb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:404>
 		String_t* L_35 = V_3;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_36;
@@ -15164,6 +16195,7 @@ IL_00cb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:405>
 		int64_t L_38 = V_4;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_39;
 		memset((&L_39), 0, sizeof(L_39));
@@ -15173,16 +16205,17 @@ IL_00cb:
 
 IL_00e7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:409>
 		NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8* L_40 = (NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotImplementedException_t6366FE4DCF15094C51F4833B91A2AE68D4DA90E8_il2cpp_TypeInfo_var)));
 		NotImplementedException__ctor_mDAB47BC6BD0E342E8F2171E5CABE3E67EA049F1C(L_40, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_40, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PrimitiveValue_FromString_m7EC9419F788AA87E359BAA1EE7E857FC86634258_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33897
+// Method Definition Index: 33937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PrimitiveValue_GetTypeCode_mE29FD3A710C0854C62516D7EA95FC90B101B50A1 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:418>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		return L_0;
@@ -15196,12 +16229,12 @@ IL2CPP_EXTERN_C  int32_t PrimitiveValue_GetTypeCode_mE29FD3A710C0854C62516D7EA95
 	_returnValue = PrimitiveValue_GetTypeCode_mE29FD3A710C0854C62516D7EA95FC90B101B50A1(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 33898
+// Method Definition Index: 33938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_ToBoolean_m6F7A1CB501C4530A966319D958B44ABA1AA34C51 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:428>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -15264,54 +16297,63 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitiveValue_ToBoolean_m6F7A1CB501C453
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:431>
 		bool L_2 = __this->___m_BoolValue;
 		return L_2;
 	}
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:433>
 		Il2CppChar L_3 = __this->___m_CharValue;
 		return (bool)((!(((uint32_t)L_3) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_0055:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:435>
 		uint8_t L_4 = __this->___m_ByteValue;
 		return (bool)((!(((uint32_t)L_4) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:437>
 		int8_t L_5 = __this->___m_SByteValue;
 		return (bool)((!(((uint32_t)L_5) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_0069:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:439>
 		int16_t L_6 = __this->___m_ShortValue;
 		return (bool)((!(((uint32_t)L_6) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_0073:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:441>
 		uint16_t L_7 = __this->___m_UShortValue;
 		return (bool)((!(((uint32_t)L_7) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:443>
 		int32_t L_8 = __this->___m_IntValue;
 		return (bool)((!(((uint32_t)L_8) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_0087:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:445>
 		uint32_t L_9 = __this->___m_UIntValue;
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 
 IL_0091:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:447>
 		int64_t L_10 = __this->___m_LongValue;
 		int64_t L_11 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((!(((uint64_t)L_10) <= ((uint64_t)L_11)))? 1 : 0);
@@ -15319,6 +16361,7 @@ IL_0091:
 
 IL_009c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:449>
 		uint64_t L_12 = __this->___m_ULongValue;
 		int64_t L_13 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((!(((uint64_t)L_12) <= ((uint64_t)L_13)))? 1 : 0);
@@ -15326,6 +16369,7 @@ IL_009c:
 
 IL_00a7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:451>
 		float L_14 = __this->___m_FloatValue;
 		bool L_15;
 		L_15 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_14, (0.0f), NULL);
@@ -15334,6 +16378,7 @@ IL_00a7:
 
 IL_00bb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:453>
 		double L_16 = __this->___m_DoubleValue;
 		bool L_17;
 		L_17 = NumberHelpers_Approximately_mE629167A20513BA6F12F46340969A248EA4C8725_inline(L_16, (0.0), NULL);
@@ -15342,6 +16387,7 @@ IL_00bb:
 
 IL_00d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:455>
 		return (bool)0;
 	}
 }
@@ -15353,11 +16399,11 @@ IL2CPP_EXTERN_C  bool PrimitiveValue_ToBoolean_m6F7A1CB501C4530A966319D958B44ABA
 	_returnValue = PrimitiveValue_ToBoolean_m6F7A1CB501C4530A966319D958B44ABA1AA34C51(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33899
+// Method Definition Index: 33939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t PrimitiveValue_ToByte_m0E28F3584D4F827AF13CF803DA08AF4258042931 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:466>
 		RuntimeObject* L_0 = ___0_provider;
 		int64_t L_1;
 		L_1 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, L_0, NULL);
@@ -15373,12 +16419,12 @@ IL2CPP_EXTERN_C  uint8_t PrimitiveValue_ToByte_m0E28F3584D4F827AF13CF803DA08AF42
 	_returnValue = PrimitiveValue_ToByte_m0E28F3584D4F827AF13CF803DA08AF4258042931(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33900
+// Method Definition Index: 33940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar PrimitiveValue_ToChar_mB699C9A6DE30BFCB8A5DCEDF1A0AAA1903AABBB3 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:476>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -15401,12 +16447,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar PrimitiveValue_ToChar_mB699C9A6DE3
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:479>
 		Il2CppChar L_3 = __this->___m_CharValue;
 		return L_3;
 	}
 
 IL_001a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:486>
 		RuntimeObject* L_4 = ___0_provider;
 		int64_t L_5;
 		L_5 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, L_4, NULL);
@@ -15416,6 +16464,7 @@ IL_001a:
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:488>
 		return 0;
 	}
 }
@@ -15427,11 +16476,11 @@ IL2CPP_EXTERN_C  Il2CppChar PrimitiveValue_ToChar_mB699C9A6DE30BFCB8A5DCEDF1A0AA
 	_returnValue = PrimitiveValue_ToChar_mB699C9A6DE30BFCB8A5DCEDF1A0AAA1903AABBB3(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33901
+// Method Definition Index: 33941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D PrimitiveValue_ToDateTime_mAD67DD0066EB13465289422A6CCACB343F489040 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:500>
 		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
 		NotSupportedException__ctor_mE174750CF0247BBB47544FFD71D66BB89630945B(L_0, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5681935D66AB8593B023866BB591CB9750FDD261)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PrimitiveValue_ToDateTime_mAD67DD0066EB13465289422A6CCACB343F489040_RuntimeMethod_var)));
@@ -15445,11 +16494,11 @@ IL2CPP_EXTERN_C  DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D PrimitiveVal
 	_returnValue = PrimitiveValue_ToDateTime_mAD67DD0066EB13465289422A6CCACB343F489040(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33902
+// Method Definition Index: 33942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F PrimitiveValue_ToDecimal_mD26033F458CB6A218C4B13A0C599A82E1140F3DC (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:510>
 		RuntimeObject* L_0 = ___0_provider;
 		double L_1;
 		L_1 = PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167F2083BA17(__this, L_0, NULL);
@@ -15467,12 +16516,12 @@ IL2CPP_EXTERN_C  Decimal_tDA6C877282B2D789CF97C0949661CC11D643969F PrimitiveValu
 	_returnValue = PrimitiveValue_ToDecimal_mD26033F458CB6A218C4B13A0C599A82E1140F3DC(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33903
+// Method Definition Index: 33943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167F2083BA17 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:520>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -15535,6 +16584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double PrimitiveValue_ToDouble_mC5A29D23FF257
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:523>
 		bool L_2 = __this->___m_BoolValue;
 		if (!L_2)
 		{
@@ -15542,16 +16592,19 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:524>
 		return (1.0);
 	}
 
 IL_0053:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:525>
 		return (0.0);
 	}
 
 IL_005d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:527>
 		Il2CppChar L_3 = __this->___m_CharValue;
 		double L_4 = (il2cpp_codegen_conv<double,Il2CppChar,int32_t,false,false>(L_3,NULL));
 		return L_4;
@@ -15559,6 +16612,7 @@ IL_005d:
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:529>
 		uint8_t L_5 = __this->___m_ByteValue;
 		double L_6 = (il2cpp_codegen_conv<double,uint8_t,int32_t,false,false>(L_5,NULL));
 		return L_6;
@@ -15566,6 +16620,7 @@ IL_0065:
 
 IL_006d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:531>
 		int8_t L_7 = __this->___m_SByteValue;
 		double L_8 = (il2cpp_codegen_conv<double,int8_t,int32_t,false,false>(L_7,NULL));
 		return L_8;
@@ -15573,6 +16628,7 @@ IL_006d:
 
 IL_0075:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:533>
 		int16_t L_9 = __this->___m_ShortValue;
 		double L_10 = (il2cpp_codegen_conv<double,int16_t,int32_t,false,false>(L_9,NULL));
 		return L_10;
@@ -15580,6 +16636,7 @@ IL_0075:
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:535>
 		uint16_t L_11 = __this->___m_UShortValue;
 		double L_12 = (il2cpp_codegen_conv<double,uint16_t,int32_t,false,false>(L_11,NULL));
 		return L_12;
@@ -15587,6 +16644,7 @@ IL_007d:
 
 IL_0085:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:537>
 		int32_t L_13 = __this->___m_IntValue;
 		double L_14 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_13,NULL));
 		return L_14;
@@ -15594,6 +16652,7 @@ IL_0085:
 
 IL_008d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:539>
 		uint32_t L_15 = __this->___m_UIntValue;
 		double L_16 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_15,NULL));
 		double L_17 = (il2cpp_codegen_conv<double,double,double,false,false>(L_16,NULL));
@@ -15602,6 +16661,7 @@ IL_008d:
 
 IL_0096:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:541>
 		int64_t L_18 = __this->___m_LongValue;
 		double L_19 = (il2cpp_codegen_conv<double,int64_t,int64_t,false,false>(L_18,NULL));
 		return L_19;
@@ -15609,6 +16669,7 @@ IL_0096:
 
 IL_009e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:543>
 		uint64_t L_20 = __this->___m_ULongValue;
 		double L_21 = (il2cpp_codegen_conv<double,uint64_t,int64_t,false,true>(L_20,NULL));
 		double L_22 = (il2cpp_codegen_conv<double,double,double,false,false>(L_21,NULL));
@@ -15617,6 +16678,7 @@ IL_009e:
 
 IL_00a7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:545>
 		float L_23 = __this->___m_FloatValue;
 		double L_24 = (il2cpp_codegen_conv<double,float,float,false,false>(L_23,NULL));
 		return L_24;
@@ -15624,12 +16686,14 @@ IL_00a7:
 
 IL_00af:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:547>
 		double L_25 = __this->___m_DoubleValue;
 		return L_25;
 	}
 
 IL_00b6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:549>
 		return (0.0);
 	}
 }
@@ -15641,11 +16705,11 @@ IL2CPP_EXTERN_C  double PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167
 	_returnValue = PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167F2083BA17(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33904
+// Method Definition Index: 33944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t PrimitiveValue_ToInt16_mA3480BA85FE00C8F86EEB7346BF589786706739D (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:560>
 		RuntimeObject* L_0 = ___0_provider;
 		int64_t L_1;
 		L_1 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, L_0, NULL);
@@ -15661,11 +16725,11 @@ IL2CPP_EXTERN_C  int16_t PrimitiveValue_ToInt16_mA3480BA85FE00C8F86EEB7346BF5897
 	_returnValue = PrimitiveValue_ToInt16_mA3480BA85FE00C8F86EEB7346BF589786706739D(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33905
+// Method Definition Index: 33945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PrimitiveValue_ToInt32_m5CCE1FB7974A378503F69C5E47060A8B7BEAC40C (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:570>
 		RuntimeObject* L_0 = ___0_provider;
 		int64_t L_1;
 		L_1 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, L_0, NULL);
@@ -15681,12 +16745,12 @@ IL2CPP_EXTERN_C  int32_t PrimitiveValue_ToInt32_m5CCE1FB7974A378503F69C5E47060A8
 	_returnValue = PrimitiveValue_ToInt32_m5CCE1FB7974A378503F69C5E47060A8B7BEAC40C(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33906
+// Method Definition Index: 33946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:580>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -15749,6 +16813,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t PrimitiveValue_ToInt64_m28E9776D9D4AA
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:583>
 		bool L_2 = __this->___m_BoolValue;
 		if (!L_2)
 		{
@@ -15756,18 +16821,21 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:584>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		return L_3;
 	}
 
 IL_004c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:585>
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return L_4;
 	}
 
 IL_004f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:587>
 		Il2CppChar L_5 = __this->___m_CharValue;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,Il2CppChar,int32_t,false,false>(L_5,NULL));
 		return (int64_t)L_6;
@@ -15775,6 +16843,7 @@ IL_004f:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:589>
 		uint8_t L_7 = __this->___m_ByteValue;
 		uint64_t L_8 = (il2cpp_codegen_conv<uint64_t,uint8_t,int32_t,false,false>(L_7,NULL));
 		return (int64_t)L_8;
@@ -15782,6 +16851,7 @@ IL_0057:
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:591>
 		int8_t L_9 = __this->___m_SByteValue;
 		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int8_t,int32_t,false,false>(L_9,NULL));
 		return L_10;
@@ -15789,6 +16859,7 @@ IL_005f:
 
 IL_0067:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:593>
 		int16_t L_11 = __this->___m_ShortValue;
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int16_t,int32_t,false,false>(L_11,NULL));
 		return L_12;
@@ -15796,6 +16867,7 @@ IL_0067:
 
 IL_006f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:595>
 		uint16_t L_13 = __this->___m_UShortValue;
 		uint64_t L_14 = (il2cpp_codegen_conv<uint64_t,uint16_t,int32_t,false,false>(L_13,NULL));
 		return (int64_t)L_14;
@@ -15803,6 +16875,7 @@ IL_006f:
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:597>
 		int32_t L_15 = __this->___m_IntValue;
 		int64_t L_16 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_15,NULL));
 		return L_16;
@@ -15810,6 +16883,7 @@ IL_0077:
 
 IL_007f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:599>
 		uint32_t L_17 = __this->___m_UIntValue;
 		uint64_t L_18 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_17,NULL));
 		return (int64_t)L_18;
@@ -15817,18 +16891,21 @@ IL_007f:
 
 IL_0087:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:601>
 		int64_t L_19 = __this->___m_LongValue;
 		return L_19;
 	}
 
 IL_008e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:603>
 		uint64_t L_20 = __this->___m_ULongValue;
 		return (int64_t)L_20;
 	}
 
 IL_0095:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:605>
 		float L_21 = __this->___m_FloatValue;
 		int64_t L_22 = (il2cpp_codegen_conv<int64_t,float,float,false,false>(L_21,NULL));
 		return L_22;
@@ -15836,6 +16913,7 @@ IL_0095:
 
 IL_009d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:607>
 		double L_23 = __this->___m_DoubleValue;
 		int64_t L_24 = (il2cpp_codegen_conv<int64_t,double,double,false,false>(L_23,NULL));
 		return L_24;
@@ -15843,6 +16921,7 @@ IL_009d:
 
 IL_00a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:609>
 		int64_t L_25 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return L_25;
 	}
@@ -15855,11 +16934,11 @@ IL2CPP_EXTERN_C  int64_t PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7
 	_returnValue = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33907
+// Method Definition Index: 33947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t PrimitiveValue_ToSByte_mB92487C21FA8DDD6586E283F3D8E5E4F2ED6CF0B (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:620>
 		RuntimeObject* L_0 = ___0_provider;
 		int64_t L_1;
 		L_1 = PrimitiveValue_ToInt64_m28E9776D9D4AA90C3A33B1E7B1421A7171245375(__this, L_0, NULL);
@@ -15875,11 +16954,11 @@ IL2CPP_EXTERN_C  int8_t PrimitiveValue_ToSByte_mB92487C21FA8DDD6586E283F3D8E5E4F
 	_returnValue = PrimitiveValue_ToSByte_mB92487C21FA8DDD6586E283F3D8E5E4F2ED6CF0B(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33908
+// Method Definition Index: 33948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PrimitiveValue_ToSingle_mB1DAF285A066B17850C7B390FC83099289D0CF1B (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:630>
 		RuntimeObject* L_0 = ___0_provider;
 		double L_1;
 		L_1 = PrimitiveValue_ToDouble_mC5A29D23FF257A5910AF74DDB7E1167F2083BA17(__this, L_0, NULL);
@@ -15895,11 +16974,11 @@ IL2CPP_EXTERN_C  float PrimitiveValue_ToSingle_mB1DAF285A066B17850C7B390FC830992
 	_returnValue = PrimitiveValue_ToSingle_mB1DAF285A066B17850C7B390FC83099289D0CF1B(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33909
+// Method Definition Index: 33949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* PrimitiveValue_ToString_m64D487226A4CB6A2E3EE14414214658EEA7DEBE5 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:643>
 		String_t* L_0;
 		L_0 = PrimitiveValue_ToString_m3AD34182DDDE3E163FD2CEE48FBB477C2A58B707(__this, NULL);
 		return L_0;
@@ -15913,11 +16992,11 @@ IL2CPP_EXTERN_C  String_t* PrimitiveValue_ToString_m64D487226A4CB6A2E3EE14414214
 	_returnValue = PrimitiveValue_ToString_m64D487226A4CB6A2E3EE14414214658EEA7DEBE5(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33910
+// Method Definition Index: 33950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PrimitiveValue_ToType_m747643229B41305A1CADD6E97491F0CCFAB62A42 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, Type_t* ___0_conversionType, RuntimeObject* ___1_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:655>
 		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
 		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PrimitiveValue_ToType_m747643229B41305A1CADD6E97491F0CCFAB62A42_RuntimeMethod_var)));
@@ -15931,11 +17010,11 @@ IL2CPP_EXTERN_C  RuntimeObject* PrimitiveValue_ToType_m747643229B41305A1CADD6E97
 	_returnValue = PrimitiveValue_ToType_m747643229B41305A1CADD6E97491F0CCFAB62A42(_thisAdjusted, ___0_conversionType, ___1_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33911
+// Method Definition Index: 33951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint16_t PrimitiveValue_ToUInt16_m25076B42F7FD4A5829F0F88968E5A72672F0FE79 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:665>
 		uint64_t L_0;
 		L_0 = PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C72C1B96B4FC4(__this, (RuntimeObject*)NULL, NULL);
 		uint16_t L_1 = (il2cpp_codegen_conv<uint16_t,uint64_t,int64_t,false,false>(L_0,NULL));
@@ -15950,11 +17029,11 @@ IL2CPP_EXTERN_C  uint16_t PrimitiveValue_ToUInt16_m25076B42F7FD4A5829F0F88968E5A
 	_returnValue = PrimitiveValue_ToUInt16_m25076B42F7FD4A5829F0F88968E5A72672F0FE79(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33912
+// Method Definition Index: 33952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t PrimitiveValue_ToUInt32_m7126A5217DC66C6517720AF63E419D22EF31BA91 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:675>
 		uint64_t L_0;
 		L_0 = PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C72C1B96B4FC4(__this, (RuntimeObject*)NULL, NULL);
 		uint32_t L_1 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_0,NULL));
@@ -15969,12 +17048,12 @@ IL2CPP_EXTERN_C  uint32_t PrimitiveValue_ToUInt32_m7126A5217DC66C6517720AF63E419
 	_returnValue = PrimitiveValue_ToUInt32_m7126A5217DC66C6517720AF63E419D22EF31BA91(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33913
+// Method Definition Index: 33953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C72C1B96B4FC4 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:685>
 		int32_t L_0;
 		L_0 = PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline(__this, NULL);
 		V_0 = L_0;
@@ -16037,6 +17116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t PrimitiveValue_ToUInt64_mD96DCBA110C
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:688>
 		bool L_2 = __this->___m_BoolValue;
 		if (!L_2)
 		{
@@ -16044,18 +17124,21 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:689>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		return L_3;
 	}
 
 IL_004c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:690>
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return L_4;
 	}
 
 IL_004f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:692>
 		Il2CppChar L_5 = __this->___m_CharValue;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,Il2CppChar,int32_t,false,false>(L_5,NULL));
 		return L_6;
@@ -16063,6 +17146,7 @@ IL_004f:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:694>
 		uint8_t L_7 = __this->___m_ByteValue;
 		uint64_t L_8 = (il2cpp_codegen_conv<uint64_t,uint8_t,int32_t,false,false>(L_7,NULL));
 		return L_8;
@@ -16070,6 +17154,7 @@ IL_0057:
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:696>
 		int8_t L_9 = __this->___m_SByteValue;
 		int64_t L_10 = (il2cpp_codegen_conv<int64_t,int8_t,int32_t,false,false>(L_9,NULL));
 		return L_10;
@@ -16077,6 +17162,7 @@ IL_005f:
 
 IL_0067:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:698>
 		int16_t L_11 = __this->___m_ShortValue;
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int16_t,int32_t,false,false>(L_11,NULL));
 		return L_12;
@@ -16084,6 +17170,7 @@ IL_0067:
 
 IL_006f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:700>
 		uint16_t L_13 = __this->___m_UShortValue;
 		uint64_t L_14 = (il2cpp_codegen_conv<uint64_t,uint16_t,int32_t,false,false>(L_13,NULL));
 		return L_14;
@@ -16091,6 +17178,7 @@ IL_006f:
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:702>
 		int32_t L_15 = __this->___m_IntValue;
 		int64_t L_16 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_15,NULL));
 		return L_16;
@@ -16098,6 +17186,7 @@ IL_0077:
 
 IL_007f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:704>
 		uint32_t L_17 = __this->___m_UIntValue;
 		uint64_t L_18 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_17,NULL));
 		return L_18;
@@ -16105,18 +17194,21 @@ IL_007f:
 
 IL_0087:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:706>
 		int64_t L_19 = __this->___m_LongValue;
 		return L_19;
 	}
 
 IL_008e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:708>
 		uint64_t L_20 = __this->___m_ULongValue;
 		return L_20;
 	}
 
 IL_0095:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:710>
 		float L_21 = __this->___m_FloatValue;
 		uint64_t L_22 = (il2cpp_codegen_conv<uint64_t,float,float,false,false>(L_21,NULL));
 		return L_22;
@@ -16124,6 +17216,7 @@ IL_0095:
 
 IL_009d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:712>
 		double L_23 = __this->___m_DoubleValue;
 		uint64_t L_24 = (il2cpp_codegen_conv<uint64_t,double,double,false,false>(L_23,NULL));
 		return L_24;
@@ -16131,6 +17224,7 @@ IL_009d:
 
 IL_00a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:714>
 		int64_t L_25 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		return L_25;
 	}
@@ -16143,12 +17237,12 @@ IL2CPP_EXTERN_C  uint64_t PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C7
 	_returnValue = PrimitiveValue_ToUInt64_mD96DCBA110C14AA577FF9E63242C72C1B96B4FC4(_thisAdjusted, ___0_provider, method);
 	return _returnValue;
 }
-// Method Definition Index: 33914
+// Method Definition Index: 33954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PrimitiveValue_ToObject_m7A6694A54B84F62E02E35C5ED78D8809BCD27979 (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:727>
 		int32_t L_0 = __this->___m_Type;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -16210,6 +17304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PrimitiveValue_ToObject_m7A669
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:729>
 		bool L_2 = __this->___m_BoolValue;
 		bool L_3 = L_2;
 		RuntimeObject* L_4 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_3);
@@ -16218,6 +17313,7 @@ IL_0044:
 
 IL_0050:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:730>
 		Il2CppChar L_5 = __this->___m_CharValue;
 		Il2CppChar L_6 = L_5;
 		RuntimeObject* L_7 = Box(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var, &L_6);
@@ -16226,6 +17322,7 @@ IL_0050:
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:731>
 		uint8_t L_8 = __this->___m_ByteValue;
 		uint8_t L_9 = L_8;
 		RuntimeObject* L_10 = Box(Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var, &L_9);
@@ -16234,6 +17331,7 @@ IL_005c:
 
 IL_0068:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:732>
 		int8_t L_11 = __this->___m_SByteValue;
 		int8_t L_12 = L_11;
 		RuntimeObject* L_13 = Box(SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var, &L_12);
@@ -16242,6 +17340,7 @@ IL_0068:
 
 IL_0074:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:733>
 		int16_t L_14 = __this->___m_ShortValue;
 		int16_t L_15 = L_14;
 		RuntimeObject* L_16 = Box(Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var, &L_15);
@@ -16250,6 +17349,7 @@ IL_0074:
 
 IL_0080:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:734>
 		uint16_t L_17 = __this->___m_UShortValue;
 		uint16_t L_18 = L_17;
 		RuntimeObject* L_19 = Box(UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var, &L_18);
@@ -16258,6 +17358,7 @@ IL_0080:
 
 IL_008c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:735>
 		int32_t L_20 = __this->___m_IntValue;
 		int32_t L_21 = L_20;
 		RuntimeObject* L_22 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_21);
@@ -16266,6 +17367,7 @@ IL_008c:
 
 IL_0098:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:736>
 		uint32_t L_23 = __this->___m_UIntValue;
 		uint32_t L_24 = L_23;
 		RuntimeObject* L_25 = Box(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var, &L_24);
@@ -16274,6 +17376,7 @@ IL_0098:
 
 IL_00a4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:737>
 		int64_t L_26 = __this->___m_LongValue;
 		int64_t L_27 = L_26;
 		RuntimeObject* L_28 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_27);
@@ -16282,6 +17385,7 @@ IL_00a4:
 
 IL_00b0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:738>
 		uint64_t L_29 = __this->___m_ULongValue;
 		uint64_t L_30 = L_29;
 		RuntimeObject* L_31 = Box(UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var, &L_30);
@@ -16290,6 +17394,7 @@ IL_00b0:
 
 IL_00bc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:739>
 		float L_32 = __this->___m_FloatValue;
 		float L_33 = L_32;
 		RuntimeObject* L_34 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_33);
@@ -16298,6 +17403,7 @@ IL_00bc:
 
 IL_00c8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:740>
 		double L_35 = __this->___m_DoubleValue;
 		double L_36 = L_35;
 		RuntimeObject* L_37 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_36);
@@ -16306,14 +17412,14 @@ IL_00c8:
 
 IL_00d4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:741>
 		return NULL;
 	}
 }
-// Method Definition Index: 33916
+// Method Definition Index: 33956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromObject_m8614FFABB7D5DAF218397AB3C2254089477C8786 (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	bool V_1 = false;
 	Il2CppChar V_2 = 0x0;
@@ -16331,6 +17437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 	memset((&V_13), 0, sizeof(V_13));
 	int32_t V_14 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:795>
 		RuntimeObject* L_0 = ___0_value;
 		if (L_0)
 		{
@@ -16338,6 +17445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:796>
 		il2cpp_codegen_initobj((&V_13), sizeof(PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4));
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1 = V_13;
 		return L_1;
@@ -16345,6 +17453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:798>
 		RuntimeObject* L_2 = ___0_value;
 		V_0 = ((String_t*)IsInstSealed((RuntimeObject*)L_2, String_t_il2cpp_TypeInfo_var));
 		String_t* L_3 = V_0;
@@ -16354,6 +17463,7 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:799>
 		String_t* L_4 = V_0;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_5;
 		L_5 = PrimitiveValue_FromString_m7EC9419F788AA87E359BAA1EE7E857FC86634258(L_4, NULL);
@@ -16362,6 +17472,7 @@ IL_000e:
 
 IL_001f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:801>
 		RuntimeObject* L_6 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -16371,6 +17482,7 @@ IL_001f:
 	{
 		RuntimeObject* L_7 = ___0_value;
 		V_1 = ((*(bool*)UnBox(L_7, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:802>
 		bool L_8 = V_1;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_9;
 		memset((&L_9), 0, sizeof(L_9));
@@ -16380,6 +17492,7 @@ IL_001f:
 
 IL_0035:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:803>
 		RuntimeObject* L_10 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_10, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
 		{
@@ -16389,6 +17502,7 @@ IL_0035:
 	{
 		RuntimeObject* L_11 = ___0_value;
 		V_2 = ((*(Il2CppChar*)UnBox(L_11, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:804>
 		Il2CppChar L_12 = V_2;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_13;
 		memset((&L_13), 0, sizeof(L_13));
@@ -16398,6 +17512,7 @@ IL_0035:
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:805>
 		RuntimeObject* L_14 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_14, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var)))
 		{
@@ -16407,6 +17522,7 @@ IL_004b:
 	{
 		RuntimeObject* L_15 = ___0_value;
 		V_3 = ((*(uint8_t*)UnBox(L_15, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:806>
 		uint8_t L_16 = V_3;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_17;
 		memset((&L_17), 0, sizeof(L_17));
@@ -16416,6 +17532,7 @@ IL_004b:
 
 IL_0061:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:807>
 		RuntimeObject* L_18 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_18, SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var)))
 		{
@@ -16425,6 +17542,7 @@ IL_0061:
 	{
 		RuntimeObject* L_19 = ___0_value;
 		V_4 = ((*(int8_t*)UnBox(L_19, SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:808>
 		int8_t L_20 = V_4;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_21;
 		memset((&L_21), 0, sizeof(L_21));
@@ -16434,6 +17552,7 @@ IL_0061:
 
 IL_0079:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:809>
 		RuntimeObject* L_22 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_22, Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var)))
 		{
@@ -16443,6 +17562,7 @@ IL_0079:
 	{
 		RuntimeObject* L_23 = ___0_value;
 		V_5 = ((*(int16_t*)UnBox(L_23, Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:810>
 		int16_t L_24 = V_5;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_25;
 		memset((&L_25), 0, sizeof(L_25));
@@ -16452,6 +17572,7 @@ IL_0079:
 
 IL_0091:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:811>
 		RuntimeObject* L_26 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_26, UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var)))
 		{
@@ -16461,6 +17582,7 @@ IL_0091:
 	{
 		RuntimeObject* L_27 = ___0_value;
 		V_6 = ((*(uint16_t*)UnBox(L_27, UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:812>
 		uint16_t L_28 = V_6;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_29;
 		memset((&L_29), 0, sizeof(L_29));
@@ -16470,6 +17592,7 @@ IL_0091:
 
 IL_00a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:813>
 		RuntimeObject* L_30 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_30, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -16479,6 +17602,7 @@ IL_00a9:
 	{
 		RuntimeObject* L_31 = ___0_value;
 		V_7 = ((*(int32_t*)UnBox(L_31, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:814>
 		int32_t L_32 = V_7;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_33;
 		memset((&L_33), 0, sizeof(L_33));
@@ -16488,6 +17612,7 @@ IL_00a9:
 
 IL_00c1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:815>
 		RuntimeObject* L_34 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_34, UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var)))
 		{
@@ -16497,6 +17622,7 @@ IL_00c1:
 	{
 		RuntimeObject* L_35 = ___0_value;
 		V_8 = ((*(uint32_t*)UnBox(L_35, UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:816>
 		uint32_t L_36 = V_8;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_37;
 		memset((&L_37), 0, sizeof(L_37));
@@ -16506,6 +17632,7 @@ IL_00c1:
 
 IL_00d9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:817>
 		RuntimeObject* L_38 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_38, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -16515,6 +17642,7 @@ IL_00d9:
 	{
 		RuntimeObject* L_39 = ___0_value;
 		V_9 = ((*(int64_t*)UnBox(L_39, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:818>
 		int64_t L_40 = V_9;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_41;
 		memset((&L_41), 0, sizeof(L_41));
@@ -16524,6 +17652,7 @@ IL_00d9:
 
 IL_00f1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:819>
 		RuntimeObject* L_42 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_42, UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var)))
 		{
@@ -16533,6 +17662,7 @@ IL_00f1:
 	{
 		RuntimeObject* L_43 = ___0_value;
 		V_10 = ((*(uint64_t*)UnBox(L_43, UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:820>
 		uint64_t L_44 = V_10;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_45;
 		memset((&L_45), 0, sizeof(L_45));
@@ -16542,6 +17672,7 @@ IL_00f1:
 
 IL_0109:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:821>
 		RuntimeObject* L_46 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_46, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -16551,6 +17682,7 @@ IL_0109:
 	{
 		RuntimeObject* L_47 = ___0_value;
 		V_11 = ((*(float*)UnBox(L_47, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:822>
 		float L_48 = V_11;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_49;
 		memset((&L_49), 0, sizeof(L_49));
@@ -16560,6 +17692,7 @@ IL_0109:
 
 IL_0121:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:823>
 		RuntimeObject* L_50 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_50, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -16569,6 +17702,7 @@ IL_0121:
 	{
 		RuntimeObject* L_51 = ___0_value;
 		V_12 = ((*(double*)UnBox(L_51, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:824>
 		double L_52 = V_12;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_53;
 		memset((&L_53), 0, sizeof(L_53));
@@ -16578,6 +17712,7 @@ IL_0121:
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:827>
 		RuntimeObject* L_54 = ___0_value;
 		if (!((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)IsInstClass((RuntimeObject*)L_54, Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var)))
 		{
@@ -16585,6 +17720,7 @@ IL_0139:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:829>
 		RuntimeObject* L_55 = ___0_value;
 		NullCheck(L_55);
 		Type_t* L_56;
@@ -16592,6 +17728,7 @@ IL_0139:
 		NullCheck(L_56);
 		Type_t* L_57;
 		L_57 = VirtualFuncInvoker0< Type_t* >::Invoke(120, L_56);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:830>
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_58;
 		L_58 = Type_GetTypeCode_m2CE476933AF4B381D7A52F4343B70E9878FDF466(L_57, NULL);
@@ -16639,6 +17776,7 @@ IL_0139:
 
 IL_0181:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:833>
 		RuntimeObject* L_60 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_61;
 		memset((&L_61), 0, sizeof(L_61));
@@ -16648,6 +17786,7 @@ IL_0181:
 
 IL_018d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:834>
 		RuntimeObject* L_62 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_63;
 		memset((&L_63), 0, sizeof(L_63));
@@ -16657,6 +17796,7 @@ IL_018d:
 
 IL_0199:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:835>
 		RuntimeObject* L_64 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_65;
 		memset((&L_65), 0, sizeof(L_65));
@@ -16666,6 +17806,7 @@ IL_0199:
 
 IL_01a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:836>
 		RuntimeObject* L_66 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_67;
 		memset((&L_67), 0, sizeof(L_67));
@@ -16675,6 +17816,7 @@ IL_01a5:
 
 IL_01b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:837>
 		RuntimeObject* L_68 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_69;
 		memset((&L_69), 0, sizeof(L_69));
@@ -16684,6 +17826,7 @@ IL_01b1:
 
 IL_01bd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:838>
 		RuntimeObject* L_70 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_71;
 		memset((&L_71), 0, sizeof(L_71));
@@ -16693,6 +17836,7 @@ IL_01bd:
 
 IL_01c9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:839>
 		RuntimeObject* L_72 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_73;
 		memset((&L_73), 0, sizeof(L_73));
@@ -16702,6 +17846,7 @@ IL_01c9:
 
 IL_01d5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:840>
 		RuntimeObject* L_74 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_75;
 		memset((&L_75), 0, sizeof(L_75));
@@ -16711,6 +17856,7 @@ IL_01d5:
 
 IL_01e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:844>
 		RuntimeObject* L_76 = ___0_value;
 		String_t* L_77;
 		L_77 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1EAE5465A186BC02355FB1EAAFD1F8D6C78CAC09)), L_76, NULL);
@@ -16719,11 +17865,11 @@ IL_01e1:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_78, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PrimitiveValue_FromObject_m8614FFABB7D5DAF218397AB3C2254089477C8786_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33917
+// Method Definition Index: 33957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m88DA0724A750D2FC842CD51F66B615E4DE5003BD (bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:854>
 		bool L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16731,11 +17877,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33918
+// Method Definition Index: 33958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m572A95BF792BA181261D7F242F7AE559FA2FC699 (Il2CppChar ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:864>
 		Il2CppChar L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16743,11 +17889,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33919
+// Method Definition Index: 33959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m5F8496E4F1946DA6749C174D022C319790E437EE (uint8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:874>
 		uint8_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16755,11 +17901,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33920
+// Method Definition Index: 33960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m5B778F6E12186AAD8B5C4FAA81FD9BB1F4F3E863 (int8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:884>
 		int8_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16767,11 +17913,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33921
+// Method Definition Index: 33961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m8BC34D6C355708677139852E2C0F30F5CD0512F4 (int16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:894>
 		int16_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16779,11 +17925,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33922
+// Method Definition Index: 33962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m75B934A3AEBD1B785F63D8F49656001D9EF9999E (uint16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:904>
 		uint16_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16791,11 +17937,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33923
+// Method Definition Index: 33963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_mAEEE3AFD629C0F27AA275B5A31D31D148D81F99D (int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:914>
 		int32_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16803,11 +17949,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33924
+// Method Definition Index: 33964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m3940337928DC19D0F0173C385AB95725EC43242A (uint32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:924>
 		uint32_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16815,11 +17961,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33925
+// Method Definition Index: 33965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m73A584CE9F050CC4BE65644ABFB03082DC832FA5 (int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:934>
 		int64_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16827,11 +17973,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33926
+// Method Definition Index: 33966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m7C78646C3D3A51BC68BF93A6771FC60F7DCB1EDB (uint64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:944>
 		uint64_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16839,11 +17985,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33927
+// Method Definition Index: 33967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m75B949D29E204E30381A923170EC463DA251D624 (float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:954>
 		float L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16851,11 +17997,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33928
+// Method Definition Index: 33968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_op_Implicit_m21D16B29AF50C87FC51E3BB67B2177373E62F12B (double ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:964>
 		double L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16863,11 +18009,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33929
+// Method Definition Index: 33969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromBoolean_mF8CCC6241E77F3573CC46971B29FC79C98E3E288 (bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:976>
 		bool L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16875,11 +18021,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33930
+// Method Definition Index: 33970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromChar_mC625EF8CB4FB8B23480F6E37D3BBD6566EAD81D6 (Il2CppChar ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:986>
 		Il2CppChar L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16887,11 +18033,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33931
+// Method Definition Index: 33971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromByte_mDE3033A330309D9E3B3CF669409D137E047AE4F1 (uint8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:996>
 		uint8_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16899,11 +18045,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33932
+// Method Definition Index: 33972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromSByte_m61A98DF4018A2AE81B4E67EC6975DF6A6221E08C (int8_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1006>
 		int8_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16911,11 +18057,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33933
+// Method Definition Index: 33973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromInt16_mA49F8177553666DF09D6844E4C181437A26EDC20 (int16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1016>
 		int16_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16923,11 +18069,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33934
+// Method Definition Index: 33974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromUInt16_mBDA8301D6178867CF5DD17B50B051786E08EECA0 (uint16_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1026>
 		uint16_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16935,11 +18081,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33935
+// Method Definition Index: 33975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromInt32_mCAD94FBB4A36E82D885FB8889EB2B4E95706E090 (int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1036>
 		int32_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16947,11 +18093,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33936
+// Method Definition Index: 33976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromUInt32_m64F7D8AAEDE0396AAB6B17EFC06BBB94AC850874 (uint32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1046>
 		uint32_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16959,11 +18105,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33937
+// Method Definition Index: 33977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromInt64_m3659A2C348698E22CACD63FC75FC37FF9C8D7D64 (int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1056>
 		int64_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16971,11 +18117,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33938
+// Method Definition Index: 33978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromUInt64_m2C19BE7C20A8B0D83869486304D5B20556CAA197 (uint64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1066>
 		uint64_t L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16983,11 +18129,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33939
+// Method Definition Index: 33979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromSingle_m7D892F56DD821AF748F5A3240AED56A03E52951C (float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1076>
 		float L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16995,11 +18141,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 		return L_1;
 	}
 }
-// Method Definition Index: 33940
+// Method Definition Index: 33980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 PrimitiveValue_FromDouble_mCEFD6088B771DC4D8CE87E2EC4F03651B408CB48 (double ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:1086>
 		double L_0 = ___0_value;
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -17023,7 +18169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33970
+// Method Definition Index: 34010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* SpriteUtilities_CreateCircleSprite_m2E675657AD712875B5FBBCD24101A55116A80A72 (int32_t ___0_radius, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B ___1_colour, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17033,7 +18179,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_1 = NULL;
 	NativeArray_1_t0783F5E3C7AF6C600A6A20DA7A32D82CA836528D V_2;
@@ -17047,22 +18192,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* V_9 = NULL;
 	int32_t V_10 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:11>
 		int32_t L_0 = ___0_radius;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_0, 2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:13>
 		int32_t L_1 = V_0;
 		int32_t L_2 = V_0;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_3 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)il2cpp_codegen_object_new(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 		Texture2D__ctor_mC16513DD7E46C5CF1D85F985D13D78F4F481DCD7(L_3, L_1, L_2, 0, 0, NULL);
 		V_1 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:14>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_4 = V_1;
 		NullCheck(L_4);
 		NativeArray_1_t0783F5E3C7AF6C600A6A20DA7A32D82CA836528D L_5;
 		L_5 = Texture2D_GetRawTextureData_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m3F258FE3486B29D798DCFECF41E9845382EF5CC2(L_4, Texture2D_GetRawTextureData_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m3F258FE3486B29D798DCFECF41E9845382EF5CC2_RuntimeMethod_var);
 		V_2 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:15>
 		NativeArray_1_t0783F5E3C7AF6C600A6A20DA7A32D82CA836528D L_6 = V_2;
 		void* L_7;
 		L_7 = NativeArrayUnsafeUtility_GetUnsafePtr_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m20D988AA4B5A020595A6FF21F9B26D67BF73B76E_inline(L_6, NULL);
 		V_3 = (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:16>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_8 = V_3;
 		int32_t L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_2))->___m_Length);
@@ -17070,19 +18220,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		L_10 = UnsafeUtility_SizeOf_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m506739DDFD44F4F6CE36D20C36BFA90D7F56E4AE_inline(NULL);
 		int64_t L_11 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_9, L_10)),NULL));
 		UnsafeUtility_MemSet_m4CD74CD43260EB2962A46F57E0D93DD5C332FC2B((void*)L_8, (uint8_t)0, L_11, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:19>
 		void* L_12;
 		L_12 = il2cpp_codegen_unsafe_cast((&___1_colour));
 		V_4 = (uint32_t*)L_12;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:20>
 		uint32_t* L_13 = V_4;
 		int64_t L_14 = *(((int64_t*)L_13));
 		uint32_t* L_15 = V_4;
 		int32_t L_16 = ((int32_t)*(L_15));
 		uint64_t L_17 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_16,NULL));
 		V_5 = ((int64_t)(((int64_t)(L_14<<((int32_t)32)))|(int64_t)L_17));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:22>
 		int32_t L_18 = ___0_radius;
 		int32_t L_19 = ___0_radius;
 		float L_20 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_18, L_19)),NULL));
 		V_6 = L_20;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:26>
 		int32_t L_21 = ___0_radius;
 		V_7 = ((-L_21));
 		goto IL_00b5;
@@ -17090,6 +18244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 
 IL_0053:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:31>
 		float L_22 = V_6;
 		int32_t L_23 = V_7;
 		int32_t L_24 = V_7;
@@ -17098,6 +18253,9 @@ IL_0053:
 		L_26 = sqrtf(((float)il2cpp_codegen_subtract(L_22, L_25)));
 		int32_t L_27 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_26,NULL));
 		V_8 = L_27;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:37>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_28 = V_3;
 		int32_t L_29 = V_7;
 		int32_t L_30 = ___0_radius;
@@ -17111,25 +18269,30 @@ IL_0053:
 		intptr_t L_38 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_37,NULL));
 		uint32_t L_39 = sizeof(Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B);
 		V_9 = ((Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)il2cpp_codegen_subtract((intptr_t)((Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)il2cpp_codegen_add((intptr_t)((Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_32, (int32_t)L_33)))), ((intptr_t)il2cpp_codegen_multiply(L_35, (int32_t)L_36)))), ((intptr_t)il2cpp_codegen_multiply(L_38, (int32_t)L_39))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:40>
 		V_10 = 0;
 		goto IL_00a9;
 	}
 
 IL_0090:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:42>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_40 = V_9;
 		uint64_t L_41 = V_5;
 		*(((int64_t*)L_40)) = ((int64_t)L_41);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:43>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* L_42 = V_9;
 		intptr_t L_43 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
 		uint32_t L_44 = sizeof(Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B);
 		V_9 = ((Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_43, (int32_t)L_44))));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:40>
 		int32_t L_45 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 	}
 
 IL_00a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:40>
 		int32_t L_46 = V_10;
 		int32_t L_47 = V_8;
 		if ((((int32_t)L_46) < ((int32_t)L_47)))
@@ -17138,12 +18301,14 @@ IL_00a9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:26>
 		int32_t L_48 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_00b5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:26>
 		int32_t L_49 = V_7;
 		int32_t L_50 = ___0_radius;
 		if ((((int32_t)L_49) < ((int32_t)L_50)))
@@ -17152,9 +18317,11 @@ IL_00b5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:47>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_51 = V_1;
 		NullCheck(L_51);
 		Texture2D_Apply_mA014182C9EE0BBF6EEE3B286854F29E50EB972DC(L_51, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:49>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_52 = V_1;
 		int32_t L_53 = V_0;
 		float L_54 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_53,NULL));
@@ -17172,6 +18339,7 @@ IL_00b5:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_62), L_59, L_61, NULL);
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_63;
 		L_63 = Sprite_Create_m519615D3E7835F70DC5B4CB93A4A481E14265C69(L_52, L_57, L_62, (1.0f), 0, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/SpriteUtilities.cs:50>
 		return L_63;
 	}
 }
@@ -17183,10 +18351,9 @@ IL_00b5:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33971
+// Method Definition Index: 34011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_Escape_mC7D149B1F430F68BA748DE0C0374F4B1EE9D2C58 (String_t* ___0_str, String_t* ___1_chars, String_t* ___2_replacements, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	StringBuilder_t* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -17195,6 +18362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_Escape_mC7D149B1F430F
 	Il2CppChar V_5 = 0x0;
 	int32_t V_6 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:16>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17202,12 +18370,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_Escape_mC7D149B1F430F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:17>
 		return (String_t*)NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:21>
 		V_0 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:22>
 		String_t* L_1 = ___0_str;
 		V_2 = L_1;
 		V_3 = 0;
@@ -17216,12 +18387,14 @@ IL_0005:
 
 IL_000d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:22>
 		String_t* L_2 = V_2;
 		int32_t L_3 = V_3;
 		NullCheck(L_2);
 		Il2CppChar L_4;
 		L_4 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_2, L_3, NULL);
 		V_4 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:24>
 		String_t* L_5 = ___1_chars;
 		Il2CppChar L_6 = V_4;
 		NullCheck(L_5);
@@ -17233,7 +18406,9 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:26>
 		V_0 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:27>
 		goto IL_0031;
 	}
 
@@ -17245,6 +18420,7 @@ IL_0024:
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:22>
 		int32_t L_9 = V_3;
 		String_t* L_10 = V_2;
 		NullCheck(L_10);
@@ -17258,6 +18434,7 @@ IL_0028:
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:30>
 		bool L_12 = V_0;
 		if (L_12)
 		{
@@ -17265,15 +18442,18 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:31>
 		String_t* L_13 = ___0_str;
 		return L_13;
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:33>
 		StringBuilder_t* L_14 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_14, NULL);
 		V_1 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:34>
 		String_t* L_15 = ___0_str;
 		V_2 = L_15;
 		V_3 = 0;
@@ -17282,18 +18462,21 @@ IL_0036:
 
 IL_0042:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:34>
 		String_t* L_16 = V_2;
 		int32_t L_17 = V_3;
 		NullCheck(L_16);
 		Il2CppChar L_18;
 		L_18 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_16, L_17, NULL);
 		V_5 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:36>
 		String_t* L_19 = ___1_chars;
 		Il2CppChar L_20 = V_5;
 		NullCheck(L_19);
 		int32_t L_21;
 		L_21 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_19, L_20, NULL);
 		V_6 = L_21;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:37>
 		int32_t L_22 = V_6;
 		if ((!(((uint32_t)L_22) == ((uint32_t)(-1)))))
 		{
@@ -17301,6 +18484,7 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:39>
 		StringBuilder_t* L_23 = V_1;
 		Il2CppChar L_24 = V_5;
 		NullCheck(L_23);
@@ -17311,10 +18495,12 @@ IL_0042:
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:43>
 		StringBuilder_t* L_26 = V_1;
 		NullCheck(L_26);
 		StringBuilder_t* L_27;
 		L_27 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_26, ((int32_t)92), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:44>
 		StringBuilder_t* L_28 = V_1;
 		String_t* L_29 = ___2_replacements;
 		int32_t L_30 = V_6;
@@ -17334,6 +18520,7 @@ IL_007d:
 
 IL_0081:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:34>
 		int32_t L_34 = V_3;
 		String_t* L_35 = V_2;
 		NullCheck(L_35);
@@ -17345,6 +18532,7 @@ IL_0081:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:47>
 		StringBuilder_t* L_37 = V_1;
 		NullCheck(L_37);
 		String_t* L_38;
@@ -17352,15 +18540,15 @@ IL_0081:
 		return L_38;
 	}
 }
-// Method Definition Index: 33972
+// Method Definition Index: 34012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_Unescape_m1D5A3A094308ACB6D69D936B52E7835BF1263B0B (String_t* ___0_str, String_t* ___1_chars, String_t* ___2_replacements, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	Il2CppChar V_2 = 0x0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:52>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17368,12 +18556,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_Unescape_m1D5A3A09430
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:53>
 		String_t* L_1 = ___0_str;
 		return L_1;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:56>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		bool L_3;
@@ -17384,27 +18574,32 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:57>
 		String_t* L_4 = ___0_str;
 		return L_4;
 	}
 
 IL_0011:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:59>
 		StringBuilder_t* L_5 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_5, NULL);
 		V_0 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:60>
 		V_1 = 0;
 		goto IL_0071;
 	}
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:62>
 		String_t* L_6 = ___0_str;
 		int32_t L_7 = V_1;
 		NullCheck(L_6);
 		Il2CppChar L_8;
 		L_8 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_6, L_7, NULL);
 		V_2 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:63>
 		Il2CppChar L_9 = V_2;
 		if ((!(((uint32_t)L_9) == ((uint32_t)((int32_t)92)))))
 		{
@@ -17423,20 +18618,24 @@ IL_001b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:65>
 		int32_t L_13 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:66>
 		String_t* L_14 = ___0_str;
 		int32_t L_15 = V_1;
 		NullCheck(L_14);
 		Il2CppChar L_16;
 		L_16 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_14, L_15, NULL);
 		V_2 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:67>
 		String_t* L_17 = ___1_chars;
 		Il2CppChar L_18 = V_2;
 		NullCheck(L_17);
 		int32_t L_19;
 		L_19 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_17, L_18, NULL);
 		V_3 = L_19;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:68>
 		int32_t L_20 = V_3;
 		if ((((int32_t)L_20) == ((int32_t)(-1))))
 		{
@@ -17444,6 +18643,7 @@ IL_001b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:69>
 		StringBuilder_t* L_21 = V_0;
 		String_t* L_22 = ___2_replacements;
 		int32_t L_23 = V_3;
@@ -17458,6 +18658,7 @@ IL_001b:
 
 IL_005b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:71>
 		StringBuilder_t* L_26 = V_0;
 		Il2CppChar L_27 = V_2;
 		NullCheck(L_26);
@@ -17468,6 +18669,7 @@ IL_005b:
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:75>
 		StringBuilder_t* L_29 = V_0;
 		Il2CppChar L_30 = V_2;
 		NullCheck(L_29);
@@ -17477,12 +18679,14 @@ IL_0065:
 
 IL_006d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:60>
 		int32_t L_32 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_0071:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:60>
 		int32_t L_33 = V_1;
 		String_t* L_34 = ___0_str;
 		NullCheck(L_34);
@@ -17494,6 +18698,7 @@ IL_0071:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:78>
 		StringBuilder_t* L_36 = V_0;
 		NullCheck(L_36);
 		String_t* L_37;
@@ -17501,11 +18706,11 @@ IL_0071:
 		return L_37;
 	}
 }
-// Method Definition Index: 33973
+// Method Definition Index: 34013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_Contains_m82DF79195262C5C3C7AE75D4615402274BAAEEC5 (String_t* ___0_str, Il2CppChar ___1_ch, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:83>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17513,11 +18718,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_Contains_m82DF79195262C5C3
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:84>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:85>
 		String_t* L_1 = ___0_str;
 		Il2CppChar L_2 = ___1_ch;
 		NullCheck(L_1);
@@ -17526,11 +18733,11 @@ IL_0005:
 		return (bool)((((int32_t)((((int32_t)L_3) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33974
+// Method Definition Index: 34014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_Contains_m3E0C5D7404AE7B0D97452951A6ECE12618C03DCB (String_t* ___0_str, String_t* ___1_text, int32_t ___2_comparison, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:90>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17538,11 +18745,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_Contains_m3E0C5D7404AE7B0D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:91>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:92>
 		String_t* L_1 = ___0_str;
 		String_t* L_2 = ___1_text;
 		int32_t L_3 = ___2_comparison;
@@ -17552,7 +18761,7 @@ IL_0005:
 		return (bool)((((int32_t)((((int32_t)L_4) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33975
+// Method Definition Index: 34015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_GetPlural_m5A928581053494366B2905658A9919737955AEBA (String_t* ___0_str, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17569,8 +18778,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_GetPlural_m5A92858105
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3FEA1B7EED06B84D345A14D3BB9E817F4B9EAFE);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:97>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17578,6 +18787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_GetPlural_m5A92858105
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:98>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA185F0FDE2E3A93D140F407291AA8AA60D14D5DA)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_GetPlural_m5A928581053494366B2905658A9919737955AEBA_RuntimeMethod_var)));
@@ -17626,33 +18836,38 @@ IL_000e:
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:102>
 		return _stringLiteral628D1F19515023762299C5A2AF8A34A399049CE6;
 	}
 
 IL_004a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:103>
 		return _stringLiteral3775297E15AD530F68BA7AF3896E3A261B24AD81;
 	}
 
 IL_0050:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:104>
 		return _stringLiteralDE7D042A807341C354F398C43F38F92D9AFDAA21;
 	}
 
 IL_0056:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:105>
 		return _stringLiteral82BA8BFC18D84C67108B27396795EDFAEE187B83;
 	}
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:108>
 		String_t* L_10 = ___0_str;
 		String_t* L_11;
 		L_11 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_10, _stringLiteralDAF2BD03270A51BF9C135F3694DCAD2D3E66F465, NULL);
 		return L_11;
 	}
 }
-// Method Definition Index: 33976
+// Method Definition Index: 34016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_NicifyMemorySize_m12E1910BF1FC6445BB44D7903731CE04F52447E6 (int64_t ___0_numBytes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17664,7 +18879,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_NicifyMemorySize_m12E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral88B5D0E6F79C8EDF1FD287D9EBCA6E2CBBA34F67);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	float V_1 = 0.0f;
 	int64_t V_2 = 0;
@@ -17672,6 +18886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_NicifyMemorySize_m12E
 	int64_t V_4 = 0;
 	float V_5 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:114>
 		int64_t L_0 = ___0_numBytes;
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1073741824),NULL));
 		if ((((int64_t)L_0) <= ((int64_t)L_1)))
@@ -17680,13 +18895,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_NicifyMemorySize_m12E
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:116>
 		int64_t L_2 = ___0_numBytes;
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1073741824),NULL));
 		V_0 = ((int64_t)(L_2/L_3));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:117>
 		int64_t L_4 = ___0_numBytes;
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1073741824),NULL));
 		float L_6 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(((int64_t)(L_4%L_5)),NULL));
 		V_1 = ((float)(L_6/(1.0f)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:119>
 		int64_t L_7 = V_0;
 		float L_8 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(L_7,NULL));
 		float L_9 = V_1;
@@ -17699,6 +18917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_NicifyMemorySize_m12E
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:123>
 		int64_t L_13 = ___0_numBytes;
 		int64_t L_14 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1048576),NULL));
 		if ((((int64_t)L_13) <= ((int64_t)L_14)))
@@ -17707,13 +18926,16 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:125>
 		int64_t L_15 = ___0_numBytes;
 		int64_t L_16 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1048576),NULL));
 		V_2 = ((int64_t)(L_15/L_16));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:126>
 		int64_t L_17 = ___0_numBytes;
 		int64_t L_18 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1048576),NULL));
 		float L_19 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(((int64_t)(L_17%L_18)),NULL));
 		V_3 = ((float)(L_19/(1.0f)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:128>
 		int64_t L_20 = V_2;
 		float L_21 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(L_20,NULL));
 		float L_22 = V_3;
@@ -17726,6 +18948,7 @@ IL_0036:
 
 IL_006c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:132>
 		int64_t L_26 = ___0_numBytes;
 		int64_t L_27 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1024),NULL));
 		if ((((int64_t)L_26) <= ((int64_t)L_27)))
@@ -17734,13 +18957,16 @@ IL_006c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:134>
 		int64_t L_28 = ___0_numBytes;
 		int64_t L_29 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1024),NULL));
 		V_4 = ((int64_t)(L_28/L_29));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:135>
 		int64_t L_30 = ___0_numBytes;
 		int64_t L_31 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1024),NULL));
 		float L_32 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(((int64_t)(L_30%L_31)),NULL));
 		V_5 = ((float)(L_32/(1.0f)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:137>
 		int64_t L_33 = V_4;
 		float L_34 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(L_33,NULL));
 		float L_35 = V_5;
@@ -17753,6 +18979,7 @@ IL_006c:
 
 IL_00a6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:141>
 		int64_t L_39 = ___0_numBytes;
 		int64_t L_40 = L_39;
 		RuntimeObject* L_41 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_40);
@@ -17761,7 +18988,7 @@ IL_00a6:
 		return L_42;
 	}
 }
-// Method Definition Index: 33977
+// Method Definition Index: 34017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_FromNicifiedMemorySize_mE0CAA17D1D9B7CC9EA1932CA345D1F381368893D (String_t* ___0_text, int64_t* ___1_result, int64_t ___2_defaultMultiplier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17773,17 +19000,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_FromNicifiedMemorySize_mE0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF1E972CD03013DE732424893507C3C55D004E089);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	int64_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:146>
 		String_t* L_0 = ___0_text;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_0, NULL);
 		___0_text = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:148>
 		int64_t L_2 = ___2_defaultMultiplier;
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:149>
 		String_t* L_3 = ___0_text;
 		NullCheck(L_3);
 		bool L_4;
@@ -17794,8 +19023,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_FromNicifiedMemorySize_mE0
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:151>
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1048576),NULL));
 		V_0 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:152>
 		String_t* L_6 = ___0_text;
 		String_t* L_7 = ___0_text;
 		NullCheck(L_7);
@@ -17810,6 +19041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_FromNicifiedMemorySize_mE0
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:154>
 		String_t* L_10 = ___0_text;
 		NullCheck(L_10);
 		bool L_11;
@@ -17820,8 +19052,10 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:156>
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1073741824),NULL));
 		V_0 = L_12;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:157>
 		String_t* L_13 = ___0_text;
 		String_t* L_14 = ___0_text;
 		NullCheck(L_14);
@@ -17836,6 +19070,7 @@ IL_0032:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:159>
 		String_t* L_17 = ___0_text;
 		NullCheck(L_17);
 		bool L_18;
@@ -17846,8 +19081,10 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:161>
 		int64_t L_19 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)1024),NULL));
 		V_0 = L_19;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:162>
 		String_t* L_20 = ___0_text;
 		String_t* L_21 = ___0_text;
 		NullCheck(L_21);
@@ -17862,6 +19099,7 @@ IL_005a:
 
 IL_0082:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:164>
 		String_t* L_24 = ___0_text;
 		NullCheck(L_24);
 		bool L_25;
@@ -17872,8 +19110,10 @@ IL_0082:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:166>
 		int64_t L_26 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_0 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:167>
 		String_t* L_27 = ___0_text;
 		String_t* L_28 = ___0_text;
 		NullCheck(L_28);
@@ -17890,6 +19130,7 @@ IL_0082:
 
 IL_00ad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:170>
 		String_t* L_32 = ___0_text;
 		bool L_33;
 		L_33 = Int64_TryParse_m3FC0128C89CC2331239FC2A0A749BF33455F03D2(L_32, (&V_1), NULL);
@@ -17899,30 +19140,34 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:172>
 		int64_t* L_34 = ___1_result;
 		int64_t L_35 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		*(L_34) = L_35;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:173>
 		return (bool)0;
 	}
 
 IL_00bd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:176>
 		int64_t* L_36 = ___1_result;
 		int64_t L_37 = V_1;
 		int64_t L_38 = V_0;
 		*(L_36) = ((int64_t)il2cpp_codegen_multiply(L_37, L_38));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:177>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33978
+// Method Definition Index: 34018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StringHelpers_CountOccurrences_mF1BB446EF34C10970969D34799E8D5F4AC2BA0B1 (String_t* ___0_str, Il2CppChar ___1_ch, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:182>
 		String_t* L_0 = ___0_str;
 		if (L_0)
 		{
@@ -17930,23 +19175,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StringHelpers_CountOccurrences_mF1BB4
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:183>
 		return 0;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:185>
 		String_t* L_1 = ___0_str;
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:186>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:187>
 		V_2 = 0;
 		goto IL_0027;
 	}
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:191>
 		String_t* L_3 = ___0_str;
 		Il2CppChar L_4 = ___1_ch;
 		int32_t L_5 = V_1;
@@ -17954,6 +19204,7 @@ IL_0012:
 		int32_t L_6;
 		L_6 = String_IndexOf_m15B90A59047584420D227EE3A7EAC0C5EAF676F4(L_3, L_4, L_5, NULL);
 		V_3 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:192>
 		int32_t L_7 = V_3;
 		if ((((int32_t)L_7) == ((int32_t)(-1))))
 		{
@@ -17961,14 +19212,17 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:195>
 		int32_t L_8 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:196>
 		int32_t L_9 = V_3;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:189>
 		int32_t L_10 = V_1;
 		int32_t L_11 = V_0;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -17979,11 +19233,12 @@ IL_0027:
 
 IL_002b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:199>
 		int32_t L_12 = V_2;
 		return L_12;
 	}
 }
-// Method Definition Index: 33979
+// Method Definition Index: 34019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StringHelpers_Tokenize_mD01A8F510135AF699052593B08F9890F690D18B0 (String_t* ___0_str, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18004,7 +19259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StringHelpers_Tokenize_mD01A8F
 		return L_1;
 	}
 }
-// Method Definition Index: 33980
+// Method Definition Index: 34020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StringHelpers_Split_m60C45D240967D0DC8B9C651A25597B31C16A5FF8 (String_t* ___0_str, Func_2_tF409A653B8F770E0A30CD80D21764FB1DDB2A28F* ___1_predicate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18030,11 +19285,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StringHelpers_Split_m60C45D240
 		return L_3;
 	}
 }
-// Method Definition Index: 33984
+// Method Definition Index: 34024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_CharacterSeparatedListsHaveAtLeastOneCommonElement_m0A3E70D748E3E17DEA06FAD3553F3049F169A190 (String_t* ___0_firstList, String_t* ___1_secondList, Il2CppChar ___2_separator, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -18049,6 +19303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_CharacterSeparatedListsHav
 	int32_t V_11 = 0;
 	Il2CppChar V_12 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:371>
 		String_t* L_0 = ___0_firstList;
 		if (L_0)
 		{
@@ -18056,6 +19311,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_CharacterSeparatedListsHav
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:372>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_1 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral54955F5500C6186211E2357D711CD0C3E4017D6B)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_CharacterSeparatedListsHaveAtLeastOneCommonElement_m0A3E70D748E3E17DEA06FAD3553F3049F169A190_RuntimeMethod_var)));
@@ -18063,6 +19319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_CharacterSeparatedListsHav
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:373>
 		String_t* L_2 = ___1_secondList;
 		if (L_2)
 		{
@@ -18070,6 +19327,7 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:374>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_3 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCFDA33CEC1161BE8CA5B06D2480EA1925FA4ACBE)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_CharacterSeparatedListsHaveAtLeastOneCommonElement_m0A3E70D748E3E17DEA06FAD3553F3049F169A190_RuntimeMethod_var)));
@@ -18077,12 +19335,15 @@ IL_000e:
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:378>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:379>
 		String_t* L_4 = ___0_firstList;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_4, NULL);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:380>
 		String_t* L_6 = ___1_secondList;
 		NullCheck(L_6);
 		int32_t L_7;
@@ -18093,6 +19354,7 @@ IL_001c:
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:384>
 		String_t* L_8 = ___0_firstList;
 		int32_t L_9 = V_0;
 		NullCheck(L_8);
@@ -18105,12 +19367,14 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:385>
 		int32_t L_12 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:388>
 		int32_t L_13 = V_0;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 		goto IL_0049;
@@ -18118,12 +19382,14 @@ IL_003f:
 
 IL_0045:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:390>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0049:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:389>
 		int32_t L_15 = V_3;
 		int32_t L_16 = V_1;
 		if ((((int32_t)L_15) >= ((int32_t)L_16)))
@@ -18146,15 +19412,18 @@ IL_0049:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:391>
 		int32_t L_21 = V_3;
 		int32_t L_22 = V_0;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(L_21, L_22));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:395>
 		V_5 = 0;
 		goto IL_00f2;
 	}
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:399>
 		String_t* L_23 = ___1_secondList;
 		int32_t L_24 = V_5;
 		NullCheck(L_23);
@@ -18167,12 +19436,14 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:400>
 		int32_t L_27 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_0075:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:403>
 		int32_t L_28 = V_5;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_28, 1));
 		goto IL_0083;
@@ -18180,12 +19451,14 @@ IL_0075:
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:405>
 		int32_t L_29 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_29, 1));
 	}
 
 IL_0083:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:404>
 		int32_t L_30 = V_6;
 		int32_t L_31 = V_2;
 		if ((((int32_t)L_30) >= ((int32_t)L_31)))
@@ -18208,9 +19481,11 @@ IL_0083:
 
 IL_0093:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:406>
 		int32_t L_36 = V_6;
 		int32_t L_37 = V_5;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_36, L_37));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:409>
 		int32_t L_38 = V_4;
 		int32_t L_39 = V_7;
 		if ((!(((uint32_t)L_38) == ((uint32_t)L_39))))
@@ -18219,23 +19494,29 @@ IL_0093:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:411>
 		int32_t L_40 = V_0;
 		V_8 = L_40;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:412>
 		int32_t L_41 = V_5;
 		V_9 = L_41;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:414>
 		V_10 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:415>
 		V_11 = 0;
 		goto IL_00e0;
 	}
 
 IL_00af:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:417>
 		String_t* L_42 = ___0_firstList;
 		int32_t L_43 = V_8;
 		int32_t L_44 = V_11;
 		NullCheck(L_42);
 		Il2CppChar L_45;
 		L_45 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_42, ((int32_t)il2cpp_codegen_add(L_43, L_44)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:418>
 		String_t* L_46 = ___1_secondList;
 		int32_t L_47 = V_9;
 		int32_t L_48 = V_11;
@@ -18243,6 +19524,7 @@ IL_00af:
 		Il2CppChar L_49;
 		L_49 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_46, ((int32_t)il2cpp_codegen_add(L_47, L_48)), NULL);
 		V_12 = L_49;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:420>
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Il2CppChar L_50;
 		L_50 = Char_ToLowerInvariant_m983C1CD07015E41B97D71F466B4B686F1145E60D(L_45, NULL);
@@ -18255,18 +19537,22 @@ IL_00af:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:422>
 		V_10 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:423>
 		goto IL_00e6;
 	}
 
 IL_00da:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:415>
 		int32_t L_53 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_53, 1));
 	}
 
 IL_00e0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:415>
 		int32_t L_54 = V_11;
 		int32_t L_55 = V_4;
 		if ((((int32_t)L_54) < ((int32_t)L_55)))
@@ -18277,6 +19563,7 @@ IL_00e0:
 
 IL_00e6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:427>
 		bool L_56 = V_10;
 		if (!L_56)
 		{
@@ -18284,17 +19571,20 @@ IL_00e6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:428>
 		return (bool)1;
 	}
 
 IL_00ec:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:432>
 		int32_t L_57 = V_6;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_57, 1));
 	}
 
 IL_00f2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:396>
 		int32_t L_58 = V_5;
 		int32_t L_59 = V_2;
 		if ((((int32_t)L_58) < ((int32_t)L_59)))
@@ -18303,12 +19593,14 @@ IL_00f2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:436>
 		int32_t L_60 = V_3;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_60, 1));
 	}
 
 IL_00fe:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:381>
 		int32_t L_61 = V_0;
 		int32_t L_62 = V_1;
 		if ((((int32_t)L_61) < ((int32_t)L_62)))
@@ -18317,20 +19609,23 @@ IL_00fe:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:439>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33985
+// Method Definition Index: 34025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StringHelpers_ParseInt_m600E65559911341994B31B343474D76F111A67DF (String_t* ___0_str, int32_t ___1_pos, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:447>
 		V_0 = 1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:448>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:449>
 		String_t* L_0 = ___0_str;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -18341,12 +19636,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StringHelpers_ParseInt_m600E655599113
 
 IL_000d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:453>
 		String_t* L_2 = ___0_str;
 		int32_t L_3 = ___1_pos;
 		NullCheck(L_2);
 		Il2CppChar L_4;
 		L_4 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_2, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:454>
 		V_3 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_4, ((int32_t)48)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:455>
 		int32_t L_5 = V_3;
 		if ((((int32_t)L_5) < ((int32_t)0)))
 		{
@@ -18361,18 +19659,22 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:458>
 		int32_t L_7 = V_1;
 		int32_t L_8 = V_0;
 		int32_t L_9 = V_3;
 		V_1 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_7, L_8)), L_9));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:460>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_10, ((int32_t)10)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:461>
 		int32_t L_11 = ___1_pos;
 		___1_pos = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:451>
 		int32_t L_12 = ___1_pos;
 		int32_t L_13 = V_2;
 		if ((((int32_t)L_12) < ((int32_t)L_13)))
@@ -18383,17 +19685,19 @@ IL_0031:
 
 IL_0035:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:464>
 		int32_t L_14 = V_1;
 		return L_14;
 	}
 }
-// Method Definition Index: 33986
+// Method Definition Index: 34026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_WriteStringToBuffer_m3224AFFDC9D2D04E9112B8812CDEEC6FE363D66F (String_t* ___0_text, intptr_t ___1_buffer, int32_t ___2_bufferSizeInCharacters, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:471>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:472>
 		String_t* L_0 = ___0_text;
 		intptr_t L_1 = ___1_buffer;
 		int32_t L_2 = ___2_bufferSizeInCharacters;
@@ -18402,16 +19706,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_WriteStringToBuffer_m3224A
 		return L_3;
 	}
 }
-// Method Definition Index: 33987
+// Method Definition Index: 34027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_WriteStringToBuffer_m0719C102DC096F1A565020ED8D1B71BC6B26B8DF (String_t* ___0_text, intptr_t ___1_buffer, int32_t ___2_bufferSizeInCharacters, uint32_t* ___3_offset, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int64_t V_1 = 0;
 	uint8_t* V_2 = NULL;
 	int32_t V_3 = 0;
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:477>
 		intptr_t L_0 = ___1_buffer;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -18421,6 +19725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_WriteStringToBuffer_m0719C
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:478>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC263EA29ADF3548CFEBC57B532EED28451A56C10)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_WriteStringToBuffer_m0719C102DC096F1A565020ED8D1B71BC6B26B8DF_RuntimeMethod_var)));
@@ -18428,6 +19733,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_WriteStringToBuffer_m0719C
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:480>
 		String_t* L_3 = ___0_text;
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -18453,6 +19759,7 @@ IL_0028:
 IL_0029:
 	{
 		V_0 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:481>
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_7) <= ((int32_t)((int32_t)65535))))
 		{
@@ -18460,6 +19767,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:482>
 		uint16_t L_8 = ((uint16_t)((int32_t)65535));
 		RuntimeObject* L_9 = Box(UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_il2cpp_TypeInfo_var, &L_8);
 		String_t* L_10;
@@ -18471,6 +19779,7 @@ IL_0029:
 
 IL_0051:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:484>
 		uint32_t* L_12 = ___3_offset;
 		int32_t L_13 = ((int32_t)*(L_12));
 		uint64_t L_14 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_13,NULL));
@@ -18478,6 +19787,7 @@ IL_0051:
 		int64_t L_16 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(2, L_15)),NULL));
 		int64_t L_17 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		V_1 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_14, L_16)), L_17));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:485>
 		int64_t L_18 = V_1;
 		int32_t L_19 = ___2_bufferSizeInCharacters;
 		int64_t L_20 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_19,NULL));
@@ -18487,11 +19797,13 @@ IL_0051:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:486>
 		return (bool)0;
 	}
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:488>
 		intptr_t L_21 = ___1_buffer;
 		void* L_22;
 		L_22 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_21, NULL);
@@ -18499,18 +19811,22 @@ IL_0064:
 		int32_t L_24 = ((int32_t)*(L_23));
 		uintptr_t L_25 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(L_24,NULL));
 		V_2 = (uint8_t*)((void*)il2cpp_codegen_add((intptr_t)L_22, (intptr_t)L_25));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:489>
 		uint8_t* L_26 = V_2;
 		int32_t L_27 = V_0;
 		uint16_t L_28 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_27,NULL));
 		*(((int16_t*)L_26)) = ((int16_t)L_28);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:490>
 		uint8_t* L_29 = V_2;
 		V_2 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_29, 2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:492>
 		V_3 = 0;
 		goto IL_008c;
 	}
 
 IL_007b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:493>
 		uint8_t* L_30 = V_2;
 		String_t* L_31 = ___0_text;
 		int32_t L_32 = V_3;
@@ -18518,14 +19834,17 @@ IL_007b:
 		Il2CppChar L_33;
 		L_33 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_31, L_32, NULL);
 		*(((int16_t*)L_30)) = ((int16_t)L_33);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:492>
 		int32_t L_34 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_34, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:492>
 		uint8_t* L_35 = V_2;
 		V_2 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_35, 2));
 	}
 
 IL_008c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:492>
 		int32_t L_36 = V_3;
 		int32_t L_37 = V_0;
 		if ((((int32_t)L_36) < ((int32_t)L_37)))
@@ -18534,20 +19853,23 @@ IL_008c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:495>
 		uint32_t* L_38 = ___3_offset;
 		int64_t L_39 = V_1;
 		uint32_t L_40 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(L_39,NULL));
 		*(((int32_t*)L_38)) = ((int32_t)L_40);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:496>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 33988
+// Method Definition Index: 34028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ReadStringFromBuffer_m2D73BEC46047561991586041C6195B9CC776DA0D (intptr_t ___0_buffer, int32_t ___1_bufferSize, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:501>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:502>
 		intptr_t L_0 = ___0_buffer;
 		int32_t L_1 = ___1_bufferSize;
 		String_t* L_2;
@@ -18555,15 +19877,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ReadStringFromBuffer_
 		return L_2;
 	}
 }
-// Method Definition Index: 33989
+// Method Definition Index: 34029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ReadStringFromBuffer_m08BAA47EF90D3F3A74A8AA354871C18FA7D9B8D2 (intptr_t ___0_buffer, int32_t ___1_bufferSize, uint32_t* ___2_offset, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit);
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	uint16_t V_1 = 0;
 	int64_t V_2 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:507>
 		intptr_t L_0 = ___0_buffer;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -18573,6 +19895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ReadStringFromBuffer_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:508>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC263EA29ADF3548CFEBC57B532EED28451A56C10)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_ReadStringFromBuffer_m08BAA47EF90D3F3A74A8AA354871C18FA7D9B8D2_RuntimeMethod_var)));
@@ -18580,6 +19903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ReadStringFromBuffer_
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:510>
 		uint32_t* L_3 = ___2_offset;
 		int32_t L_4 = ((int32_t)*(L_3));
 		uint64_t L_5 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(L_4, 4)),NULL));
@@ -18591,11 +19915,13 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:511>
 		return (String_t*)NULL;
 	}
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:513>
 		intptr_t L_8 = ___0_buffer;
 		void* L_9;
 		L_9 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_8, NULL);
@@ -18603,11 +19929,14 @@ IL_0023:
 		int32_t L_11 = ((int32_t)*(L_10));
 		uintptr_t L_12 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(L_11,NULL));
 		V_0 = (uint8_t*)((void*)il2cpp_codegen_add((intptr_t)L_9, (intptr_t)L_12));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:514>
 		uint8_t* L_13 = V_0;
 		int32_t L_14 = ((int32_t)*(((uint16_t*)L_13)));
 		V_1 = (uint16_t)L_14;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:515>
 		uint8_t* L_15 = V_0;
 		V_0 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_15, 2));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:517>
 		uint16_t L_16 = V_1;
 		if (L_16)
 		{
@@ -18615,11 +19944,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:518>
 		return (String_t*)NULL;
 	}
 
 IL_003a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:520>
 		uint32_t* L_17 = ___2_offset;
 		int32_t L_18 = ((int32_t)*(L_17));
 		uint64_t L_19 = (il2cpp_codegen_conv<uint64_t,int32_t,int32_t,false,false>(L_18,NULL));
@@ -18627,6 +19958,7 @@ IL_003a:
 		int64_t L_21 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(2, (int32_t)L_20)),NULL));
 		int64_t L_22 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(4,NULL));
 		V_2 = ((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_add((int64_t)L_19, L_21)), L_22));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:521>
 		int64_t L_23 = V_2;
 		int32_t L_24 = ___1_bufferSize;
 		int64_t L_25 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_24,NULL));
@@ -18636,11 +19968,13 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:522>
 		return (String_t*)NULL;
 	}
 
 IL_004d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:524>
 		uint8_t* L_26 = V_0;
 		intptr_t L_27;
 		memset((&L_27), 0, sizeof(L_27));
@@ -18649,19 +19983,21 @@ IL_004d:
 		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_29;
 		L_29 = Marshal_PtrToStringUni_mF3D662C7F7255D6DDA07416FA6520886F66D0070(L_27, (int32_t)L_28, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:526>
 		uint32_t* L_30 = ___2_offset;
 		int64_t L_31 = V_2;
 		uint32_t L_32 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(L_31,NULL));
 		*(((int32_t*)L_30)) = ((int32_t)L_32);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:527>
 		return L_29;
 	}
 }
-// Method Definition Index: 33990
+// Method Definition Index: 34030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_IsPrintable_m3FC3310E35B07361A9CAA2FB45FFE42137E64151 (Il2CppChar ___0_ch, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:533>
 		Il2CppChar L_0 = ___0_ch;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -18684,19 +20020,20 @@ IL_0012:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33991
+// Method Definition Index: 34031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_WithAllWhitespaceStripped_m4247E8F61C69ED5DAA964724249797874195B7DD (String_t* ___0_str, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	int32_t V_2 = 0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:538>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:539>
 		String_t* L_1 = ___0_str;
 		V_1 = L_1;
 		V_2 = 0;
@@ -18705,12 +20042,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_WithAllWhitespaceStri
 
 IL_000c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:539>
 		String_t* L_2 = V_1;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
 		Il2CppChar L_4;
 		L_4 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_2, L_3, NULL);
 		V_3 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:540>
 		Il2CppChar L_5 = V_3;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -18721,6 +20060,7 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:541>
 		StringBuilder_t* L_7 = V_0;
 		Il2CppChar L_8 = V_3;
 		NullCheck(L_7);
@@ -18736,6 +20076,7 @@ IL_0024:
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:539>
 		int32_t L_11 = V_2;
 		String_t* L_12 = V_1;
 		NullCheck(L_12);
@@ -18747,6 +20088,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:542>
 		StringBuilder_t* L_14 = V_0;
 		NullCheck(L_14);
 		String_t* L_15;
@@ -18754,11 +20096,11 @@ IL_0028:
 		return L_15;
 	}
 }
-// Method Definition Index: 33992
+// Method Definition Index: 34032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_InvariantEqualsIgnoreCase_m7067DACDAAA29F69B419B89171E6FCF5366ACB44 (String_t* ___0_left, String_t* ___1_right, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:547>
 		String_t* L_0 = ___0_left;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -18768,6 +20110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_InvariantEqualsIgnoreCase_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:548>
 		String_t* L_2 = ___1_right;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -18776,6 +20119,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StringHelpers_InvariantEqualsIgnoreCase_
 
 IL_000f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:549>
 		String_t* L_4 = ___0_left;
 		String_t* L_5 = ___1_right;
 		bool L_6;
@@ -18783,10 +20127,9 @@ IL_000f:
 		return L_6;
 	}
 }
-// Method Definition Index: 33993
+// Method Definition Index: 34033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ExpandTemplateString_mA00BD22DF8D3C21CF5DB7420C5BAB9935B5EF86B (String_t* ___0_template, Func_2_t85D1F7C2022B349817C22FC72C474CD33FFABE93* ___1_mapFunc, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -18795,6 +20138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ExpandTemplateString_
 	String_t* V_5 = NULL;
 	String_t* V_6 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:554>
 		String_t* L_0 = ___0_template;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -18804,6 +20148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ExpandTemplateString_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:555>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFE3CDBE9D3C244138D4F64C1BEB914490F7E7BBD)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_ExpandTemplateString_mA00BD22DF8D3C21CF5DB7420C5BAB9935B5EF86B_RuntimeMethod_var)));
@@ -18811,6 +20156,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StringHelpers_ExpandTemplateString_
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:556>
 		Func_2_t85D1F7C2022B349817C22FC72C474CD33FFABE93* L_3 = ___1_mapFunc;
 		if (L_3)
 		{
@@ -18818,6 +20164,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:557>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_4 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC3002A2B85A3B7DFD395054441915FBAB742D4EE)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringHelpers_ExpandTemplateString_mA00BD22DF8D3C21CF5DB7420C5BAB9935B5EF86B_RuntimeMethod_var)));
@@ -18825,26 +20172,31 @@ IL_0013:
 
 IL_0021:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:559>
 		StringBuilder_t* L_5 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_5, NULL);
 		V_0 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:561>
 		String_t* L_6 = ___0_template;
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_6, NULL);
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:562>
 		V_2 = 0;
 		goto IL_008a;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:564>
 		String_t* L_8 = ___0_template;
 		int32_t L_9 = V_2;
 		NullCheck(L_8);
 		Il2CppChar L_10;
 		L_10 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_8, L_9, NULL);
 		V_3 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:565>
 		Il2CppChar L_11 = V_3;
 		if ((((int32_t)L_11) == ((int32_t)((int32_t)123))))
 		{
@@ -18852,18 +20204,22 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:567>
 		StringBuilder_t* L_12 = V_0;
 		Il2CppChar L_13 = V_3;
 		NullCheck(L_12);
 		StringBuilder_t* L_14;
 		L_14 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_12, L_13, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:568>
 		goto IL_0086;
 	}
 
 IL_0049:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:571>
 		int32_t L_15 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:572>
 		int32_t L_16 = V_2;
 		V_4 = L_16;
 		goto IL_0056;
@@ -18871,12 +20227,14 @@ IL_0049:
 
 IL_0052:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:574>
 		int32_t L_17 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0056:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:573>
 		int32_t L_18 = V_2;
 		int32_t L_19 = V_1;
 		if ((((int32_t)L_18) >= ((int32_t)L_19)))
@@ -18898,6 +20256,7 @@ IL_0056:
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:575>
 		String_t* L_23 = ___0_template;
 		int32_t L_24 = V_4;
 		int32_t L_25 = V_2;
@@ -18906,12 +20265,14 @@ IL_0065:
 		String_t* L_27;
 		L_27 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_23, L_24, ((int32_t)il2cpp_codegen_subtract(L_25, L_26)), NULL);
 		V_5 = L_27;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:578>
 		Func_2_t85D1F7C2022B349817C22FC72C474CD33FFABE93* L_28 = ___1_mapFunc;
 		String_t* L_29 = V_5;
 		NullCheck(L_28);
 		String_t* L_30;
 		L_30 = Func_2_Invoke_mED071D4A847678204A843F11D77F10D168FE4D2D_inline(L_28, L_29, NULL);
 		V_6 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:579>
 		StringBuilder_t* L_31 = V_0;
 		String_t* L_32 = V_6;
 		NullCheck(L_31);
@@ -18921,12 +20282,14 @@ IL_0065:
 
 IL_0086:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:562>
 		int32_t L_34 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_008a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:562>
 		int32_t L_35 = V_2;
 		int32_t L_36 = V_1;
 		if ((((int32_t)L_35) < ((int32_t)L_36)))
@@ -18935,6 +20298,7 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:582>
 		StringBuilder_t* L_37 = V_0;
 		NullCheck(L_37);
 		String_t* L_38;
@@ -18950,7 +20314,7 @@ IL_008a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 33994
+// Method Definition Index: 34034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9__ctor_m531A6132094F2E8117F46518BCD07DBECF2F8B60 (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18964,7 +20328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9__ctor_m531A6132094F2E811
 		return;
 	}
 }
-// Method Definition Index: 33995
+// Method Definition Index: 34035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9_System_IDisposable_Dispose_mD41FA09A8BBBCF5510D180FB611029B2F2B1845D (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18972,10 +20336,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9_System_IDisposable_Dispo
 		return;
 	}
 }
-// Method Definition Index: 33996
+// Method Definition Index: 34036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSplitU3Ed__9_MoveNext_m080213910073BC24DF99D9BCFF90A286A185D10E (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Il2CppChar V_1 = 0x0;
 	int32_t V_2 = 0;
@@ -19004,6 +20367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSplitU3Ed__9_MoveNext_m080213910073BC
 IL_0013:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:242>
 		String_t* L_3 = __this->___str;
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -19013,28 +20377,33 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:243>
 		return (bool)0;
 	}
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:245>
 		String_t* L_5 = __this->___str;
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
 		__this->___U3ClengthU3E5__2 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:246>
 		__this->___U3CpositionU3E5__3 = 0;
 		goto IL_0104;
 	}
 
 IL_0046:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:251>
 		String_t* L_7 = __this->___str;
 		int32_t L_8 = __this->___U3CpositionU3E5__3;
 		NullCheck(L_7);
 		Il2CppChar L_9;
 		L_9 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_7, L_8, NULL);
 		V_1 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:252>
 		Func_2_tF409A653B8F770E0A30CD80D21764FB1DDB2A28F* L_10 = __this->___predicate;
 		Il2CppChar L_11 = V_1;
 		NullCheck(L_10);
@@ -19046,17 +20415,21 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:254>
 		int32_t L_13 = __this->___U3CpositionU3E5__3;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 		int32_t L_14 = V_4;
 		__this->___U3CpositionU3E5__3 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:255>
 		goto IL_0104;
 	}
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:259>
 		int32_t L_15 = __this->___U3CpositionU3E5__3;
 		V_2 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:260>
 		int32_t L_16 = __this->___U3CpositionU3E5__3;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 		int32_t L_17 = V_4;
@@ -19066,12 +20439,14 @@ IL_007d:
 
 IL_0098:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:263>
 		String_t* L_18 = __this->___str;
 		int32_t L_19 = __this->___U3CpositionU3E5__3;
 		NullCheck(L_18);
 		Il2CppChar L_20;
 		L_20 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_18, L_19, NULL);
 		V_1 = L_20;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:264>
 		Func_2_tF409A653B8F770E0A30CD80D21764FB1DDB2A28F* L_21 = __this->___predicate;
 		Il2CppChar L_22 = V_1;
 		NullCheck(L_21);
@@ -19083,6 +20458,7 @@ IL_0098:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:266>
 		int32_t L_24 = __this->___U3CpositionU3E5__3;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 		int32_t L_25 = V_4;
@@ -19091,6 +20467,7 @@ IL_0098:
 
 IL_00ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:261>
 		int32_t L_26 = __this->___U3CpositionU3E5__3;
 		int32_t L_27 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_26) < ((int32_t)L_27)))
@@ -19101,8 +20478,10 @@ IL_00ca:
 
 IL_00d8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:268>
 		int32_t L_28 = __this->___U3CpositionU3E5__3;
 		V_3 = L_28;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:270>
 		String_t* L_29 = __this->___str;
 		int32_t L_30 = V_2;
 		int32_t L_31 = V_3;
@@ -19123,6 +20502,7 @@ IL_00fd:
 
 IL_0104:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:248>
 		int32_t L_34 = __this->___U3CpositionU3E5__3;
 		int32_t L_35 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_34) < ((int32_t)L_35)))
@@ -19131,10 +20511,11 @@ IL_0104:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:272>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 33997
+// Method Definition Index: 34037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CSplitU3Ed__9_System_Collections_Generic_IEnumeratorU3CSystem_StringU3E_get_Current_m76EA356A2DA07E9AD1E26E750F598F7C620D7C2B (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19143,7 +20524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CSplitU3Ed__9_System_Collections_
 		return L_0;
 	}
 }
-// Method Definition Index: 33998
+// Method Definition Index: 34038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9_System_Collections_IEnumerator_Reset_mB5816591871F45CED738B000C124AECD6783056C (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19153,7 +20534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSplitU3Ed__9_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CSplitU3Ed__9_System_Collections_IEnumerator_Reset_mB5816591871F45CED738B000C124AECD6783056C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33999
+// Method Definition Index: 34039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSplitU3Ed__9_System_Collections_IEnumerator_get_Current_mF10D40E241033C8369ABF610410ABFF9F1BD4348 (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19162,7 +20543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSplitU3Ed__9_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 34000
+// Method Definition Index: 34040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSplitU3Ed__9_System_Collections_Generic_IEnumerableU3CSystem_StringU3E_GetEnumerator_m60A98974B57E1F33794FE9CC8A472C3E52C09511 (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19218,7 +20599,7 @@ IL_0029:
 		return L_8;
 	}
 }
-// Method Definition Index: 34001
+// Method Definition Index: 34041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSplitU3Ed__9_System_Collections_IEnumerable_GetEnumerator_mE009151D16A2FC0F1C4D01A3E91691D39A840643 (U3CSplitU3Ed__9_tDF7D6AF6AAF8F188C3A8AC7B3CFA6B382F6D8CDF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19236,7 +20617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSplitU3Ed__9_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34002
+// Method Definition Index: 34042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8__ctor_mFCB5DCEF9B0F44B630C8C831ADC12246A0CA2785 (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19250,7 +20631,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8__ctor_mFCB5DCEF9B0F44
 		return;
 	}
 }
-// Method Definition Index: 34003
+// Method Definition Index: 34043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8_System_IDisposable_Dispose_m121A2EBBDA3BE988C3F3B3A39F31F3E8A959FAD2 (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19258,11 +20639,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8_System_IDisposable_Di
 		return;
 	}
 }
-// Method Definition Index: 34004
+// Method Definition Index: 34044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTokenizeU3Ed__8_MoveNext_m8796806F9FDE0FE1825ACD68AE7E705F27DDAF3E (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -19293,7 +20673,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTokenizeU3Ed__8_MoveNext_m8796806F9FD
 IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:204>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:205>
 		String_t* L_2 = __this->___str;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -19304,12 +20686,14 @@ IL_001b:
 
 IL_003a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:210>
 		int32_t L_4 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_003e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:209>
 		int32_t L_5 = V_1;
 		int32_t L_6 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_5) >= ((int32_t)L_6)))
@@ -19334,6 +20718,7 @@ IL_003e:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:212>
 		int32_t L_11 = V_1;
 		int32_t L_12 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_11) == ((int32_t)L_12)))
@@ -19342,6 +20727,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:215>
 		String_t* L_13 = __this->___str;
 		int32_t L_14 = V_1;
 		NullCheck(L_13);
@@ -19353,8 +20739,10 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:217>
 		int32_t L_16 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:218>
 		int32_t L_17 = V_1;
 		__this->___U3CendPosU3E5__3 = L_17;
 		goto IL_00cb;
@@ -19362,6 +20750,7 @@ IL_005a:
 
 IL_0086:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:222>
 		String_t* L_18 = __this->___str;
 		int32_t L_19 = __this->___U3CendPosU3E5__3;
 		NullCheck(L_18);
@@ -19381,6 +20770,7 @@ IL_0086:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:223>
 		int32_t L_23 = __this->___U3CendPosU3E5__3;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 		int32_t L_24 = V_2;
@@ -19389,6 +20779,7 @@ IL_0086:
 
 IL_00bb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:224>
 		int32_t L_25 = __this->___U3CendPosU3E5__3;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 		int32_t L_26 = V_2;
@@ -19397,6 +20788,7 @@ IL_00bb:
 
 IL_00cb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:219>
 		int32_t L_27 = __this->___U3CendPosU3E5__3;
 		int32_t L_28 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_27) >= ((int32_t)L_28)))
@@ -19418,6 +20810,7 @@ IL_00cb:
 
 IL_00ee:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:226>
 		String_t* L_32 = __this->___str;
 		int32_t L_33 = V_1;
 		int32_t L_34 = __this->___U3CendPosU3E5__3;
@@ -19434,6 +20827,7 @@ IL_00ee:
 IL_0111:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:227>
 		int32_t L_37 = __this->___U3CendPosU3E5__3;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 		goto IL_0193;
@@ -19441,6 +20835,7 @@ IL_0111:
 
 IL_0123:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:231>
 		int32_t L_38 = V_1;
 		__this->___U3CendPosU3E5__3 = L_38;
 		goto IL_013c;
@@ -19448,6 +20843,7 @@ IL_0123:
 
 IL_012c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:233>
 		int32_t L_39 = __this->___U3CendPosU3E5__3;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_39, 1));
 		int32_t L_40 = V_2;
@@ -19456,6 +20852,7 @@ IL_012c:
 
 IL_013c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:232>
 		int32_t L_41 = __this->___U3CendPosU3E5__3;
 		int32_t L_42 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_41) >= ((int32_t)L_42)))
@@ -19480,6 +20877,7 @@ IL_013c:
 
 IL_0162:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:234>
 		String_t* L_47 = __this->___str;
 		int32_t L_48 = V_1;
 		int32_t L_49 = __this->___U3CendPosU3E5__3;
@@ -19496,12 +20894,14 @@ IL_0162:
 IL_0185:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:235>
 		int32_t L_52 = __this->___U3CendPosU3E5__3;
 		V_1 = L_52;
 	}
 
 IL_0193:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:207>
 		int32_t L_53 = V_1;
 		int32_t L_54 = __this->___U3ClengthU3E5__2;
 		if ((((int32_t)L_53) < ((int32_t)L_54)))
@@ -19512,10 +20912,11 @@ IL_0193:
 
 IL_019f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/StringHelpers.cs:238>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 34005
+// Method Definition Index: 34045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Substring_t2E16755269E6716C22074D6BC0A9099915E67849 U3CTokenizeU3Ed__8_System_Collections_Generic_IEnumeratorU3CUnityEngine_InputSystem_Utilities_SubstringU3E_get_Current_mEDA880C925219C930290013867BAE1EEE24AD856 (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19524,7 +20925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Substring_t2E16755269E6716C22074D6BC0A9099915
 		return L_0;
 	}
 }
-// Method Definition Index: 34006
+// Method Definition Index: 34046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8_System_Collections_IEnumerator_Reset_m8FB2BAFA8C54922ACD753AA18C5D50CDFC31B3C8 (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19534,7 +20935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTokenizeU3Ed__8_System_Collections_IE
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CTokenizeU3Ed__8_System_Collections_IEnumerator_Reset_m8FB2BAFA8C54922ACD753AA18C5D50CDFC31B3C8_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 34007
+// Method Definition Index: 34047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTokenizeU3Ed__8_System_Collections_IEnumerator_get_Current_mF332A900E71F3D43FC05A69934A2BD162F2D9A5F (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19551,7 +20952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTokenizeU3Ed__8_System_Coll
 		return L_2;
 	}
 }
-// Method Definition Index: 34008
+// Method Definition Index: 34048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTokenizeU3Ed__8_System_Collections_Generic_IEnumerableU3CUnityEngine_InputSystem_Utilities_SubstringU3E_GetEnumerator_m79F809FB39EEDCBAEBBCB6D0BFC16E86A858C9BE (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19602,7 +21003,7 @@ IL_0029:
 		return L_6;
 	}
 }
-// Method Definition Index: 34009
+// Method Definition Index: 34049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTokenizeU3Ed__8_System_Collections_IEnumerable_GetEnumerator_m90947DCE3F3BF336F8E7041A66A5FACEED1E5BB2 (U3CTokenizeU3Ed__8_t974A4A167882F66AC70C15513407BB7218E6E64B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19664,24 +21065,26 @@ IL2CPP_EXTERN_C void Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshal
 	il2cpp_codegen_marshal_free_bstring(marshaled.___m_String);
 	marshaled.___m_String = NULL;
 }
-// Method Definition Index: 34010
+// Method Definition Index: 34050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_get_isEmpty_m595F6475C26E9FFE44A503FC412CCB059B0FBC47 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:12>
 		int32_t L_0 = __this->___m_Length;
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 34011
+// Method Definition Index: 34051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Substring__ctor_m5EF457666A6E65F74FA240D42360D666FD477937 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:16>
 		String_t* L_0 = ___0_str;
 		__this->___m_String = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_String), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:17>
 		__this->___m_Index = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:18>
 		String_t* L_1 = ___0_str;
 		if (!L_1)
 		{
@@ -19689,6 +21092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Substring__ctor_m5EF457666A6E65F74FA240D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:19>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -19699,45 +21103,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Substring__ctor_m5EF457666A6E65F74FA240D
 
 IL_001e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:21>
 		__this->___m_Length = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 34012
+// Method Definition Index: 34052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Substring__ctor_m26B51DCD265326C6BCEAD778F0FC45407BB5F745 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, String_t* ___0_str, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:29>
 		String_t* L_0 = ___0_str;
 		__this->___m_String = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_String), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:30>
 		int32_t L_1 = ___1_index;
 		__this->___m_Index = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:31>
 		int32_t L_2 = ___2_length;
 		__this->___m_Length = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 34013
+// Method Definition Index: 34053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Substring__ctor_mD29CA4E0387A9343B5A0839A92A7AC13468621D9 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, String_t* ___0_str, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:38>
 		String_t* L_0 = ___0_str;
 		__this->___m_String = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_String), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:39>
 		int32_t L_1 = ___1_index;
 		__this->___m_Index = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:40>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_2, NULL);
 		int32_t L_4 = ___1_index;
 		__this->___m_Length = ((int32_t)il2cpp_codegen_subtract(L_3, L_4));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 34014
+// Method Definition Index: 34054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m34CEE374E83C2E31E0C90566412EA4B17BEEFA46 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19746,11 +21158,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m34CEE374E83C2E31E0C905
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Substring_t2E16755269E6716C22074D6BC0A9099915E67849_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Substring_t2E16755269E6716C22074D6BC0A9099915E67849 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:45>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, Substring_t2E16755269E6716C22074D6BC0A9099915E67849_il2cpp_TypeInfo_var)))
 		{
@@ -19760,6 +21172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m34CEE374E83C2E31E0C905
 	{
 		RuntimeObject* L_1 = ___0_obj;
 		V_0 = ((*(Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)UnBox(L_1, Substring_t2E16755269E6716C22074D6BC0A9099915E67849_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:46>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_2 = V_0;
 		bool L_3;
 		L_3 = Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F(__this, L_2, NULL);
@@ -19768,6 +21181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m34CEE374E83C2E31E0C905
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:48>
 		RuntimeObject* L_4 = ___0_obj;
 		V_1 = ((String_t*)IsInstSealed((RuntimeObject*)L_4, String_t_il2cpp_TypeInfo_var));
 		String_t* L_5 = V_1;
@@ -19777,6 +21191,7 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:49>
 		String_t* L_6 = V_1;
 		bool L_7;
 		L_7 = Substring_Equals_mBACFC276E8FD4DB04E356A41595EA284FC431CC7(__this, L_6, NULL);
@@ -19785,6 +21200,7 @@ IL_0017:
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:51>
 		return (bool)0;
 	}
 }
@@ -19796,12 +21212,12 @@ IL2CPP_EXTERN_C  bool Substring_Equals_m34CEE374E83C2E31E0C90566412EA4B17BEEFA46
 	_returnValue = Substring_Equals_m34CEE374E83C2E31E0C90566412EA4B17BEEFA46(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 34015
+// Method Definition Index: 34055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_mBACFC276E8FD4DB04E356A41595EA284FC431CC7 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, String_t* ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:56>
 		String_t* L_0 = ___0_other;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -19811,12 +21227,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_mBACFC276E8FD4DB04E356A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:57>
 		int32_t L_2 = __this->___m_Length;
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_0012:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:59>
 		String_t* L_3 = ___0_other;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -19828,17 +21246,20 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:60>
 		return (bool)0;
 	}
 
 IL_0022:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:62>
 		V_0 = 0;
 		goto IL_0048;
 	}
 
 IL_0026:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:63>
 		String_t* L_6 = ___0_other;
 		int32_t L_7 = V_0;
 		NullCheck(L_6);
@@ -19856,17 +21277,20 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:64>
 		return (bool)0;
 	}
 
 IL_0044:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:62>
 		int32_t L_13 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_0048:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:62>
 		int32_t L_14 = V_0;
 		int32_t L_15 = __this->___m_Length;
 		if ((((int32_t)L_14) < ((int32_t)L_15)))
@@ -19875,14 +21299,15 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:66>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 34016
+// Method Definition Index: 34056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:71>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_0 = ___0_other;
 		int32_t L_1;
 		L_1 = Substring_CompareTo_m73D1F0A207D0D12553B2BD44961097FCAD4F2AA1(__this, L_0, NULL);
@@ -19897,11 +21322,11 @@ IL2CPP_EXTERN_C  bool Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F
 	_returnValue = Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 34017
+// Method Definition Index: 34057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m1A54740A335BF499C1A804182A4485A04F769C10 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:76>
 		int32_t L_0;
 		L_0 = Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline(__this, NULL);
 		int32_t L_1;
@@ -19912,11 +21337,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_Equals_m1A54740A335BF499C1A804
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:77>
 		return (bool)0;
 	}
 
 IL_0011:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:80>
 		String_t* L_2 = __this->___m_String;
 		int32_t L_3 = __this->___m_Index;
 		String_t* L_4;
@@ -19928,11 +21356,11 @@ IL_0011:
 		return (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 34018
+// Method Definition Index: 34058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_CompareTo_m73D1F0A207D0D12553B2BD44961097FCAD4F2AA1 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:85>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_0 = (*(Substring_t2E16755269E6716C22074D6BC0A9099915E67849*)__this);
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_1 = ___0_other;
 		int32_t L_2;
@@ -19948,11 +21376,11 @@ IL2CPP_EXTERN_C  int32_t Substring_CompareTo_m73D1F0A207D0D12553B2BD44961097FCAD
 	_returnValue = Substring_CompareTo_m73D1F0A207D0D12553B2BD44961097FCAD4F2AA1(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 34019
+// Method Definition Index: 34059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_Compare_mEB3378051C685973B36959D7EE7F7C661508D81A (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_left, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___1_right, int32_t ___2_comparison, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:90>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_0 = ___0_left;
 		int32_t L_1 = L_0.___m_Length;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_2 = ___1_right;
@@ -19963,6 +21391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_Compare_mEB3378051C685973B3
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:92>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_4 = ___0_left;
 		int32_t L_5 = L_4.___m_Length;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_6 = ___1_right;
@@ -19973,16 +21402,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_Compare_mEB3378051C685973B3
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:93>
 		return (-1);
 	}
 
 IL_001e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:94>
 		return 1;
 	}
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:98>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_8 = ___0_left;
 		String_t* L_9 = L_8.___m_String;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_10 = ___0_left;
@@ -19999,12 +21432,12 @@ IL_0020:
 		return L_19;
 	}
 }
-// Method Definition Index: 34020
+// Method Definition Index: 34060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_StartsWith_mCC5D1EC1C8F0CE526DE26CF1A8F21463716EB09E (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:103>
 		String_t* L_0 = ___0_str;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -20017,17 +21450,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_StartsWith_mCC5D1EC1C8F0CE526D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:104>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:105>
 		V_0 = 0;
 		goto IL_0036;
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:106>
 		String_t* L_3 = __this->___m_String;
 		int32_t L_4 = __this->___m_Index;
 		int32_t L_5 = V_0;
@@ -20045,17 +21481,20 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:107>
 		return (bool)0;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:105>
 		int32_t L_10 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:105>
 		int32_t L_11 = V_0;
 		String_t* L_12 = ___0_str;
 		NullCheck(L_12);
@@ -20067,14 +21506,15 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:108>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 34021
+// Method Definition Index: 34061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Substring_Substr_mCEF29557E9E2EB77B0FC67DD5894B763D5B08077 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, int32_t ___0_index, int32_t ___1_length, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:113>
 		int32_t L_0 = ___1_length;
 		if ((((int32_t)L_0) >= ((int32_t)0)))
 		{
@@ -20082,6 +21522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Substring_Substr_mCEF29557E9E2EB77B
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:114>
 		int32_t L_1;
 		L_1 = Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline(__this, NULL);
 		int32_t L_2 = ___0_index;
@@ -20090,6 +21531,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Substring_Substr_mCEF29557E9E2EB77B
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:115>
 		String_t* L_3 = __this->___m_String;
 		int32_t L_4 = __this->___m_Index;
 		int32_t L_5 = ___0_index;
@@ -20100,11 +21542,11 @@ IL_000e:
 		return L_7;
 	}
 }
-// Method Definition Index: 34022
+// Method Definition Index: 34062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Substring_ToString_m321AF6BA186DB01349CE3C710F1EA773D38FEF6D (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:120>
 		String_t* L_0 = __this->___m_String;
 		if (L_0)
 		{
@@ -20112,12 +21554,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Substring_ToString_m321AF6BA186DB01
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:121>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		return L_1;
 	}
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:123>
 		String_t* L_2 = __this->___m_String;
 		int32_t L_3 = __this->___m_Index;
 		int32_t L_4 = __this->___m_Length;
@@ -20135,11 +21579,11 @@ IL2CPP_EXTERN_C  String_t* Substring_ToString_m321AF6BA186DB01349CE3C710F1EA773D
 	_returnValue = Substring_ToString_m321AF6BA186DB01349CE3C710F1EA773D38FEF6D(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 34023
+// Method Definition Index: 34063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_GetHashCode_m68743D4DB46190219FCBA41BACC476D7083D5986 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:128>
 		String_t* L_0 = __this->___m_String;
 		if (L_0)
 		{
@@ -20147,11 +21591,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_GetHashCode_m68743D4DB46190
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:129>
 		return 0;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:131>
 		int32_t L_1 = __this->___m_Index;
 		if (L_1)
 		{
@@ -20170,6 +21616,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:132>
 		String_t* L_5 = __this->___m_String;
 		NullCheck(L_5);
 		int32_t L_6;
@@ -20179,6 +21626,7 @@ IL_000a:
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:135>
 		String_t* L_7;
 		L_7 = Substring_ToString_m321AF6BA186DB01349CE3C710F1EA773D38FEF6D(__this, NULL);
 		NullCheck(L_7);
@@ -20195,77 +21643,77 @@ IL2CPP_EXTERN_C  int32_t Substring_GetHashCode_m68743D4DB46190219FCBA41BACC476D7
 	_returnValue = Substring_GetHashCode_m68743D4DB46190219FCBA41BACC476D7083D5986(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 34024
+// Method Definition Index: 34064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Equality_m093669AA9FEF9B2F321B2CBD70FEC8DC0E63ABE3 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_a, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:140>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_0 = ___1_b;
 		bool L_1;
 		L_1 = Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F((&___0_a), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 34025
+// Method Definition Index: 34065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Inequality_m9758D33CBBE9908CB8B1D55325B5FE39B63E8326 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_a, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:145>
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_0 = ___1_b;
 		bool L_1;
 		L_1 = Substring_Equals_m90DCA9419D3654340F7660D99B85C7F817B3E76F((&___0_a), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 34026
+// Method Definition Index: 34066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Equality_mAA299F9DFF15320318C38BC113F990B5AA3A8E0A (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:150>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___1_b;
 		bool L_1;
 		L_1 = Substring_Equals_m1A54740A335BF499C1A804182A4485A04F769C10((&___0_a), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 34027
+// Method Definition Index: 34067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Inequality_mEBFD5CCB8D32B8EF62B9CFB4FC41E0EDE877BA75 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_a, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:155>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___1_b;
 		bool L_1;
 		L_1 = Substring_Equals_m1A54740A335BF499C1A804182A4485A04F769C10((&___0_a), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 34028
+// Method Definition Index: 34068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Equality_m9E29C02420DACFE79B798C13BDD1CBE9E9E121A1 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:160>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_a;
 		bool L_1;
 		L_1 = Substring_Equals_m1A54740A335BF499C1A804182A4485A04F769C10((&___1_b), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 34029
+// Method Definition Index: 34069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Substring_op_Inequality_mFA42B36862D56E6B78AFF805BAF4AF753F032F48 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_a, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:165>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_0 = ___0_a;
 		bool L_1;
 		L_1 = Substring_Equals_m1A54740A335BF499C1A804182A4485A04F769C10((&___1_b), L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 34030
+// Method Definition Index: 34070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Substring_t2E16755269E6716C22074D6BC0A9099915E67849 Substring_op_Implicit_mABF0BF448C43C80A01DE18A232F89B9EE19CDF89 (String_t* ___0_s, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:170>
 		String_t* L_0 = ___0_s;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -20273,29 +21721,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Substring_t2E16755269E6716C22074D6BC0A9099915
 		return L_1;
 	}
 }
-// Method Definition Index: 34031
+// Method Definition Index: 34071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:173>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 34032
+// Method Definition Index: 34072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Substring_get_index_mEF04F0C2A5292FEC77A6DE1C13C81B719C9D3012 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:175>
 		int32_t L_0 = __this->___m_Index;
 		return L_0;
 	}
 }
-// Method Definition Index: 34033
+// Method Definition Index: 34073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Substring_get_Item_m278F3C7634F20487F36267C4BD49BC96DAE4CAC4 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:181>
 		int32_t L_0 = ___0_index;
 		if ((((int32_t)L_0) < ((int32_t)0)))
 		{
@@ -20313,6 +21761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Substring_get_Item_m278F3C7634F204
 
 IL_000d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:182>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Substring_get_Item_m278F3C7634F20487F36267C4BD49BC96DAE4CAC4_RuntimeMethod_var)));
@@ -20320,6 +21769,7 @@ IL_000d:
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:183>
 		String_t* L_4 = __this->___m_String;
 		int32_t L_5 = __this->___m_Index;
 		int32_t L_6 = ___0_index;
@@ -20337,10 +21787,9 @@ IL_0018:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34035
+// Method Definition Index: 34075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeHelpers_IsInt_mF21E7C110075BB092C997266BA351C89CCEDC2DA (int32_t ___0_type, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_type;
 		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_0, 5)))
@@ -20385,59 +21834,69 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeHelpers_IsInt_mF21E7C110075BB092C997
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:21>
 		return (bool)1;
 	}
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:22>
 		return (bool)1;
 	}
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:23>
 		return (bool)1;
 	}
 
 IL_0030:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:24>
 		return (bool)1;
 	}
 
 IL_0032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:25>
 		return (bool)1;
 	}
 
 IL_0034:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:26>
 		return (bool)1;
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:27>
 		return (bool)1;
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:28>
 		return (bool)1;
 	}
 
 IL_003a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:30>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 34036
+// Method Definition Index: 34076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetValueType_m95FEE9C23AE46BC79D1149B270D7519C5065997A (MemberInfo_t* ___0_member, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	FieldInfo_t* V_0 = NULL;
 	PropertyInfo_t* V_1 = NULL;
 	MethodInfo_t* V_2 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:35>
 		MemberInfo_t* L_0 = ___0_member;
 		V_0 = ((FieldInfo_t*)IsInstClass((RuntimeObject*)L_0, FieldInfo_t_il2cpp_TypeInfo_var));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:36>
 		FieldInfo_t* L_1 = V_0;
 		bool L_2;
 		L_2 = FieldInfo_op_Inequality_m95789A98E646494987E66A9E4188DCA86185066B(L_1, (FieldInfo_t*)NULL, NULL);
@@ -20447,6 +21906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetValueType_m95FEE9C23AE
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:37>
 		FieldInfo_t* L_3 = V_0;
 		NullCheck(L_3);
 		Type_t* L_4;
@@ -20456,8 +21916,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetValueType_m95FEE9C23AE
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:39>
 		MemberInfo_t* L_5 = ___0_member;
 		V_1 = ((PropertyInfo_t*)IsInstClass((RuntimeObject*)L_5, PropertyInfo_t_il2cpp_TypeInfo_var));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:40>
 		PropertyInfo_t* L_6 = V_1;
 		bool L_7;
 		L_7 = PropertyInfo_op_Inequality_mE75A4F14CC678D8A670730FBD4338C718CACB51B(L_6, (PropertyInfo_t*)NULL, NULL);
@@ -20467,6 +21929,7 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:41>
 		PropertyInfo_t* L_8 = V_1;
 		NullCheck(L_8);
 		Type_t* L_9;
@@ -20476,8 +21939,10 @@ IL_0017:
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:43>
 		MemberInfo_t* L_10 = ___0_member;
 		V_2 = ((MethodInfo_t*)IsInstClass((RuntimeObject*)L_10, MethodInfo_t_il2cpp_TypeInfo_var));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:44>
 		MethodInfo_t* L_11 = V_2;
 		bool L_12;
 		L_12 = MethodInfo_op_Inequality_mB73597A1FCC2F906DBCADDEC68A1B7D5B7E89FA8(L_11, (MethodInfo_t*)NULL, NULL);
@@ -20487,6 +21952,7 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:45>
 		MethodInfo_t* L_13 = V_2;
 		NullCheck(L_13);
 		Type_t* L_14;
@@ -20496,10 +21962,11 @@ IL_002e:
 
 IL_0045:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:47>
 		return (Type_t*)NULL;
 	}
 }
-// Method Definition Index: 34037
+// Method Definition Index: 34077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TypeHelpers_GetNiceTypeName_m9B7F0217784CAAADCA77152C0EDAE78811B187F2 (Type_t* ___0_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20519,8 +21986,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TypeHelpers_GetNiceTypeName_m9B7F02
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:52>
 		Type_t* L_0 = ___0_type;
 		NullCheck(L_0);
 		bool L_1;
@@ -20531,6 +21998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TypeHelpers_GetNiceTypeName_m9B7F02
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:54>
 		Type_t* L_2 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20544,11 +22012,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TypeHelpers_GetNiceTypeName_m9B7F02
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:55>
 		return _stringLiteral0BA8CB3B900ECEF5E697192B8CDA6B626EB0CE72;
 	}
 
 IL_0023:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:56>
 		Type_t* L_6 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_7 = { reinterpret_cast<intptr_t> (Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20562,11 +22032,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:57>
 		return _stringLiteralE3DFC065B6A6D9931B797808DD066491AAB82B29;
 	}
 
 IL_003b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:58>
 		Type_t* L_10 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_11 = { reinterpret_cast<intptr_t> (Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20580,11 +22052,13 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:59>
 		return _stringLiteral38FB386B58970DA493E868CAC2AC6550E559B5D7;
 	}
 
 IL_0053:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:60>
 		Type_t* L_14 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_15 = { reinterpret_cast<intptr_t> (Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20598,11 +22072,13 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:61>
 		return _stringLiteralE1E5CE10BE86E259146E8ADE82FB423C65C3FFD7;
 	}
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:62>
 		Type_t* L_18 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_19 = { reinterpret_cast<intptr_t> (Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20616,11 +22092,13 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:63>
 		return _stringLiteral115036F179EA48E7662F9BE55E0E00A42DDE6DA7;
 	}
 
 IL_0083:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:64>
 		Type_t* L_22 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_23 = { reinterpret_cast<intptr_t> (Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20634,11 +22112,13 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:65>
 		return _stringLiteralD890B2BC5E5200965CD02403ABB6C221A614A1B7;
 	}
 
 IL_009b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:66>
 		Type_t* L_26 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_27 = { reinterpret_cast<intptr_t> (Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20652,11 +22132,13 @@ IL_009b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:67>
 		return _stringLiteral007174B876FA7EECC4152046B9308966D3E2B5B8;
 	}
 
 IL_00b3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:68>
 		Type_t* L_30 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_31 = { reinterpret_cast<intptr_t> (UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20670,11 +22152,13 @@ IL_00b3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:69>
 		return _stringLiteralE3165827D406DD8F354BE7515C630A771E98916A;
 	}
 
 IL_00cb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:70>
 		Type_t* L_34 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_35 = { reinterpret_cast<intptr_t> (SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20688,11 +22172,13 @@ IL_00cb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:71>
 		return _stringLiteralC205D54CE3878136AF6661FE2D0B347BEC57D5AB;
 	}
 
 IL_00e3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:72>
 		Type_t* L_38 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_39 = { reinterpret_cast<intptr_t> (UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20706,11 +22192,13 @@ IL_00e3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:73>
 		return _stringLiteral316316045E2DB71BB9C0748EE882DBF00C83FD8E;
 	}
 
 IL_00fb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:74>
 		Type_t* L_42 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_43 = { reinterpret_cast<intptr_t> (UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20724,11 +22212,13 @@ IL_00fb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:75>
 		return _stringLiteralE3AB954C27345B5777E41817C31696D6AC0E87C1;
 	}
 
 IL_0113:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:78>
 		Type_t* L_46 = ___0_type;
 		NullCheck(L_46);
 		String_t* L_47;
@@ -20736,17 +22226,17 @@ IL_0113:
 		return L_47;
 	}
 }
-// Method Definition Index: 34038
+// Method Definition Index: 34078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetGenericTypeArgumentFromHierarchy_m9CE3EA9B8DFBBBC2BD6BFB81B4D66FB6922C089C (Type_t* ___0_type, Type_t* ___1_genericTypeDefinition, int32_t ___2_argumentIndex, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* V_1 = NULL;
 	int32_t V_2 = 0;
 	Type_t* V_3 = NULL;
 	Type_t* V_4 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:83>
 		Type_t* L_0 = ___0_type;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -20757,6 +22247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetGenericTypeArgumentFro
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:84>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeHelpers_GetGenericTypeArgumentFromHierarchy_m9CE3EA9B8DFBBBC2BD6BFB81B4D66FB6922C089C_RuntimeMethod_var)));
@@ -20764,6 +22255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeHelpers_GetGenericTypeArgumentFro
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:85>
 		Type_t* L_3 = ___1_genericTypeDefinition;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -20774,6 +22266,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:86>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_5 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2900020C8C73B769305C05646CF927B358E92966)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeHelpers_GetGenericTypeArgumentFromHierarchy_m9CE3EA9B8DFBBBC2BD6BFB81B4D66FB6922C089C_RuntimeMethod_var)));
@@ -20781,6 +22274,7 @@ IL_0014:
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:87>
 		int32_t L_6 = ___2_argumentIndex;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -20788,6 +22282,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:88>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_7 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8494AF0C90D5A0F8C5D03F528442880CE6820192)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeHelpers_GetGenericTypeArgumentFromHierarchy_m9CE3EA9B8DFBBBC2BD6BFB81B4D66FB6922C089C_RuntimeMethod_var)));
@@ -20795,6 +22290,7 @@ IL_0028:
 
 IL_0037:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:90>
 		Type_t* L_8 = ___1_genericTypeDefinition;
 		NullCheck(L_8);
 		bool L_9;
@@ -20807,11 +22303,14 @@ IL_0037:
 
 IL_0042:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:95>
 		Type_t* L_10 = ___0_type;
 		NullCheck(L_10);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_11;
 		L_11 = VirtualFuncInvoker0< TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(117, L_10);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:96>
 		V_0 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:97>
 		V_1 = L_11;
 		V_2 = 0;
 		goto IL_008b;
@@ -20819,12 +22318,15 @@ IL_0042:
 
 IL_004f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:97>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_12 = V_1;
 		int32_t L_13 = V_2;
 		NullCheck(L_12);
 		int32_t L_14 = L_13;
 		Type_t* L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
 		V_3 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:99>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:100>
 		Type_t* L_16 = V_3;
 		NullCheck(L_16);
 		bool L_17;
@@ -20849,20 +22351,26 @@ IL_004f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:102>
 		Type_t* L_22 = V_3;
 		___0_type = L_22;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:103>
 		V_0 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:104>
 		goto IL_0091;
 	}
 
 IL_0070:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:108>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:109>
 		Type_t* L_23 = V_3;
 		Type_t* L_24 = ___1_genericTypeDefinition;
 		int32_t L_25 = ___2_argumentIndex;
 		Type_t* L_26;
 		L_26 = TypeHelpers_GetGenericTypeArgumentFromHierarchy_m9CE3EA9B8DFBBBC2BD6BFB81B4D66FB6922C089C(L_23, L_24, L_25, NULL);
 		V_4 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:110>
 		Type_t* L_27 = V_4;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_28;
@@ -20873,6 +22381,7 @@ IL_0070:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:111>
 		Type_t* L_29 = V_4;
 		return L_29;
 	}
@@ -20885,6 +22394,7 @@ IL_0087:
 
 IL_008b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:97>
 		int32_t L_31 = V_2;
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_32 = V_1;
 		NullCheck(L_32);
@@ -20897,6 +22407,7 @@ IL_008b:
 
 IL_0091:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:114>
 		bool L_34 = V_0;
 		if (L_34)
 		{
@@ -20904,11 +22415,13 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:117>
 		Type_t* L_35 = ___0_type;
 		NullCheck(L_35);
 		Type_t* L_36;
 		L_36 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_35);
 		___0_type = L_36;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:118>
 		Type_t* L_37 = ___0_type;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_38;
@@ -20934,16 +22447,19 @@ IL_0091:
 
 IL_00b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:119>
 		return (Type_t*)NULL;
 	}
 
 IL_00b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:127>
 		Type_t* L_43 = ___0_type;
 		NullCheck(L_43);
 		Type_t* L_44;
 		L_44 = VirtualFuncInvoker0< Type_t* >::Invoke(115, L_43);
 		___0_type = L_44;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:128>
 		Type_t* L_45 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_46 = { reinterpret_cast<intptr_t> (RuntimeObject_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20957,11 +22473,13 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:129>
 		return (Type_t*)NULL;
 	}
 
 IL_00d5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:125>
 		Type_t* L_49 = ___0_type;
 		NullCheck(L_49);
 		bool L_50;
@@ -20988,6 +22506,7 @@ IL_00d5:
 
 IL_00eb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeHelpers.cs:133>
 		Type_t* L_55 = ___0_type;
 		NullCheck(L_55);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_56;
@@ -21057,7 +22576,7 @@ IL2CPP_EXTERN_C void TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E_marshal
 IL2CPP_EXTERN_C void TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E_marshal_com_cleanup(TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 34039
+// Method Definition Index: 34079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TypeTable_get_names_mDE4C37C80FF83DA878F42A69F48AEB9656052F0A (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21071,12 +22590,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TypeTable_get_names_mDE4C37C80
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(U3CU3Ec_t77EE13A2DF0F0EE25274DE8AA8898CF60A1ECEBA_StaticInit);
-	//<source_info:<no-source>:1>
 	Func_2_tE0082B3C229A425A69ECDABB19259709EC9F540F* G_B2_0 = NULL;
 	KeyCollection_tF0B6D6FBE89245B5B34798233471D53A6BF802A3* G_B2_1 = NULL;
 	Func_2_tE0082B3C229A425A69ECDABB19259709EC9F540F* G_B1_0 = NULL;
 	KeyCollection_tF0B6D6FBE89245B5B34798233471D53A6BF802A3* G_B1_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:19>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_0 = __this->___table;
 		NullCheck(L_0);
 		KeyCollection_tF0B6D6FBE89245B5B34798233471D53A6BF802A3* L_1;
@@ -21112,7 +22631,7 @@ IL_002a:
 		return L_7;
 	}
 }
-// Method Definition Index: 34040
+// Method Definition Index: 34080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TypeTable_get_internedNames_m12DFD70B16C0F9F67C30BA95FC91286954E5F60B (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21121,8 +22640,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TypeTable_get_internedNames_m1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Keys_mFDE9D7FC672A995E064B6F14DBC9EB0B0D15BFAF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:20>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_0 = __this->___table;
 		NullCheck(L_0);
 		KeyCollection_tF0B6D6FBE89245B5B34798233471D53A6BF802A3* L_1;
@@ -21130,7 +22649,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TypeTable_get_internedNames_m1
 		return L_1;
 	}
 }
-// Method Definition Index: 34041
+// Method Definition Index: 34081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_Initialize_m805659007244083520D77C32A9748CD22E395E79 (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210* ___0_manager, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21140,23 +22659,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_Initialize_m805659007244083520
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:33>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_0 = (Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D*)il2cpp_codegen_object_new(Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mD10EC6AB3D41E49C23882A85B368A08800DFC5EE(L_0, Dictionary_2__ctor_mD10EC6AB3D41E49C23882A85B368A08800DFC5EE_RuntimeMethod_var);
 		__this->___table = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___table), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:37>
 		InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210* L_1 = ___0_manager;
 		__this->___m_Manager = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Manager), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 34042
+// Method Definition Index: 34082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 TypeTable_FindNameForType_m5974594EAAEB68C4488B8C9CFABF931B7666FB00 (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, Type_t* ___0_type, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	Enumerator_tC7FEC7C0C46B33E076C8049925C674971CBC97DE V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	KeyValuePair_2_t859F90B137C9291C0E478FBE85ABB18F30B91A27 V_1;
@@ -21166,6 +22686,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77A
 	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:42>
 		Type_t* L_0 = ___0_type;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -21176,6 +22697,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:43>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeTable_FindNameForType_m5974594EAAEB68C4488B8C9CFABF931B7666FB00_RuntimeMethod_var)));
@@ -21183,6 +22705,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77A
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:44>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_3 = __this->___table;
 		NullCheck(L_3);
 		Enumerator_tC7FEC7C0C46B33E076C8049925C674971CBC97DE L_4;
@@ -21207,9 +22730,11 @@ FINALLY_004e:
 
 IL_0022_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:44>
 				KeyValuePair_2_t859F90B137C9291C0E478FBE85ABB18F30B91A27 L_5;
 				L_5 = Enumerator_get_Current_m8161C19F09FC9E5EFD3BCE87B8907B3F660FFF51_inline((&V_0), NULL);
 				V_1 = L_5;
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:45>
 				Type_t* L_6;
 				L_6 = KeyValuePair_2_get_Value_m9803DE61209750BB22E4E1A58A5DFB943EAFCB80_inline((&V_1), NULL);
 				Type_t* L_7 = ___0_type;
@@ -21222,6 +22747,7 @@ IL_0022_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:46>
 				InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_9;
 				L_9 = KeyValuePair_2_get_Key_mE8768535ABCD24F453DC1EC5127CBD303DEC29A5_inline((&V_1), NULL);
 				V_2 = L_9;
@@ -21230,6 +22756,7 @@ IL_0022_1:
 
 IL_0043_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:44>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mEB31860F9718BC0DB2D231F91D9A78D9666B54EF((&V_0), NULL);
 				if (L_10)
@@ -21253,6 +22780,7 @@ IL_0043_1:
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:47>
 		il2cpp_codegen_initobj((&V_3), sizeof(InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735));
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_11 = V_3;
 		return L_11;
@@ -21260,11 +22788,12 @@ IL_005c:
 
 IL_0066:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:48>
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_12 = V_2;
 		return L_12;
 	}
 }
-// Method Definition Index: 34043
+// Method Definition Index: 34083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_AddTypeRegistration_mAC83549CC944F2EE8371A00B82B203B9B8DD5B7E (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, String_t* ___0_name, Type_t* ___1_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21274,10 +22803,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_AddTypeRegistration_mAC83549CC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:52>
 		String_t* L_0 = ___0_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -21287,6 +22816,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_AddTypeRegistration_mAC83549CC
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:53>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF4D7DE161067DE7FFAB264EC7D3DCF921ADBA5A5)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeTable_AddTypeRegistration_mAC83549CC944F2EE8371A00B82B203B9B8DD5B7E_RuntimeMethod_var)));
@@ -21294,6 +22824,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeTable_AddTypeRegistration_mAC83549CC
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:54>
 		Type_t* L_3 = ___1_type;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -21304,6 +22835,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:55>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_5 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeTable_AddTypeRegistration_mAC83549CC944F2EE8371A00B82B203B9B8DD5B7E_RuntimeMethod_var)));
@@ -21311,21 +22843,24 @@ IL_0018:
 
 IL_002c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:57>
 		String_t* L_6 = ___0_name;
 		InternedString__ctor_m2E9672D46D84C82F705DE799CE8B6123EB95E935((&V_0), L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:76>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_7 = __this->___table;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_8 = V_0;
 		Type_t* L_9 = ___1_type;
 		NullCheck(L_7);
 		Dictionary_2_set_Item_mACF6DD3A83F9F41061E7C4DD48F58C07BFAA31C7(L_7, L_8, L_9, Dictionary_2_set_Item_mACF6DD3A83F9F41061E7C4DD48F58C07BFAA31C7_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 34044
+// Method Definition Index: 34084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_LookupTypeRegistration_m89DCEA471CDF7CDB994D67D3726482805C0AE29A (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:81>
 		String_t* L_0 = ___0_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -21335,11 +22870,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_LookupTypeRegistration_m89D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:82>
 		return (Type_t*)NULL;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:84>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_2 = __this->___table;
 		if (L_2)
 		{
@@ -21347,6 +22884,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:85>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_3 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF58E021D305C0B41C91B9C363C9DBF5F652FDAE9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeTable_LookupTypeRegistration_m89DCEA471CDF7CDB994D67D3726482805C0AE29A_RuntimeMethod_var)));
@@ -21354,6 +22892,7 @@ IL_000a:
 
 IL_001d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:87>
 		String_t* L_4 = ___0_name;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_5;
 		memset((&L_5), 0, sizeof(L_5));
@@ -21363,7 +22902,7 @@ IL_001d:
 		return L_6;
 	}
 }
-// Method Definition Index: 34045
+// Method Definition Index: 34085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_mF401DAC0C40CBA42185843CDB8B9B80E47810820 (TypeTable_tEAC1ECAD849469DEA65DA2FC65B19C2D4739B67E* __this, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_internedName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21372,9 +22911,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m4AFE96490465DE101600F734AF44C7E4AE513860_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:92>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_0 = __this->___table;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_1 = ___0_internedName;
 		NullCheck(L_0);
@@ -21386,6 +22925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_m
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:97>
 		InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210* L_3 = __this->___m_Manager;
 		if (!L_3)
 		{
@@ -21393,6 +22933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_m
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:99>
 		InputManager_t69FCFDAC90F8EBB8EF4950CC0BE617D842A39210* L_4 = __this->___m_Manager;
 		NullCheck(L_4);
 		bool L_5;
@@ -21403,6 +22944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_m
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:100>
 		Dictionary_2_t1FFEE4C9AF6AF524CAD4FDCEA8F3AB34E585451D* L_6 = __this->___table;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_7 = ___0_internedName;
 		NullCheck(L_6);
@@ -21412,6 +22954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TypeTable_TryLookupTypeRegistration_m
 
 IL_0034:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:104>
 		Type_t* L_9 = V_0;
 		return L_9;
 	}
@@ -21424,7 +22967,7 @@ IL_0034:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34046
+// Method Definition Index: 34086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mAD0F0023FEF4044713EBAEF65A689FAFBF1547D0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21442,7 +22985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mAD0F0023FEF4044713EBAEF6
 		return;
 	}
 }
-// Method Definition Index: 34047
+// Method Definition Index: 34087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m272D75733C8074A4CB8134DEB9A4BD7442005F5A (U3CU3Ec_t77EE13A2DF0F0EE25274DE8AA8898CF60A1ECEBA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21451,11 +22994,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m272D75733C8074A4CB8134DEB
 		return;
 	}
 }
-// Method Definition Index: 34048
+// Method Definition Index: 34088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3Cget_namesU3Eb__2_0_m106D3E5FF1FBF96009877C31E3F0684CD8943EC9 (U3CU3Ec_t77EE13A2DF0F0EE25274DE8AA8898CF60A1ECEBA* __this, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/TypeTable.cs:19>
 		String_t* L_0;
 		L_0 = InternedString_ToString_mED327D67EF001C5EDFF284336F13C3E3F025993A((&___0_x), NULL);
 		return L_0;
@@ -21469,17 +23012,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3Cget_namesU3Eb__2_0_m106D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34049
+// Method Definition Index: 34089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B (AxisComposite_t9E3B9C369A8F748691611245821471645D31D2AC* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:126>
 		float L_0 = __this->___maxValue;
 		float L_1 = __this->___minValue;
 		return ((float)(((float)il2cpp_codegen_add(L_0, L_1))/(2.0f)));
 	}
 }
-// Method Definition Index: 34050
+// Method Definition Index: 34090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB504B7F2A49C83C86633A6178994E (AxisComposite_t9E3B9C369A8F748691611245821471645D31D2AC* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21488,7 +23031,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	bool V_2 = false;
@@ -21496,6 +23038,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 	float V_4 = 0.0f;
 	int32_t V_5 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:133>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___negative;
 		float L_2;
@@ -21503,6 +23046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 		float L_3;
 		L_3 = fabsf(L_2);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:134>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_4 = ___0_context;
 		int32_t L_5 = __this->___positive;
 		float L_6;
@@ -21510,12 +23054,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 		float L_7;
 		L_7 = fabsf(L_6);
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:136>
 		float L_8 = V_0;
 		float L_9 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
 		V_2 = (bool)((((float)L_8) > ((float)L_9))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:137>
 		float L_10 = V_1;
 		float L_11 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
 		V_3 = (bool)((((float)L_10) > ((float)L_11))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:139>
 		bool L_12 = V_2;
 		bool L_13 = V_3;
 		if ((!(((uint32_t)L_12) == ((uint32_t)L_13))))
@@ -21524,6 +23071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:141>
 		int32_t L_14 = __this->___whichSideWins;
 		V_5 = L_14;
 		int32_t L_15 = V_5;
@@ -21549,18 +23097,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_ReadValue_mB6A4941AFFFB50
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:144>
 		V_3 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:145>
 		goto IL_0066;
 	}
 
 IL_005b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:148>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:149>
 		goto IL_0066;
 	}
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:152>
 		float L_16;
 		L_16 = AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B(__this, NULL);
 		return L_16;
@@ -21568,9 +23121,11 @@ IL_005f:
 
 IL_0066:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:156>
 		float L_17;
 		L_17 = AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B(__this, NULL);
 		V_4 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:158>
 		bool L_18 = V_2;
 		if (!L_18)
 		{
@@ -21578,6 +23133,7 @@ IL_0066:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:159>
 		float L_19 = V_4;
 		float L_20 = V_4;
 		float L_21 = __this->___minValue;
@@ -21587,6 +23143,7 @@ IL_0066:
 
 IL_0080:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:161>
 		float L_23 = V_4;
 		float L_24 = __this->___maxValue;
 		float L_25 = V_4;
@@ -21594,16 +23151,17 @@ IL_0080:
 		return ((float)il2cpp_codegen_add(L_23, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_24, L_25)), L_26))));
 	}
 }
-// Method Definition Index: 34051
+// Method Definition Index: 34091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_EvaluateMagnitude_mC09E5455DCA8A7E4B1001E378382A66C2DADAA48 (AxisComposite_t9E3B9C369A8F748691611245821471645D31D2AC* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:167>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		float L_1;
 		L_1 = VirtualFuncInvoker1< float, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* >::Invoke(10, __this, L_0);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:168>
 		float L_2 = V_0;
 		float L_3;
 		L_3 = AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B(__this, NULL);
@@ -21613,12 +23171,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_EvaluateMagnitude_mC09E54
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:170>
 		float L_4 = V_0;
 		float L_5;
 		L_5 = AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B(__this, NULL);
 		float L_6;
 		L_6 = fabsf(((float)il2cpp_codegen_subtract(L_4, L_5)));
 		V_0 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:171>
 		float L_7 = V_0;
 		float L_8 = __this->___minValue;
 		float L_9;
@@ -21630,12 +23190,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AxisComposite_EvaluateMagnitude_mC09E54
 
 IL_003b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:174>
 		float L_11 = V_0;
 		float L_12;
 		L_12 = AxisComposite_get_midPoint_m95E5A7ADEDF11A5E0946073FE3EB3DBB56E9C14B(__this, NULL);
 		float L_13;
 		L_13 = fabsf(((float)il2cpp_codegen_subtract(L_11, L_12)));
 		V_0 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:175>
 		float L_14 = V_0;
 		float L_15 = __this->___maxValue;
 		float L_16;
@@ -21645,12 +23207,13 @@ IL_003b:
 		return L_17;
 	}
 }
-// Method Definition Index: 34052
+// Method Definition Index: 34092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AxisComposite__ctor_m4E736548F5FF6FD260080DB105A10CE59E447EC2 (AxisComposite_t9E3B9C369A8F748691611245821471645D31D2AC* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:87>
 		__this->___minValue = (-1.0f);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/AxisComposite.cs:109>
 		__this->___maxValue = (1.0f);
 		InputBindingComposite_1__ctor_m652D65F50D8E8B067F415C8EB34CBB411E3037C8(__this, NULL);
 		return;
@@ -21672,7 +23235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AxisComposite__ctor_m4E736548F5FF6FD2600
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34053
+// Method Definition Index: 34093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithOneModifier_ReadValue_m439AB954F407DC5590C539DD486A04624AA07791 (ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21681,8 +23244,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithOneModifier_ReadValue_m439AB9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:157>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = ButtonWithOneModifier_ModifierIsPressed_mEAF7D55D5DFF9A23D2F467E889EDFF82355E8E80(__this, L_0, NULL);
@@ -21692,6 +23255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithOneModifier_ReadValue_m439AB9
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:158>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___button;
 		float L_4;
@@ -21701,21 +23265,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithOneModifier_ReadValue_m439AB9
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:160>
 		return (0.0f);
 	}
 }
-// Method Definition Index: 34054
+// Method Definition Index: 34094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonWithOneModifier_ModifierIsPressed_mEAF7D55D5DFF9A23D2F467E889EDFF82355E8E80 (ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	double V_1 = 0.0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:165>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier;
 		bool L_2;
 		L_2 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:167>
 		bool L_3 = V_0;
 		if (!L_3)
 		{
@@ -21730,37 +23296,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonWithOneModifier_ModifierIsPressed_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:169>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_5 = ___0_context;
 		int32_t L_6 = __this->___button;
 		double L_7;
 		L_7 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_5, L_6, NULL);
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:170>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_8 = ___0_context;
 		int32_t L_9 = __this->___modifier;
 		double L_10;
 		L_10 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_8, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:172>
 		double L_11 = V_1;
 		return (bool)((((int32_t)((!(((double)L_10) <= ((double)L_11)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_0039:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:175>
 		bool L_12 = V_0;
 		return L_12;
 	}
 }
-// Method Definition Index: 34055
+// Method Definition Index: 34095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithOneModifier_EvaluateMagnitude_m5620878936698B7CB4AD5BBD698EC2FF062A9505 (ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:185>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		float L_1;
 		L_1 = VirtualFuncInvoker1< float, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* >::Invoke(10, __this, L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 34056
+// Method Definition Index: 34096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier_FinishSetup_m92274A88D5AEAA4436E4009B0B32533331B0C968 (ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21770,12 +23340,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier_FinishSetup_m92274
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit);
-	//<source_info:<no-source>:1>
 	ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* G_B5_0 = NULL;
 	ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* G_B6_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:190>
 		int32_t L_0 = __this->___modifiersOrder;
 		if (L_0)
 		{
@@ -21783,6 +23353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier_FinishSetup_m92274
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:195>
 		bool L_1 = __this->___overrideModifiersNeedToBePressedFirst;
 		if (!L_1)
 		{
@@ -21790,12 +23361,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier_FinishSetup_m92274
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:197>
 		__this->___modifiersOrder = 2;
 		return;
 	}
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:199>
 		CHECKED_LOCAL_INIT(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit,(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		InputSettings_tBA8835B505722A59702A08BCBA46ECF0B0274EEF* L_2;
 		L_2 = InputSystem_get_settings_m8E3E9C0907904CBDBAE96354142AB0A87C7A3B74(NULL);
@@ -21829,10 +23402,11 @@ IL_0029:
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithOneModifier.cs:201>
 		return;
 	}
 }
-// Method Definition Index: 34057
+// Method Definition Index: 34097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier__ctor_m7B7F85E23B5C441609E4155452F6D4AC05E2B639 (ButtonWithOneModifier_t407B77B4960C57B1DEC84F631F91B1E135343222* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21857,7 +23431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithOneModifier__ctor_m7B7F85E23B5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34058
+// Method Definition Index: 34098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithTwoModifiers_ReadValue_m37221E24FA2D2429BABF071D71DA89E255B8CBA9 (ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21866,8 +23440,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithTwoModifiers_ReadValue_m37221
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:171>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = ButtonWithTwoModifiers_ModifiersArePressed_m0713025DE1116397F560856674D56D3D228C781E(__this, L_0, NULL);
@@ -21877,6 +23451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithTwoModifiers_ReadValue_m37221
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:172>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___button;
 		float L_4;
@@ -21886,18 +23461,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithTwoModifiers_ReadValue_m37221
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:174>
 		return (0.0f);
 	}
 }
-// Method Definition Index: 34059
+// Method Definition Index: 34099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ButtonWithTwoModifiers_ModifiersArePressed_m0713025DE1116397F560856674D56D3D228C781E (ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	double V_1 = 0.0;
 	double V_2 = 0.0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:179>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier1;
 		bool L_2;
@@ -21924,6 +23500,7 @@ IL_001c:
 IL_001d:
 	{
 		V_0 = (bool)G_B3_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:181>
 		bool L_6 = V_0;
 		if (!L_6)
 		{
@@ -21938,20 +23515,24 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:183>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_8 = ___0_context;
 		int32_t L_9 = __this->___button;
 		double L_10;
 		L_10 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_8, L_9, NULL);
 		V_1 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:184>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_11 = ___0_context;
 		int32_t L_12 = __this->___modifier1;
 		double L_13;
 		L_13 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_11, L_12, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:185>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_14 = ___0_context;
 		int32_t L_15 = __this->___modifier2;
 		double L_16;
 		L_16 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_14, L_15, NULL);
 		V_2 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:187>
 		double L_17 = V_1;
 		if ((!(((double)L_13) <= ((double)L_17))))
 		{
@@ -21971,22 +23552,23 @@ IL_005b:
 
 IL_005d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:190>
 		bool L_20 = V_0;
 		return L_20;
 	}
 }
-// Method Definition Index: 34060
+// Method Definition Index: 34100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ButtonWithTwoModifiers_EvaluateMagnitude_mFA7A056972DA25A3D63AB79E19E366F3F68DB900 (ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:200>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		float L_1;
 		L_1 = VirtualFuncInvoker1< float, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* >::Invoke(10, __this, L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 34061
+// Method Definition Index: 34101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers_FinishSetup_m72B6515E3E75435A6F0E533DFEEEDCF987315568 (ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21996,12 +23578,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers_FinishSetup_m72B6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit);
-	//<source_info:<no-source>:1>
 	ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* G_B5_0 = NULL;
 	ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* G_B6_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:205>
 		int32_t L_0 = __this->___modifiersOrder;
 		if (L_0)
 		{
@@ -22009,6 +23591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers_FinishSetup_m72B6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:210>
 		bool L_1 = __this->___overrideModifiersNeedToBePressedFirst;
 		if (!L_1)
 		{
@@ -22016,12 +23599,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers_FinishSetup_m72B6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:212>
 		__this->___modifiersOrder = 2;
 		return;
 	}
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:214>
 		CHECKED_LOCAL_INIT(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit,(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		InputSettings_tBA8835B505722A59702A08BCBA46ECF0B0274EEF* L_2;
 		L_2 = InputSystem_get_settings_m8E3E9C0907904CBDBAE96354142AB0A87C7A3B74(NULL);
@@ -22055,10 +23640,11 @@ IL_0029:
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/ButtonWithTwoModifiers.cs:216>
 		return;
 	}
 }
-// Method Definition Index: 34062
+// Method Definition Index: 34102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers__ctor_m200626B0BEBB78BC03D64F561D3727DE1D2D5325 (ButtonWithTwoModifiers_tCA30378981527D0F306883EABED0657FA5FE7C59* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22083,29 +23669,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ButtonWithTwoModifiers__ctor_m200626B0BE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34063
+// Method Definition Index: 34103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* OneModifierComposite_get_valueType_m5E2ABFE018FE89563F657E18C3DCB5EEA8BF2673 (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:79>
 		Type_t* L_0 = __this->___m_ValueType;
 		return L_0;
 	}
 }
-// Method Definition Index: 34064
+// Method Definition Index: 34104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OneModifierComposite_get_valueSizeInBytes_m910E77B6AB3AAF8E47F0DA92CD16C47784E66A1C (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:84>
 		int32_t L_0 = __this->___m_ValueSizeInBytes;
 		return L_0;
 	}
 }
-// Method Definition Index: 34065
+// Method Definition Index: 34105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float OneModifierComposite_EvaluateMagnitude_mA42D5A4588ED01010B8642529A70E665BB9C6923 (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:173>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = OneModifierComposite_ModifierIsPressed_m25EEA39878124B169F67C7A2752EBD7890F44C48(__this, L_0, NULL);
@@ -22115,6 +23701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float OneModifierComposite_EvaluateMagnitude_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:174>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___binding;
 		float L_4;
@@ -22124,14 +23711,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float OneModifierComposite_EvaluateMagnitude_
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:175>
 		return (0.0f);
 	}
 }
-// Method Definition Index: 34066
+// Method Definition Index: 34106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_ReadValue_mFFCA6F249ACC7FB1137FC8DC42FEF8893AF5764B (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, void* ___1_buffer, int32_t ___2_bufferSize, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:181>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = OneModifierComposite_ModifierIsPressed_m25EEA39878124B169F67C7A2752EBD7890F44C48(__this, L_0, NULL);
@@ -22141,6 +23729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_ReadValue_mFFCA6F24
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:182>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___binding;
 		void* L_4 = ___1_buffer;
@@ -22151,25 +23740,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_ReadValue_mFFCA6F24
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:184>
 		void* L_6 = ___1_buffer;
 		int32_t L_7 = __this->___m_ValueSizeInBytes;
 		int64_t L_8 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_7,NULL));
 		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:185>
 		return;
 	}
 }
-// Method Definition Index: 34067
+// Method Definition Index: 34107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OneModifierComposite_ModifierIsPressed_m25EEA39878124B169F67C7A2752EBD7890F44C48 (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	double V_1 = 0.0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:189>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier;
 		bool L_2;
 		L_2 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:192>
 		bool L_3 = V_0;
 		if (!L_3)
 		{
@@ -22191,26 +23783,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OneModifierComposite_ModifierIsPressed_m
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:194>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_6 = ___0_context;
 		int32_t L_7 = __this->___binding;
 		double L_8;
 		L_8 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_6, L_7, NULL);
 		V_1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:195>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_9 = ___0_context;
 		int32_t L_10 = __this->___modifier;
 		double L_11;
 		L_11 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_9, L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:197>
 		double L_12 = V_1;
 		return (bool)((((int32_t)((!(((double)L_11) <= ((double)L_12)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:200>
 		bool L_13 = V_0;
 		return L_13;
 	}
 }
-// Method Definition Index: 34068
+// Method Definition Index: 34108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_FinishSetup_m91EE0D3C7261D70C6C72173F1F18650A9C007620 (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22220,18 +23816,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_FinishSetup_m91EE0D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit);
-	//<source_info:<no-source>:1>
 	OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* G_B5_0 = NULL;
 	OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* G_B6_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:206>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___binding;
 		Type_t** L_2 = (Type_t**)(&__this->___m_ValueType);
 		int32_t* L_3 = (int32_t*)(&__this->___m_ValueSizeInBytes);
 		bool* L_4 = (bool*)(&__this->___m_BindingIsButton);
 		OneModifierComposite_DetermineValueTypeAndSize_m872B0A8E5DEA6864048B0D08DE31FFBA40C442AA(L_0, L_1, L_2, L_3, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:208>
 		int32_t L_5 = __this->___modifiersOrder;
 		if (L_5)
 		{
@@ -22239,6 +23836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_FinishSetup_m91EE0D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:213>
 		bool L_6 = __this->___overrideModifiersNeedToBePressedFirst;
 		if (!L_6)
 		{
@@ -22246,12 +23844,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_FinishSetup_m91EE0D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:215>
 		__this->___modifiersOrder = 2;
 		return;
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:217>
 		CHECKED_LOCAL_INIT(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit,(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		InputSettings_tBA8835B505722A59702A08BCBA46ECF0B0274EEF* L_7;
 		L_7 = InputSystem_get_settings_m8E3E9C0907904CBDBAE96354142AB0A87C7A3B74(NULL);
@@ -22285,14 +23885,15 @@ IL_0047:
 
 IL_004c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:219>
 		return;
 	}
 }
-// Method Definition Index: 34069
+// Method Definition Index: 34109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OneModifierComposite_ReadValueAsObject_mE7F10A702C1FC6CF14A127CB653733BE056C445B (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:223>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier;
 		bool L_2;
@@ -22303,6 +23904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OneModifierComposite_ReadValue
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:224>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_3 = ___0_context;
 		int32_t L_4 = __this->___binding;
 		RuntimeObject* L_5;
@@ -22312,10 +23914,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OneModifierComposite_ReadValue
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:225>
 		return NULL;
 	}
 }
-// Method Definition Index: 34070
+// Method Definition Index: 34110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_DetermineValueTypeAndSize_m872B0A8E5DEA6864048B0D08DE31FFBA40C442AA (InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, int32_t ___1_part, Type_t** ___2_valueType, int32_t* ___3_valueSizeInBytes, bool* ___4_isButton, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22330,18 +23933,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite_DetermineValueTypeA
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	PartBinding_tB263B939F5CC92F02FD1C8892A194F9BC8A53D38 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	Type_t* V_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:230>
 		int32_t* L_0 = ___3_valueSizeInBytes;
 		*(L_0) = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:231>
 		bool* L_1 = ___4_isButton;
 		*(((int8_t*)L_1)) = ((int8_t)1);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:233>
 		V_0 = (Type_t*)NULL;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:234>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		RuntimeObject* L_3;
 		L_3 = InputBindingCompositeContext_get_controls_m142FECF8374D6E0E3B012C8D376AB913E9634C69(L_2, NULL);
@@ -22383,11 +23989,13 @@ IL_009a:
 
 IL_0017_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:234>
 				RuntimeObject* L_7 = V_1;
 				NullCheck(L_7);
 				PartBinding_tB263B939F5CC92F02FD1C8892A194F9BC8A53D38 L_8;
 				L_8 = InterfaceFuncInvoker0< PartBinding_tB263B939F5CC92F02FD1C8892A194F9BC8A53D38 >::Invoke(0, IEnumerator_1_t5AFCED6452B2551E59D8997046D5F19C8F731FB3_il2cpp_TypeInfo_var, L_7);
 				V_2 = L_8;
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:236>
 				int32_t L_9;
 				L_9 = PartBinding_get_part_m93F95BE7AAA2BF480FBD669060C2D1920D5B8943_inline((&V_2), NULL);
 				int32_t L_10 = ___1_part;
@@ -22397,12 +24005,14 @@ IL_0017_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:239>
 				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_11;
 				L_11 = PartBinding_get_control_m96F4C9715F4976504BB4B9BC15D9869E66DDB4F9_inline((&V_2), NULL);
 				NullCheck(L_11);
 				Type_t* L_12;
 				L_12 = VirtualFuncInvoker0< Type_t* >::Invoke(4, L_11);
 				V_3 = L_12;
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:240>
 				Type_t* L_13 = V_0;
 				CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_14;
@@ -22426,6 +24036,7 @@ IL_0017_1:
 
 IL_0047_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:241>
 				Type_t* L_18 = V_3;
 				V_0 = L_18;
 				goto IL_005f_1;
@@ -22433,6 +24044,7 @@ IL_0047_1:
 
 IL_004b_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:242>
 				Type_t* L_19 = V_0;
 				Type_t* L_20 = V_3;
 				NullCheck(L_19);
@@ -22444,6 +24056,7 @@ IL_004b_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:243>
 				RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_22 = { reinterpret_cast<intptr_t> (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_0_0_0_var) };
 				CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				Type_t* L_23;
@@ -22453,6 +24066,7 @@ IL_004b_1:
 
 IL_005f_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:245>
 				int32_t* L_24 = ___3_valueSizeInBytes;
 				InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_25;
 				L_25 = PartBinding_get_control_m96F4C9715F4976504BB4B9BC15D9869E66DDB4F9_inline((&V_2), NULL);
@@ -22465,6 +24079,7 @@ IL_005f_1:
 				int32_t L_29;
 				L_29 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_26, L_28, NULL);
 				*(L_24) = L_29;
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:248>
 				bool* L_30 = ___4_isButton;
 				bool* L_31 = ___4_isButton;
 				int32_t L_32 = ((int32_t)*(((uint8_t*)L_31)));
@@ -22478,6 +24093,7 @@ IL_005f_1:
 
 IL_0087_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:234>
 				RuntimeObject* L_35 = V_1;
 				NullCheck(L_35);
 				bool L_36;
@@ -22503,14 +24119,16 @@ IL_0087_1:
 
 IL_009b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:251>
 		Type_t** L_37 = ___2_valueType;
 		Type_t* L_38 = V_0;
 		*(((RuntimeObject**)L_37)) = ((RuntimeObject*)L_38);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_37), (void*)((RuntimeObject*)L_38));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/OneModifierComposite.cs:252>
 		return;
 	}
 }
-// Method Definition Index: 34071
+// Method Definition Index: 34111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite__ctor_mB03D8DE49D44A7C6FF0AB59B5CF4F35E2F6C7A26 (OneModifierComposite_tC18745AC641308E913620A321BF1CCE00D60E55B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22535,29 +24153,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneModifierComposite__ctor_mB03D8DE49D44
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34072
+// Method Definition Index: 34112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* TwoModifiersComposite_get_valueType_mD7C59304C3F9F7C9A49C29F705E500781CAE6125 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:169>
 		Type_t* L_0 = __this->___m_ValueType;
 		return L_0;
 	}
 }
-// Method Definition Index: 34073
+// Method Definition Index: 34113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TwoModifiersComposite_get_valueSizeInBytes_m534C8107DAC6BC8F0DCCE80128D5BDB13F4F662A (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:174>
 		int32_t L_0 = __this->___m_ValueSizeInBytes;
 		return L_0;
 	}
 }
-// Method Definition Index: 34074
+// Method Definition Index: 34114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TwoModifiersComposite_EvaluateMagnitude_mBAC0B38247A658D8487B23A3BBD54CC8DFD37314 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:182>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = TwoModifiersComposite_ModifiersArePressed_m0D7D12C3139BE7B2CDB1DBDB3C2A59AE584F49C8(__this, L_0, NULL);
@@ -22567,6 +24185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TwoModifiersComposite_EvaluateMagnitude
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:183>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___binding;
 		float L_4;
@@ -22576,14 +24195,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TwoModifiersComposite_EvaluateMagnitude
 
 IL_0016:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:184>
 		return (0.0f);
 	}
 }
-// Method Definition Index: 34075
+// Method Definition Index: 34115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_ReadValue_mD57B7904321CE14F2796449A3A7E832FE27459B4 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, void* ___1_buffer, int32_t ___2_bufferSize, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:190>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		bool L_1;
 		L_1 = TwoModifiersComposite_ModifiersArePressed_m0D7D12C3139BE7B2CDB1DBDB3C2A59AE584F49C8(__this, L_0, NULL);
@@ -22593,6 +24213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_ReadValue_mD57B790
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:191>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___binding;
 		void* L_4 = ___1_buffer;
@@ -22603,22 +24224,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_ReadValue_mD57B790
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:193>
 		void* L_6 = ___1_buffer;
 		int32_t L_7 = __this->___m_ValueSizeInBytes;
 		int64_t L_8 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_7,NULL));
 		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:194>
 		return;
 	}
 }
-// Method Definition Index: 34076
+// Method Definition Index: 34116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TwoModifiersComposite_ModifiersArePressed_m0D7D12C3139BE7B2CDB1DBDB3C2A59AE584F49C8 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	double V_1 = 0.0;
 	double V_2 = 0.0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:198>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier1;
 		bool L_2;
@@ -22645,6 +24268,7 @@ IL_001c:
 IL_001d:
 	{
 		V_0 = (bool)G_B3_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:201>
 		bool L_6 = V_0;
 		if (!L_6)
 		{
@@ -22666,20 +24290,24 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:203>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_9 = ___0_context;
 		int32_t L_10 = __this->___binding;
 		double L_11;
 		L_11 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_9, L_10, NULL);
 		V_1 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:204>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_12 = ___0_context;
 		int32_t L_13 = __this->___modifier1;
 		double L_14;
 		L_14 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_12, L_13, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:205>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_15 = ___0_context;
 		int32_t L_16 = __this->___modifier2;
 		double L_17;
 		L_17 = InputBindingCompositeContext_GetPressTime_mA919F3E37F086C2BFEEB6EB17A75B1A6CFF2E58A(L_15, L_16, NULL);
 		V_2 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:207>
 		double L_18 = V_1;
 		if ((!(((double)L_14) <= ((double)L_18))))
 		{
@@ -22699,11 +24327,12 @@ IL_0063:
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:210>
 		bool L_21 = V_0;
 		return L_21;
 	}
 }
-// Method Definition Index: 34077
+// Method Definition Index: 34117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_FinishSetup_mE13073D787D428DF4B1DD76A525F543D266CBF38 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22713,18 +24342,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_FinishSetup_mE1307
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit);
-	//<source_info:<no-source>:1>
 	TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* G_B5_0 = NULL;
 	TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* G_B4_0 = NULL;
 	int32_t G_B6_0 = 0;
 	TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* G_B6_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:216>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___binding;
 		Type_t** L_2 = (Type_t**)(&__this->___m_ValueType);
 		int32_t* L_3 = (int32_t*)(&__this->___m_ValueSizeInBytes);
 		bool* L_4 = (bool*)(&__this->___m_BindingIsButton);
 		OneModifierComposite_DetermineValueTypeAndSize_m872B0A8E5DEA6864048B0D08DE31FFBA40C442AA(L_0, L_1, L_2, L_3, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:218>
 		int32_t L_5 = __this->___modifiersOrder;
 		if (L_5)
 		{
@@ -22732,6 +24362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_FinishSetup_mE1307
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:223>
 		bool L_6 = __this->___overrideModifiersNeedToBePressedFirst;
 		if (!L_6)
 		{
@@ -22739,12 +24370,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite_FinishSetup_mE1307
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:225>
 		__this->___modifiersOrder = 2;
 		return;
 	}
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:227>
 		CHECKED_LOCAL_INIT(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_StaticInit,(InputSystem_t4120CA4FE7DCFD56AF9391933FC3F1F485350164_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		InputSettings_tBA8835B505722A59702A08BCBA46ECF0B0274EEF* L_7;
 		L_7 = InputSystem_get_settings_m8E3E9C0907904CBDBAE96354142AB0A87C7A3B74(NULL);
@@ -22778,14 +24411,15 @@ IL_0047:
 
 IL_004c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:229>
 		return;
 	}
 }
-// Method Definition Index: 34078
+// Method Definition Index: 34118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TwoModifiersComposite_ReadValueAsObject_m167D7477D6B669FF931EF962102B39F44305BFAE (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:233>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		int32_t L_1 = __this->___modifier1;
 		bool L_2;
@@ -22806,6 +24440,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TwoModifiersComposite_ReadValu
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:234>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_6 = ___0_context;
 		int32_t L_7 = __this->___binding;
 		RuntimeObject* L_8;
@@ -22815,10 +24450,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TwoModifiersComposite_ReadValu
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/TwoModifiersComposite.cs:235>
 		return NULL;
 	}
 }
-// Method Definition Index: 34079
+// Method Definition Index: 34119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite__ctor_m46086F35D8EE4E52A60DB087F8C7D5E5AA3CB880 (TwoModifiersComposite_t7B84C109D0750D4F515629DD0D3D5C6373F42CA3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22843,7 +24479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TwoModifiersComposite__ctor_m46086F35D8E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34080
+// Method Definition Index: 34120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2Composite_ReadValue_m32E400A5EEBEDD51B029B08B7E35777A91A85439 (Vector2Composite_tCAE11D025FE085E66E963DCCD6559D042A713908* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22852,7 +24488,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	bool V_2 = false;
@@ -22863,8 +24498,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 	bool G_B4_0 = false;
 	bool G_B3_0 = false;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:124>
 		int32_t L_0 = __this->___mode;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:126>
 		int32_t L_1 = V_0;
 		if ((!(((uint32_t)L_1) == ((uint32_t)2))))
 		{
@@ -22872,25 +24509,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:128>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_2 = ___0_context;
 		int32_t L_3 = __this->___up;
 		float L_4;
 		L_4 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_2, L_3, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:129>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_5 = ___0_context;
 		int32_t L_6 = __this->___down;
 		float L_7;
 		L_7 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_5, L_6, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_4 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:130>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_8 = ___0_context;
 		int32_t L_9 = __this->___left;
 		float L_10;
 		L_10 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_8, L_9, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_5 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:131>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_11 = ___0_context;
 		int32_t L_12 = __this->___right;
 		float L_13;
 		L_13 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_11, L_12, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_6 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:133>
 		float L_14 = V_4;
 		float L_15 = V_5;
 		float L_16 = V_6;
@@ -22901,25 +24543,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 
 IL_004d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:136>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_18 = ___0_context;
 		int32_t L_19 = __this->___up;
 		bool L_20;
 		L_20 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_18, L_19, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:137>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_21 = ___0_context;
 		int32_t L_22 = __this->___down;
 		bool L_23;
 		L_23 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_21, L_22, NULL);
 		V_1 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:138>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_24 = ___0_context;
 		int32_t L_25 = __this->___left;
 		bool L_26;
 		L_26 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_24, L_25, NULL);
 		V_2 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:139>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_27 = ___0_context;
 		int32_t L_28 = __this->___right;
 		bool L_29;
 		L_29 = InputBindingCompositeContext_ReadValueAsButton_mD3F30463AD217008C8DC0F42BA59BDC8EB37D0DB(L_27, L_28, NULL);
 		V_3 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:144>
 		bool L_30 = __this->___normalize;
 		if (L_30)
 		{
@@ -22929,12 +24576,14 @@ IL_004d:
 		G_B3_0 = L_20;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:145>
 		V_0 = 1;
 		G_B4_0 = G_B3_0;
 	}
 
 IL_008a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:148>
 		bool L_31 = V_1;
 		bool L_32 = V_2;
 		bool L_33 = V_3;
@@ -22944,27 +24593,28 @@ IL_008a:
 		return L_35;
 	}
 }
-// Method Definition Index: 34081
+// Method Definition Index: 34121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Vector2Composite_EvaluateMagnitude_m019D431241F2FA113EB0CF79D0092315AA5942CE (Vector2Composite_tCAE11D025FE085E66E963DCCD6559D042A713908* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:154>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = VirtualFuncInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* >::Invoke(10, __this, L_0);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:155>
 		float L_2;
 		L_2 = Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline((&V_0), NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 34082
+// Method Definition Index: 34122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Composite__ctor_m1625F6C3829296D1C12B55EF496E38EDC8D05006 (Vector2Composite_tCAE11D025FE085E66E963DCCD6559D042A713908* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector2Composite.cs:79>
 		__this->___normalize = (bool)1;
 		InputBindingComposite_1__ctor_m7A3EC8A3F30D4FD3E13C1FDD38CFB5B41B461545(__this, NULL);
 		return;
@@ -22986,7 +24636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Composite__ctor_m1625F6C3829296D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34083
+// Method Definition Index: 34123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3Composite_ReadValue_m6D1BA73F518C68CDF4AEDAF1A48BA2F7ABF59AE1 (Vector3Composite_t014892920D73110CD43E6CC997E0FAA5860A62E0* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22995,7 +24645,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -23016,6 +24665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	float G_B17_0 = 0.0f;
 	float G_B20_0 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:103>
 		int32_t L_0 = __this->___mode;
 		if (L_0)
 		{
@@ -23023,35 +24673,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:105>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_1 = ___0_context;
 		int32_t L_2 = __this->___up;
 		float L_3;
 		L_3 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_1, L_2, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:106>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_4 = ___0_context;
 		int32_t L_5 = __this->___down;
 		float L_6;
 		L_6 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_4, L_5, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:107>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_7 = ___0_context;
 		int32_t L_8 = __this->___left;
 		float L_9;
 		L_9 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_7, L_8, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_2 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:108>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_10 = ___0_context;
 		int32_t L_11 = __this->___right;
 		float L_12;
 		L_12 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_10, L_11, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:109>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_13 = ___0_context;
 		int32_t L_14 = __this->___forward;
 		float L_15;
 		L_15 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_13, L_14, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_3 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:110>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_16 = ___0_context;
 		int32_t L_17 = __this->___backward;
 		float L_18;
 		L_18 = InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648(L_16, L_17, InputBindingCompositeContext_ReadValue_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m633155685894F37EA0AE034D68AE0635EF444648_RuntimeMethod_var);
 		V_4 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:112>
 		float L_19 = V_2;
 		float L_20 = V_0;
 		float L_21 = V_1;
@@ -23065,6 +24722,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:116>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_25 = ___0_context;
 		int32_t L_26 = __this->___up;
 		bool L_27;
@@ -23087,6 +24745,7 @@ IL_007a:
 IL_007f:
 	{
 		V_5 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:117>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_28 = ___0_context;
 		int32_t L_29 = __this->___down;
 		bool L_30;
@@ -23109,6 +24768,7 @@ IL_0096:
 IL_009b:
 	{
 		V_6 = G_B8_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:118>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_31 = ___0_context;
 		int32_t L_32 = __this->___left;
 		bool L_33;
@@ -23131,6 +24791,7 @@ IL_00b2:
 IL_00b7:
 	{
 		V_7 = G_B11_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:119>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_34 = ___0_context;
 		int32_t L_35 = __this->___right;
 		bool L_36;
@@ -23153,6 +24814,7 @@ IL_00ce:
 IL_00d3:
 	{
 		V_8 = G_B14_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:120>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_37 = ___0_context;
 		int32_t L_38 = __this->___forward;
 		bool L_39;
@@ -23175,6 +24837,7 @@ IL_00ea:
 IL_00ef:
 	{
 		V_9 = G_B17_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:121>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_40 = ___0_context;
 		int32_t L_41 = __this->___backward;
 		bool L_42;
@@ -23197,6 +24860,7 @@ IL_0106:
 IL_010b:
 	{
 		V_10 = G_B20_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:123>
 		float L_43 = V_7;
 		float L_44 = V_8;
 		float L_45 = V_5;
@@ -23204,6 +24868,7 @@ IL_010b:
 		float L_47 = V_9;
 		float L_48 = V_10;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_11), ((float)il2cpp_codegen_add(L_43, L_44)), ((float)il2cpp_codegen_add(L_45, L_46)), ((float)il2cpp_codegen_add(L_47, L_48)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:125>
 		int32_t L_49 = __this->___mode;
 		if ((!(((uint32_t)L_49) == ((uint32_t)1))))
 		{
@@ -23211,6 +24876,7 @@ IL_010b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:126>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
 		L_50 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_11), NULL);
 		V_11 = L_50;
@@ -23218,27 +24884,29 @@ IL_010b:
 
 IL_0135:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:128>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_11;
 		return L_51;
 	}
 }
-// Method Definition Index: 34084
+// Method Definition Index: 34124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Vector3Composite_EvaluateMagnitude_m39F9A72560A778CFF59BB04B02852174FFD8F957 (Vector3Composite_t014892920D73110CD43E6CC997E0FAA5860A62E0* __this, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* ___0_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:135>
 		InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* L_0 = ___0_context;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
 		L_1 = VirtualFuncInvoker1< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, InputBindingCompositeContext_t961CAA1DF29D7D4E0AE0AEF22400B285E17B1390* >::Invoke(10, __this, L_0);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/Composites/Vector3Composite.cs:136>
 		float L_2;
 		L_2 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_0), NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 34085
+// Method Definition Index: 34125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Composite__ctor_m7411C64277DE74720952DC246F08B6970AB6F5DD (Vector3Composite_t014892920D73110CD43E6CC997E0FAA5860A62E0* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -23263,63 +24931,67 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3Composite__ctor_m7411C64277DE7472
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 34086
+// Method Definition Index: 34126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SampleFrequencyCalculator__ctor_mFC0C981C7D16F99D4BE8629692EA42AFB360E9E5 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, float ___0_targetFrequency, double ___1_realtimeSinceStartup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:15>
 		float L_0 = ___0_targetFrequency;
 		SampleFrequencyCalculator_set_targetFrequency_m5C9C189395BF81AF093FC0B3AA3B4B3451F83796_inline(__this, L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:16>
 		__this->___m_SampleCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:17>
 		SampleFrequencyCalculator_set_frequency_m57646D030EE810C64AB8E041112CEF1E1170ECB9_inline(__this, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:18>
 		double L_1 = ___1_realtimeSinceStartup;
 		__this->___m_LastUpdateTime = L_1;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 34087
+// Method Definition Index: 34127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SampleFrequencyCalculator_get_targetFrequency_mBFFBC93F691EFBFD6F2F655DD6A88B8A3B6BA013 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:21>
 		float L_0 = __this->___U3CtargetFrequencyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 34088
+// Method Definition Index: 34128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_set_targetFrequency_m5C9C189395BF81AF093FC0B3AA3B4B3451F83796 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:21>
 		float L_0 = ___0_value;
 		__this->___U3CtargetFrequencyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 34089
+// Method Definition Index: 34129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SampleFrequencyCalculator_get_frequency_mBADC20906701E18082B8E0EB05164ECB56CF23D9 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:22>
 		float L_0 = __this->___U3CfrequencyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 34090
+// Method Definition Index: 34130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_set_frequency_m57646D030EE810C64AB8E041112CEF1E1170ECB9 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:22>
 		float L_0 = ___0_value;
 		__this->___U3CfrequencyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 34091
+// Method Definition Index: 34131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_ProcessSample_mCA606CB6D52E3D92C33D19C91BDC42F980368573 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 ___0_eventPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:29>
 		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_0 = ___0_eventPtr;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		InputEventPtr_tC2A58521C9AFB479CC88789D5E0797D817C721C0 L_2;
@@ -23332,20 +25004,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_ProcessSample_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:30>
 		int32_t L_4 = __this->___m_SampleCount;
 		__this->___m_SampleCount = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_001d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 34092
+// Method Definition Index: 34132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SampleFrequencyCalculator_Update_mAE08DDD5611304CE2F17D828A9E7BDEE19A61AE8 (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:33>
 		double L_0;
 		L_0 = Time_get_realtimeSinceStartupAsDouble_m0CACE59E6CF8330D285551AE87951FF6749975B0(NULL);
 		bool L_1;
@@ -23353,15 +25027,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SampleFrequencyCalculator_Update_mAE08DD
 		return L_1;
 	}
 }
-// Method Definition Index: 34093
+// Method Definition Index: 34133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SampleFrequencyCalculator_Update_m2E66874BDF7633F10EEA268384BD9AFD40625F7C (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, double ___0_realtimeSinceStartup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:37>
 		double L_0 = ___0_realtimeSinceStartup;
 		double L_1 = __this->___m_LastUpdateTime;
 		V_0 = ((double)il2cpp_codegen_subtract(L_0, L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:38>
 		double L_2 = V_0;
 		if ((!(((double)L_2) < ((double)(1.0)))))
 		{
@@ -23369,19 +25044,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SampleFrequencyCalculator_Update_m2E6687
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:39>
 		return (bool)0;
 	}
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:41>
 		double L_3 = ___0_realtimeSinceStartup;
 		__this->___m_LastUpdateTime = L_3;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:42>
 		int32_t L_4 = __this->___m_SampleCount;
 		double L_5 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_4,NULL));
 		double L_6 = V_0;
 		float L_7 = (il2cpp_codegen_conv<float,double,double,false,false>(((double)(L_5/L_6)),NULL));
 		SampleFrequencyCalculator_set_frequency_m57646D030EE810C64AB8E041112CEF1E1170ECB9_inline(__this, L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:43>
 		__this->___m_SampleCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:45>
 		return (bool)1;
 	}
 }
@@ -23476,11 +25156,11 @@ IL_0017:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 48609
+// Method Definition Index: 48652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:282>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -23488,11 +25168,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
 	}
 }
-// Method Definition Index: 48478
+// Method Definition Index: 48521
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:688>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -23502,11 +25182,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 46304
+// Method Definition Index: 46344
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 ProfilerMarker_Auto_m133FA724EB95D16187B37D2C8A501D7E989B1F8D_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:162>
 		intptr_t L_0 = __this->___m_Ptr;
 		AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -23514,11 +25194,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AutoScope_tFB983697E28885CB10FFDB
 		return L_1;
 	}
 }
-// Method Definition Index: 46308
+// Method Definition Index: 46348
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope_Dispose_mED763F3F51261EF8FB79DB32CD06E0A3F6C40481_inline (AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:153>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -23528,12 +25208,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope_Dispose_mED763F3F5
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:154>
 		intptr_t L_2 = __this->___m_Ptr;
 		ProfilerUnsafeUtility_EndSample_mFDB4EFB160A9CB817D2F8ED21B88693616B27409(L_2, NULL);
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:155>
 		return;
 	}
 }
@@ -23544,11 +25226,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 33623
+// Method Definition Index: 33663
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DisplayStringFormatAttribute_set_formatString_mBAA0AC2BE26A8D0186624C1D8821D5D0C6110F74_inline (DisplayStringFormatAttribute_t3C53E0C127ADC7CED74D9E4B13A6F1804577D89B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/DisplayStringFormatAttribute.cs:15>
 		String_t* L_0 = ___0_value;
 		__this->___U3CformatStringU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CformatStringU3Ek__BackingField), (void*)L_0);
@@ -23564,41 +25246,42 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 33626
+// Method Definition Index: 33666
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FourCC__ctor_mE761C8779BB6DC85BA1662DC9ECEC39D62ED9A56_inline (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, int32_t ___0_code, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:31>
 		int32_t L_0 = ___0_code;
 		__this->___m_Code = L_0;
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 33632
+// Method Definition Index: 33672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FourCC_Equals_m9B183615F19C23E5494CAD8C456F25C7F5297834_inline (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:115>
 		int32_t L_0 = __this->___m_Code;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_1 = ___0_other;
 		int32_t L_2 = L_1.___m_Code;
 		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
 	}
 }
-// Method Definition Index: 33634
+// Method Definition Index: 33674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t FourCC_GetHashCode_m257C85593E1E203C50D4FADCB73ED1D7E40A26C0_inline (FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:137>
 		int32_t L_0 = __this->___m_Code;
 		return L_0;
 	}
 }
-// Method Definition Index: 33630
+// Method Definition Index: 33670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED FourCC_op_Implicit_mFEE14A923AACEE90FAAC5234C718CD1B20690F61_inline (int32_t ___0_i, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/FourCC.cs:93>
 		int32_t L_0 = ___0_i;
 		FourCC_tA6CAA4015BC25A7F1053B6C512202D57A9C994ED L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -23606,16 +25289,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FourCC_tA6CAA4015BC25A7F1053B6C51
 		return L_1;
 	}
 }
-// Method Definition Index: 34031
+// Method Definition Index: 34071
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Substring_get_length_m55986408214CA7DBD05548C1E226DC2E4D6E78FC_inline (Substring_t2E16755269E6716C22074D6BC0A9099915E67849* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/Substring.cs:173>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 33810
+// Method Definition Index: 33850
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_mE629167A20513BA6F12F46340969A248EA4C8725_inline (double ___0_a, double ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23625,8 +25308,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:41>
 		double L_0 = ___1_b;
 		double L_1 = ___0_a;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -23645,11 +25328,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NumberHelpers_Approximately_
 		return (bool)((((double)L_2) < ((double)L_8))? 1 : 0);
 	}
 }
-// Method Definition Index: 48580
+// Method Definition Index: 48623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:392>
 		float L_0 = ___1_b;
 		float L_1 = ___0_a;
 		float L_2;
@@ -23699,11 +25382,11 @@ IL_002d:
 		return ((int32_t)(L_6^L_8));
 	}
 }
-// Method Definition Index: 33813
+// Method Definition Index: 33853
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NumberHelpers_UIntToNormalizedFloat_m7AC854D977290A07F9778706649DBE5CA4608189_inline (uint32_t ___0_value, uint32_t ___1_minValue, uint32_t ___2_maxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:69>
 		uint32_t L_0 = ___0_value;
 		uint32_t L_1 = ___1_minValue;
 		if ((!(((uint32_t)L_0) <= ((uint32_t)L_1))))
@@ -23712,11 +25395,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NumberHelpers_UIntToNormali
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:70>
 		return (0.0f);
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:71>
 		uint32_t L_2 = ___0_value;
 		uint32_t L_3 = ___2_maxValue;
 		if ((!(((uint32_t)L_2) >= ((uint32_t)L_3))))
@@ -23725,11 +25410,13 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:72>
 		return (1.0f);
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:74>
 		uint32_t L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_4,NULL));
 		double L_6 = (il2cpp_codegen_conv<double,double,double,false,false>(L_5,NULL));
@@ -23746,11 +25433,11 @@ IL_0014:
 		return L_16;
 	}
 }
-// Method Definition Index: 33814
+// Method Definition Index: 33854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t NumberHelpers_NormalizedFloatToUInt_m83A3FB82B0A6D8684366FE38FF074756D652A6AC_inline (float ___0_value, uint32_t ___1_uintMinValue, uint32_t ___2_uintMaxValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:80>
 		float L_0 = ___0_value;
 		if ((!(((float)L_0) <= ((float)(0.0f)))))
 		{
@@ -23758,12 +25445,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t NumberHelpers_Normalized
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:81>
 		uint32_t L_1 = ___1_uintMinValue;
 		return L_1;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:82>
 		float L_2 = ___0_value;
 		if ((!(((float)L_2) >= ((float)(1.0f)))))
 		{
@@ -23771,12 +25460,14 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:83>
 		uint32_t L_3 = ___2_uintMaxValue;
 		return L_3;
 	}
 
 IL_0014:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:84>
 		float L_4 = ___0_value;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		uint32_t L_6 = ___2_uintMaxValue;
@@ -23792,15 +25483,16 @@ IL_0014:
 		return L_15;
 	}
 }
-// Method Definition Index: 33809
+// Method Definition Index: 33849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t NumberHelpers_AlignToMultipleOf_m44B66C972BC1F508B9022564F265D1AA6A001AAE_inline (uint32_t ___0_number, uint32_t ___1_alignment, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:31>
 		uint32_t L_0 = ___0_number;
 		uint32_t L_1 = ___1_alignment;
 		V_0 = ((int32_t)((uint32_t)(int32_t)L_0%(uint32_t)(int32_t)L_1));
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:32>
 		uint32_t L_2 = V_0;
 		if (L_2)
 		{
@@ -23808,140 +25500,148 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t NumberHelpers_AlignToMul
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:33>
 		uint32_t L_3 = ___0_number;
 		return L_3;
 	}
 
 IL_0009:
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NumberHelpers.cs:35>
 		uint32_t L_4 = ___0_number;
 		uint32_t L_5 = ___1_alignment;
 		uint32_t L_6 = V_0;
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add((int32_t)L_4, (int32_t)L_5)), (int32_t)L_6));
 	}
 }
-// Method Definition Index: 33775
+// Method Definition Index: 33815
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 NameAndParameters_get_parameters_m95955C020AC036867502A12AA64D4EB5F5B61135_inline (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:20>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_0 = __this->___U3CparametersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33773
+// Method Definition Index: 33813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* NameAndParameters_get_name_m192631DA1AC9E80863E085B954EC65185AB999BB_inline (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:19>
 		String_t* L_0 = __this->___U3CnameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33774
+// Method Definition Index: 33814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NameAndParameters_set_name_m2801F82D305182583BDF540F3542136507DC8F6B_inline (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:19>
 		String_t* L_0 = ___0_value;
 		__this->___U3CnameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CnameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 33776
+// Method Definition Index: 33816
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NameAndParameters_set_parameters_m503C9C51BCCF48E06523966533CA3F490E03D668_inline (NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01* __this, ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NameAndParameters.cs:20>
 		ReadOnlyArray_1_t4A15F7D15ACB297B45A08889D51E4CACEAD4EDF9 L_0 = ___0_value;
 		__this->___U3CparametersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CparametersU3Ek__BackingField))->___m_Array), (void*)NULL);
 		return;
 	}
 }
-// Method Definition Index: 33791
+// Method Definition Index: 33831
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 NamedValue_get_value_m511BD4B70448C88B98FE3CCC7483DA07AAC2BBAD_inline (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:22>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = __this->___U3CvalueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33875
+// Method Definition Index: 33915
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PrimitiveValue_get_type_m5E879D643209154FA8B68A45366EB969221CF4F4_inline (PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/PrimitiveValue.cs:42>
 		int32_t L_0 = __this->___m_Type;
 		return L_0;
 	}
 }
-// Method Definition Index: 33789
+// Method Definition Index: 33829
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* NamedValue_get_name_m45E9C3490890CE9E140EFCF1A33781E0939A884F_inline (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:17>
 		String_t* L_0 = __this->___U3CnameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33790
+// Method Definition Index: 33830
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NamedValue_set_name_mCF3BCACF7F87CF0C64AB3E4547BA5876ADF1940C_inline (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:17>
 		String_t* L_0 = ___0_value;
 		__this->___U3CnameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CnameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 33792
+// Method Definition Index: 33832
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NamedValue_set_value_mD96CEA0EB28C32139F47AEF613FE40B6DD7A5D7D_inline (NamedValue_t1D89B1ACD11D2B5284666865014E67683742B8ED* __this, PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/NamedValue.cs:22>
 		PrimitiveValue_t1CC37566F40746757D5E3F87474A05909D85C2D4 L_0 = ___0_value;
 		__this->___U3CvalueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 29893
+// Method Definition Index: 29933
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t InputDevice_get_deviceId_mC65E69E6117B78DB2F4963F5CF9BF031488AD588_inline (InputDevice_t8BCF67533E872A75779C24C93D1D7085B72D364B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/InputDevice.cs:355>
 		int32_t L_0 = __this->___m_DeviceId;
 		return L_0;
 	}
 }
-// Method Definition Index: 47062
+// Method Definition Index: 47105
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:34>
 		float L_0 = ___0_x;
 		__this->___m_XMin = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:35>
 		float L_1 = ___1_y;
 		__this->___m_YMin = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:36>
 		float L_2 = ___2_width;
 		__this->___m_Width = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:37>
 		float L_3 = ___3_height;
 		__this->___m_Height = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 48594
+// Method Definition Index: 48637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		return;
 	}
 }
@@ -23965,25 +25665,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IntPtr__ctor_m4F9A9B80F01996
 		return;
 	}
 }
-// Method Definition Index: 29429
+// Method Definition Index: 29469
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t PartBinding_get_part_m93F95BE7AAA2BF480FBD669060C2D1920D5B8943_inline (PartBinding_tB263B939F5CC92F02FD1C8892A194F9BC8A53D38* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/InputBindingCompositeContext.cs:32>
 		int32_t L_0 = __this->___U3CpartU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 29431
+// Method Definition Index: 29471
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* PartBinding_get_control_m96F4C9715F4976504BB4B9BC15D9869E66DDB4F9_inline (PartBinding_tB263B939F5CC92F02FD1C8892A194F9BC8A53D38* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Actions/InputBindingCompositeContext.cs:37>
 		InputControl_t74F06B623518F992BF8E38656A5E0857169E3E2E* L_0 = __this->___U3CcontrolU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 48608
+// Method Definition Index: 48651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23993,8 +25693,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:275>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -24007,31 +25707,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59
 		return L_6;
 	}
 }
-// Method Definition Index: 48457
+// Method Definition Index: 48500
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 48468
+// Method Definition Index: 48511
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:456>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 48476
+// Method Definition Index: 48519
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24041,8 +25744,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:673>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -24057,27 +25760,27 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return L_8;
 	}
 }
-// Method Definition Index: 34088
+// Method Definition Index: 34128
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_set_targetFrequency_m5C9C189395BF81AF093FC0B3AA3B4B3451F83796_inline (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:21>
 		float L_0 = ___0_value;
 		__this->___U3CtargetFrequencyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 34090
+// Method Definition Index: 34130
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SampleFrequencyCalculator_set_frequency_m57646D030EE810C64AB8E041112CEF1E1170ECB9_inline (SampleFrequencyCalculator_tB884C707E67CF841422C88D1244730E59C25A2AA* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Editor/Debugger/SampleFrequencyCalculator.cs:22>
 		float L_0 = ___0_value;
 		__this->___U3CfrequencyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 11265
+// Method Definition Index: 11266
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24086,7 +25789,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26A
 		return L_0;
 	}
 }
-// Method Definition Index: 11276
+// Method Definition Index: 11277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mE78869407E32A2635B76A2FAD69DF379E67ABD82_inline (List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* __this, JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24126,7 +25829,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11256
+// Method Definition Index: 11257
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m05AD863CEF17FADC4EDD109FB1D7352B27E86DD4_gshared_inline (KeyValuePair_2_tBACD60E472B89AFFBC34B7B0D1E260E20392A764* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24135,7 +25838,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyVal
 		return L_0;
 	}
 }
-// Method Definition Index: 11257
+// Method Definition Index: 11258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400EF2345979978F851D2 KeyValuePair_2_get_Value_m6EE16BBDAFF7D590DFBDCB7315A9E7EF43B5F1FE_gshared_inline (KeyValuePair_2_tBACD60E472B89AFFBC34B7B0D1E260E20392A764* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24144,16 +25847,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR JsonValue_t01DB320267C848E729A400
 		return L_0;
 	}
 }
-// Method Definition Index: 33949
+// Method Definition Index: 33989
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ReadOnlyArray_1_get_Count_m62C68097BC568BB0615B56865FDD0C504C545261_fshared_inline (ReadOnlyArray_1_t05523F7AEBC3651CD21006CE14CC962381C6143B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ReadOnlyArray.cs:134>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 66380
+// Method Definition Index: 66453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Empty_TisNameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01_mB7EC334B328DC858AE56A03D0A9FCFA8124C1125_inline (const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -24165,7 +25868,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Empty_T
 		return (RuntimeObject*)L_0;
 	}
 }
-// Method Definition Index: 11284
+// Method Definition Index: 11285
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m58527EC8CB345DC3E53630A7B599BDCF01B206F8_inline (List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24196,7 +25899,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11276
+// Method Definition Index: 11277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mA0F712F994883E3BEC29241900DDE5AEBE2561CB_inline (List_1_tF542FB9F97D34CC06B085D6872645B0DC0AA5E43* __this, NameAndParameters_t8F37102128EFD31CA57808AE6E3D1244758DEA01 ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24281,21 +25984,21 @@ IL_0019:
 		return L_10;
 	}
 }
-// Method Definition Index: 46503
+// Method Definition Index: 46543
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisIl2CppFullySharedGenericStruct_m4AB802D5B1B296D0F976C1E7631699B0C4A4D00F_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1204>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 46550
+// Method Definition Index: 46590
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m506739DDFD44F4F6CE36D20C36BFA90D7F56E4AE_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
 		int32_t L_0;
 		L_0 = UnsafeUtilityInternal_SizeOf_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m1A2B7B9E0DCE113C9A60E68E1B4D7D72BC7E6ABE_inline(NULL);
 		return L_0;
@@ -24315,7 +26018,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Func_2_Invoke_m4733F0A0FE136
 	typedef bool (*FunctionPointerType) (RuntimeObject*, Il2CppChar, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11172
+// Method Definition Index: 11173
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tCFF84235BBE039DB505C77D55DC7E24D7345E171 Enumerator_get_Current_m76B289AB87BC6104705FDE37B157E431C7A9475A_gshared_inline (Enumerator_t961682F459522DEED38C3587FB5D51CD5459C132* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24324,7 +26027,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tCFF84235BBE039DB5
 		return L_0;
 	}
 }
-// Method Definition Index: 11257
+// Method Definition Index: 11258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Value_m9096D2FC5AFB631DCC82CC5512DB5E28BEC3842B_gshared_inline (KeyValuePair_2_tCFF84235BBE039DB505C77D55DC7E24D7345E171* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24333,7 +26036,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyVal
 		return L_0;
 	}
 }
-// Method Definition Index: 11256
+// Method Definition Index: 11257
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 KeyValuePair_2_get_Key_m415C33D69B69E83601F5BEAACE3FFCC4A1DEB37D_gshared_inline (KeyValuePair_2_tCFF84235BBE039DB505C77D55DC7E24D7345E171* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -24342,13 +26045,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InternedString_t8D62A48CB7D85AAE9
 		return L_0;
 	}
 }
-// Method Definition Index: 46306
+// Method Definition Index: 46346
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope__ctor_m7F63A273E382CB6328736B6E7F321DDFA40EA9E3_inline (AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139* __this, intptr_t ___0_markerPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:114>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:115>
 		intptr_t L_1 = ___0_markerPtr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -24358,12 +26062,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope__ctor_m7F63A273E38
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:116>
 		intptr_t L_3 = ___0_markerPtr;
 		ProfilerUnsafeUtility_BeginSample_mB5106F4E7ECEF54906545665ED23928D14F5FCA7(L_3, NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:117>
 		return;
 	}
 }
@@ -24377,11 +26083,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 48561
+// Method Definition Index: 48604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -24410,18 +26116,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t BitConverter_DoubleToInt6
 		return L_1;
 	}
 }
-// Method Definition Index: 48466
+// Method Definition Index: 48509
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:429>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
 		float L_1;
 		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:430>
 		float L_2 = V_0;
 		if ((((float)L_2) > ((float)(9.99999975E-06f))))
 		{
@@ -24467,11 +26174,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mFA6EE5
 		return;
 	}
 }
-// Method Definition Index: 84383
+// Method Definition Index: 84481
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisColor32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B_m1A2B7B9E0DCE113C9A60E68E1B4D7D72BC7E6ABE_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:89>
 		uint32_t L_0 = sizeof(Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B);
 		return (int32_t)L_0;
 	}

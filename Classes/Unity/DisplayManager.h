@@ -40,6 +40,14 @@
 - (id)objectForKeyedSubscript:(id)key;
 - (BOOL)displayAvailable:(UIScreen*)targetScreen;
 - (void)prepareForFirstScene;
+#endif
+
+#if PLATFORM_IOS
+// iOS 27+ only offers an external display scene if we register an accessory for it.
+- (void)registerExternalDisplaySceneAccessoryForViewController:(UIViewController*)viewController;
+#endif
+
+#if !PLATFORM_VISIONOS
 - (void)updateDisplayListCacheInUnity;
 - (void)enumerateDisplaysWithBlock:(void (^)(DisplayConnection* conn))block;
 - (void)enumerateNonMainDisplaysWithBlock:(void (^)(DisplayConnection* conn))block;

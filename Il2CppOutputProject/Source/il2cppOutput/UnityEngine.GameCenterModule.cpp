@@ -121,7 +121,6 @@ IL2CPP_EXTERN_C String_t* _stringLiteral0EB9CEC404FAEC84F4591C2F0DAF1F030A3878B0
 IL2CPP_EXTERN_C String_t* _stringLiteral1273820123770263EB0C9B1F3C361D88BB39757C;
 IL2CPP_EXTERN_C String_t* _stringLiteral2C3323E6A37819D4C4AC310608DA4CF7FB13A968;
 IL2CPP_EXTERN_C String_t* _stringLiteral410946CD131353B68F194902EF06C27382525682;
-IL2CPP_EXTERN_C String_t* _stringLiteral4EBC86E0EACFCA522AEB82874860D0E248D782A5;
 IL2CPP_EXTERN_C String_t* _stringLiteral4FEC6C4846D0D96A0075252A785C42336C923A3A;
 IL2CPP_EXTERN_C String_t* _stringLiteral5ECA19F316C4BF30DC6AFDC7822F68EDF20BDA1E;
 IL2CPP_EXTERN_C String_t* _stringLiteral5FE7915692E0675AD0BF063D16336FF430832152;
@@ -144,13 +143,14 @@ IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709
 IL2CPP_EXTERN_C String_t* _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024;
 IL2CPP_EXTERN_C String_t* _stringLiteralFABA1134F66E53549701470F4075C6577B953CCA;
 IL2CPP_EXTERN_C String_t* _stringLiteralFD0688D658BDAA1EF7BA141817A3905C0BC5A278;
+IL2CPP_EXTERN_C String_t* _stringLiteralFD093BF647113E1F68097589713DF034331718B2;
 IL2CPP_EXTERN_C String_t* _stringLiteralFF16DFE5E3F78763F7473407939171C7C65328F2;
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisAchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_mEABD3CC2EC259393E6B0A7F8C90F815F79439FB4_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisAchievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_mDD65F85074F72B040DD484ADC2F9E8A732643EF7_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisScore_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_m6097D14677DA8D80372060AF88EBFF3397BC68DB_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisString_t_m9832B70DF2B936246FE60F75D3D12CB946C39D16_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mCA3DB2EFCC889D9C7267FBA2E292AC54312F5EA6_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m5CC4EDCF787094C31DECA9B3401859DA94CC81BA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* MarshalledUnityObject_Unmarshal_TisTexture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_mC640D96084CFB8F56ED41416249F7F7392B72CFA_RuntimeMethod_var;
@@ -1417,12 +1417,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC MarshalledUnityObject_FromIntPtrUnsafe_m1C5AE0FB7CD1978A8387B0081DB909BAAC2324C3_inline (intptr_t ___0_gcHandle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline (intptr_t* ___0_from, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8_inline (intptr_t ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetTarget_mE0AF851834410E2AEA6285B2497751570236C794 (intptr_t ___0_handle, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF (intptr_t ___0_value, const RuntimeMethod* method) ;
 inline GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtilityInternal_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD43127D5F7AA6EB4B52E5C30BA53F29843E9E9A2_inline (intptr_t* ___0_from, const RuntimeMethod* method)
 {
@@ -1441,7 +1440,7 @@ inline GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtilityInternal
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83299
+// Method Definition Index: 83397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mA4F92F2AFC3A04CA9BE424CA8D4097CCCD58F586 (EmbeddedAttribute_t1C643D39C24E9F625D32AF87ADA59ABB59D3CCAE* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1458,7 +1457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mA4F92F2AFC3A04C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83300
+// Method Definition Index: 83398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m2DD600712BD45174070FC9ED3E3FC3A916C4A203 (RefSafetyRulesAttribute_t4C16AAF6C19F519C6D44DEE3596458D02AA47385* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1501,15 +1500,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m2DD600712
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83305
+// Method Definition Index: 83403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Range__ctor_m54D7381A4A3634B7B0AF0847B848EBB8786B876B (Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6* __this, int32_t ___0_fromValue, int32_t ___1_valueCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/NetworkServices.cs:226>
 		int32_t L_0 = ___0_fromValue;
 		__this->___from = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/NetworkServices.cs:227>
 		int32_t L_1 = ___1_valueCount;
 		__this->___count = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/NetworkServices.cs:228>
 		return;
 	}
 }
@@ -1521,7 +1522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Range__ctor_m54D7381A4A3634B7B0AF0847B84
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83310
+// Method Definition Index: 83408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalUser__ctor_m6D2AE6DFC61CEC39842944D970E2B2B5547CBE97 (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1530,57 +1531,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalUser__ctor_m6D2AE6DFC61CEC39842944D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:14>
 		UserProfile__ctor_m12A26F8BDE41F4B55A645BB1D4038E81A877E680(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:16>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_0;
 		L_0 = Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_inline(Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var);
 		V_0 = (IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43*)L_0;
 		IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* L_1 = V_0;
 		__this->___m_Friends = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Friends), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:17>
 		__this->___m_Authenticated = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:18>
 		__this->___m_Underage = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 83311
+// Method Definition Index: 83409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalUser_SetFriends_m369BCB8021FB5A359B11D2ACB2F1CCD3DFBF0F6B (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* ___0_friends, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:39>
 		IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* L_0 = ___0_friends;
 		__this->___m_Friends = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Friends), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 83312
+// Method Definition Index: 83410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalUser_SetAuthenticated_m1A7992E986F32450A1A97409AF772DC3A0F47E44 (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:44>
 		bool L_0 = ___0_value;
 		__this->___m_Authenticated = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 83313
+// Method Definition Index: 83411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalUser_SetUnderage_m84D3621386D7E917F7D4AD7D2C00DE8CA8AD278C (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:49>
 		bool L_0 = ___0_value;
 		__this->___m_Underage = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 83314
+// Method Definition Index: 83412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalUser_get_authenticated_m3121DA81FF48CFFB4024ADECEE98F8E686497C54 (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:53>
 		bool L_0 = __this->___m_Authenticated;
 		return L_0;
 	}
@@ -1593,7 +1601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalUser_get_authenticated_m3121DA81FF4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83315
+// Method Definition Index: 83413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile__ctor_m12A26F8BDE41F4B55A645BB1D4038E81A877E680 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1604,50 +1612,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile__ctor_m12A26F8BDE41F4B55A645
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:69>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:71>
 		__this->___m_UserName = _stringLiteral5ECA19F316C4BF30DC6AFDC7822F68EDF20BDA1E;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserName), (void*)_stringLiteral5ECA19F316C4BF30DC6AFDC7822F68EDF20BDA1E);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:72>
 		__this->___m_ID = _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ID), (void*)_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:73>
 		__this->___m_legacyID = _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_legacyID), (void*)_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:74>
 		__this->___m_IsFriend = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:75>
 		__this->___m_State = 3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:76>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)il2cpp_codegen_object_new(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 		Texture2D__ctor_m3BA82E87442B7F69E118477069AE11101B9DF796(L_0, ((int32_t)32), ((int32_t)32), NULL);
 		__this->___m_Image = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 83316
+// Method Definition Index: 83414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile__ctor_m3649D0E00F816E2712CA936DDBC55ADBC336BBF1 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_name, String_t* ___1_teamId, String_t* ___2_gameId, bool ___3_friend, int32_t ___4_state, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___5_image, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:83>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:85>
 		String_t* L_0 = ___0_name;
 		__this->___m_UserName = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserName), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:86>
 		String_t* L_1 = ___1_teamId;
 		__this->___m_ID = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ID), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:87>
 		String_t* L_2 = ___2_gameId;
 		__this->___m_gameID = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_gameID), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:88>
 		bool L_3 = ___3_friend;
 		__this->___m_IsFriend = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:89>
 		int32_t L_4 = ___4_state;
 		__this->___m_State = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:90>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_5 = ___5_image;
 		__this->___m_Image = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 83317
+// Method Definition Index: 83415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserProfile_ToString_mEB091241EC114F4F42D2CE15F127B83556EBE45D (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1659,10 +1681,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserProfile_ToString_mEB091241EC114
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:95>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)7);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		String_t* L_2;
@@ -1706,93 +1728,98 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserProfile_ToString_mEB091241EC114
 		return L_15;
 	}
 }
-// Method Definition Index: 83318
+// Method Definition Index: 83416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile_SetUserName_m107512A03197354BAF98514ED92D647F4FC778DA (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:103>
 		String_t* L_0 = ___0_name;
 		__this->___m_UserName = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserName), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 83319
+// Method Definition Index: 83417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile_SetUserID_m32F417A48D4FDC4ED180EA2AD92F875996DA3353 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:108>
 		String_t* L_0 = ___0_id;
 		__this->___m_ID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 83320
+// Method Definition Index: 83418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile_SetLegacyUserID_m3A0B0F4DD6782D40B5CF6D575B670EC96396F030 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:113>
 		String_t* L_0 = ___0_id;
 		__this->___m_legacyID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_legacyID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:114>
 		return;
 	}
 }
-// Method Definition Index: 83321
+// Method Definition Index: 83419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile_SetUserGameID_m9A90E716F9DB8138181F748243D7BB12BCCAA2D5 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:118>
 		String_t* L_0 = ___0_id;
 		__this->___m_gameID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_gameID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 83322
+// Method Definition Index: 83420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserProfile_SetImage_mEBC25331E4B4E201DB02A0442C473829E07D6221 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_image, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:123>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_image;
 		__this->___m_Image = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:124>
 		return;
 	}
 }
-// Method Definition Index: 83323
+// Method Definition Index: 83421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserProfile_get_userName_mDAAF12B06B939DDAAB6F10E8CB40B21C48A94F30 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:136>
 		String_t* L_0 = __this->___m_UserName;
 		return L_0;
 	}
 }
-// Method Definition Index: 83324
+// Method Definition Index: 83422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserProfile_get_id_m16A4060A0C7E4480F68D6915E6FAB15EAE973336 (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:137>
 		String_t* L_0 = __this->___m_ID;
 		return L_0;
 	}
 }
-// Method Definition Index: 83325
+// Method Definition Index: 83423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UserProfile_get_isFriend_m353D113C22BFA80F0E9A1DBEC40E4EF4984AC4EC (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:150>
 		bool L_0 = __this->___m_IsFriend;
 		return L_0;
 	}
 }
-// Method Definition Index: 83326
+// Method Definition Index: 83424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UserProfile_get_state_mF5F8CF4E71CD46ADBCC58E5A3AFA715B3E5F9D4A (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:151>
 		int32_t L_0 = __this->___m_State;
 		return L_0;
 	}
@@ -1805,26 +1832,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UserProfile_get_state_mF5F8CF4E71CD46
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83327
+// Method Definition Index: 83425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement__ctor_mE4B26ACD8E4220F645864036B7F9AD2E7D746B85 (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, String_t* ___0_id, double ___1_percentCompleted, bool ___2_completed, bool ___3_hidden, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___4_lastReportedDate, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:162>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:168>
 		String_t* L_0 = ___0_id;
 		Achievement_set_id_mF2FB90F3D2F1F38DBDB449C956B8B35BAF6108EE_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:169>
 		double L_1 = ___1_percentCompleted;
 		Achievement_set_percentCompleted_mFB33E191E8D7557E178EEC6DB80B616C268824BD_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:170>
 		bool L_2 = ___2_completed;
 		__this->___m_Completed = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:171>
 		bool L_3 = ___3_hidden;
 		__this->___m_Hidden = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:172>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_4 = ___4_lastReportedDate;
 		__this->___m_LastReportedDate = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 83328
+// Method Definition Index: 83426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement__ctor_m18A74E7A97AEBD079DA90A210C02C6CE47B44FFC (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, String_t* ___0_id, double ___1_percent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1834,22 +1867,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement__ctor_m18A74E7A97AEBD079DA90
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:175>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:177>
 		String_t* L_0 = ___0_id;
 		Achievement_set_id_mF2FB90F3D2F1F38DBDB449C956B8B35BAF6108EE_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:178>
 		double L_1 = ___1_percent;
 		Achievement_set_percentCompleted_mFB33E191E8D7557E178EEC6DB80B616C268824BD_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:179>
 		__this->___m_Hidden = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:180>
 		__this->___m_Completed = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:181>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2 = ((DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields*)il2cpp_codegen_static_fields_for(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var))->___MinValue;
 		__this->___m_LastReportedDate = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:182>
 		return;
 	}
 }
-// Method Definition Index: 83329
+// Method Definition Index: 83427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement__ctor_m9EA819E3F3EA4B91F8998D54EF2F5B2B1E29976F (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1858,13 +1897,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement__ctor_m9EA819E3F3EA4B91F8998
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2C3323E6A37819D4C4AC310608DA4CF7FB13A968);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:184>
 		Achievement__ctor_m18A74E7A97AEBD079DA90A210C02C6CE47B44FFC(__this, _stringLiteral2C3323E6A37819D4C4AC310608DA4CF7FB13A968, (0.0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:184>
 		return;
 	}
 }
-// Method Definition Index: 83330
+// Method Definition Index: 83428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Achievement_ToString_m15B103F95C549FCED0D581FBACD73E47310C9EAC (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1877,12 +1917,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Achievement_ToString_m15B103F95C549
 	}
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	bool V_1 = false;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:188>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		String_t* L_2;
@@ -1940,68 +1980,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Achievement_ToString_m15B103F95C549
 		return L_19;
 	}
 }
-// Method Definition Index: 83331
+// Method Definition Index: 83429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Achievement_get_id_m0BDCED7ECE8BA170E619212CB2D23BD28322A0A6 (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:216>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83332
+// Method Definition Index: 83430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement_set_id_mF2FB90F3D2F1F38DBDB449C956B8B35BAF6108EE (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:216>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83333
+// Method Definition Index: 83431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double Achievement_get_percentCompleted_mC0BFB768F39C110F2A851B5089C300E1C879D860 (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:217>
 		double L_0 = __this->___U3CpercentCompletedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83334
+// Method Definition Index: 83432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Achievement_set_percentCompleted_mFB33E191E8D7557E178EEC6DB80B616C268824BD (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, double ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:217>
 		double L_0 = ___0_value;
 		__this->___U3CpercentCompletedU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83335
+// Method Definition Index: 83433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Achievement_get_completed_m5A625BD69E129E468D83A98CF4CAA4AA28E0B2BF (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:218>
 		bool L_0 = __this->___m_Completed;
 		return L_0;
 	}
 }
-// Method Definition Index: 83336
+// Method Definition Index: 83434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Achievement_get_hidden_m343030FB2BE6636313A09DEDCB02BE0ADB5E3A8E (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:219>
 		bool L_0 = __this->___m_Hidden;
 		return L_0;
 	}
 }
-// Method Definition Index: 83337
+// Method Definition Index: 83435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D Achievement_get_lastReportedDate_mEACB3BADB0996AF967B26378FA48BC964E68F091 (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:220>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___m_LastReportedDate;
 		return L_0;
 	}
@@ -2014,34 +2054,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83338
+// Method Definition Index: 83436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AchievementDescription__ctor_mB5F9A234974FEC3BB146511929791A1D8846E2EF (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, String_t* ___0_id, String_t* ___1_title, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___2_image, String_t* ___3_achievedDescription, String_t* ___4_unachievedDescription, bool ___5_hidden, int32_t ___6_points, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:237>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:245>
 		String_t* L_0 = ___0_id;
 		AchievementDescription_set_id_m48924C51CD1E02F0416AC540DC2214E4D64AF411_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:246>
 		String_t* L_1 = ___1_title;
 		__this->___m_Title = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:247>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_2 = ___2_image;
 		__this->___m_Image = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:248>
 		String_t* L_3 = ___3_achievedDescription;
 		__this->___m_AchievedDescription = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AchievedDescription), (void*)L_3);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:249>
 		String_t* L_4 = ___4_unachievedDescription;
 		__this->___m_UnachievedDescription = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UnachievedDescription), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:250>
 		bool L_5 = ___5_hidden;
 		__this->___m_Hidden = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:251>
 		int32_t L_6 = ___6_points;
 		__this->___m_Points = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:252>
 		return;
 	}
 }
-// Method Definition Index: 83339
+// Method Definition Index: 83437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_ToString_m25F3CC08322EAB311EDBC23D85F067387706DE02 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2052,10 +2100,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_ToString_m25
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:256>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)11));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		String_t* L_2;
@@ -2114,78 +2162,79 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_ToString_m25
 		return L_20;
 	}
 }
-// Method Definition Index: 83340
+// Method Definition Index: 83438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AchievementDescription_SetImage_m16FC76EE05781DB25586A64D3B0D6CE3E6213CF5 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_image, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:266>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_image;
 		__this->___m_Image = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:267>
 		return;
 	}
 }
-// Method Definition Index: 83341
+// Method Definition Index: 83439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_id_mC954988F8344E3B7E316D15EBD240A85D06A77C7 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:269>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83342
+// Method Definition Index: 83440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AchievementDescription_set_id_m48924C51CD1E02F0416AC540DC2214E4D64AF411 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:269>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83343
+// Method Definition Index: 83441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_title_m196C3AEC0457C25D95B16309E12AB246D054CB67 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:270>
 		String_t* L_0 = __this->___m_Title;
 		return L_0;
 	}
 }
-// Method Definition Index: 83344
+// Method Definition Index: 83442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_achievedDescription_m4EB337E95791A795A79F2C75F909E64747B682B5 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:272>
 		String_t* L_0 = __this->___m_AchievedDescription;
 		return L_0;
 	}
 }
-// Method Definition Index: 83345
+// Method Definition Index: 83443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_unachievedDescription_mE98806AB14F770F2A9CBA7E1024052FA259D43E5 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:273>
 		String_t* L_0 = __this->___m_UnachievedDescription;
 		return L_0;
 	}
 }
-// Method Definition Index: 83346
+// Method Definition Index: 83444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AchievementDescription_get_hidden_mA35899496122E49F7333BB5F5B5B6AE0E68F017E (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:274>
 		bool L_0 = __this->___m_Hidden;
 		return L_0;
 	}
 }
-// Method Definition Index: 83347
+// Method Definition Index: 83445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AchievementDescription_get_points_m222DBD457CA6F5629758C211668917507B316DB3 (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:275>
 		int32_t L_0 = __this->___m_Points;
 		return L_0;
 	}
@@ -2198,7 +2247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AchievementDescription_get_points_m22
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83348
+// Method Definition Index: 83446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score__ctor_mCA767E4E990F5CB9657921695D4983D721BEA751 (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, String_t* ___0_leaderboardID, int64_t ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2210,41 +2259,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score__ctor_mCA767E4E990F5CB9657921695D4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:290>
 		String_t* L_0 = ___0_leaderboardID;
 		int64_t L_1 = ___1_value;
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2;
 		L_2 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
 		Score__ctor_mD90E3983F2E8AF6001AB7C5E54497752F21E0F31(__this, L_0, L_1, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, L_2, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, (-1), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:291>
 		return;
 	}
 }
-// Method Definition Index: 83349
+// Method Definition Index: 83447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score__ctor_mD90E3983F2E8AF6001AB7C5E54497752F21E0F31 (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, String_t* ___0_leaderboardID, int64_t ___1_value, String_t* ___2_userID, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___3_date, String_t* ___4_formattedValue, int32_t ___5_rank, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:293>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:295>
 		String_t* L_0 = ___0_leaderboardID;
 		Score_set_leaderboardID_m6F297139EFA0D2AA106B58FA267AFF7A147A85DB_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:296>
 		int64_t L_1 = ___1_value;
 		Score_set_value_m7332E2AAE1792ECEA5016FA51F4E4403CDA120C3_inline(__this, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:297>
 		String_t* L_2 = ___2_userID;
 		__this->___m_UserID = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserID), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:298>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_3 = ___3_date;
 		__this->___m_Date = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:299>
 		String_t* L_4 = ___4_formattedValue;
 		__this->___m_FormattedValue = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FormattedValue), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:300>
 		int32_t L_5 = ___5_rank;
 		__this->___m_Rank = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:301>
 		return;
 	}
 }
-// Method Definition Index: 83350
+// Method Definition Index: 83448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Score_ToString_m497A4E6B7AA8D2B8433137127949781736A16037 (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2260,9 +2317,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Score_ToString_m497A4E6B7AA8D2B8433
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:305>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)10));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		NullCheck(L_1);
@@ -2314,40 +2371,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Score_ToString_m497A4E6B7AA8D2B8433
 		return L_19;
 	}
 }
-// Method Definition Index: 83351
+// Method Definition Index: 83449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Score_get_leaderboardID_m46C97C5AFC37C00BFBEE51457BD6149B874E114A (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:334>
 		String_t* L_0 = __this->___U3CleaderboardIDU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83352
+// Method Definition Index: 83450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score_set_leaderboardID_m6F297139EFA0D2AA106B58FA267AFF7A147A85DB (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:334>
 		String_t* L_0 = ___0_value;
 		__this->___U3CleaderboardIDU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CleaderboardIDU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83353
+// Method Definition Index: 83451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Score_get_value_m2978563520D7392815E60349F89A5A1B5516DE5E (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:336>
 		int64_t L_0 = __this->___U3CvalueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83354
+// Method Definition Index: 83452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score_set_value_m7332E2AAE1792ECEA5016FA51F4E4403CDA120C3 (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:336>
 		int64_t L_0 = ___0_value;
 		__this->___U3CvalueU3Ek__BackingField = L_0;
 		return;
@@ -2361,7 +2418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Score_set_value_m7332E2AAE1792ECEA5016FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83355
+// Method Definition Index: 83453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard__ctor_mFB0608CFF4A090982904F495B84A91DC0FAC5B73 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2373,40 +2430,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard__ctor_mFB0608CFF4A090982904F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6DD798540816CF95355537E350E0B22DB63ACF5E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:354>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:356>
 		Leaderboard_set_id_m384FB70C2196021186F68CDCB7EA91DF88129719_inline(__this, _stringLiteral6DD798540816CF95355537E350E0B22DB63ACF5E, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:357>
 		Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Range__ctor_m54D7381A4A3634B7B0AF0847B848EBB8786B876B((&L_0), 1, ((int32_t)10), NULL);
 		Leaderboard_set_range_mD56709B5A37AEEB0BA5D6702261CA840891849EA_inline(__this, L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:358>
 		Leaderboard_set_userScope_m43E61AEA535770AB7D3A6E67B72917D954CB048A_inline(__this, 0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:359>
 		Leaderboard_set_timeScope_m3248C6661CA59EDF283927C63D9030FD1763E3EE_inline(__this, 2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:360>
 		__this->___m_Loading = (bool)0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:361>
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* L_2 = (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53*)il2cpp_codegen_object_new(Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_il2cpp_TypeInfo_var);
 		Score__ctor_mCA767E4E990F5CB9657921695D4983D721BEA751(L_2, _stringLiteral6DD798540816CF95355537E350E0B22DB63ACF5E, L_1, NULL);
 		__this->___m_LocalUserScore = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalUserScore), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:362>
 		__this->___m_MaxRange = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:363>
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_3;
 		L_3 = Array_Empty_TisScore_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_m6097D14677DA8D80372060AF88EBFF3397BC68DB_inline(Array_Empty_TisScore_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_m6097D14677DA8D80372060AF88EBFF3397BC68DB_RuntimeMethod_var);
 		V_0 = (IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042*)L_3;
 		IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* L_4 = V_0;
 		__this->___m_Scores = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Scores), (void*)L_4);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:364>
 		__this->___m_Title = _stringLiteral6DD798540816CF95355537E350E0B22DB63ACF5E;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)_stringLiteral6DD798540816CF95355537E350E0B22DB63ACF5E);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:365>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5;
 		L_5 = Array_Empty_TisString_t_m9832B70DF2B936246FE60F75D3D12CB946C39D16_inline(Array_Empty_TisString_t_m9832B70DF2B936246FE60F75D3D12CB946C39D16_RuntimeMethod_var);
 		__this->___m_UserIDs = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserIDs), (void*)L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:366>
 		return;
 	}
 }
-// Method Definition Index: 83356
+// Method Definition Index: 83454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Leaderboard_ToString_m13D23F36219548442D56D029B561F628305F3500 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2428,13 +2496,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Leaderboard_ToString_m13D23F3621954
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:381>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)((int32_t)20));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		NullCheck(L_1);
@@ -2547,130 +2615,134 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Leaderboard_ToString_m13D23F3621954
 		return L_45;
 	}
 }
-// Method Definition Index: 83357
+// Method Definition Index: 83455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_SetLocalUserScore_m424D44D0AFCBA825FA9604E8BBB538854E1E0C4E (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, RuntimeObject* ___0_score, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:400>
 		RuntimeObject* L_0 = ___0_score;
 		__this->___m_LocalUserScore = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalUserScore), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:401>
 		return;
 	}
 }
-// Method Definition Index: 83358
+// Method Definition Index: 83456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_SetMaxRange_m1C820B01C8989228954B466EDC4C1B8DC95EDE5B (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, uint32_t ___0_maxRange, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:405>
 		uint32_t L_0 = ___0_maxRange;
 		__this->___m_MaxRange = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 83359
+// Method Definition Index: 83457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_SetScores_m0ACEEFFAD67AE7F7DC644DD034F5F2C431265943 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* ___0_scores, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:410>
 		IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* L_0 = ___0_scores;
 		__this->___m_Scores = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Scores), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:411>
 		return;
 	}
 }
-// Method Definition Index: 83360
+// Method Definition Index: 83458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_SetTitle_mF9ECC4ECBF137AF4C5AD6A2338AB8786D86EADF2 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, String_t* ___0_title, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:415>
 		String_t* L_0 = ___0_title;
 		__this->___m_Title = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:416>
 		return;
 	}
 }
-// Method Definition Index: 83361
+// Method Definition Index: 83459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* Leaderboard_GetUserFilter_m859FFF97FCAF7D42B215AA0166FCB6B8B0025FF3 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:420>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___m_UserIDs;
 		return L_0;
 	}
 }
-// Method Definition Index: 83362
+// Method Definition Index: 83460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Leaderboard_get_id_mA5577E5D07BEE409EF2CDE6177AEB90547554770 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:423>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83363
+// Method Definition Index: 83461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_set_id_m384FB70C2196021186F68CDCB7EA91DF88129719 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:423>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83364
+// Method Definition Index: 83462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Leaderboard_get_userScope_m84E19D835910E26104D25567BA0B1C6A518FC5C1 (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:424>
 		int32_t L_0 = __this->___U3CuserScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83365
+// Method Definition Index: 83463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_set_userScope_m43E61AEA535770AB7D3A6E67B72917D954CB048A (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:424>
 		int32_t L_0 = ___0_value;
 		__this->___U3CuserScopeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83366
+// Method Definition Index: 83464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 Leaderboard_get_range_m98008ADA839E76C8D69D152F7FC6EDBF2F6985DB (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:425>
 		Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 L_0 = __this->___U3CrangeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83367
+// Method Definition Index: 83465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_set_range_mD56709B5A37AEEB0BA5D6702261CA840891849EA (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:425>
 		Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 L_0 = ___0_value;
 		__this->___U3CrangeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83368
+// Method Definition Index: 83466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Leaderboard_get_timeScope_mB7893524B11F9CF2C739B269C6CA34F19B1FC95E (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:426>
 		int32_t L_0 = __this->___U3CtimeScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83369
+// Method Definition Index: 83467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Leaderboard_set_timeScope_m3248C6661CA59EDF283927C63D9030FD1763E3EE (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:426>
 		int32_t L_0 = ___0_value;
 		__this->___U3CtimeScopeU3Ek__BackingField = L_0;
 		return;
@@ -2734,7 +2806,7 @@ IL2CPP_EXTERN_C void GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535
 IL2CPP_EXTERN_C void GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535_marshal_com_cleanup(GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 83370
+// Method Definition Index: 83468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* GcUserProfileData_ToUserProfile_m887526D751D39B2B34AA0BE6C79509C2A50BEFF0 (GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2743,8 +2815,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserProfile_t3EF35349E23201EF9F3C5956C44384FA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:24>
 		String_t* L_0 = __this->___userName;
 		String_t* L_1 = __this->___teamID;
 		String_t* L_2 = __this->___gameID;
@@ -2755,7 +2827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserProfile_t3EF35349E23201EF9F3C5956C44384FA
 		return L_5;
 	}
 }
-// Method Definition Index: 83371
+// Method Definition Index: 83469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcUserProfileData_AddToArray_m9CC6C97BD081C9EC250AAA5E9BDCD398AF724BFB (GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535* __this, UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** ___0_array, int32_t ___1_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2766,8 +2838,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcUserProfileData_AddToArray_m9CC6C97BD0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:29>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_0 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_1 = *(L_0);
 		NullCheck(L_1);
@@ -2786,6 +2858,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcUserProfileData_AddToArray_m9CC6C97BD0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:30>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_5 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_6 = *(L_5);
 		int32_t L_7 = ___1_number;
@@ -2799,8 +2872,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcUserProfileData_AddToArray_m9CC6C97BD0
 
 IL_0016:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:32>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral66A9B6842DC1D465CA5CFAF30DE6EDFAC6DF04E8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:33>
 		return;
 	}
 }
@@ -2862,7 +2937,7 @@ IL2CPP_EXTERN_C void GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE7
 IL2CPP_EXTERN_C void GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086_marshal_com_cleanup(GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 83372
+// Method Definition Index: 83470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* GcAchievementDescriptionData_ToAchievementDescription_mA95A2FA7D828072E68C98ADBED56D66FAA59AEA3 (GcAchievementDescriptionData_t9C5BBAB764F0088FE40698EB33FE79D5173B2086* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2871,8 +2946,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AchievementDescription_t0D2306DF6EE55C872DB06
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:51>
 		String_t* L_0 = __this->___m_Identifier;
 		String_t* L_1 = __this->___m_Title;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_2 = __this->___m_Image;
@@ -2953,7 +3028,7 @@ IL2CPP_EXTERN_C void GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4
 	il2cpp_codegen_marshal_free_bstring(marshaled.___m_Identifier);
 	marshaled.___m_Identifier = NULL;
 }
-// Method Definition Index: 83373
+// Method Definition Index: 83471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* GcAchievementData_ToAchievement_mCE88D5DB0AD1F428DFA7C6B6288F1EAC1B4382C4 (GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2964,10 +3039,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Achievement_t723EE724DCEBFAE9555CDC909FDA84F7
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:75>
 		String_t* L_0 = __this->___m_Identifier;
 		double L_1 = __this->___m_PercentCompleted;
 		int32_t L_2 = __this->___m_Completed;
@@ -2986,13 +3061,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Achievement_t723EE724DCEBFAE9555CDC909FDA84F7
 		return L_8;
 	}
 }
-// Method Definition Index: 83374
+// Method Definition Index: 83472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcAchievementData_ReconstructGcAchievementDataArrayElementRaw_mB85FAFA2B3A16ECFB406AF4A04A9DF6C355F55AE (GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* ___0_array, int32_t ___1_i, RuntimeObject* ___2_identifier, double ___3_percentCompleted, int32_t ___4_completed, int32_t ___5_hidden, int32_t ___6_lastReportedDate, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:86>
 		GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* L_0 = ___0_array;
 		int32_t L_1 = ___1_i;
 		il2cpp_codegen_initobj((&V_0), sizeof(GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4));
@@ -3010,6 +3085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcAchievementData_ReconstructGcAchieveme
 		GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4 L_7 = V_0;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (GcAchievementData_tBA953A0889E78C0050ED548758B7AF25F12799D4)L_7);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:94>
 		return;
 	}
 }
@@ -3101,7 +3177,7 @@ IL2CPP_EXTERN_C void GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F_marsh
 	il2cpp_codegen_marshal_free_bstring(marshaled.___m_PlayerID);
 	marshaled.___m_PlayerID = NULL;
 }
-// Method Definition Index: 83375
+// Method Definition Index: 83473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* GcScoreData_ToScore_m14704CC9F232CE249D9C85D2E8D330ADBE1C459E (GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3112,10 +3188,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:112>
 		String_t* L_0 = __this->___m_Category;
 		int32_t L_1 = __this->___m_ValueHigh;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
@@ -3138,13 +3214,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D
 		return L_12;
 	}
 }
-// Method Definition Index: 83376
+// Method Definition Index: 83474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcScoreData_ReconstructGcScoreDataArrayElementRaw_m49613118DC1C238723479EF7606C4296D5453D1E (GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* ___0_array, int32_t ___1_i, RuntimeObject* ___2_category, uint32_t ___3_valueLow, int32_t ___4_valueHigh, int32_t ___5_date, RuntimeObject* ___6_formattedValue, RuntimeObject* ___7_playerID, int32_t ___8_rank, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:125>
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_0 = ___0_array;
 		int32_t L_1 = ___1_i;
 		il2cpp_codegen_initobj((&V_0), sizeof(GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F));
@@ -3168,6 +3244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcScoreData_ReconstructGcScoreDataArrayE
 		GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F L_9 = V_0;
 		NullCheck(L_0);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:135>
 		return;
 	}
 }
@@ -3179,7 +3256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcScoreData_ReconstructGcScoreDataArrayE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83377
+// Method Definition Index: 83475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearAchievementDescriptions_mFC0180DC036AEC26DE512750183DBF28716D1AD8 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3190,8 +3267,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearAchievementDescr
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:152>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
 		if (!L_0)
@@ -3213,6 +3290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearAchievementDescr
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:153>
 		int32_t L_4 = ___0_size;
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_5 = (AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5*)(AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5*)SZArrayNew(AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5_il2cpp_TypeInfo_var, (uint32_t)L_4);
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3222,10 +3300,11 @@ IL_0011:
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 83378
+// Method Definition Index: 83476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescription_mDCBF1B71D23E819CB57ED63A1780645F9230A0C4 (String_t* ___0_dataIdentifier, String_t* ___1_dataTitle, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___2_dataImage, String_t* ___3_dataAchievedDescription, String_t* ___4_dataUnachievedDescription, bool ___5_dataHidden, int32_t ___6_dataPoints, int32_t ___7_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3236,8 +3315,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescrip
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:159>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
 		int32_t L_1 = ___7_number;
@@ -3253,10 +3332,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescrip
 		NullCheck(L_0);
 		ArrayElementTypeCheck (L_0, L_9);
 		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 83379
+// Method Definition Index: 83477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescriptionImage_mC749EF8DFCF2B3A7D1AE589DD00A75425768C7BA (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, int32_t ___1_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3269,8 +3349,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescrip
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:172>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
 		NullCheck(L_0);
@@ -3291,13 +3371,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetAchievementDescrip
 
 IL_000e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:174>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral0EB9CEC404FAEC84F4591C2F0DAF1F030A3878B0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:175>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:177>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_4 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
 		int32_t L_5 = ___1_number;
@@ -3307,10 +3390,11 @@ IL_0019:
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_8 = ___0_texture;
 		NullCheck(L_7);
 		AchievementDescription_SetImage_m16FC76EE05781DB25586A64D3B0D6CE3E6213CF5_inline(L_7, L_8, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:178>
 		return;
 	}
 }
-// Method Definition Index: 83380
+// Method Definition Index: 83478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerAchievementDescriptionCallback_m0F1810085F7010D4375CCAFA088B733436888DEA (Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3323,9 +3407,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerAchievementDes
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	IAchievementDescriptionU5BU5D_tA09B03FB7807D9E82F5DBB3D88F4761CB6EFBDD1* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:183>
 		Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -3341,6 +3425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerAchievementDes
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:185>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_2 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
 		NullCheck(L_2);
@@ -3350,12 +3435,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerAchievementDes
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:186>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralA2DEA6E90B0DC1F971A74DE11F62EA8333A737B9, NULL);
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:187>
 		Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* L_3 = ___0_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_4 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache;
@@ -3367,10 +3454,11 @@ IL_001c:
 
 IL_0029:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:189>
 		return;
 	}
 }
-// Method Definition Index: 83381
+// Method Definition Index: 83479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AuthenticateCallbackWrapper_mBBDEF86CA2DA410C1ABD8DFBDEEA558F53D11E57 (int32_t ___0_result, String_t* ___1_error, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3380,10 +3468,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AuthenticateCallbackW
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:198>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_PopulateLocalUser_m530576FBF88694356BFB3225D489B31DE7AC2239(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:199>
 		Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback;
 		if (!L_0)
 		{
@@ -3391,22 +3480,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AuthenticateCallbackW
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:201>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* L_1 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback;
 		int32_t L_2 = ___0_result;
 		String_t* L_3 = ___1_error;
 		NullCheck(L_1);
 		Action_2_Invoke_mEBF6CAF1B381E482329CEE02CB25A980B145CB3E_inline(L_1, (bool)((((int32_t)L_2) == ((int32_t)1))? 1 : 0), L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:202>
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback = (Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback), (void*)(Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D*)NULL);
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:204>
 		return;
 	}
 }
-// Method Definition Index: 83382
+// Method Definition Index: 83480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearFriends_m45B4C09623AE8DB864C43A54A36A745CD96962F6 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3416,15 +3508,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearFriends_m45B4C09
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:209>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_0 = ___0_size;
 		GameCenterPlatform_SafeClearArray_m582138D71F5DF50C5399B2E6F8B3F35B792FBFC9((&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends), L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:210>
 		return;
 	}
 }
-// Method Definition Index: 83383
+// Method Definition Index: 83481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetFriends_m80B6FE49B4288C43A6D105D8DEC9DD1F2C80EEFE (String_t* ___0_userName, String_t* ___1_gameID, String_t* ___2_teamID, int32_t ___3_isFriend, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___4_image, int32_t ___5_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3434,12 +3527,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetFriends_m80B6FE49B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:215>
 		il2cpp_codegen_initobj((&V_1), sizeof(GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535));
 		String_t* L_0 = ___0_userName;
 		(&V_1)->___userName = L_0;
@@ -3457,13 +3550,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetFriends_m80B6FE49B
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_1)->___image), (void*)L_4);
 		GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 L_5 = V_1;
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:224>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_6 = ___5_number;
 		GcUserProfileData_AddToArray_m9CC6C97BD081C9EC250AAA5E9BDCD398AF724BFB((&V_0), (&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends), L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:225>
 		return;
 	}
 }
-// Method Definition Index: 83384
+// Method Definition Index: 83482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetFriendImage_m9E454400B1CDAEDC2096043B6901DB41879693DE (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, int32_t ___1_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3473,16 +3568,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetFriendImage_m9E454
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:230>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		int32_t L_1 = ___1_number;
 		GameCenterPlatform_SafeSetUserImage_m5C9205AC773B23BFEA86D8F833811A863620B4A5((&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends), L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:231>
 		return;
 	}
 }
-// Method Definition Index: 83385
+// Method Definition Index: 83483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerFriendsCallbackWrapper_m0A2B35B02A9548A7B6F4B48D8CC93327F6D2C941 (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___0_callback, int32_t ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3492,9 +3588,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerFriendsCallbac
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:236>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends;
 		if (!L_0)
@@ -3503,6 +3599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerFriendsCallbac
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:237>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_1 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_2 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends;
@@ -3514,6 +3611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerFriendsCallbac
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:238>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_4 = ___0_callback;
 		if (!L_4)
 		{
@@ -3521,6 +3619,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:239>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_5 = ___0_callback;
 		int32_t L_6 = ___1_result;
 		NullCheck(L_5);
@@ -3529,10 +3628,11 @@ IL_0018:
 
 IL_0025:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:240>
 		return;
 	}
 }
-// Method Definition Index: 83386
+// Method Definition Index: 83484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AchievementCallbackWrapper_m5F495D50FF3F29F655280DB50B653BA1B1F8E87A (Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* ___0_callback, GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3544,11 +3644,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AchievementCallbackWr
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612* V_0 = NULL;
 	int32_t V_1 = 0;
 	IAchievementU5BU5D_t2EB94CCAA33FED505799D764256677258220CEA3* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:245>
 		Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -3556,6 +3656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AchievementCallbackWr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:247>
 		GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* L_1 = ___1_result;
 		NullCheck(L_1);
 		if ((((RuntimeArray*)L_1)->max_length))
@@ -3564,23 +3665,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_AchievementCallbackWr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:248>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral882BAF03B0FD95D4EBE6743DD230FAF39A3ED9BC, NULL);
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:249>
 		GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* L_2 = ___1_result;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
 		AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612* L_4 = (AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612*)(AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612*)SZArrayNew(AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612_il2cpp_TypeInfo_var, (uint32_t)L_3);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:250>
 		V_1 = 0;
 		goto IL_0031;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:251>
 		AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612* L_5 = V_0;
 		int32_t L_6 = V_1;
 		GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* L_7 = ___1_result;
@@ -3591,12 +3696,14 @@ IL_001e:
 		NullCheck(L_5);
 		ArrayElementTypeCheck (L_5, L_9);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B*)L_9);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:250>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0031:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:250>
 		int32_t L_11 = V_1;
 		GcAchievementDataU5BU5D_t5BF7D855B06B4DF9F56BA26AC9DAA1FB16EB5F94* L_12 = ___1_result;
 		NullCheck(L_12);
@@ -3607,6 +3714,7 @@ IL_0031:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:252>
 		Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* L_14 = ___0_callback;
 		AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612* L_15 = V_0;
 		V_2 = (IAchievementU5BU5D_t2EB94CCAA33FED505799D764256677258220CEA3*)L_15;
@@ -3617,14 +3725,15 @@ IL_0031:
 
 IL_0040:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:254>
 		return;
 	}
 }
-// Method Definition Index: 83387
+// Method Definition Index: 83485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ProgressCallbackWrapper_mE29C6E6CB7F7824621583BA649B226D2D500DE63 (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___0_callback, bool ___1_success, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:259>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -3632,6 +3741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ProgressCallbackWrapp
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:260>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___0_callback;
 		bool L_2 = ___1_success;
 		NullCheck(L_1);
@@ -3640,14 +3750,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ProgressCallbackWrapp
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:261>
 		return;
 	}
 }
-// Method Definition Index: 83388
+// Method Definition Index: 83486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreCallbackWrapper_mBC49DCCB37760513FBD1D43A832A3E6A63B56C68 (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___0_callback, bool ___1_success, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:266>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -3655,6 +3766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreCallbackWrapper_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:267>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___0_callback;
 		bool L_2 = ___1_success;
 		NullCheck(L_1);
@@ -3663,10 +3775,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreCallbackWrapper_
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:268>
 		return;
 	}
 }
-// Method Definition Index: 83389
+// Method Definition Index: 83487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreLoaderCallbackWrapper_mE5C2232C34F35C35B4DCA01EC7B1297546931476 (Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* ___0_callback, GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* ___1_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3675,11 +3788,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreLoaderCallbackWr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* V_0 = NULL;
 	int32_t V_1 = 0;
 	IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:273>
 		Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -3687,17 +3800,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ScoreLoaderCallbackWr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:275>
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_1 = ___1_result;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_3 = (ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2*)(ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2*)SZArrayNew(ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2_il2cpp_TypeInfo_var, (uint32_t)L_2);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:276>
 		V_1 = 0;
 		goto IL_0023;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:277>
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_4 = V_0;
 		int32_t L_5 = V_1;
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_6 = ___1_result;
@@ -3708,12 +3824,14 @@ IL_0010:
 		NullCheck(L_4);
 		ArrayElementTypeCheck (L_4, L_8);
 		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:276>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:276>
 		int32_t L_10 = V_1;
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_11 = ___1_result;
 		NullCheck(L_11);
@@ -3724,6 +3842,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:278>
 		Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* L_13 = ___0_callback;
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_14 = V_0;
 		V_2 = (IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042*)L_14;
@@ -3734,10 +3853,11 @@ IL_0023:
 
 IL_0032:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:280>
 		return;
 	}
 }
-// Method Definition Index: 83390
+// Method Definition Index: 83488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPlatforms_ISocialPlatform_LoadFriends_m2588423AB4981E834EDBF91FAFBC14B34CE5A315 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, RuntimeObject* ___0_user, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3747,8 +3867,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:284>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -3757,6 +3877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:286>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___1_callback;
 		if (!L_1)
 		{
@@ -3764,6 +3885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:287>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_2 = ___1_callback;
 		NullCheck(L_2);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_2, (bool)0, NULL);
@@ -3771,18 +3893,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:288>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:290>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_3 = ___1_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_LoadFriends_m4FE323D2E3AD644E3984E2EE623388D96EEDDA0A(L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:291>
 		return;
 	}
 }
-// Method Definition Index: 83391
+// Method Definition Index: 83489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPlatforms_ISocialPlatform_Authenticate_mD2BD6C6784B53686B875E94B35538729377EEC0C (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, RuntimeObject* ___0_user, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3794,7 +3919,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1* V_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1* L_0 = (U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1_il2cpp_TypeInfo_var);
@@ -3805,15 +3929,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		NullCheck(L_1);
 		L_1->___callback = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___callback), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:295>
 		RuntimeObject* L_3 = ___0_user;
 		U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1* L_4 = V_0;
 		Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* L_5 = (Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D*)il2cpp_codegen_object_new(Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D_il2cpp_TypeInfo_var);
 		Action_2__ctor_mA63888DA29B85D439999BB5CAACC65C2539BE191(L_5, L_4, (intptr_t)((void*)U3CU3Ec__DisplayClass21_0_U3CUnityEngine_SocialPlatforms_ISocialPlatform_AuthenticateU3Eb__0_m9AE0F3B20150C0C9F14CCAEF54A67A6E8F47E04A_RuntimeMethod_var), NULL);
 		InterfaceActionInvoker2< RuntimeObject*, Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* >::Invoke(1, ISocialPlatform_tA236686987B4CB8A0694EEBAB4D7EB57CBABA254_il2cpp_TypeInfo_var, __this, L_3, L_5);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:296>
 		return;
 	}
 }
-// Method Definition Index: 83392
+// Method Definition Index: 83490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPlatforms_ISocialPlatform_Authenticate_m00EE28E82D18463D20F3938E89FF9EC634C14E57 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, RuntimeObject* ___0_user, Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3823,17 +3949,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_UnityEngine_SocialPla
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:300>
 		Action_2_t8EADE87044ADE97906736D729EA2E3EF97F34F3D* L_0 = ___1_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_AuthenticateCallback), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:301>
 		GameCenterPlatform_Authenticate_m2C7CD52B1DF5A726431D11F5FDC92A78620E79A1(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:302>
 		return;
 	}
 }
-// Method Definition Index: 83393
+// Method Definition Index: 83491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_get_localUser_m3EEB7917C0629DBADEE2DCF8E979BBA09A83AF92 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3845,8 +3973,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_get_localUs
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:308>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		if (L_0)
@@ -3855,6 +3983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_get_localUs
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:309>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_1 = (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD*)il2cpp_codegen_object_new(LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD_il2cpp_TypeInfo_var);
 		LocalUser__ctor_m6D2AE6DFC61CEC39842944D970E2B2B5547CBE97(L_1, NULL);
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3864,6 +3993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_get_localUs
 
 IL_0011:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:311>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
 		L_2 = GameCenterPlatform_GetAuthenticated_mE4EC863A99E6238523C599BEC5D9E83ADA3ECD0C(NULL);
@@ -3886,18 +4016,20 @@ IL_0011:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:312>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_PopulateLocalUser_m530576FBF88694356BFB3225D489B31DE7AC2239(NULL);
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:313>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_6 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		return L_6;
 	}
 }
-// Method Definition Index: 83394
+// Method Definition Index: 83492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_PopulateLocalUser_m530576FBF88694356BFB3225D489B31DE7AC2239 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3907,48 +4039,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_PopulateLocalUser_m53
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:320>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		bool L_1;
 		L_1 = GameCenterPlatform_GetAuthenticated_mE4EC863A99E6238523C599BEC5D9E83ADA3ECD0C(NULL);
 		NullCheck(L_0);
 		LocalUser_SetAuthenticated_m1A7992E986F32450A1A97409AF772DC3A0F47E44_inline(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:321>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_2 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		String_t* L_3;
 		L_3 = GameCenterPlatform_Internal_UserName_mFF1EA7622768C0AB95C831D920078B0EB305151D(NULL);
 		NullCheck(L_2);
 		UserProfile_SetUserName_m107512A03197354BAF98514ED92D647F4FC778DA_inline(L_2, L_3, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:322>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_4 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		String_t* L_5;
 		L_5 = GameCenterPlatform_Internal_UserID_mB9D9BBCC77F8F91EDBCAAED850FF9188F5C08273(NULL);
 		NullCheck(L_4);
 		UserProfile_SetUserID_m32F417A48D4FDC4ED180EA2AD92F875996DA3353_inline(L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:323>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_6 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		String_t* L_7;
 		L_7 = GameCenterPlatform_Internal_UserGameID_mDD756F1327B65CCFDDDA6270B9039D7C853B31EA(NULL);
 		NullCheck(L_6);
 		UserProfile_SetUserGameID_m9A90E716F9DB8138181F748243D7BB12BCCAA2D5_inline(L_6, L_7, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:324>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_8 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		String_t* L_9;
 		L_9 = GameCenterPlatform_Internal_LegacyUserID_mCA68D0FD9441951433DB2306179CD5181CDA61DD(NULL);
 		NullCheck(L_8);
 		UserProfile_SetLegacyUserID_m3A0B0F4DD6782D40B5CF6D575B670EC96396F030_inline(L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:325>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_10 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		bool L_11;
 		L_11 = GameCenterPlatform_GetIsUnderage_m079167A5B106AFA57D0CAB20D00E16D1CD5DEE2B(NULL);
 		NullCheck(L_10);
 		LocalUser_SetUnderage_m84D3621386D7E917F7D4AD7D2C00DE8CA8AD278C_inline(L_10, L_11, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:326>
 		LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* L_12 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_LocalUser;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_13;
 		L_13 = GameCenterPlatform_GetUserImage_m0CBDA5D68C7A7A4BEC13EBE77479FC9DA52166AB(NULL);
 		NullCheck(L_12);
 		UserProfile_SetImage_mEBC25331E4B4E201DB02A0442C473829E07D6221_inline(L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:327>
 		return;
 	}
 }
-// Method Definition Index: 83395
+// Method Definition Index: 83493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievementDescriptions_m2ABE78471BB5B0FD49A5E640881F940411EF2E7D (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3959,9 +4098,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievementDescri
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IAchievementDescriptionU5BU5D_tA09B03FB7807D9E82F5DBB3D88F4761CB6EFBDD1* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:331>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -3970,6 +4109,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievementDescri
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:333>
 		Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* L_1 = ___0_callback;
 		if (!L_1)
 		{
@@ -3977,6 +4117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievementDescri
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:334>
 		Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* L_2 = ___0_callback;
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_3;
 		L_3 = Array_Empty_TisAchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_mEABD3CC2EC259393E6B0A7F8C90F815F79439FB4_inline(Array_Empty_TisAchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_mEABD3CC2EC259393E6B0A7F8C90F815F79439FB4_RuntimeMethod_var);
@@ -3988,18 +4129,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievementDescri
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:335>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:337>
 		Action_1_t8739D9AE03007E7B95C8FA61FA2FA5829D864C49* L_5 = ___0_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_InternalLoadAchievementDescriptions_mB95C4646875A32D657F0CDED7BC27CEE699E773E(L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:338>
 		return;
 	}
 }
-// Method Definition Index: 83396
+// Method Definition Index: 83494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportProgress_m84D8EA9E8FF51493E28468EDB8FB330D112725C7 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, String_t* ___0_id, double ___1_progress, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4009,8 +4153,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportProgress_m84D8E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:342>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4019,6 +4163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportProgress_m84D8E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:344>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___2_callback;
 		if (!L_1)
 		{
@@ -4026,6 +4171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportProgress_m84D8E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:345>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_2 = ___2_callback;
 		NullCheck(L_2);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_2, (bool)0, NULL);
@@ -4033,20 +4179,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportProgress_m84D8E
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:346>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:348>
 		String_t* L_3 = ___0_id;
 		double L_4 = ___1_progress;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_5 = ___2_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_InternalReportProgress_m4A9784CD054C3339C8DBC4F5E99D817C69A33ABC(L_3, L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:349>
 		return;
 	}
 }
-// Method Definition Index: 83397
+// Method Definition Index: 83495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievements_m23EED7C060A33D403C9F91F5F95CFA2C12AB90B9 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4057,9 +4206,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievements_m23E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IAchievementU5BU5D_t2EB94CCAA33FED505799D764256677258220CEA3* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:353>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4068,6 +4217,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievements_m23E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:355>
 		Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* L_1 = ___0_callback;
 		if (!L_1)
 		{
@@ -4075,6 +4225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievements_m23E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:356>
 		Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* L_2 = ___0_callback;
 		AchievementU5BU5D_tED830B37019AED404F90055C55FB9C9877735612* L_3;
 		L_3 = Array_Empty_TisAchievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_mDD65F85074F72B040DD484ADC2F9E8A732643EF7_inline(Array_Empty_TisAchievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_mDD65F85074F72B040DD484ADC2F9E8A732643EF7_RuntimeMethod_var);
@@ -4086,18 +4237,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadAchievements_m23E
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:357>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:359>
 		Action_1_t4AB51E58A5F757E5EB04E408FD37B7BE6D34B0B5* L_5 = ___0_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_InternalLoadAchievements_m2E861B69D07FFF5AF3812FC5500A111C71818963(L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:360>
 		return;
 	}
 }
-// Method Definition Index: 83398
+// Method Definition Index: 83496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportScore_mC2F686533059939CF30468D9D46E14C84AABAF2E (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, int64_t ___0_score, String_t* ___1_board, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4107,8 +4261,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportScore_mC2F68653
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:364>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4117,6 +4271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportScore_mC2F68653
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:366>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___2_callback;
 		if (!L_1)
 		{
@@ -4124,6 +4279,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportScore_mC2F68653
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:367>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_2 = ___2_callback;
 		NullCheck(L_2);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_2, (bool)0, NULL);
@@ -4131,20 +4287,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ReportScore_mC2F68653
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:368>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:370>
 		int64_t L_3 = ___0_score;
 		String_t* L_4 = ___1_board;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_5 = ___2_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_InternalReportScore_m61071235860F32C299F6475A70BBFA0D6542A490(L_3, L_4, L_5, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:371>
 		return;
 	}
 }
-// Method Definition Index: 83399
+// Method Definition Index: 83497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_mC159C539D06107214560137F98CB37C14013B48D (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, String_t* ___0_category, Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4155,9 +4314,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_mC159C539D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:375>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4166,6 +4325,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_mC159C539D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:377>
 		Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* L_1 = ___1_callback;
 		if (!L_1)
 		{
@@ -4173,6 +4333,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_mC159C539D
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:378>
 		Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* L_2 = ___1_callback;
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_3;
 		L_3 = Array_Empty_TisScore_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_m6097D14677DA8D80372060AF88EBFF3397BC68DB_inline(Array_Empty_TisScore_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53_m6097D14677DA8D80372060AF88EBFF3397BC68DB_RuntimeMethod_var);
@@ -4184,19 +4345,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_mC159C539D
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:379>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:381>
 		String_t* L_5 = ___0_category;
 		Action_1_t13978691E30388B826A6BB4A269D21E9CF995A4B* L_6 = ___1_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_InternalLoadScores_mC0B34238A956FC1875EE034365A82C7DA2CA3C8D(L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:382>
 		return;
 	}
 }
-// Method Definition Index: 83400
+// Method Definition Index: 83498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_m12ED827C5C14AE481BDFB6C12DC973A46CF53056 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, RuntimeObject* ___0_board, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4210,10 +4374,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_m12ED827C5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* V_0 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:386>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4222,6 +4386,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_m12ED827C5
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:388>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___1_callback;
 		if (!L_1)
 		{
@@ -4229,6 +4394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_m12ED827C5
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:389>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_2 = ___1_callback;
 		NullCheck(L_2);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_2, (bool)0, NULL);
@@ -4236,25 +4402,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadScores_m12ED827C5
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:390>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:392>
 		RuntimeObject* L_3 = ___0_board;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:393>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_4 = ((Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71*)CastclassClass((RuntimeObject*)L_3, Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_il2cpp_TypeInfo_var));
 		GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_5 = (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D*)il2cpp_codegen_object_new(GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_il2cpp_TypeInfo_var);
 		GcLeaderboard__ctor_mE6ABD1A5D616A3371023FB53BAAA34C638081632(L_5, L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:394>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30* L_6 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_GcBoards;
 		GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_7 = V_0;
 		NullCheck(L_6);
 		List_1_Add_mCA3DB2EFCC889D9C7267FBA2E292AC54312F5EA6_inline(L_6, L_7, List_1_Add_mCA3DB2EFCC889D9C7267FBA2E292AC54312F5EA6_RuntimeMethod_var);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:396>
 		NullCheck(L_4);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_8;
 		L_8 = Leaderboard_GetUserFilter_m859FFF97FCAF7D42B215AA0166FCB6B8B0025FF3_inline(L_4, NULL);
 		V_1 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:397>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_9 = V_1;
 		NullCheck(L_9);
 		if ((((RuntimeArray*)L_9)->max_length))
@@ -4263,11 +4435,13 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:398>
 		V_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)NULL;
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:400>
 		GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_10 = V_0;
 		RuntimeObject* L_11 = ___0_board;
 		NullCheck(L_11);
@@ -4295,14 +4469,15 @@ IL_0037:
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_24 = ___1_callback;
 		NullCheck(L_10);
 		GcLeaderboard_Internal_LoadScores_m94273C598B909F6E518E4C6A0A1EEFA83BD2ECAD(L_10, L_12, L_15, L_18, L_19, L_21, L_23, L_24, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:402>
 		return;
 	}
 }
-// Method Definition Index: 83401
+// Method Definition Index: 83499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LeaderboardCallbackWrapper_mA79EB4ADBFE7E489A9E21ADAA848CCFE5A9BDD1C (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___0_callback, bool ___1_success, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:407>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -4310,6 +4485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LeaderboardCallbackWr
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:408>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___0_callback;
 		bool L_2 = ___1_success;
 		NullCheck(L_1);
@@ -4318,10 +4494,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LeaderboardCallbackWr
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:409>
 		return;
 	}
 }
-// Method Definition Index: 83402
+// Method Definition Index: 83500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetLoading_m8B553D2C428CCC0172953A741C624A1A5F344617 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, RuntimeObject* ___0_board, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4332,12 +4509,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetLoading_m8B553D2C4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	Enumerator_tB6B6259AD8B5022472BDC50A62EDE7E4DD79BC77 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* V_1 = NULL;
 	bool V_2 = false;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:413>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4346,11 +4523,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetLoading_m8B553D2C4
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:414>
 		return (bool)0;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:415>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30* L_1 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_GcBoards;
 		NullCheck(L_1);
@@ -4376,9 +4555,11 @@ FINALLY_0041:
 
 IL_0017_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:415>
 				GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_3;
 				L_3 = Enumerator_get_Current_m569C649AE623699490239346569195E4F8FBD85C_inline((&V_0), NULL);
 				V_1 = L_3;
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:417>
 				GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_4 = V_1;
 				RuntimeObject* L_5 = ___0_board;
 				NullCheck(L_4);
@@ -4390,6 +4571,7 @@ IL_0017_1:
 				}
 			}
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:418>
 				GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* L_7 = V_1;
 				NullCheck(L_7);
 				bool L_8;
@@ -4400,6 +4582,7 @@ IL_0017_1:
 
 IL_0036_1:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:415>
 				bool L_9;
 				L_9 = Enumerator_MoveNext_mDC16B1E5DD861D919D0EE93BF0C906D81CB7073C((&V_0), NULL);
 				if (L_9)
@@ -4423,16 +4606,18 @@ IL_0036_1:
 
 IL_004f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:420>
 		return (bool)0;
 	}
 
 IL_0051:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:421>
 		bool L_10 = V_2;
 		return L_10;
 	}
 }
-// Method Definition Index: 83403
+// Method Definition Index: 83501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4444,8 +4629,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_VerifyAuthentication_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:425>
 		RuntimeObject* L_0;
 		L_0 = GameCenterPlatform_get_localUser_m3EEB7917C0629DBADEE2DCF8E979BBA09A83AF92(__this, NULL);
 		NullCheck(L_0);
@@ -4457,17 +4642,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_VerifyAuthentication_
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:427>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral697DAE71CF742F2932950075B1D260B4A087E7BA, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:428>
 		return (bool)0;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:430>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 83404
+// Method Definition Index: 83502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowAchievementsUI_m0401580BA149B7E30547E7E05DC4644CB7E2DBA6 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4477,8 +4665,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowAchievementsUI_m0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:435>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4487,17 +4675,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowAchievementsUI_m0
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:436>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:437>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_Internal_ShowAchievementsUI_m1AC768F918D4A93F7350EBF1F89FC81C4DDC7369(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:438>
 		return;
 	}
 }
-// Method Definition Index: 83405
+// Method Definition Index: 83503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowLeaderboardUI_m10D84DC004496337D2927EA748EEEE0689FF6284 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4507,8 +4698,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowLeaderboardUI_m10
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:442>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4517,17 +4708,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowLeaderboardUI_m10
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:443>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:444>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_Internal_ShowLeaderboardUI_m1D84677B42CDB5A14134B65CA51727B38BAB5D98(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:445>
 		return;
 	}
 }
-// Method Definition Index: 83406
+// Method Definition Index: 83504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearUsers_m992B15D20DF29845B75877B825D09DB5BEF88794 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4537,15 +4731,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ClearUsers_m992B15D20
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:450>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_0 = ___0_size;
 		GameCenterPlatform_SafeClearArray_m582138D71F5DF50C5399B2E6F8B3F35B792FBFC9((&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users), L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:451>
 		return;
 	}
 }
-// Method Definition Index: 83407
+// Method Definition Index: 83505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetUser_m7A1720A590A11769AE08B4FFE72B6BC17DA464A2 (String_t* ___0_userName, String_t* ___1_gameID, String_t* ___2_teamID, int32_t ___3_isFriend, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___4_image, int32_t ___5_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4555,12 +4750,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetUser_m7A1720A590A1
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:456>
 		il2cpp_codegen_initobj((&V_1), sizeof(GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535));
 		String_t* L_0 = ___0_userName;
 		(&V_1)->___userName = L_0;
@@ -4578,13 +4773,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetUser_m7A1720A590A1
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_1)->___image), (void*)L_4);
 		GcUserProfileData_tCDEF4010D44CB370077CE47055C89CD9E808A535 L_5 = V_1;
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:465>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_6 = ___5_number;
 		GcUserProfileData_AddToArray_m9CC6C97BD081C9EC250AAA5E9BDCD398AF724BFB((&V_0), (&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users), L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:466>
 		return;
 	}
 }
-// Method Definition Index: 83408
+// Method Definition Index: 83506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetUserImage_m1DF6E3FDB5A35D7ECA9D3EFE135E6876FA8B65D3 (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, int32_t ___1_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4594,16 +4791,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SetUserImage_m1DF6E3F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:471>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		int32_t L_1 = ___1_number;
 		GameCenterPlatform_SafeSetUserImage_m5C9205AC773B23BFEA86D8F833811A863620B4A5((&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users), L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:472>
 		return;
 	}
 }
-// Method Definition Index: 83409
+// Method Definition Index: 83507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerUsersCallbackWrapper_m252F1BF83F20ADAD9F7863AAB7681D2F36A7434A (Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4613,9 +4811,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerUsersCallbackW
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:477>
 		Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* L_0 = ___0_callback;
 		if (!L_0)
 		{
@@ -4623,6 +4821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerUsersCallbackW
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:478>
 		Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* L_1 = ___0_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_2 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users;
@@ -4634,10 +4833,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerUsersCallbackW
 
 IL_0010:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:479>
 		return;
 	}
 }
-// Method Definition Index: 83410
+// Method Definition Index: 83508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadUsers_m616D01C1A67469537A3F2D02DC934D57CE4B01A2 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_userIds, Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4648,9 +4848,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadUsers_m616D01C1A6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:483>
 		bool L_0;
 		L_0 = GameCenterPlatform_VerifyAuthentication_mC223F7D625EB6B61E71D4BE11B43BC9F18D37DE9(__this, NULL);
 		if (L_0)
@@ -4659,6 +4859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadUsers_m616D01C1A6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:485>
 		Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* L_1 = ___1_callback;
 		if (!L_1)
 		{
@@ -4666,6 +4867,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadUsers_m616D01C1A6
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:486>
 		Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* L_2 = ___1_callback;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_3;
 		L_3 = Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_inline(Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var);
@@ -4677,19 +4879,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadUsers_m616D01C1A6
 
 IL_0018:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:487>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:489>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = ___0_userIds;
 		Action_1_tC1B1CEF95B17CEB3AF8A8A9D527A20083D38DD78* L_6 = ___1_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_Internal_LoadUsers_mE09B0D2E48ABFBA3C24FC8047CBD8C3CC189CA6A(L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:490>
 		return;
 	}
 }
-// Method Definition Index: 83411
+// Method Definition Index: 83509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeSetUserImage_m5C9205AC773B23BFEA86D8F833811A863620B4A5 (UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** ___0_array, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___1_texture, int32_t ___2_number, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4702,8 +4907,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeSetUserImage_m5C9
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:495>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_0 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_1 = *(L_0);
 		NullCheck(L_1);
@@ -4724,8 +4929,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeSetUserImage_m5C9
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:497>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral023C61CBC6B5B20519E94C2D7DF0CAE83164CB4A, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:498>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_5 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)il2cpp_codegen_object_new(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 		Texture2D__ctor_m3BA82E87442B7F69E118477069AE11101B9DF796(L_5, ((int32_t)76), ((int32_t)76), NULL);
 		___1_texture = L_5;
@@ -4733,6 +4940,7 @@ IL_000b:
 
 IL_0020:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:500>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_6 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_7 = *(L_6);
 		NullCheck(L_7);
@@ -4751,6 +4959,7 @@ IL_0020:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:501>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_11 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_12 = *(L_11);
 		int32_t L_13 = ___2_number;
@@ -4765,12 +4974,14 @@ IL_0020:
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:503>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralBBFFE2B018FE9C481B67387513F728E577370086, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:504>
 		return;
 	}
 }
-// Method Definition Index: 83412
+// Method Definition Index: 83510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeClearArray_m582138D71F5DF50C5399B2E6F8B3F35B792FBFC9 (UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** ___0_array, int32_t ___1_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4779,8 +4990,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeClearArray_m58213
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:508>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_0 = ___0_array;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_1 = *(L_0);
 		if (!L_1)
@@ -4802,6 +5013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_SafeClearArray_m58213
 
 IL_000b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:509>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A** L_6 = ___0_array;
 		int32_t L_7 = ___1_size;
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_8 = (UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A*)(UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A*)SZArrayNew(UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A_il2cpp_TypeInfo_var, (uint32_t)L_7);
@@ -4811,10 +5023,11 @@ IL_000b:
 
 IL_0013:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:510>
 		return;
 	}
 }
-// Method Definition Index: 83413
+// Method Definition Index: 83511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_CreateLeaderboard_m4D487F47156DF1F0EE7DA44946D4ED48936689BB (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4823,14 +5036,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_CreateLeade
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:514>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71*)il2cpp_codegen_object_new(Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71_il2cpp_TypeInfo_var);
 		Leaderboard__ctor_mFB0608CFF4A090982904F495B84A91DC0FAC5B73(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:515>
 		return L_0;
 	}
 }
-// Method Definition Index: 83414
+// Method Definition Index: 83512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_CreateAchievement_mD92E4A555CBCE298E00F99220CF3930DE64DE35B (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4839,14 +5053,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameCenterPlatform_CreateAchie
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:520>
 		Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* L_0 = (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B*)il2cpp_codegen_object_new(Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B_il2cpp_TypeInfo_var);
 		Achievement__ctor_m9EA819E3F3EA4B91F8998D54EF2F5B2B1E29976F(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:521>
 		return L_0;
 	}
 }
-// Method Definition Index: 83415
+// Method Definition Index: 83513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerResetAchievementCallback_mC66B7555E8FE8200A2B85D97A73046FB6B099DE9 (bool ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4856,8 +5071,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerResetAchieveme
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:527>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_ResetAchievements;
 		if (!L_0)
@@ -4866,6 +5081,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerResetAchieveme
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:528>
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_ResetAchievements;
 		bool L_2 = ___0_result;
@@ -4875,10 +5091,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_TriggerResetAchieveme
 
 IL_0012:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:529>
 		return;
 	}
 }
-// Method Definition Index: 83416
+// Method Definition Index: 83514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Authenticate_m2C7CD52B1DF5A726431D11F5FDC92A78620E79A1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4888,7 +5105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Authenticate_m2C7CD52
 	_il2cpp_icall_func = (GameCenterPlatform_Authenticate_m2C7CD52B1DF5A726431D11F5FDC92A78620E79A1_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Authenticate()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 83417
+// Method Definition Index: 83515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetAuthenticated_mE4EC863A99E6238523C599BEC5D9E83ADA3ECD0C (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4899,7 +5116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetAuthenticated_mE4E
 	bool icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 83418
+// Method Definition Index: 83516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameCenterPlatform_Internal_UserName_mFF1EA7622768C0AB95C831D920078B0EB305151D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4948,7 +5165,7 @@ IL_0011:
 		return L_2;
 	}
 }
-// Method Definition Index: 83419
+// Method Definition Index: 83517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameCenterPlatform_Internal_UserID_mB9D9BBCC77F8F91EDBCAAED850FF9188F5C08273 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4997,7 +5214,7 @@ IL_0011:
 		return L_2;
 	}
 }
-// Method Definition Index: 83420
+// Method Definition Index: 83518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameCenterPlatform_Internal_UserGameID_mDD756F1327B65CCFDDDA6270B9039D7C853B31EA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5046,7 +5263,7 @@ IL_0011:
 		return L_2;
 	}
 }
-// Method Definition Index: 83421
+// Method Definition Index: 83519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GameCenterPlatform_Internal_LegacyUserID_mCA68D0FD9441951433DB2306179CD5181CDA61DD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5095,7 +5312,7 @@ IL_0011:
 		return L_2;
 	}
 }
-// Method Definition Index: 83422
+// Method Definition Index: 83520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetIsUnderage_m079167A5B106AFA57D0CAB20D00E16D1CD5DEE2B (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5106,7 +5323,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCenterPlatform_GetIsUnderage_m079167
 	bool icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 83423
+// Method Definition Index: 83521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* GameCenterPlatform_GetUserImage_m0CBDA5D68C7A7A4BEC13EBE77479FC9DA52166AB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5127,7 +5344,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11
 		return L_1;
 	}
 }
-// Method Definition Index: 83424
+// Method Definition Index: 83522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadFriends_m4FE323D2E3AD644E3984E2EE623388D96EEDDA0A (RuntimeObject* ___0_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5137,7 +5354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_LoadFriends_m4FE323D2
 	_il2cpp_icall_func = (GameCenterPlatform_LoadFriends_m4FE323D2E3AD644E3984E2EE623388D96EEDDA0A_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::LoadFriends(System.Object)");
 	_il2cpp_icall_func(___0_callback);
 }
-// Method Definition Index: 83425
+// Method Definition Index: 83523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadAchievementDescriptions_mB95C4646875A32D657F0CDED7BC27CEE699E773E (RuntimeObject* ___0_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5147,7 +5364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadAchieveme
 	_il2cpp_icall_func = (GameCenterPlatform_InternalLoadAchievementDescriptions_mB95C4646875A32D657F0CDED7BC27CEE699E773E_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::InternalLoadAchievementDescriptions(System.Object)");
 	_il2cpp_icall_func(___0_callback);
 }
-// Method Definition Index: 83426
+// Method Definition Index: 83524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadAchievements_m2E861B69D07FFF5AF3812FC5500A111C71818963 (RuntimeObject* ___0_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5157,7 +5374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadAchieveme
 	_il2cpp_icall_func = (GameCenterPlatform_InternalLoadAchievements_m2E861B69D07FFF5AF3812FC5500A111C71818963_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::InternalLoadAchievements(System.Object)");
 	_il2cpp_icall_func(___0_callback);
 }
-// Method Definition Index: 83427
+// Method Definition Index: 83525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportProgress_m4A9784CD054C3339C8DBC4F5E99D817C69A33ABC (String_t* ___0_id, double ___1_progress, RuntimeObject* ___2_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5234,7 +5451,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 83428
+// Method Definition Index: 83526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportScore_m61071235860F32C299F6475A70BBFA0D6542A490 (int64_t ___0_score, String_t* ___1_category, RuntimeObject* ___2_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5316,7 +5533,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 83429
+// Method Definition Index: 83527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadScores_mC0B34238A956FC1875EE034365A82C7DA2CA3C8D (String_t* ___0_category, RuntimeObject* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5392,7 +5609,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 83430
+// Method Definition Index: 83528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_ShowAchievementsUI_m1AC768F918D4A93F7350EBF1F89FC81C4DDC7369 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5402,7 +5619,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_ShowAchievem
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_ShowAchievementsUI_m1AC768F918D4A93F7350EBF1F89FC81C4DDC7369_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_ShowAchievementsUI()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 83431
+// Method Definition Index: 83529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_ShowLeaderboardUI_m1D84677B42CDB5A14134B65CA51727B38BAB5D98 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5412,7 +5629,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_ShowLeaderbo
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_ShowLeaderboardUI_m1D84677B42CDB5A14134B65CA51727B38BAB5D98_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_ShowLeaderboardUI()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 83432
+// Method Definition Index: 83530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_LoadUsers_mE09B0D2E48ABFBA3C24FC8047CBD8C3CC189CA6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_userIds, RuntimeObject* ___1_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5422,7 +5639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_LoadUsers_mE
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_LoadUsers_mE09B0D2E48ABFBA3C24FC8047CBD8C3CC189CA6A_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_LoadUsers(System.String[],System.Object)");
 	_il2cpp_icall_func(___0_userIds, ___1_callback);
 }
-// Method Definition Index: 83433
+// Method Definition Index: 83531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ResetAllAchievements_m85F77F26AAA1450BCEC43692DF91E5E64D31A4C0 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5432,7 +5649,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ResetAllAchievements_
 	_il2cpp_icall_func = (GameCenterPlatform_ResetAllAchievements_m85F77F26AAA1450BCEC43692DF91E5E64D31A4C0_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::ResetAllAchievements()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 83434
+// Method Definition Index: 83532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowDefaultAchievementBanner_m3BF0634CFE7F665A87284BBE9EB81DC579D82EE1 (bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5442,7 +5659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowDefaultAchievemen
 	_il2cpp_icall_func = (GameCenterPlatform_ShowDefaultAchievementBanner_m3BF0634CFE7F665A87284BBE9EB81DC579D82EE1_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::ShowDefaultAchievementBanner(System.Boolean)");
 	_il2cpp_icall_func(___0_value);
 }
-// Method Definition Index: 83435
+// Method Definition Index: 83533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ResetAllAchievements_mA20580F1523218065AA490BD84E9D91C6A041B9C (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5452,17 +5669,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ResetAllAchievements_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:180>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ___0_callback;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_ResetAchievements = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_ResetAchievements), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:181>
 		GameCenterPlatform_ResetAllAchievements_m85F77F26AAA1450BCEC43692DF91E5E64D31A4C0(NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:187>
 		return;
 	}
 }
-// Method Definition Index: 83436
+// Method Definition Index: 83534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowDefaultAchievementCompletionBanner_m16F5C6260F8AC72F9020BC896B787479CA19F953 (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5472,15 +5691,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowDefaultAchievemen
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:192>
 		bool L_0 = ___0_value;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_ShowDefaultAchievementBanner_m3BF0634CFE7F665A87284BBE9EB81DC579D82EE1(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:196>
 		return;
 	}
 }
-// Method Definition Index: 83437
+// Method Definition Index: 83535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowLeaderboardUI_mF61D3E7F3BDC7E62607591BE7E0896C9508CA965 (String_t* ___0_leaderboardID, int32_t ___1_timeScope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5490,16 +5710,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowLeaderboardUI_mF6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:201>
 		String_t* L_0 = ___0_leaderboardID;
 		int32_t L_1 = ___1_timeScope;
 		CHECKED_LOCAL_INIT(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticInit,(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameCenterPlatform_ShowSpecificLeaderboardUI_m86884D45010C205C96BADD5E60569FC7B1F7B0CF(L_0, L_1, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:205>
 		return;
 	}
 }
-// Method Definition Index: 83438
+// Method Definition Index: 83536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowSpecificLeaderboardUI_m86884D45010C205C96BADD5E60569FC7B1F7B0CF (String_t* ___0_leaderboardID, int32_t ___1_timeScope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5575,7 +5796,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 83439
+// Method Definition Index: 83537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform__ctor_m341814BE3C4AC9683D3C828F744775C56E3B37A8 (GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5584,7 +5805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform__ctor_m341814BE3C4AC9
 		return;
 	}
 }
-// Method Definition Index: 83440
+// Method Definition Index: 83538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform__cctor_mD36CEF8F96BDB310761AE35ECC8DECB6C9BB5195 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5597,20 +5818,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform__cctor_mD36CEF8F96BDB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:142>
 		AchievementDescriptionU5BU5D_t6B3ED222FB06DD89115602C955A2CD98E000CCC5* L_0;
 		L_0 = Array_Empty_TisAchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_mEABD3CC2EC259393E6B0A7F8C90F815F79439FB4_inline(Array_Empty_TisAchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9_mEABD3CC2EC259393E6B0A7F8C90F815F79439FB4_RuntimeMethod_var);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_adCache), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:143>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_1;
 		L_1 = Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_inline(Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_friends), (void*)L_1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:144>
 		UserProfileU5BU5D_tCE4194A0D6665FFF7943DDC3B0B9301D57F84A6A* L_2;
 		L_2 = Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_inline(Array_Empty_TisUserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29_m9FA790C14B07A4BC3EC4A287E40B839C09E94C3E_RuntimeMethod_var);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___s_users), (void*)L_2);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:147>
 		List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30* L_3 = (List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30*)il2cpp_codegen_object_new(List_1_tC0F62C6753434D94B7A8CFEB0E642E533349DD30_il2cpp_TypeInfo_var);
 		List_1__ctor_m5CC4EDCF787094C31DECA9B3401859DA94CC81BA(L_3, List_1__ctor_m5CC4EDCF787094C31DECA9B3401859DA94CC81BA_RuntimeMethod_var);
 		((GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_StaticFields*)il2cpp_codegen_static_fields_for(GameCenterPlatform_tF95E5DA7B46424313E1812B6B80DE102ABB1F96F_il2cpp_TypeInfo_var))->___m_GcBoards = L_3;
@@ -5618,7 +5842,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform__cctor_mD36CEF8F96BDB
 		return;
 	}
 }
-// Method Definition Index: 83441
+// Method Definition Index: 83539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserName_Injected_m84FA125181654461AE57F6ACFF88ED1A5517A47E (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5628,7 +5852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserName_Inj
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_UserName_Injected_m84FA125181654461AE57F6ACFF88ED1A5517A47E_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_UserName_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_ret);
 }
-// Method Definition Index: 83442
+// Method Definition Index: 83540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserID_Injected_m679D4EEB81A0EF5C20D2379664EC946CA5A20012 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5638,7 +5862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserID_Injec
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_UserID_Injected_m679D4EEB81A0EF5C20D2379664EC946CA5A20012_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_UserID_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_ret);
 }
-// Method Definition Index: 83443
+// Method Definition Index: 83541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserGameID_Injected_m8990CA066ED739E112D318CF986A6B6BFFA4E9E3 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5648,7 +5872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_UserGameID_I
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_UserGameID_Injected_m8990CA066ED739E112D318CF986A6B6BFFA4E9E3_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_UserGameID_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_ret);
 }
-// Method Definition Index: 83444
+// Method Definition Index: 83542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_LegacyUserID_Injected_mC5EF63A8B4306B6C9CD68BC452E0241FEED78337 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5658,7 +5882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_Internal_LegacyUserID
 	_il2cpp_icall_func = (GameCenterPlatform_Internal_LegacyUserID_Injected_mC5EF63A8B4306B6C9CD68BC452E0241FEED78337_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::Internal_LegacyUserID_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_ret);
 }
-// Method Definition Index: 83445
+// Method Definition Index: 83543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GameCenterPlatform_GetUserImage_Injected_m4B89DC31069FDD09C80A2BEF559AB41764AE452B (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5669,7 +5893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GameCenterPlatform_GetUserImage_Inje
 	intptr_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 83446
+// Method Definition Index: 83544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportProgress_Injected_m8840BF91A2F756D093F2005F614202A9536EA81B (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_id, double ___1_progress, RuntimeObject* ___2_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5679,7 +5903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportProgres
 	_il2cpp_icall_func = (GameCenterPlatform_InternalReportProgress_Injected_m8840BF91A2F756D093F2005F614202A9536EA81B_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::InternalReportProgress_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Double,System.Object)");
 	_il2cpp_icall_func(___0_id, ___1_progress, ___2_callback);
 }
-// Method Definition Index: 83447
+// Method Definition Index: 83545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportScore_Injected_mA6258E23BDDBDF07E22F55A1846DD13C8EF811AF (int64_t ___0_score, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_category, RuntimeObject* ___2_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5689,7 +5913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalReportScore_I
 	_il2cpp_icall_func = (GameCenterPlatform_InternalReportScore_Injected_mA6258E23BDDBDF07E22F55A1846DD13C8EF811AF_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::InternalReportScore_Injected(System.Int64,UnityEngine.Bindings.ManagedSpanWrapper&,System.Object)");
 	_il2cpp_icall_func(___0_score, ___1_category, ___2_callback);
 }
-// Method Definition Index: 83448
+// Method Definition Index: 83546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadScores_Injected_m0332CF8DF370A48FD92A464DB3DEC7AFE1F77681 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_category, RuntimeObject* ___1_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5699,7 +5923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_InternalLoadScores_In
 	_il2cpp_icall_func = (GameCenterPlatform_InternalLoadScores_Injected_m0332CF8DF370A48FD92A464DB3DEC7AFE1F77681_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GameCenterPlatform::InternalLoadScores_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Object)");
 	_il2cpp_icall_func(___0_category, ___1_callback);
 }
-// Method Definition Index: 83449
+// Method Definition Index: 83547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowSpecificLeaderboardUI_Injected_mC96772587911E946EF25FB33ACB04FAC4B3EC8D0 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_leaderboardID, int32_t ___1_timeScope, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5717,7 +5941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCenterPlatform_ShowSpecificLeaderboa
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83450
+// Method Definition Index: 83548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0__ctor_m88E5FDE6B93424368864BF746056A7FC84B7D830 (U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5726,11 +5950,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0__ctor_m88E5FDE
 		return;
 	}
 }
-// Method Definition Index: 83451
+// Method Definition Index: 83549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass21_0_U3CUnityEngine_SocialPlatforms_ISocialPlatform_AuthenticateU3Eb__0_m9AE0F3B20150C0C9F14CCAEF54A67A6E8F47E04A (U3CU3Ec__DisplayClass21_0_t9AE48FD34643B3E83D69BD45882795E81C13E0A1* __this, bool ___0_success, String_t* ___1_error, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/GameCenterServices.cs:295>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = __this->___callback;
 		bool L_1 = ___0_success;
 		NullCheck(L_0);
@@ -5796,34 +6020,37 @@ IL2CPP_EXTERN_C void GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_mar
 IL2CPP_EXTERN_C void GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_marshal_com_cleanup(GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 83452
+// Method Definition Index: 83550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard__ctor_mE6ABD1A5D616A3371023FB53BAAA34C638081632 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* ___0_board, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:222>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:224>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = ___0_board;
 		__this->___m_GenericLeaderboard = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GenericLeaderboard), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:225>
 		return;
 	}
 }
-// Method Definition Index: 83453
+// Method Definition Index: 83551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_Finalize_mFB136BB37E37121BCC3288CED360961840FC4663 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0008:
 			{
+				//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:230>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:229>
 			GcLeaderboard_Dispose_m115757D5DFB8FFE4CD11F2D20244965F992A950C(__this, NULL);
 			goto IL_000f;
 		}
@@ -5839,20 +6066,21 @@ FINALLY_0008:
 
 IL_000f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 83454
+// Method Definition Index: 83552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GcLeaderboard_Contains_m08D3F5665F1A25DBDC41B9D98461D5DBB98DCD48 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* ___0_board, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:234>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = __this->___m_GenericLeaderboard;
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_1 = ___0_board;
 		return (bool)((((RuntimeObject*)(Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71*)L_0) == ((RuntimeObject*)(Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71*)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 83455
+// Method Definition Index: 83553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetScores_mEBD889F27BCC226B108D4BB5DD6E24C3BF893F24 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* ___0_scoreDatas, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5861,11 +6089,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetScores_mEBD889F27BCC226
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* V_0 = NULL;
 	int32_t V_1 = 0;
 	IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* V_2 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:239>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = __this->___m_GenericLeaderboard;
 		if (!L_0)
 		{
@@ -5873,17 +6101,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetScores_mEBD889F27BCC226
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:241>
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_1 = ___0_scoreDatas;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_3 = (ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2*)(ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2*)SZArrayNew(ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2_il2cpp_TypeInfo_var, (uint32_t)L_2);
 		V_0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:242>
 		V_1 = 0;
 		goto IL_0028;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:243>
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_4 = V_0;
 		int32_t L_5 = V_1;
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_6 = ___0_scoreDatas;
@@ -5894,12 +6125,14 @@ IL_0015:
 		NullCheck(L_4);
 		ArrayElementTypeCheck (L_4, L_8);
 		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53*)L_8);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:242>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:242>
 		int32_t L_10 = V_1;
 		GcScoreDataU5BU5D_t73EDE233B036EA48B05818A06E102FFD5FCC6B1F* L_11 = ___0_scoreDatas;
 		NullCheck(L_11);
@@ -5910,6 +6143,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:244>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_13 = __this->___m_GenericLeaderboard;
 		ScoreU5BU5D_tA28C0ADDF2AA24B073A82D85601CC0DEF6B491F2* L_14 = V_0;
 		V_2 = (IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042*)L_14;
@@ -5920,14 +6154,15 @@ IL_0028:
 
 IL_003c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:246>
 		return;
 	}
 }
-// Method Definition Index: 83456
+// Method Definition Index: 83554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetLocalScore_mE4B7C301194F99B8CE19D4514825303AAEA54CDB (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, GcScoreData_t90ADB5BBE4EF7B4B1E0503E9E0934EA2ED254F0F ___0_scoreData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:250>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = __this->___m_GenericLeaderboard;
 		if (!L_0)
 		{
@@ -5935,6 +6170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetLocalScore_mE4B7C301194
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:251>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_1 = __this->___m_GenericLeaderboard;
 		Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* L_2;
 		L_2 = GcScoreData_ToScore_m14704CC9F232CE249D9C85D2E8D330ADBE1C459E((&___0_scoreData), NULL);
@@ -5944,14 +6180,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetLocalScore_mE4B7C301194
 
 IL_001a:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:252>
 		return;
 	}
 }
-// Method Definition Index: 83457
+// Method Definition Index: 83555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetMaxRange_m387A4CB1A33D2B3C4A5ED16B8877F00D0AA44B80 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, uint32_t ___0_maxRange, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:256>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = __this->___m_GenericLeaderboard;
 		if (!L_0)
 		{
@@ -5959,6 +6196,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetMaxRange_m387A4CB1A33D2
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:257>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_1 = __this->___m_GenericLeaderboard;
 		uint32_t L_2 = ___0_maxRange;
 		NullCheck(L_1);
@@ -5967,14 +6205,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetMaxRange_m387A4CB1A33D2
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:258>
 		return;
 	}
 }
-// Method Definition Index: 83458
+// Method Definition Index: 83556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetTitle_m979181BD4D8E63155ECB306F3E9FE90CE0973208 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, String_t* ___0_title, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:262>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_0 = __this->___m_GenericLeaderboard;
 		if (!L_0)
 		{
@@ -5982,6 +6221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetTitle_m979181BD4D8E6315
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:263>
 		Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* L_1 = __this->___m_GenericLeaderboard;
 		String_t* L_2 = ___0_title;
 		NullCheck(L_1);
@@ -5990,14 +6230,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_SetTitle_m979181BD4D8E6315
 
 IL_0014:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:264>
 		return;
 	}
 }
-// Method Definition Index: 83459
+// Method Definition Index: 83557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_Internal_LoadScores_m94273C598B909F6E518E4C6A0A1EEFA83BD2ECAD (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, String_t* ___0_category, int32_t ___1_from, int32_t ___2_count, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___3_userIDs, int32_t ___4_playerScope, int32_t ___5_timeScope, RuntimeObject* ___6_callback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:269>
 		String_t* L_0 = ___0_category;
 		int32_t L_1 = ___1_from;
 		int32_t L_2 = ___2_count;
@@ -6008,10 +6249,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_Internal_LoadScores_m94273
 		intptr_t L_7;
 		L_7 = GcLeaderboard_GcLeaderboard_LoadScores_m972EA4A7913D14B3C0D9C57F89B1330A9E21EE9E(__this, L_0, L_1, L_2, L_3, L_4, L_5, L_6, NULL);
 		__this->___m_InternalLeaderboard = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:271>
 		return;
 	}
 }
-// Method Definition Index: 83460
+// Method Definition Index: 83558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GcLeaderboard_GcLeaderboard_LoadScores_m972EA4A7913D14B3C0D9C57F89B1330A9E21EE9E (RuntimeObject* ___0_self, String_t* ___1_category, int32_t ___2_from, int32_t ___3_count, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___4_userIDs, int32_t ___5_playerScope, int32_t ___6_timeScope, RuntimeObject* ___7_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6095,18 +6337,18 @@ IL_0043:
 		return L_17;
 	}
 }
-// Method Definition Index: 83461
+// Method Definition Index: 83559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GcLeaderboard_Loading_m089B19A42B7EA2AB31481F2CA81E47279ABF0E75 (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:280>
 		intptr_t L_0 = __this->___m_InternalLeaderboard;
 		bool L_1;
 		L_1 = GcLeaderboard_GcLeaderboard_Loading_m15F693AAA3921AC60FA7F5B8EB0EBD7C372BFF73(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 83462
+// Method Definition Index: 83560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GcLeaderboard_GcLeaderboard_Loading_m15F693AAA3921AC60FA7F5B8EB0EBD7C372BFF73 (intptr_t ___0_leaderboard, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6117,18 +6359,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GcLeaderboard_GcLeaderboard_Loading_m15F
 	bool icallRetVal = _il2cpp_icall_func(___0_leaderboard);
 	return icallRetVal;
 }
-// Method Definition Index: 83463
+// Method Definition Index: 83561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_Dispose_m115757D5DFB8FFE4CD11F2D20244965F992A950C (GcLeaderboard_t4C8666E37C725723182101E6F36DFAB20D581E9D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:289>
 		intptr_t L_0 = __this->___m_InternalLeaderboard;
 		GcLeaderboard_GcLeaderboard_Dispose_m3C583A1922AE26F38C5228FF13AC66824A67E5D0(L_0, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:290>
 		__this->___m_InternalLeaderboard = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Public/GameCenterServices.bindings.cs:291>
 		return;
 	}
 }
-// Method Definition Index: 83464
+// Method Definition Index: 83562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_GcLeaderboard_Dispose_m3C583A1922AE26F38C5228FF13AC66824A67E5D0 (intptr_t ___0_leaderboard, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6138,7 +6382,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcLeaderboard_GcLeaderboard_Dispose_m3C5
 	_il2cpp_icall_func = (GcLeaderboard_GcLeaderboard_Dispose_m3C583A1922AE26F38C5228FF13AC66824A67E5D0_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.SocialPlatforms.GameCenter.GcLeaderboard::GcLeaderboard_Dispose(System.IntPtr)");
 	_il2cpp_icall_func(___0_leaderboard);
 }
-// Method Definition Index: 83465
+// Method Definition Index: 83563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GcLeaderboard_GcLeaderboard_LoadScores_Injected_m743F50291DB1203A3A739219E8C5BAFED866A4C9 (RuntimeObject* ___0_self, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_category, int32_t ___2_from, int32_t ___3_count, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___4_userIDs, int32_t ___5_playerScope, int32_t ___6_timeScope, RuntimeObject* ___7_callback, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6152,400 +6396,409 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GcLeaderboard_GcLeaderboard_LoadScor
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 83324
+// Method Definition Index: 83422
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserProfile_get_id_m16A4060A0C7E4480F68D6915E6FAB15EAE973336_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:137>
 		String_t* L_0 = __this->___m_ID;
 		return L_0;
 	}
 }
-// Method Definition Index: 83323
+// Method Definition Index: 83421
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserProfile_get_userName_mDAAF12B06B939DDAAB6F10E8CB40B21C48A94F30_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:136>
 		String_t* L_0 = __this->___m_UserName;
 		return L_0;
 	}
 }
-// Method Definition Index: 83325
+// Method Definition Index: 83423
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UserProfile_get_isFriend_m353D113C22BFA80F0E9A1DBEC40E4EF4984AC4EC_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:150>
 		bool L_0 = __this->___m_IsFriend;
 		return L_0;
 	}
 }
-// Method Definition Index: 83326
+// Method Definition Index: 83424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UserProfile_get_state_mF5F8CF4E71CD46ADBCC58E5A3AFA715B3E5F9D4A_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:151>
 		int32_t L_0 = __this->___m_State;
 		return L_0;
 	}
 }
-// Method Definition Index: 83332
+// Method Definition Index: 83430
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Achievement_set_id_mF2FB90F3D2F1F38DBDB449C956B8B35BAF6108EE_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:216>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83334
+// Method Definition Index: 83432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Achievement_set_percentCompleted_mFB33E191E8D7557E178EEC6DB80B616C268824BD_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, double ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:217>
 		double L_0 = ___0_value;
 		__this->___U3CpercentCompletedU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83331
+// Method Definition Index: 83429
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Achievement_get_id_m0BDCED7ECE8BA170E619212CB2D23BD28322A0A6_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:216>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83333
+// Method Definition Index: 83431
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double Achievement_get_percentCompleted_mC0BFB768F39C110F2A851B5089C300E1C879D860_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:217>
 		double L_0 = __this->___U3CpercentCompletedU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83335
+// Method Definition Index: 83433
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Achievement_get_completed_m5A625BD69E129E468D83A98CF4CAA4AA28E0B2BF_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:218>
 		bool L_0 = __this->___m_Completed;
 		return L_0;
 	}
 }
-// Method Definition Index: 83336
+// Method Definition Index: 83434
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Achievement_get_hidden_m343030FB2BE6636313A09DEDCB02BE0ADB5E3A8E_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:219>
 		bool L_0 = __this->___m_Hidden;
 		return L_0;
 	}
 }
-// Method Definition Index: 83337
+// Method Definition Index: 83435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D Achievement_get_lastReportedDate_mEACB3BADB0996AF967B26378FA48BC964E68F091_inline (Achievement_t723EE724DCEBFAE9555CDC909FDA84F71EB5719B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:220>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___m_LastReportedDate;
 		return L_0;
 	}
 }
-// Method Definition Index: 83342
+// Method Definition Index: 83440
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AchievementDescription_set_id_m48924C51CD1E02F0416AC540DC2214E4D64AF411_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:269>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83341
+// Method Definition Index: 83439
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_id_mC954988F8344E3B7E316D15EBD240A85D06A77C7_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:269>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83343
+// Method Definition Index: 83441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_title_m196C3AEC0457C25D95B16309E12AB246D054CB67_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:270>
 		String_t* L_0 = __this->___m_Title;
 		return L_0;
 	}
 }
-// Method Definition Index: 83344
+// Method Definition Index: 83442
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_achievedDescription_m4EB337E95791A795A79F2C75F909E64747B682B5_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:272>
 		String_t* L_0 = __this->___m_AchievedDescription;
 		return L_0;
 	}
 }
-// Method Definition Index: 83345
+// Method Definition Index: 83443
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AchievementDescription_get_unachievedDescription_mE98806AB14F770F2A9CBA7E1024052FA259D43E5_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:273>
 		String_t* L_0 = __this->___m_UnachievedDescription;
 		return L_0;
 	}
 }
-// Method Definition Index: 83347
+// Method Definition Index: 83445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AchievementDescription_get_points_m222DBD457CA6F5629758C211668917507B316DB3_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:275>
 		int32_t L_0 = __this->___m_Points;
 		return L_0;
 	}
 }
-// Method Definition Index: 83346
+// Method Definition Index: 83444
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AchievementDescription_get_hidden_mA35899496122E49F7333BB5F5B5B6AE0E68F017E_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:274>
 		bool L_0 = __this->___m_Hidden;
 		return L_0;
 	}
 }
-// Method Definition Index: 83352
+// Method Definition Index: 83450
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Score_set_leaderboardID_m6F297139EFA0D2AA106B58FA267AFF7A147A85DB_inline (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:334>
 		String_t* L_0 = ___0_value;
 		__this->___U3CleaderboardIDU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CleaderboardIDU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83354
+// Method Definition Index: 83452
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Score_set_value_m7332E2AAE1792ECEA5016FA51F4E4403CDA120C3_inline (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:336>
 		int64_t L_0 = ___0_value;
 		__this->___U3CvalueU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83353
+// Method Definition Index: 83451
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t Score_get_value_m2978563520D7392815E60349F89A5A1B5516DE5E_inline (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:336>
 		int64_t L_0 = __this->___U3CvalueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83351
+// Method Definition Index: 83449
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Score_get_leaderboardID_m46C97C5AFC37C00BFBEE51457BD6149B874E114A_inline (Score_t9ED78BAAA0A342F85A3473CCF95CE31E6BF03D53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:334>
 		String_t* L_0 = __this->___U3CleaderboardIDU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83363
+// Method Definition Index: 83461
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_set_id_m384FB70C2196021186F68CDCB7EA91DF88129719_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:423>
 		String_t* L_0 = ___0_value;
 		__this->___U3CidU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CidU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83367
+// Method Definition Index: 83465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_set_range_mD56709B5A37AEEB0BA5D6702261CA840891849EA_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:425>
 		Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 L_0 = ___0_value;
 		__this->___U3CrangeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83365
+// Method Definition Index: 83463
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_set_userScope_m43E61AEA535770AB7D3A6E67B72917D954CB048A_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:424>
 		int32_t L_0 = ___0_value;
 		__this->___U3CuserScopeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83369
+// Method Definition Index: 83467
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_set_timeScope_m3248C6661CA59EDF283927C63D9030FD1763E3EE_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:426>
 		int32_t L_0 = ___0_value;
 		__this->___U3CtimeScopeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83362
+// Method Definition Index: 83460
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Leaderboard_get_id_mA5577E5D07BEE409EF2CDE6177AEB90547554770_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:423>
 		String_t* L_0 = __this->___U3CidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83366
+// Method Definition Index: 83464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 Leaderboard_get_range_m98008ADA839E76C8D69D152F7FC6EDBF2F6985DB_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:425>
 		Range_tDDBAD7CBDC5DD273DA4330F4E9CDF24C62F16ED6 L_0 = __this->___U3CrangeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83364
+// Method Definition Index: 83462
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Leaderboard_get_userScope_m84E19D835910E26104D25567BA0B1C6A518FC5C1_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:424>
 		int32_t L_0 = __this->___U3CuserScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83368
+// Method Definition Index: 83466
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Leaderboard_get_timeScope_mB7893524B11F9CF2C739B269C6CA34F19B1FC95E_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:426>
 		int32_t L_0 = __this->___U3CtimeScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83340
+// Method Definition Index: 83438
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AchievementDescription_SetImage_m16FC76EE05781DB25586A64D3B0D6CE3E6213CF5_inline (AchievementDescription_t0D2306DF6EE55C872DB06E6855D7B1AE0E6DDEF9* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_image, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:266>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_image;
 		__this->___m_Image = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:267>
 		return;
 	}
 }
-// Method Definition Index: 83311
+// Method Definition Index: 83409
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LocalUser_SetFriends_m369BCB8021FB5A359B11D2ACB2F1CCD3DFBF0F6B_inline (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* ___0_friends, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:39>
 		IUserProfileU5BU5D_t0179D2FF9BD9F78A4E0A10AE350DC1F19E5FCB43* L_0 = ___0_friends;
 		__this->___m_Friends = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Friends), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 83312
+// Method Definition Index: 83410
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LocalUser_SetAuthenticated_m1A7992E986F32450A1A97409AF772DC3A0F47E44_inline (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:44>
 		bool L_0 = ___0_value;
 		__this->___m_Authenticated = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 83318
+// Method Definition Index: 83416
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserProfile_SetUserName_m107512A03197354BAF98514ED92D647F4FC778DA_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:103>
 		String_t* L_0 = ___0_name;
 		__this->___m_UserName = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_UserName), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 83319
+// Method Definition Index: 83417
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserProfile_SetUserID_m32F417A48D4FDC4ED180EA2AD92F875996DA3353_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:108>
 		String_t* L_0 = ___0_id;
 		__this->___m_ID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 83321
+// Method Definition Index: 83419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserProfile_SetUserGameID_m9A90E716F9DB8138181F748243D7BB12BCCAA2D5_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:118>
 		String_t* L_0 = ___0_id;
 		__this->___m_gameID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_gameID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 83320
+// Method Definition Index: 83418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserProfile_SetLegacyUserID_m3A0B0F4DD6782D40B5CF6D575B670EC96396F030_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:113>
 		String_t* L_0 = ___0_id;
 		__this->___m_legacyID = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_legacyID), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:114>
 		return;
 	}
 }
-// Method Definition Index: 83313
+// Method Definition Index: 83411
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LocalUser_SetUnderage_m84D3621386D7E917F7D4AD7D2C00DE8CA8AD278C_inline (LocalUser_t55C68E98993F86B6FBB7A25F28EB989CD7E6A3AD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:49>
 		bool L_0 = ___0_value;
 		__this->___m_Underage = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 83322
+// Method Definition Index: 83420
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserProfile_SetImage_mEBC25331E4B4E201DB02A0442C473829E07D6221_inline (UserProfile_t3EF35349E23201EF9F3C5956C44384FA45C1EF29* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_image, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:123>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_image;
 		__this->___m_Image = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Image), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:124>
 		return;
 	}
 }
-// Method Definition Index: 83361
+// Method Definition Index: 83459
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* Leaderboard_GetUserFilter_m859FFF97FCAF7D42B215AA0166FCB6B8B0025FF3_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:420>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___m_UserIDs;
 		return L_0;
 	}
 }
-// Method Definition Index: 84492
+// Method Definition Index: 84590
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalEmptyOrNullString_mA7E06E9C8BEF97EC745F7DE392C854F5F5B49999_inline (String_t* ___0_s, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_managedSpanWrapper, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:13>
 		String_t* L_0 = ___0_s;
 		if (L_0)
 		{
@@ -6553,13 +6806,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:15>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_1 = ___1_managedSpanWrapper;
 		il2cpp_codegen_initobj(L_1, sizeof(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:16>
 		return (bool)1;
 	}
 
 IL_000c:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:18>
 		String_t* L_2 = ___0_s;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -6570,6 +6826,7 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:21>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_4 = ___1_managedSpanWrapper;
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uintptr_t L_6;
@@ -6580,11 +6837,13 @@ IL_000c:
 		memset((&L_8), 0, sizeof(L_8));
 		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF((&L_8), L_7, 0, NULL);
 		*(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*)L_4 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:22>
 		return (bool)1;
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:24>
 		return (bool)0;
 	}
 }
@@ -6623,46 +6882,50 @@ IL_000d:
 		return L_6;
 	}
 }
-// Method Definition Index: 83359
+// Method Definition Index: 83457
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_SetScores_m0ACEEFFAD67AE7F7DC644DD034F5F2C431265943_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* ___0_scores, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:410>
 		IScoreU5BU5D_t72B1FC43A0166FFFA30AF4E10BCA837E34A6B042* L_0 = ___0_scores;
 		__this->___m_Scores = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Scores), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:411>
 		return;
 	}
 }
-// Method Definition Index: 83357
+// Method Definition Index: 83455
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_SetLocalUserScore_m424D44D0AFCBA825FA9604E8BBB538854E1E0C4E_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, RuntimeObject* ___0_score, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:400>
 		RuntimeObject* L_0 = ___0_score;
 		__this->___m_LocalUserScore = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LocalUserScore), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:401>
 		return;
 	}
 }
-// Method Definition Index: 83358
+// Method Definition Index: 83456
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_SetMaxRange_m1C820B01C8989228954B466EDC4C1B8DC95EDE5B_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, uint32_t ___0_maxRange, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:405>
 		uint32_t L_0 = ___0_maxRange;
 		__this->___m_MaxRange = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 83360
+// Method Definition Index: 83458
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Leaderboard_SetTitle_mF9ECC4ECBF137AF4C5AD6A2338AB8786D86EADF2_inline (Leaderboard_tBDB34CC6F79318BE6D7761015C70C8A5CC64EC71* __this, String_t* ___0_title, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:415>
 		String_t* L_0 = ___0_title;
 		__this->___m_Title = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Title), (void*)L_0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/GameCenter/Managed/LocalService.cs:416>
 		return;
 	}
 }
@@ -6699,7 +6962,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m69C8773D696
 	typedef void (*FunctionPointerType) (RuntimeObject*, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11276
+// Method Definition Index: 11277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6739,7 +7002,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11326
+// Method Definition Index: 11327
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6748,15 +7011,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumer
 		return L_0;
 	}
 }
-// Method Definition Index: 49390
+// Method Definition Index: 49442
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* MarshalledUnityObject_Unmarshal_TisIl2CppSharedGenericObject_mDFF812844C3A315BA334E9FD102E4EE28E2847B1_gshared_inline (intptr_t ___0_gcHandlePtr, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Il2CppSharedGenericObject* V_1 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1196>
 		intptr_t L_0 = ___0_gcHandlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -6766,6 +7029,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Marsha
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1197>
 		il2cpp_codegen_initobj((&V_1), sizeof(Il2CppSharedGenericObject*));
 		Il2CppSharedGenericObject* L_2 = V_1;
 		return L_2;
@@ -6773,12 +7037,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Marsha
 
 IL_0017:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1199>
 		intptr_t L_3 = ___0_gcHandlePtr;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_4;
 		L_4 = MarshalledUnityObject_FromIntPtrUnsafe_m1C5AE0FB7CD1978A8387B0081DB909BAAC2324C3_inline(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1200>
 		RuntimeObject* L_5;
 		L_5 = GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_inline((&V_0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1210>
 		return ((Il2CppSharedGenericObject*)Castclass((RuntimeObject*)L_5, il2cpp_rgctx_data(method->rgctx_data, 0)));
 	}
 }
@@ -6810,58 +7077,45 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 49391
+// Method Definition Index: 49443
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC MarshalledUnityObject_FromIntPtrUnsafe_m1C5AE0FB7CD1978A8387B0081DB909BAAC2324C3_inline (intptr_t ___0_gcHandle, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1226>
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_0;
 		L_0 = UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline((&___0_gcHandle), NULL);
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1 = (*(GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 8120
+// Method Definition Index: 8121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	{
-		bool L_0;
-		L_0 = GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843_inline(__this, NULL);
-		if (L_0)
+		intptr_t L_0 = __this->___handle;
+		GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline(L_0, NULL);
+		intptr_t L_1 = __this->___handle;
+		bool L_2;
+		L_2 = GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579_inline(L_1, NULL);
+		if (!L_2)
 		{
-			goto IL_0013;
+			goto IL_0024;
 		}
 	}
 	{
-		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_1 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
-		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4EBC86E0EACFCA522AEB82874860D0E248D782A5)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GCHandle_get_Target_m481F9508DA5E384D33CD1F4450060DC56BBD4CD5_RuntimeMethod_var)));
+		intptr_t L_3 = __this->___handle;
+		RuntimeObject* L_4;
+		L_4 = GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8_inline(L_3, NULL);
+		return L_4;
 	}
 
-IL_0013:
+IL_0024:
 	{
-		intptr_t L_2 = __this->___handle;
-		bool L_3;
-		L_3 = GCHandle_CanDereferenceHandle_mAAAC42D1268CEF3FDD040A3D1574773D08140579_inline(L_2, NULL);
-		if (!L_3)
-		{
-			goto IL_002c;
-		}
-	}
-	{
-		intptr_t L_4 = __this->___handle;
-		RuntimeObject* L_5;
-		L_5 = GCHandle_GetRef_mAC7E58E62417209DC41C99F66BA70F0C3AA18DA8_inline(L_4, NULL);
-		return L_5;
-	}
-
-IL_002c:
-	{
-		intptr_t L_6 = __this->___handle;
-		RuntimeObject* L_7;
-		L_7 = GCHandle_GetTarget_mE0AF851834410E2AEA6285B2497751570236C794(L_6, NULL);
-		return L_7;
+		intptr_t L_5 = __this->___handle;
+		RuntimeObject* L_6;
+		L_6 = GCHandle_GetTarget_mE0AF851834410E2AEA6285B2497751570236C794(L_5, NULL);
+		return L_6;
 	}
 }
 // Method Definition Index: 2359
@@ -6879,15 +7133,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mFA6EE5
 		return;
 	}
 }
-// Method Definition Index: 8116
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool GCHandle_get_IsAllocated_m241908103D8D867E11CCAB73C918729825E86843_inline (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* __this, const RuntimeMethod* method) 
+// Method Definition Index: 8120
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_inline (intptr_t ___0_handle, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	{
-		intptr_t L_0 = __this->___handle;
+		intptr_t L_0 = ___0_handle;
 		bool L_1;
-		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
-		return L_1;
+		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFD093BF647113E1F68097589713DF034331718B2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GCHandle_ThrowIfInvalid_m8BD7E31B383F657BB7B2512567A8296CFC16C931_RuntimeMethod_var)));
+	}
+
+IL_0018:
+	{
+		return;
 	}
 }
 // Method Definition Index: 8119
@@ -6915,32 +7182,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* GCHandle_GetRef_mA
 		return L_3;
 	}
 }
-// Method Definition Index: 46552
+// Method Definition Index: 46592
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* UnsafeUtility_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD94F597CB91662C823496DA9FA9A7CF908734A78_inline (intptr_t* ___0_from, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:76>
 		intptr_t* L_0 = ___0_from;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC* L_1;
 		L_1 = UnsafeUtilityInternal_As_TisIntPtr_t_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mD43127D5F7AA6EB4B52E5C30BA53F29843E9E9A2_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 3890
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
-{
-	//<source_info:<no-source>:1>
-	{
-		intptr_t L_0 = ___0_value1;
-		intptr_t L_1 = ___1_value2;
-		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 84385
+// Method Definition Index: 84483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline (Il2CppFullySharedGenericAny* ___0_from, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:112>
 		Il2CppFullySharedGenericAny* L_0 = ___0_from;
 		return (Il2CppFullySharedGenericAny*)(L_0);
 	}

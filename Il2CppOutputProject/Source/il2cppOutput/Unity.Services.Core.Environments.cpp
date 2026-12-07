@@ -169,7 +169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 86116
+// Method Definition Index: 86218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* EnvironmentsOptionsExtensions_SetEnvironmentName_m1C764119160C1912CC49ECD80B3ED86DAC6240A8 (InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* ___0_self, String_t* ___1_environmentName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -178,8 +178,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral84570E14F5CB57CA92CBBE945CEA229B6709C395);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Environments/EnvironmentsOptionsExtensions.cs:26>
 		String_t* L_0 = ___1_environmentName;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -189,6 +189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Environments/EnvironmentsOptionsExtensions.cs:27>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2002312CF479BAD5AF3088049F9D6113A608267D)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral703BB7C08401893D487D9093BBA3939D5BE8F00F)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EnvironmentsOptionsExtensions_SetEnvironmentName_m1C764119160C1912CC49ECD80B3ED86DAC6240A8_RuntimeMethod_var)));
@@ -196,11 +197,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InitializationOptions_t51AA79A729CADA6922543A
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Environments/EnvironmentsOptionsExtensions.cs:33>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_3 = ___0_self;
 		String_t* L_4 = ___1_environmentName;
 		NullCheck(L_3);
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_5;
 		L_5 = InitializationOptions_SetOption_mAD845F1EA85DA4F46EA10313BE9632127D0D5BC1(L_3, _stringLiteral84570E14F5CB57CA92CBBE945CEA229B6709C395, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Environments/EnvironmentsOptionsExtensions.cs:34>
 		InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_6 = ___0_self;
 		return L_6;
 	}

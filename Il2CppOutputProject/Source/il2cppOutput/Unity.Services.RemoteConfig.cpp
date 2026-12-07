@@ -2564,7 +2564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestResponse__ctor_m4094A263C99CF2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83661
+// Method Definition Index: 83759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* ConfigManagerImpl_get_appConfig_m26338364813B7A361D6C23BE97D69D678A7344F2 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2575,8 +2575,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:48>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_0 = __this->____appConfig;
 		if (!L_0)
 		{
@@ -2584,12 +2584,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:50>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_1 = __this->____appConfig;
 		return L_1;
 	}
 
 IL_000f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:53>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_2 = __this->___configs;
 		NullCheck(L_2);
 		bool L_3;
@@ -2612,7 +2614,7 @@ IL_0023:
 		return L_5;
 	}
 }
-// Method Definition Index: 83662
+// Method Definition Index: 83760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2621,8 +2623,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_set_appConfig_m6D7ED30
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:57>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_0 = ___0_value;
 		if (!L_0)
 		{
@@ -2641,6 +2643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_set_appConfig_m6D7ED30
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:59>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_4 = __this->___configs;
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_5 = ___0_value;
 		NullCheck(L_5);
@@ -2648,6 +2651,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_set_appConfig_m6D7ED30
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_7 = ___0_value;
 		NullCheck(L_4);
 		Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9(L_4, L_6, L_7, Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:60>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_8 = ___0_value;
 		__this->____appConfig = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____appConfig), (void*)L_8);
@@ -2655,10 +2659,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_set_appConfig_m6D7ED30
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 83663
+// Method Definition Index: 83761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_add_FetchCompleted_m65707630219F03C6DB716C41C2C103A139101440 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2702,7 +2707,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 83664
+// Method Definition Index: 83762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_remove_FetchCompleted_m5C18C3553581703927DAD05142A2282A0B9547FB (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2746,7 +2751,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 83665
+// Method Definition Index: 83763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl__ctor_m1116D3A7D64D3CB6595A4110D459B12811D576D8 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_originService, String_t* ___1_attributionMetadataStr, String_t* ___2_cacheFileRC, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2771,7 +2776,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl__ctor_m1116D3A7D64D3CB
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Exception_t* V_1 = NULL;
@@ -2795,25 +2799,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl__ctor_m1116D3A7D64D3CB
 	String_t* G_B7_2 = NULL;
 	String_t* G_B7_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:73>
 		List_1_t2B5EB5704D1B74906645C4F89D0582BE613E016D* L_0 = (List_1_t2B5EB5704D1B74906645C4F89D0582BE613E016D*)il2cpp_codegen_object_new(List_1_t2B5EB5704D1B74906645C4F89D0582BE613E016D_il2cpp_TypeInfo_var);
 		List_1__ctor_m34BA71DAB905350A8F3C58E4A476E8D6A66B3AD6(L_0, List_1__ctor_m34BA71DAB905350A8F3C58E4A476E8D6A66B3AD6_RuntimeMethod_var);
 		__this->___requestHeaderProviders = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___requestHeaderProviders), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:74>
 		List_1_t0829E916C4AAB917E57526AEED3AB682DB994946* L_1 = (List_1_t0829E916C4AAB917E57526AEED3AB682DB994946*)il2cpp_codegen_object_new(List_1_t0829E916C4AAB917E57526AEED3AB682DB994946_il2cpp_TypeInfo_var);
 		List_1__ctor_m5F52BEE935E79774B7BEB5DF51F0AA696A0598C6(L_1, List_1__ctor_m5F52BEE935E79774B7BEB5DF51F0AA696A0598C6_RuntimeMethod_var);
 		__this->___rawResponseValidators = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___rawResponseValidators), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:100>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:102>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_2 = (Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2*)il2cpp_codegen_object_new(Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mB654437E884E7E0252C639FB44781241F4DB884F(L_2, Dictionary_2__ctor_mB654437E884E7E0252C639FB44781241F4DB884F_RuntimeMethod_var);
 		__this->___configs = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___configs), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:103>
 		String_t* L_3 = ___2_cacheFileRC;
 		__this->___cacheFile = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cacheFile), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:104>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_4 = (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83*)il2cpp_codegen_object_new(RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83_il2cpp_TypeInfo_var);
 		RuntimeConfig__ctor_m518F402EFC5A2B02A9F699005C865DCEB194DE39(L_4, _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2, NULL);
 		ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887(__this, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:107>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:108>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:109>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:110>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:111>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:112>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:113>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:115>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:116>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:117>
 		il2cpp_codegen_initobj((&V_0), sizeof(RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5));
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_5;
@@ -2902,6 +2924,7 @@ IL_0057:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&G_B2_2->____remoteConfigRequest))->___attributionMetadata), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:119>
 		String_t* L_10 = ___1_attributionMetadataStr;
 		bool L_11;
 		L_11 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_10, NULL);
@@ -2912,12 +2935,14 @@ IL_0057:
 	}
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:123>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_12 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_13 = ___1_attributionMetadataStr;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_14;
 		L_14 = JObject_Parse_mBC884661DD2708BA92BCE45E8C104924542A2D43(L_13, NULL);
 		L_12->___attributionMetadata = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&L_12->___attributionMetadata), (void*)L_14);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:124>
 		goto IL_00fa;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -2934,7 +2959,9 @@ CATCH_00d5:
 	{
 		{
 			Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:125>
 			V_1 = L_15;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:127>
 			String_t* L_16 = ___1_attributionMetadataStr;
 			Exception_t* L_17 = V_1;
 			Exception_t* L_18 = L_17;
@@ -2976,6 +3003,7 @@ IL_00ee:
 			L_20 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B7_3, G_B7_2, G_B7_1, G_B7_0, NULL);
 			CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 			Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_20, NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:128>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00fa;
 		}
@@ -2983,22 +3011,25 @@ IL_00ee:
 
 IL_00fa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:131>
 		UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2* L_21 = (UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2*)il2cpp_codegen_object_new(UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2_il2cpp_TypeInfo_var);
 		UnityAttributes__ctor_mEADA221F49E386008936A083F2F7E6DC2D5695EB(L_21, NULL);
 		__this->____unityAttributes = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____unityAttributes), (void*)L_21);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:134>
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_22 = (Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E*)il2cpp_codegen_object_new(Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E_il2cpp_TypeInfo_var);
 		Action_1__ctor_m918A2CE0A2929E43A292743F041E4D0930A4079A(L_22, __this, (intptr_t)((void*)ConfigManagerImpl_SaveCache_m4B9C827691DE2373BC59EBE72E392B29ACD93942_RuntimeMethod_var), NULL);
 		ConfigManagerImpl_add_FetchCompleted_m65707630219F03C6DB716C41C2C103A139101440(__this, L_22, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:135>
 		ConfigManagerImpl_LoadFromCache_m50DEB2A06C49E20BB136C2C955BD19D916418DD9(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:137>
 		return;
 	}
 }
-// Method Definition Index: 83666
+// Method Definition Index: 83764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C ConfigManagerImpl_ParseResponse_m1BAAEA99FD79D835BFF9ABABB95C8C2D323E6D7C (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, int32_t ___0_origin, Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___1_headers, String_t* ___2_body, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C V_1;
@@ -3027,6 +3058,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE
 	String_t* G_B18_2 = NULL;
 	String_t* G_B18_3 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:141>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:142>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:144>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:145>
 		il2cpp_codegen_initobj((&V_1), sizeof(ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C));
 		int32_t L_0 = ___0_origin;
 		(&V_1)->___requestOrigin = L_0;
@@ -3035,6 +3071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_1)->___headers), (void*)L_1);
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_2 = V_1;
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:146>
 		String_t* L_3 = ___2_body;
 		if (!L_3)
 		{
@@ -3051,13 +3088,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:148>
 		(&V_0)->___status = 1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:149>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_5 = V_0;
 		return L_5;
 	}
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:151>
 		List_1_t0829E916C4AAB917E57526AEED3AB682DB994946* L_6 = __this->___rawResponseValidators;
 		NullCheck(L_6);
 		Enumerator_tFFEB0694EBFF03A824035D0BFC61E0BFFF459803 L_7;
@@ -3082,8 +3122,10 @@ FINALLY_005f:
 
 IL_0038_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:151>
 				Func_3_t6491300EDE89815C2EE58365B51E0AE133B267AD* L_8;
 				L_8 = Enumerator_get_Current_mC9EFE54C2C30BA46A2066277788398580C887257_inline((&V_2), NULL);
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:153>
 				Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_9 = ___1_headers;
 				String_t* L_10 = ___2_body;
 				NullCheck(L_8);
@@ -3095,7 +3137,9 @@ IL_0038_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:155>
 				(&V_0)->___status = 1;
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:156>
 				ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_12 = V_0;
 				V_1 = L_12;
 				goto IL_00c9;
@@ -3103,6 +3147,7 @@ IL_0038_1:
 
 IL_0054_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:151>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_m0CDA887E6760543D0ABE8722B4DE088D49F87F85((&V_2), NULL);
 				if (L_13)
@@ -3129,14 +3174,18 @@ IL_006d:
 	}
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:162>
 		String_t* L_14 = ___2_body;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_15;
 		L_15 = JObject_Parse_mBC884661DD2708BA92BCE45E8C104924542A2D43(L_14, NULL);
 		V_3 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:163>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_16 = V_3;
 		(&V_0)->___body = L_16;
 		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___body), (void*)L_16);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:164>
 		(&V_0)->___status = 2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:165>
 		goto IL_00c7;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -3153,7 +3202,9 @@ CATCH_0087:
 	{
 		{
 			Exception_t* L_17 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:166>
 			V_4 = L_17;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:168>
 			ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_18 = V_0;
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_19 = L_18.___body;
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_20 = L_19;
@@ -3223,7 +3274,9 @@ IL_00b3:
 			L_25 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B18_3, G_B18_2, G_B18_1, G_B18_0, NULL);
 			CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 			Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_25, NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:169>
 			(&V_0)->___status = 1;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:170>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_00c7;
 		}
@@ -3231,100 +3284,109 @@ IL_00b3:
 
 IL_00c7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:172>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_26 = V_0;
 		return L_26;
 	}
 
 IL_00c9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:173>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_27 = V_1;
 		return L_27;
 	}
 }
-// Method Definition Index: 83667
+// Method Definition Index: 83765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetCustomUserID_m841154FCCD1069B4378E164AA9E2320A715C86AF (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_customUserID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:181>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_customUserID;
 		L_0->___customUserId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___customUserId), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:182>
 		return;
 	}
 }
-// Method Definition Index: 83668
+// Method Definition Index: 83766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetEnvironmentID_mA5162421A70BF0CF008074160AF74B99A8588F24 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_environmentID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:190>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_environmentID;
 		L_0->___environmentId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___environmentId), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:191>
 		return;
 	}
 }
-// Method Definition Index: 83669
+// Method Definition Index: 83767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetPlayerIdentityToken_m9A889A4170C7EB9BB3DE07EF7615050CB2A51BEC (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_identityToken, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:199>
 		String_t* L_0 = ___0_identityToken;
 		__this->____playerIdentityToken = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____playerIdentityToken), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:200>
 		return;
 	}
 }
-// Method Definition Index: 83670
+// Method Definition Index: 83768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetUserID_mF71B30A323C7BCD36EE8FBAF2C4A58CAD449B562 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_iid, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:208>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_iid;
 		L_0->___userId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___userId), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 83671
+// Method Definition Index: 83769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetPlayerID_m4171B6FE79DEF462209415D397CE0767DABD30F9 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_playerID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:217>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_playerID;
 		L_0->___playerId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___playerId), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:218>
 		return;
 	}
 }
-// Method Definition Index: 83672
+// Method Definition Index: 83770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetAnalyticsUserID_m7049A84C0FAC176339F3C87A6C50E8850E2B7DDC (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_analyticsUserID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:226>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_analyticsUserID;
 		L_0->___analyticsUserId = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___analyticsUserId), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:227>
 		return;
 	}
 }
-// Method Definition Index: 83673
+// Method Definition Index: 83771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetConfigAssignmentHash_m1495954985A497B87BC78833AB4C4B36C4E3B5C7 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configAssignmentHashID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:235>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_0 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_1 = ___0_configAssignmentHashID;
 		L_0->___configAssignmentHash = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___configAssignmentHash), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:236>
 		return;
 	}
 }
-// Method Definition Index: 83674
+// Method Definition Index: 83772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639FC4B* ConfigManagerImpl_FetchConfigsAsync_mF35EC3B1385AA4D05CD709B4946265AE0EE25F1A (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, RuntimeObject* ___3_filterAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3373,7 +3435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639F
 		return L_7;
 	}
 }
-// Method Definition Index: 83675
+// Method Definition Index: 83773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639FC4B* ConfigManagerImpl_FetchConfigsAsync_m04B40FDE0F94B0B6BC023D0FD924EDE0078BA2A4 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3419,7 +3481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639F
 		return L_6;
 	}
 }
-// Method Definition Index: 83676
+// Method Definition Index: 83774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639FC4B* ConfigManagerImpl_FetchConfigsAsync_mC2110B646C147789A68FD5A7B60FA4325F2EBC60 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, RuntimeObject* ___0_userAttributes, RuntimeObject* ___1_appAttributes, RuntimeObject* ___2_filterAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3465,7 +3527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639F
 		return L_6;
 	}
 }
-// Method Definition Index: 83677
+// Method Definition Index: 83775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639FC4B* ConfigManagerImpl_FetchConfigsAsync_m7D0E1292458CB721B0ED6282337BBF4013987167 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, RuntimeObject* ___0_userAttributes, RuntimeObject* ___1_appAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3508,7 +3570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tF0F92987AFCAF85141AA8C644064BCDCC639F
 		return L_5;
 	}
 }
-// Method Definition Index: 83682
+// Method Definition Index: 83780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_m33D9367B10F751A7157CBFC9C7D74A643F4B3AF4 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, RuntimeObject* ___0_userAttributes, RuntimeObject* ___1_appAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3517,15 +3579,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_m33D9367B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:417>
 		RuntimeObject* L_0 = ___0_userAttributes;
 		RuntimeObject* L_1 = ___1_appAttributes;
 		ConfigManagerImpl_PostConfigWithConfigType_m6678D95A0E5767FFE6BDA54181B4C65493B48AFB(__this, _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2, L_0, L_1, NULL, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:418>
 		return;
 	}
 }
-// Method Definition Index: 83683
+// Method Definition Index: 83781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_mE431E90A4CB76391C9943B041DAAFCA4DA141B39 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, RuntimeObject* ___0_userAttributes, RuntimeObject* ___1_appAttributes, RuntimeObject* ___2_filterAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3534,16 +3597,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_mE431E90A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:428>
 		RuntimeObject* L_0 = ___0_userAttributes;
 		RuntimeObject* L_1 = ___1_appAttributes;
 		RuntimeObject* L_2 = ___2_filterAttributes;
 		ConfigManagerImpl_PostConfigWithConfigType_m6678D95A0E5767FFE6BDA54181B4C65493B48AFB(__this, _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2, L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:429>
 		return;
 	}
 }
-// Method Definition Index: 83684
+// Method Definition Index: 83782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_mEA6BAF63336B018E0E73C400577A090E6AF0F33A (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3552,8 +3616,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_mEA6BAF63
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:439>
 		String_t* L_0 = ___0_configType;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -3563,32 +3627,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_mEA6BAF63
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:441>
 		___0_configType = _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2;
 	}
 
 IL_000f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:443>
 		String_t* L_2 = ___0_configType;
 		RuntimeObject* L_3 = ___1_userAttributes;
 		RuntimeObject* L_4 = ___2_appAttributes;
 		ConfigManagerImpl_PostConfigWithConfigType_m6678D95A0E5767FFE6BDA54181B4C65493B48AFB(__this, L_2, L_3, L_4, NULL, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:444>
 		return;
 	}
 }
-// Method Definition Index: 83685
+// Method Definition Index: 83783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_FetchConfigs_m1089F8644D6D71E0063572ADC0CBA84B09E31AC9 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, RuntimeObject* ___3_filterAttributes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:455>
 		String_t* L_0 = ___0_configType;
 		RuntimeObject* L_1 = ___1_userAttributes;
 		RuntimeObject* L_2 = ___2_appAttributes;
 		RuntimeObject* L_3 = ___3_filterAttributes;
 		ConfigManagerImpl_PostConfigWithConfigType_m6678D95A0E5767FFE6BDA54181B4C65493B48AFB(__this, L_0, L_1, L_2, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:456>
 		return;
 	}
 }
-// Method Definition Index: 83686
+// Method Definition Index: 83784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* ConfigManagerImpl_GetConfig_mFEB77DFB2BDED28735D90DE72A45715D6444DA90 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3600,8 +3668,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:467>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_0 = __this->___configs;
 		String_t* L_1 = ___0_configType;
 		NullCheck(L_0);
@@ -3613,6 +3681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:469>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_3 = __this->___configs;
 		String_t* L_4 = ___0_configType;
 		NullCheck(L_3);
@@ -3623,6 +3692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:471>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_6 = __this->___configs;
 		String_t* L_7 = ___0_configType;
 		String_t* L_8 = ___0_configType;
@@ -3630,6 +3700,7 @@ IL_001b:
 		RuntimeConfig__ctor_m518F402EFC5A2B02A9F699005C865DCEB194DE39(L_9, L_8, NULL);
 		NullCheck(L_6);
 		Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9(L_6, L_7, L_9, Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:472>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_10 = __this->___configs;
 		String_t* L_11 = ___0_configType;
 		NullCheck(L_10);
@@ -3638,7 +3709,7 @@ IL_001b:
 		return L_12;
 	}
 }
-// Method Definition Index: 83687
+// Method Definition Index: 83785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_PostConfigWithConfigType_m6678D95A0E5767FFE6BDA54181B4C65493B48AFB (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, RuntimeObject* ___3_filterAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3647,9 +3718,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_PostConfigWithConfigTy
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:477>
 		String_t* L_0 = ___0_configType;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -3659,19 +3730,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_PostConfigWithConfigTy
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:479>
 		___0_configType = _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2;
 	}
 
 IL_000f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:482>
 		String_t* L_2 = ___0_configType;
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_3;
 		L_3 = ConfigManagerImpl_GetConfig_mFEB77DFB2BDED28735D90DE72A45715D6444DA90(__this, L_2, NULL);
 		ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887(__this, L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:483>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_4;
 		L_4 = ConfigManagerImpl_get_appConfig_m26338364813B7A361D6C23BE97D69D678A7344F2(__this, NULL);
 		NullCheck(L_4);
 		L_4->___RequestStatus = 3;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:484>
 		String_t* L_5 = ___0_configType;
 		RuntimeObject* L_6 = ___1_userAttributes;
 		RuntimeObject* L_7 = ___2_appAttributes;
@@ -3679,13 +3754,15 @@ IL_000f:
 		String_t* L_9;
 		L_9 = ConfigManagerImpl_PreparePayloadWithConfigType_m5360CB2DD4322B73F1928C158B7F2701E3E77F5B(__this, L_5, L_6, L_7, L_8, NULL);
 		V_0 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:485>
 		String_t* L_10 = ___0_configType;
 		String_t* L_11 = V_0;
 		ConfigManagerImpl_DoRequest_m198B8A018A8DC93A69A103BFABD6CCACABEFA27B(__this, L_10, L_11, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:486>
 		return;
 	}
 }
-// Method Definition Index: 83688
+// Method Definition Index: 83786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWithConfigType_m5360CB2DD4322B73F1928C158B7F2701E3E77F5B (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, RuntimeObject* ___1_userAttributes, RuntimeObject* ___2_appAttributes, RuntimeObject* ___3_filterAttributes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3711,7 +3788,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 	}
 	CHECKED_LOCAL(JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3_StaticInit);
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	JsonSerializer_t3D625A6ADB5711D3C55A7CEC5F17D74260ACCB59* V_0 = NULL;
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* V_1 = NULL;
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* V_2 = NULL;
@@ -3732,6 +3808,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 	JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* G_B6_2 = NULL;
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* G_B9_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:490>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:491>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:492>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:493>
 		JsonSerializer_t3D625A6ADB5711D3C55A7CEC5F17D74260ACCB59* L_0 = (JsonSerializer_t3D625A6ADB5711D3C55A7CEC5F17D74260ACCB59*)il2cpp_codegen_object_new(JsonSerializer_t3D625A6ADB5711D3C55A7CEC5F17D74260ACCB59_il2cpp_TypeInfo_var);
 		JsonSerializer__ctor_m54DC16B93FE333917E76324295F64409DBB9893B(L_0, NULL);
 		JsonSerializer_t3D625A6ADB5711D3C55A7CEC5F17D74260ACCB59* L_1 = L_0;
@@ -3740,12 +3820,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 		NullCheck(L_1);
 		VirtualActionInvoker1< RuntimeObject* >::Invoke(40, L_1, L_2);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:494>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5 L_3 = __this->____remoteConfigRequest;
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5 L_4 = L_3;
 		RuntimeObject* L_5 = Box(RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5_il2cpp_TypeInfo_var, &L_4);
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_6;
 		L_6 = JObject_FromObject_m19DD8C1DB59132420FA3DE3E6EE27BDF2A4292AD(L_5, NULL);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:495>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_7 = V_1;
 		String_t* L_8 = ___0_configType;
 		CHECKED_LOCAL_INIT(JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3_StaticInit,(JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3753,11 +3835,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 		L_9 = JToken_op_Implicit_mAAA7909F402A62651A865959C407DBCA85F3C8A6(L_8, NULL);
 		NullCheck(L_7);
 		JObject_set_Item_m38ACF4BABEDE80CF0138DA900AFFC5C4CC3E9221(L_7, _stringLiteral8FB5CD3CB553F7B121B1233133C592DDBD928A75, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:496>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_10 = V_1;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_11 = (JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1*)il2cpp_codegen_object_new(JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var);
 		JObject__ctor_mF7F801B6729F7309319FF97690BCC68C7CA81CE4(L_11, NULL);
 		NullCheck(L_10);
 		JObject_set_Item_m38ACF4BABEDE80CF0138DA900AFFC5C4CC3E9221(L_10, _stringLiteralA25C69590D313E80E32DAF839FFE871D0B53E5EB, L_11, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:497>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_12 = V_1;
 		NullCheck(L_12);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_13;
@@ -3767,6 +3851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 		L_15 = JObject_FromObject_m19DD8C1DB59132420FA3DE3E6EE27BDF2A4292AD(L_14, NULL);
 		NullCheck(L_13);
 		VirtualActionInvoker2< RuntimeObject*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(18, L_13, _stringLiteral114BCE5E07B2B89600E7B0C1E7991AC7281CDDA6, L_15);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:498>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_16 = V_1;
 		NullCheck(L_16);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_17;
@@ -3785,6 +3870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ConfigManagerImpl_PreparePayloadWit
 		L_22 = JToken_op_Implicit_mAAA7909F402A62651A865959C407DBCA85F3C8A6(L_21, NULL);
 		NullCheck(L_18);
 		VirtualActionInvoker2< RuntimeObject*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(18, L_18, _stringLiteralB2F9235F4F063A8609A1E74346AC3F275A7303EE, L_22);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:499>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_23 = V_1;
 		NullCheck(L_23);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_24;
@@ -3822,6 +3908,7 @@ IL_00ba:
 	{
 		NullCheck(G_B3_2);
 		VirtualActionInvoker2< RuntimeObject*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(18, G_B3_2, G_B3_1, G_B3_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:500>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_29 = V_1;
 		NullCheck(L_29);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_30;
@@ -3859,6 +3946,7 @@ IL_00df:
 	{
 		NullCheck(G_B6_2);
 		VirtualActionInvoker2< RuntimeObject*, JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* >::Invoke(18, G_B6_2, G_B6_1, G_B6_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:502>
 		RuntimeObject* L_35 = ___3_filterAttributes;
 		if (L_35)
 		{
@@ -3884,6 +3972,7 @@ IL_00ef:
 IL_00f7:
 	{
 		V_2 = G_B9_0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:503>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_40 = V_2;
 		NullCheck(L_40);
 		bool L_41;
@@ -3894,6 +3983,7 @@ IL_00f7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:505>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_42 = V_1;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_43 = V_2;
 		NullCheck(L_43);
@@ -3905,6 +3995,7 @@ IL_00f7:
 
 IL_011b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:507>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_45 = V_2;
 		NullCheck(L_45);
 		bool L_46;
@@ -3915,6 +4006,7 @@ IL_011b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:509>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_47 = V_1;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_48 = V_2;
 		NullCheck(L_48);
@@ -3926,6 +4018,7 @@ IL_011b:
 
 IL_013e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:511>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_50 = V_2;
 		NullCheck(L_50);
 		bool L_51;
@@ -3936,6 +4029,7 @@ IL_013e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:513>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_52 = V_1;
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_53 = V_2;
 		NullCheck(L_53);
@@ -3947,6 +4041,7 @@ IL_013e:
 
 IL_0161:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:515>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_55 = V_1;
 		NullCheck(L_55);
 		String_t* L_56;
@@ -3954,7 +4049,7 @@ IL_0161:
 		return L_56;
 	}
 }
-// Method Definition Index: 83689
+// Method Definition Index: 83787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8DC93A69A103BFABD6CCACABEFA27B (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, String_t* ___1_jsonText, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3981,7 +4076,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* V_0 = NULL;
 	Enumerator_tBE1CEE86CF1973C22611F98E21ED1621C5A52F71 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -4000,12 +4094,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		NullCheck(L_2);
 		L_2->___configType = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___configType), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:520>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_4 = V_0;
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_5 = (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA*)il2cpp_codegen_object_new(RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA_il2cpp_TypeInfo_var);
 		RCUnityWebRequest__ctor_m94E1BB65A50203050B2F1908A904ACAE32E3B035(L_5, NULL);
 		NullCheck(L_4);
 		L_4->___request = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___request), (void*)L_5);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:521>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:522>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:523>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:524>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:525>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:526>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_6 = V_0;
 		NullCheck(L_6);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_7 = L_6->___request;
@@ -4022,11 +4123,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		UnityWebRequest_set_url_m5C117F8E00BA03DDC9EBC859DCB31BB4B6E3ECFC(L_11, _stringLiteralD83686A4BCED737D1BAC155EB1DD5658415CE45C, NULL);
 		NullCheck(L_7);
 		RCUnityWebRequest_set_unityWebRequest_m305C6C54603D987B9AB57CB14E359D20E20AA37A(L_7, L_11, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:528>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_12 = V_0;
 		NullCheck(L_12);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_13 = L_12->___request;
 		NullCheck(L_13);
 		RCUnityWebRequest_SetRequestHeader_m1C69F106CAECBFA169C3D4D5DAFC19E46BFBA58E(L_13, _stringLiteral5B58EBE31E594BF8FA4BEA3CD075473149322B18, _stringLiteral64058CC688A96A90239811EF06C9D20DB0499C3E, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:529>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_14 = V_0;
 		NullCheck(L_14);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_15 = L_14->___request;
@@ -4035,6 +4138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		L_17 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralC2DA60AE96E2C9EF3EAF20897A5AA957AFDF64EC, L_16, NULL);
 		NullCheck(L_15);
 		RCUnityWebRequest_SetRequestHeader_m1C69F106CAECBFA169C3D4D5DAFC19E46BFBA58E(L_15, _stringLiteral9D5A3AE3D2B0B5E5AF5AB489000D9B88FA11E907, L_17, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:530>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_18 = V_0;
 		NullCheck(L_18);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_19 = L_18->___request;
@@ -4042,6 +4146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		String_t* L_21 = L_20->___userId;
 		NullCheck(L_19);
 		RCUnityWebRequest_SetRequestHeader_m1C69F106CAECBFA169C3D4D5DAFC19E46BFBA58E(L_19, _stringLiteralBE8E2126006DFDD9BD803C59D3192DAC12DCAA67, L_21, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:531>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_22 = V_0;
 		NullCheck(L_22);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_23 = L_22->___request;
@@ -4049,6 +4154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		String_t* L_25 = L_24->___playerId;
 		NullCheck(L_23);
 		RCUnityWebRequest_SetRequestHeader_m1C69F106CAECBFA169C3D4D5DAFC19E46BFBA58E(L_23, _stringLiteral003E9A1A80CEE069910EA1D134726D1AD996BECA, L_25, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:533>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_26 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_27 = L_26->___userId;
 		bool L_28;
@@ -4059,12 +4165,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_DoRequest_m198B8A018A8
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:535>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralA38AE71DB33E6BFA81CB074012A8E7C28A38FB63, NULL);
 	}
 
 IL_00d4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:537>
 		RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_29 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&__this->____remoteConfigRequest);
 		String_t* L_30 = L_29->___playerId;
 		bool L_31;
@@ -4075,12 +4183,14 @@ IL_00d4:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:539>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralEBE4EEAF6ECC4EB14D74588D2BBF314F764E2FCD, NULL);
 	}
 
 IL_00f0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:542>
 		List_1_t2B5EB5704D1B74906645C4F89D0582BE613E016D* L_32 = __this->___requestHeaderProviders;
 		NullCheck(L_32);
 		Enumerator_tBE1CEE86CF1973C22611F98E21ED1621C5A52F71 L_33;
@@ -4105,12 +4215,15 @@ FINALLY_012d:
 
 IL_00fe_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:542>
 				Func_1_t1B25D5CEB79AE76F7F92D5245D5FEEB58F61C623* L_34;
 				L_34 = Enumerator_get_Current_mF918920548D0E2EC21774634AB8A9587DBC3A0E6_inline((&V_1), NULL);
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:544>
 				NullCheck(L_34);
 				RequestHeaderTuple_t931EA2347202FEA6882C1828465BD5293169CB59 L_35;
 				L_35 = Func_1_Invoke_mE424C915A7DBE2D277C0099E733C33140D5EDA16_inline(L_34, NULL);
 				V_2 = L_35;
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:545>
 				U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_36 = V_0;
 				NullCheck(L_36);
 				RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_37 = L_36->___request;
@@ -4124,6 +4237,7 @@ IL_00fe_1:
 
 IL_0122_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:542>
 				bool L_42;
 				L_42 = Enumerator_MoveNext_m8DE4BB5683147EE82B7058C42791413D960C8072((&V_1), NULL);
 				if (L_42)
@@ -4147,6 +4261,7 @@ IL_0122_1:
 
 IL_013b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:547>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_43 = V_0;
 		NullCheck(L_43);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_44 = L_43->___request;
@@ -4160,6 +4275,7 @@ IL_013b:
 		UploadHandlerRaw__ctor_m168C957B67E29CB3072E3542044D37E2F16C42B7(L_48, L_47, NULL);
 		NullCheck(L_44);
 		RCUnityWebRequest_set_uploadHandler_m452F8B86B0A3D2322090B284DE055A1461BC1F92(L_44, L_48, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:548>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_49 = V_0;
 		NullCheck(L_49);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_50 = L_49->___request;
@@ -4167,6 +4283,22 @@ IL_013b:
 		DownloadHandlerBuffer__ctor_m5EE7C9E8AB468B2B937A7C9C66B4176A884147AF(L_51, NULL);
 		NullCheck(L_50);
 		RCUnityWebRequest_set_downloadHandler_mB0E357B8316685C77A197EF6533678FBABA0103B(L_50, L_51, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:549>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:550>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:552>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:553>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:554>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:555>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:556>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:557>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:558>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:559>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:560>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:561>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:562>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:563>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:564>
 		U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* L_52 = V_0;
 		NullCheck(L_52);
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_53 = L_52->___request;
@@ -4178,10 +4310,11 @@ IL_013b:
 		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_56, L_55, (intptr_t)((void*)U3CU3Ec__DisplayClass46_0_U3CDoRequestU3Eb__0_m75C26F314A5446CBF81A16E531D286AF6BD2DA5D_RuntimeMethod_var), NULL);
 		NullCheck(L_54);
 		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_54, L_56, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:565>
 		return;
 	}
 }
-// Method Definition Index: 83690
+// Method Definition Index: 83788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_HandleConfigResponse_m3D96B4FB834F62D77016E5AB553B8437590F9076 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_configType, ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C ___1_configResponse, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4192,10 +4325,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_HandleConfigResponse_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* G_B4_0 = NULL;
 	Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* G_B3_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:569>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_0 = __this->___configs;
 		String_t* L_1 = ___0_configType;
 		NullCheck(L_0);
@@ -4207,6 +4340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_HandleConfigResponse_m
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:569>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_3 = __this->___configs;
 		String_t* L_4 = ___0_configType;
 		String_t* L_5 = ___0_configType;
@@ -4218,15 +4352,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_HandleConfigResponse_m
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:570>
 		String_t* L_7 = ___0_configType;
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_8;
 		L_8 = ConfigManagerImpl_GetConfig_mFEB77DFB2BDED28735D90DE72A45715D6444DA90(__this, L_7, NULL);
 		ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887(__this, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:571>
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_9;
 		L_9 = ConfigManagerImpl_get_appConfig_m26338364813B7A361D6C23BE97D69D678A7344F2(__this, NULL);
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_10 = ___1_configResponse;
 		NullCheck(L_9);
 		RuntimeConfig_HandleConfigResponse_m9DF6E6191F15F8F452910DE34E1BEC5A75E49537(L_9, L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:572>
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_11 = __this->___FetchCompleted;
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_12 = L_11;
 		if (L_12)
@@ -4245,10 +4382,11 @@ IL_0044:
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_13 = ___1_configResponse;
 		NullCheck(G_B4_0);
 		Action_1_Invoke_mBA33C4CCC949C8F1270DCC9E8FD137E38835F4EF_inline(G_B4_0, L_13, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:573>
 		return;
 	}
 }
-// Method Definition Index: 83691
+// Method Definition Index: 83789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SaveCache_m4B9C827691DE2373BC59EBE72E392B29ACD93942 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C ___0_response, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4269,7 +4407,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SaveCache_m4B9C827691D
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
 	CHECKED_LOCAL(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3* V_0 = NULL;
 	Enumerator_t4985F8E09A47398890E0CF6CAF8D60CE48EEC365 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -4277,6 +4414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SaveCache_m4B9C827691D
 	StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* V_3 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:581>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_0 = ___0_response;
 		int32_t L_1 = L_0.___requestOrigin;
 		if ((!(((uint32_t)L_1) == ((uint32_t)2))))
@@ -4285,9 +4423,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_SaveCache_m4B9C827691D
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:583>
 		Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3* L_2 = (Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3*)il2cpp_codegen_object_new(Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mD0D8F766239FC6E91A7A76974829835EDE891490(L_2, Dictionary_2__ctor_mD0D8F766239FC6E91A7A76974829835EDE891490_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:584>
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_3 = __this->___configs;
 		NullCheck(L_3);
 		KeyCollection_t28B0CE683D650893B0A2C8DB5B3E4B6118AF0E44* L_4;
@@ -4315,9 +4455,11 @@ FINALLY_0050:
 
 IL_0025_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:584>
 				String_t* L_6;
 				L_6 = Enumerator_get_Current_m705A89D2CCB1B9CF16247C97520064FA88E2FB05_inline((&V_1), NULL);
 				V_2 = L_6;
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:586>
 				Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3* L_7 = V_0;
 				String_t* L_8 = V_2;
 				Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_9 = __this->___configs;
@@ -4333,6 +4475,7 @@ IL_0025_1:
 
 IL_0045_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:584>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_m04AC603C60BAD6C9383EEFE66D044DB7AF7DDB86((&V_1), NULL);
 				if (L_13)
@@ -4360,6 +4503,7 @@ IL_005e:
 	try
 	{
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:591>
 			CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			String_t* L_14;
 			L_14 = Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL);
@@ -4398,6 +4542,7 @@ IL_008c_1:
 			});
 			try
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:593>
 				StreamWriter_t6E7DF7D524AA3C018A65F62EE80779873ED4D1E4* L_20 = V_3;
 				Dictionary_2_t9C48170BD6DE4E190EAAD1F9C53338FA21C4B4D3* L_21 = V_0;
 				CHECKED_LOCAL_INIT(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_StaticInit,(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4405,6 +4550,7 @@ IL_008c_1:
 				L_22 = JsonConvert_SerializeObject_m277670BD344964CB2A61751E5A3D62DB5B1321C7(L_21, NULL);
 				NullCheck(L_20);
 				VirtualActionInvoker1< String_t* >::Invoke(16, L_20, L_22);
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:594>
 				goto IL_008d_1;
 			}
 			catch(Il2CppNativeThreadAbortException&)
@@ -4419,6 +4565,7 @@ IL_008c_1:
 
 IL_008d_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:595>
 			goto IL_0096;
 		}
 	}
@@ -4435,18 +4582,21 @@ IL_008d_1:
 CATCH_008f:
 	{
 		Exception_t* L_23 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:598>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_23, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:599>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0096;
 	}
 
 IL_0096:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:601>
 		return;
 	}
 }
-// Method Definition Index: 83692
+// Method Definition Index: 83790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_LoadFromCache_m50DEB2A06C49E20BB136C2C955BD19D916418DD9 (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4468,7 +4618,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_LoadFromCache_m50DEB2A
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
@@ -4481,6 +4630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfigManagerImpl_LoadFromCache_m50DEB2A
 	try
 	{
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:611>
 			CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			String_t* L_0;
 			L_0 = Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL);
@@ -4519,6 +4669,7 @@ IL_003f_1:
 			});
 			try
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:613>
 				FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8* L_6 = V_1;
 				NullCheck(L_6);
 				int64_t L_7;
@@ -4526,6 +4677,7 @@ IL_003f_1:
 				intptr_t L_8 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,true,false>(L_7,ConfigManagerImpl_LoadFromCache_m50DEB2A06C49E20BB136C2C955BD19D916418DD9_RuntimeMethod_var));
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_8);
 				V_0 = L_9;
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:614>
 				FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8* L_10 = V_1;
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_0;
 				FileStream_t07C7222EE10B75F352B89B76E60820160FF10AD8* L_12 = V_1;
@@ -4536,6 +4688,7 @@ IL_003f_1:
 				NullCheck(L_10);
 				int32_t L_15;
 				L_15 = VirtualFuncInvoker3< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(32, L_10, L_11, 0, L_14);
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:615>
 				goto IL_0040_1;
 			}
 			catch(Il2CppNativeThreadAbortException&)
@@ -4550,14 +4703,17 @@ IL_003f_1:
 
 IL_0040_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:616>
 			Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_16;
 			L_16 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_0;
 			NullCheck(L_16);
 			String_t* L_18;
 			L_18 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(35, L_16, L_17);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:617>
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_19;
 			L_19 = JObject_Parse_mBC884661DD2708BA92BCE45E8C104924542A2D43(L_18, NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:618>
 			NullCheck(L_19);
 			RuntimeObject* L_20;
 			L_20 = JObject_GetEnumerator_mDB9AA9D5339E5EFD3D9D968B778E651D2CA693BB(L_19, NULL);
@@ -4596,14 +4752,17 @@ IL_00c0_1:
 
 IL_0058_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:618>
 					RuntimeObject* L_23 = V_2;
 					NullCheck(L_23);
 					KeyValuePair_2_t25BF56B44F40AC19698F68DD29593E307D428F8B L_24;
 					L_24 = InterfaceFuncInvoker0< KeyValuePair_2_t25BF56B44F40AC19698F68DD29593E307D428F8B >::Invoke(0, IEnumerator_1_tB643E521895AE2CA45F187028EC1470EC9DCEEDA_il2cpp_TypeInfo_var, L_23);
 					V_3 = L_24;
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:620>
 					String_t* L_25;
 					L_25 = KeyValuePair_2_get_Key_m58D71AFA188B3B9B9C6FFE10C720DE49333F1A08_inline((&V_3), NULL);
 					V_4 = L_25;
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:621>
 					JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_26;
 					L_26 = KeyValuePair_2_get_Value_m2BC92622340FE4FDF5ECB521489A8AC781D8BA19_inline((&V_3), NULL);
 					NullCheck(L_26);
@@ -4615,12 +4774,14 @@ IL_0058_2:
 					}
 				}
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:623>
 					JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_28;
 					L_28 = KeyValuePair_2_get_Value_m2BC92622340FE4FDF5ECB521489A8AC781D8BA19_inline((&V_3), NULL);
 					NullCheck(L_28);
 					ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_29;
 					L_29 = JToken_ToObject_TisConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C_m9094AC73F47A47A77CE28D956B517517620C8EC7(L_28, JToken_ToObject_TisConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C_m9094AC73F47A47A77CE28D956B517517620C8EC7_RuntimeMethod_var);
 					V_5 = L_29;
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:624>
 					Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_30 = __this->___configs;
 					String_t* L_31 = V_4;
 					String_t* L_32 = V_4;
@@ -4628,6 +4789,7 @@ IL_0058_2:
 					RuntimeConfig__ctor_m518F402EFC5A2B02A9F699005C865DCEB194DE39(L_33, L_32, NULL);
 					NullCheck(L_30);
 					Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9(L_30, L_31, L_33, Dictionary_2_set_Item_mBA8BDAC80078DD260E642B3F15FF6C4670D219A9_RuntimeMethod_var);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:625>
 					Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_34 = __this->___configs;
 					String_t* L_35 = V_4;
 					NullCheck(L_34);
@@ -4640,6 +4802,7 @@ IL_0058_2:
 
 IL_00ad_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:618>
 					RuntimeObject* L_38 = V_2;
 					NullCheck(L_38);
 					bool L_39;
@@ -4665,6 +4828,7 @@ IL_00ad_2:
 
 IL_00c1_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:628>
 			goto IL_00d0;
 		}
 	}
@@ -4681,14 +4845,18 @@ IL_00c1_1:
 CATCH_00c3:
 	{
 		RuntimeObject* L_40 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:629>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:631>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral60EF1C26D54FB5A5DFE16A86970F69F7F4AB4D34)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:632>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_00d0;
 	}
 
 IL_00d0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:633>
 		return;
 	}
 }
@@ -4700,7 +4868,7 @@ IL_00d0:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83693
+// Method Definition Index: 83791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0__ctor_m5F90D276F560089914369ADD96CED169EA8448DA (U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4709,7 +4877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0__ctor_m5F90D27
 		return;
 	}
 }
-// Method Definition Index: 83694
+// Method Definition Index: 83792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CDoRequestU3Eb__0_m75C26F314A5446CBF81A16E531D286AF6BD2DA5D (U3CU3Ec__DisplayClass46_0_t75D731A5F2B4067D943D259BEFBF625DD4E9DF97* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_op, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4723,7 +4891,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CDoRequestU3
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
-	//<source_info:<no-source>:1>
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* V_0 = NULL;
 	bool V_1 = false;
 	int32_t V_2 = 0;
@@ -4733,11 +4900,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CDoRequestU3
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:550>
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_0 = ___0_op;
 		NullCheck(((UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C*)CastclassClass((RuntimeObject*)L_0, UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_il2cpp_TypeInfo_var)));
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_1;
 		L_1 = UnityWebRequestAsyncOperation_get_webRequest_mF67D15420C7C1C4DCA1BD6F839048A0542998BC3_inline(((UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C*)CastclassClass((RuntimeObject*)L_0, UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_il2cpp_TypeInfo_var)), NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:551>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_2 = V_0;
 		NullCheck(L_2);
 		bool L_3;
@@ -4760,6 +4929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass46_0_U3CDoRequestU3
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:553>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_6 = __this->___U3CU3E4__this;
 		NullCheck(L_6);
 		Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_7 = L_6->___configs;
@@ -4772,6 +4942,7 @@ IL_001c:
 		L_10 = RuntimeConfig_GetKeys_m2F5FDEC4458277DEE76802DAF894BF19AE417849(L_9, NULL);
 		NullCheck(L_10);
 		V_1 = (bool)((!(((uint64_t)(((RuntimeArray*)L_10)->max_length)) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:554>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_11;
 		L_11 = Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL);
@@ -4802,12 +4973,14 @@ IL_005d:
 IL_005e:
 	{
 		V_2 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:555>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_17 = __this->___U3CU3E4__this;
 		int32_t L_18 = V_2;
 		NullCheck(L_17);
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_19;
 		L_19 = ConfigManagerImpl_ParseResponse_m1BAAEA99FD79D835BFF9ABABB95C8C2D323E6D7C(L_17, L_18, (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)NULL, (String_t*)NULL, NULL);
 		V_3 = L_19;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:556>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_20 = __this->___U3CU3E4__this;
 		String_t* L_21 = __this->___configType;
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_22 = V_3;
@@ -4818,6 +4991,7 @@ IL_005e:
 
 IL_0082:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:560>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_23 = __this->___U3CU3E4__this;
 		RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* L_24 = __this->___request;
 		NullCheck(L_24);
@@ -4834,6 +5008,7 @@ IL_0082:
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_29;
 		L_29 = ConfigManagerImpl_ParseResponse_m1BAAEA99FD79D835BFF9ABABB95C8C2D323E6D7C(L_23, 2, L_25, L_28, NULL);
 		V_4 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:561>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_30 = __this->___U3CU3E4__this;
 		String_t* L_31 = __this->___configType;
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_32 = V_4;
@@ -4843,9 +5018,11 @@ IL_0082:
 
 IL_00be:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:563>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_33 = V_0;
 		NullCheck(L_33);
 		UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_33, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:564>
 		return;
 	}
 }
@@ -4857,7 +5034,7 @@ IL_00be:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83695
+// Method Definition Index: 83793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC4903851A1A3B1839AEF5B10B720CFE045A1E77F (U3CFetchConfigsAsyncU3Ed__31_t4E524FDD6202907BDA3212EDFE401CAA8941B9BF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4891,7 +5068,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC
 	CHECKED_LOCAL(AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284_StaticInit);
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* V_1 = NULL;
 	RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* V_2 = NULL;
@@ -4928,6 +5104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:250>
 			String_t* L_3 = __this->___configType;
 			bool L_4;
 			L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
@@ -4937,12 +5114,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:252>
 			__this->___configType = _stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___configType), (void*)_stringLiteral7DF882FBCC2A230A62D22FF65024431A34A858A2);
 		}
 
 IL_0029_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:255>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_5 = V_1;
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_6 = V_1;
 			String_t* L_7 = __this->___configType;
@@ -4951,12 +5130,14 @@ IL_0029_1:
 			L_8 = ConfigManagerImpl_GetConfig_mFEB77DFB2BDED28735D90DE72A45715D6444DA90(L_6, L_7, NULL);
 			NullCheck(L_5);
 			ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887(L_5, L_8, NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:256>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_9 = V_1;
 			NullCheck(L_9);
 			RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_10;
 			L_10 = ConfigManagerImpl_get_appConfig_m26338364813B7A361D6C23BE97D69D678A7344F2(L_9, NULL);
 			NullCheck(L_10);
 			L_10->___RequestStatus = 3;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:257>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_11 = V_1;
 			String_t* L_12 = __this->___configType;
 			RuntimeObject* L_13 = __this->___userAttributes;
@@ -4966,6 +5147,12 @@ IL_0029_1:
 			String_t* L_16;
 			L_16 = ConfigManagerImpl_PreparePayloadWithConfigType_m5360CB2DD4322B73F1928C158B7F2701E3E77F5B(L_11, L_12, L_13, L_14, L_15, NULL);
 			V_3 = L_16;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:261>
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:262>
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:263>
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:264>
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:265>
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:266>
 			UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_17 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)il2cpp_codegen_object_new(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_il2cpp_TypeInfo_var);
 			UnityWebRequest__ctor_m68DB029AEF4E6093EDC2196C980134D2C0C969CA(L_17, NULL);
 			UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_18 = L_17;
@@ -5026,9 +5213,11 @@ IL_02b5_1:
 					}
 				}
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:268>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_25 = __this->___U3CrequestU3E5__2;
 					NullCheck(L_25);
 					UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_25, _stringLiteral5B58EBE31E594BF8FA4BEA3CD075473149322B18, _stringLiteral64058CC688A96A90239811EF06C9D20DB0499C3E, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:269>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_26 = __this->___U3CrequestU3E5__2;
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_27 = V_1;
 					NullCheck(L_27);
@@ -5037,6 +5226,7 @@ IL_02b5_1:
 					L_29 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralC2DA60AE96E2C9EF3EAF20897A5AA957AFDF64EC, L_28, NULL);
 					NullCheck(L_26);
 					UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_26, _stringLiteral9D5A3AE3D2B0B5E5AF5AB489000D9B88FA11E907, L_29, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:270>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_30 = __this->___U3CrequestU3E5__2;
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_31 = V_1;
 					NullCheck(L_31);
@@ -5044,6 +5234,7 @@ IL_02b5_1:
 					String_t* L_33 = L_32->___userId;
 					NullCheck(L_30);
 					UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_30, _stringLiteralBE8E2126006DFDD9BD803C59D3192DAC12DCAA67, L_33, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:271>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_34 = __this->___U3CrequestU3E5__2;
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_35 = V_1;
 					NullCheck(L_35);
@@ -5051,6 +5242,7 @@ IL_02b5_1:
 					String_t* L_37 = L_36->___playerId;
 					NullCheck(L_34);
 					UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_34, _stringLiteral003E9A1A80CEE069910EA1D134726D1AD996BECA, L_37, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:273>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_38 = V_1;
 					NullCheck(L_38);
 					RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_39 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&L_38->____remoteConfigRequest);
@@ -5063,12 +5255,14 @@ IL_02b5_1:
 					}
 				}
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:275>
 					CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 					Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralA38AE71DB33E6BFA81CB074012A8E7C28A38FB63, NULL);
 				}
 
 IL_011d_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:278>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_42 = V_1;
 					NullCheck(L_42);
 					RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5* L_43 = (RemoteConfigRequest_t359819BA6940E3D0DE3CEBEACC118FF40A9801E5*)(&L_42->____remoteConfigRequest);
@@ -5081,12 +5275,14 @@ IL_011d_2:
 					}
 				}
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:280>
 					CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 					Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralEBE4EEAF6ECC4EB14D74588D2BBF314F764E2FCD, NULL);
 				}
 
 IL_0139_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:283>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_46 = V_1;
 					NullCheck(L_46);
 					List_1_t2B5EB5704D1B74906645C4F89D0582BE613E016D* L_47 = L_46->___requestHeaderProviders;
@@ -5126,12 +5322,15 @@ IL_018b_2:
 
 IL_0148_3:
 						{
+							//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:283>
 							Func_1_t1B25D5CEB79AE76F7F92D5245D5FEEB58F61C623* L_50;
 							L_50 = Enumerator_get_Current_mF918920548D0E2EC21774634AB8A9587DBC3A0E6_inline((&V_6), NULL);
+							//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:285>
 							NullCheck(L_50);
 							RequestHeaderTuple_t931EA2347202FEA6882C1828465BD5293169CB59 L_51;
 							L_51 = Func_1_Invoke_mE424C915A7DBE2D277C0099E733C33140D5EDA16_inline(L_50, NULL);
 							V_7 = L_51;
+							//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:286>
 							UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_52 = __this->___U3CrequestU3E5__2;
 							RequestHeaderTuple_t931EA2347202FEA6882C1828465BD5293169CB59 L_53 = V_7;
 							String_t* L_54 = L_53.___key;
@@ -5143,6 +5342,7 @@ IL_0148_3:
 
 IL_016f_3:
 						{
+							//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:283>
 							bool L_57;
 							L_57 = Enumerator_MoveNext_m8DE4BB5683147EE82B7058C42791413D960C8072((&V_6), NULL);
 							if (L_57)
@@ -5166,6 +5366,7 @@ IL_016f_3:
 
 IL_018c_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:289>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_58 = __this->___U3CrequestU3E5__2;
 					Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_59;
 					L_59 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
@@ -5177,11 +5378,13 @@ IL_018c_2:
 					UploadHandlerRaw__ctor_m168C957B67E29CB3072E3542044D37E2F16C42B7(L_62, L_61, NULL);
 					NullCheck(L_58);
 					UnityWebRequest_set_uploadHandler_m68F346550136DE178C79238944985892196027FE(L_58, L_62, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:290>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_63 = __this->___U3CrequestU3E5__2;
 					DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974* L_64 = (DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974*)il2cpp_codegen_object_new(DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_il2cpp_TypeInfo_var);
 					DownloadHandlerBuffer__ctor_m5EE7C9E8AB468B2B937A7C9C66B4176A884147AF(L_64, NULL);
 					NullCheck(L_63);
 					UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_63, L_64, NULL);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:292>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_65 = __this->___U3CrequestU3E5__2;
 					NullCheck(L_65);
 					UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_66;
@@ -5223,6 +5426,7 @@ IL_0213_2:
 					WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_73;
 					L_73 = TaskAwaiter_1_GetResult_m5D7097A96A2C4B5987FADAEB9CA96DE0FF6B5BBC((&V_8), NULL);
 					V_5 = L_73;
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:294>
 					WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_74 = V_5;
 					NullCheck(L_74);
 					bool L_75;
@@ -5245,6 +5449,7 @@ IL_0213_2:
 
 IL_022e_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:296>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_78 = V_1;
 					NullCheck(L_78);
 					Dictionary_2_tE88D8581B774AD447867F44C4465E801DB368AC2* L_79 = L_78->___configs;
@@ -5257,6 +5462,10 @@ IL_022e_2:
 					L_82 = RuntimeConfig_GetKeys_m2F5FDEC4458277DEE76802DAF894BF19AE417849(L_81, NULL);
 					NullCheck(L_82);
 					V_9 = (bool)((!(((uint64_t)(((RuntimeArray*)L_82)->max_length)) <= ((uint32_t)0)))? 1 : 0);
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:297>
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:298>
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:299>
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:300>
 					CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 					String_t* L_83;
 					L_83 = Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL);
@@ -5287,6 +5496,7 @@ IL_0267_2:
 IL_0268_2:
 				{
 					V_10 = G_B27_0;
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:301>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_89 = V_1;
 					int32_t L_90 = V_10;
 					NullCheck(L_89);
@@ -5298,6 +5508,8 @@ IL_0268_2:
 
 IL_0278_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:305>
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:306>
 					ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_92 = V_1;
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_93 = __this->___U3CrequestU3E5__2;
 					NullCheck(L_93);
@@ -5318,6 +5530,7 @@ IL_0278_2:
 
 IL_029c_2:
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:308>
 					goto IL_02b6_1;
 				}
 			}
@@ -5335,6 +5548,7 @@ IL_02b6_1:
 		{
 			__this->___U3CrequestU3E5__2 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)NULL;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CrequestU3E5__2), (void*)(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:310>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_99 = V_1;
 			NullCheck(L_99);
 			RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_100;
@@ -5342,6 +5556,7 @@ IL_02b6_1:
 			ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_101 = V_4;
 			NullCheck(L_100);
 			RuntimeConfig_HandleConfigResponse_m9DF6E6191F15F8F452910DE34E1BEC5A75E49537(L_100, L_101, NULL);
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:311>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_102 = V_1;
 			NullCheck(L_102);
 			Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_103 = L_102->___FetchCompleted;
@@ -5366,6 +5581,7 @@ IL_02d6_1:
 
 IL_02dd_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:312>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_106 = V_1;
 			NullCheck(L_106);
 			RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_107;
@@ -5399,6 +5615,7 @@ CATCH_02e6:
 
 IL_02ff:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:313>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284* L_111 = (AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284*)(&__this->___U3CU3Et__builder);
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_112 = V_2;
@@ -5417,7 +5634,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC4903851A1A3B1839AE
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CFetchConfigsAsyncU3Ed__31_t4E524FDD6202907BDA3212EDFE401CAA8941B9BF>(__this);
 	U3CFetchConfigsAsyncU3Ed__31_MoveNext_mC4903851A1A3B1839AEF5B10B720CFE045A1E77F(_thisAdjusted, method);
 }
-// Method Definition Index: 83696
+// Method Definition Index: 83794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__31_SetStateMachine_m33D579A8B4E78346D2106E1751652ED30DCF10AB (U3CFetchConfigsAsyncU3Ed__31_t4E524FDD6202907BDA3212EDFE401CAA8941B9BF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5450,7 +5667,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__31_SetStateMachine_m33D579A8B4E7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83697
+// Method Definition Index: 83795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__32_MoveNext_m587730BBBFF82E0E7182518E66C19BD2A81E1E3F (U3CFetchConfigsAsyncU3Ed__32_tE5573E964A432BFF39594A293BBA67D10C3319AD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5462,7 +5679,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__32_MoveNext_m5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* V_1 = NULL;
 	RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* V_2 = NULL;
@@ -5486,6 +5702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__32_MoveNext_m5
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:326>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_3 = V_1;
 			String_t* L_4 = __this->___configType;
 			RuntimeObject* L_5 = __this->___userAttributes;
@@ -5559,6 +5776,7 @@ CATCH_007f:
 
 IL_0098:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:327>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284* L_18 = (AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284*)(&__this->___U3CU3Et__builder);
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_19 = V_2;
@@ -5577,7 +5795,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__32_MoveNext_m587730BBBFF82E0E718
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CFetchConfigsAsyncU3Ed__32_tE5573E964A432BFF39594A293BBA67D10C3319AD>(__this);
 	U3CFetchConfigsAsyncU3Ed__32_MoveNext_m587730BBBFF82E0E7182518E66C19BD2A81E1E3F(_thisAdjusted, method);
 }
-// Method Definition Index: 83698
+// Method Definition Index: 83796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__32_SetStateMachine_m1286D665F956A77F9D78FDF5281123B5E44C7F51 (U3CFetchConfigsAsyncU3Ed__32_tE5573E964A432BFF39594A293BBA67D10C3319AD* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5610,7 +5828,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__32_SetStateMachine_m1286D665F956
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83699
+// Method Definition Index: 83797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__33_MoveNext_m42AC8A7EEB4CCB699C9265C7E3059C7BCEA5597D (U3CFetchConfigsAsyncU3Ed__33_t9774B6166F04C6981CDACC7121E62AC36672DD7D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5623,7 +5841,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__33_MoveNext_m4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* V_1 = NULL;
 	RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* V_2 = NULL;
@@ -5647,6 +5864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__33_MoveNext_m4
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:340>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_3 = V_1;
 			RuntimeObject* L_4 = __this->___userAttributes;
 			RuntimeObject* L_5 = __this->___appAttributes;
@@ -5720,6 +5938,7 @@ CATCH_0083:
 
 IL_009c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:341>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284* L_18 = (AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284*)(&__this->___U3CU3Et__builder);
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_19 = V_2;
@@ -5738,7 +5957,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__33_MoveNext_m42AC8A7EEB4CCB699C9
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CFetchConfigsAsyncU3Ed__33_t9774B6166F04C6981CDACC7121E62AC36672DD7D>(__this);
 	U3CFetchConfigsAsyncU3Ed__33_MoveNext_m42AC8A7EEB4CCB699C9265C7E3059C7BCEA5597D(_thisAdjusted, method);
 }
-// Method Definition Index: 83700
+// Method Definition Index: 83798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__33_SetStateMachine_m7B8F57BFE6FF2372BA60E59ADD4676235F4E1767 (U3CFetchConfigsAsyncU3Ed__33_t9774B6166F04C6981CDACC7121E62AC36672DD7D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5771,7 +5990,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__33_SetStateMachine_m7B8F57BFE6FF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83701
+// Method Definition Index: 83799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__34_MoveNext_m34003575161C388722DDBA40BC5E8D7AA04D41D3 (U3CFetchConfigsAsyncU3Ed__34_tBF37BCB4FE039EBBC03DE0692AF2098ECF9C6CE1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5784,7 +6003,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__34_MoveNext_m3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* V_1 = NULL;
 	RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* V_2 = NULL;
@@ -5808,6 +6026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__34_MoveNext_m3
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:353>
 			ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_3 = V_1;
 			RuntimeObject* L_4 = __this->___userAttributes;
 			RuntimeObject* L_5 = __this->___appAttributes;
@@ -5880,6 +6099,7 @@ CATCH_007e:
 
 IL_0097:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:354>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284* L_17 = (AsyncTaskMethodBuilder_1_t1346651FA68A0233C3EB98743530FAD780286284*)(&__this->___U3CU3Et__builder);
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_18 = V_2;
@@ -5898,7 +6118,7 @@ IL2CPP_EXTERN_C  void U3CFetchConfigsAsyncU3Ed__34_MoveNext_m34003575161C388722D
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CFetchConfigsAsyncU3Ed__34_tBF37BCB4FE039EBBC03DE0692AF2098ECF9C6CE1>(__this);
 	U3CFetchConfigsAsyncU3Ed__34_MoveNext_m34003575161C388722DDBA40BC5E8D7AA04D41D3(_thisAdjusted, method);
 }
-// Method Definition Index: 83702
+// Method Definition Index: 83800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchConfigsAsyncU3Ed__34_SetStateMachine_m2C4ADF645BD81BE889AEC99CECD57BFB8050AC95 (U3CFetchConfigsAsyncU3Ed__34_tBF37BCB4FE039EBBC03DE0692AF2098ECF9C6CE1* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6109,7 +6329,7 @@ IL2CPP_EXTERN_C void RequestHeaderTuple_t931EA2347202FEA6882C1828465BD5293169CB5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83703
+// Method Definition Index: 83801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAttributes__ctor_mEADA221F49E386008936A083F2F7E6DC2D5695EB (UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6120,44 +6340,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAttributes__ctor_mEADA221F49E386008
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:753>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:755>
 		String_t* L_0;
 		L_0 = SystemInfo_get_operatingSystem_m47B20646C221517ACA8F99DE8576BF794AEB6F8D(NULL);
 		__this->___osVersion = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___osVersion), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:756>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_1;
 		L_1 = Application_get_version_m9CC0E94F12493682C1A2CA803083F6F01BA43124(NULL);
 		__this->___appVersion = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___appVersion), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:757>
 		int32_t L_2;
 		L_2 = Application_get_sandboxType_m2020B17FF7E84AD3664CE2B1C0A90BBFC197A882(NULL);
 		__this->___rootedJailbroken = (bool)((((int32_t)L_2) == ((int32_t)3))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:758>
 		String_t* L_3;
 		L_3 = UnityAttributes_GetDeviceModel_m314EF1BB155C6188CD5CC2FC98B0F22BDFBB2B59(__this, NULL);
 		__this->___model = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___model), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:759>
 		String_t* L_4;
 		L_4 = SystemInfo_get_processorType_m985AB6C66E69918DF641BC1A589A3F9B4CE76FBE(NULL);
 		__this->___cpu = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cpu), (void*)L_4);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:760>
 		int32_t L_5;
 		L_5 = SystemInfo_get_processorCount_m6B20AC11AEA09CA06278FBC47BAAEAA01BC7DB55(NULL);
 		__this->___cpuCount = L_5;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:761>
 		int32_t L_6;
 		L_6 = SystemInfo_get_processorFrequency_mC3B994657AC07ECDFFF09E2B67AA90F5ED7F39E8(NULL);
 		__this->___cpuFrequency = L_6;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:762>
 		int32_t L_7;
 		L_7 = SystemInfo_get_systemMemorySize_m3BFE40CF5A43FEAB94F5C552A47D04ECD88B771E(NULL);
 		__this->___ram = L_7;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:763>
 		int32_t L_8;
 		L_8 = SystemInfo_get_graphicsMemorySize_m05C833741F5F5C06FE9B4B9F50078A21E9E71ACF(NULL);
 		__this->___vram = L_8;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:764>
 		Resolution_tDF215F567EEFFD07B9A8FB7CEACC08EA6B8B9525 L_9;
 		L_9 = Screen_get_currentResolution_m8FE4C43E4F6EF28E0B85EB94B6C69D1EC5687CCD(NULL);
 		V_0 = L_9;
@@ -6165,20 +6395,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAttributes__ctor_mEADA221F49E386008
 		L_10 = Resolution_ToString_m058CE120CC83F314D0C8D4A706F9AA068BC9CF34((&V_0), NULL);
 		__this->___screen = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___screen), (void*)L_10);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:765>
 		float L_11;
 		L_11 = Screen_get_dpi_mEEDAA2189F84A47BD69D62A611E031D5C59CFE8E(NULL);
 		int32_t L_12 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_11,NULL));
 		__this->___dpi = L_12;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:766>
 		int32_t L_13;
 		L_13 = Application_get_systemLanguage_m4D8B6DC60ED7236DD233C8DCB9E13D287B4FCF65(NULL);
 		String_t* L_14;
 		L_14 = UnityAttributes_GetISOCodeFromLangStruct_m999690FC351EC4FB409C9A7BB9AB8E0D7DC8B839(__this, L_13, NULL);
 		__this->___language = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___language), (void*)L_14);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:767>
 		String_t* L_15;
 		L_15 = Application_get_identifier_mEA3314E50D44FB3CE2C2E78B336ACF4AD97BA056(NULL);
 		__this->___appName = L_15;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___appName), (void*)L_15);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:768>
 		int32_t L_16;
 		L_16 = Application_get_installMode_mB46726ECDDBC679D06390BCFF02A09439DF57EB2(NULL);
 		V_1 = L_16;
@@ -6187,48 +6421,57 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAttributes__ctor_mEADA221F49E386008
 		L_18 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_17), NULL);
 		__this->___appInstallMode = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___appInstallMode), (void*)L_18);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:769>
 		String_t* L_19;
 		L_19 = Application_get_installerName_mA7A47DA51F6FA1D5864C9EC0C023FDE493E3D59A(NULL);
 		__this->___appInstallStore = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___appInstallStore), (void*)L_19);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:770>
 		int32_t L_20;
 		L_20 = SystemInfo_get_graphicsDeviceID_m9CB876E71515AF035A36AF3185992D10AE2ED646(NULL);
 		__this->___graphicsDeviceId = L_20;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:771>
 		int32_t L_21;
 		L_21 = SystemInfo_get_graphicsDeviceVendorID_m9806D2F3459612C9FFE1A152BEB6BFB9D02C3309(NULL);
 		__this->___graphicsDeviceVendorId = L_21;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:772>
 		String_t* L_22;
 		L_22 = SystemInfo_get_graphicsDeviceName_mA3F2E2CA587AD5E212A38AD7D28559FD017451A2(NULL);
 		__this->___graphicsName = L_22;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___graphicsName), (void*)L_22);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:773>
 		String_t* L_23;
 		L_23 = SystemInfo_get_graphicsDeviceVendor_mE2D7A85437C820636639ADC124C965DB37B52204(NULL);
 		__this->___graphicsDeviceVendor = L_23;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___graphicsDeviceVendor), (void*)L_23);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:774>
 		String_t* L_24;
 		L_24 = SystemInfo_get_graphicsDeviceVersion_m8A157C76206F3CF7D9A3DA6F4BE188A6FEC0769C(NULL);
 		__this->___graphicsVersion = L_24;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___graphicsVersion), (void*)L_24);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:775>
 		int32_t L_25;
 		L_25 = SystemInfo_get_graphicsShaderLevel_m9E6B001FA80EFBFC92EF4E7440AE64828B15070F(NULL);
 		__this->___graphicsShader = L_25;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:776>
 		int32_t L_26;
 		L_26 = SystemInfo_get_maxTextureSize_mEE557C09643222591C6F4D3F561D7A60CD403991(NULL);
 		__this->___maxTextureSize = L_26;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:777>
 		return;
 	}
 }
-// Method Definition Index: 83704
+// Method Definition Index: 83802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityAttributes_GetDeviceModel_m314EF1BB155C6188CD5CC2FC98B0F22BDFBB2B59 (UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:789>
 		String_t* L_0;
 		L_0 = SystemInfo_get_deviceModel_m308FFBADED4BF6CB34C318A0BBDA762D09A7F185(NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 83705
+// Method Definition Index: 83803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityAttributes_GetISOCodeFromLangStruct_m999690FC351EC4FB409C9A7BB9AB8E0D7DC8B839 (UnityAttributes_t9E67C8E0E5C6875B115D60F8DFE66C927FE304C2* __this, int32_t ___0_systemLanguage, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6276,7 +6519,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityAttributes_GetISOCodeFromLangS
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFA3B5499785CBEEA66513CEE09402FBF10AF5FBF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_systemLanguage;
 		switch (L_0)
@@ -6465,211 +6707,253 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UnityAttributes_GetISOCodeFromLangS
 
 IL_00bb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:798>
 		return _stringLiteralDE923A0A39342ECBAD1253F5A36CD36E9E72666D;
 	}
 
 IL_00c1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:800>
 		return _stringLiteral903B8C1EF36009AA876A865426B6853A18141FFA;
 	}
 
 IL_00c7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:802>
 		return _stringLiteral6B888C10342DD1C8AE97657EEA10E4A180B3258E;
 	}
 
 IL_00cd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:804>
 		return _stringLiteralB5965463376BB283A639934AF66DD9F2A1A062AA;
 	}
 
 IL_00d3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:806>
 		return _stringLiteral96681A2B198D42859DB500CC97021274BD2004F1;
 	}
 
 IL_00d9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:808>
 		return _stringLiteralBD150095AD1723163A0791D57A71CFF29421A88E;
 	}
 
 IL_00df:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:812>
 		return _stringLiteralEAA0AD4C9DDC7B173ACD12710BBE084A3B32C5F6;
 	}
 
 IL_00e5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:814>
 		return _stringLiteral9FCE27425740686001DEDF0E34460EF2890AB0C3;
 	}
 
 IL_00eb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:816>
 		return _stringLiteral7D8699446610575017F99BEA3E02DCF807B45CAB;
 	}
 
 IL_00f1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:818>
 		return _stringLiteral6DB33ADD301402F08747C4EE933A8EF10A8128F7;
 	}
 
 IL_00f7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:820>
 		return _stringLiteralC6DE535D828F30C374EB3BE3FFDE520228FC3096;
 	}
 
 IL_00fd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:822>
 		return _stringLiteralD5B20EA6805F285482807C61CD81D1509724E3CC;
 	}
 
 IL_0103:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:824>
 		return _stringLiteral6BF72B6E90E497119B7EEA6511CFEB06890528B4;
 	}
 
 IL_0109:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:826>
 		return _stringLiteral91C5120C562094A257C8FC3C676B64F1E0403765;
 	}
 
 IL_010f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:828>
 		return _stringLiteral203DD5C89072A85E4D8D935A3028CCC3E3855F85;
 	}
 
 IL_0115:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:830>
 		return _stringLiteralDC4A06A0DE599F745DBDD44A6FDE6212859D3A5F;
 	}
 
 IL_011b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:832>
 		return _stringLiteral561357A43AFC43D221B9F230B04E836DD73101EB;
 	}
 
 IL_0121:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:834>
 		return _stringLiteral7D63FA1B6FEDA67964D3FCDCB12764101D65571C;
 	}
 
 IL_0127:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:836>
 		return _stringLiteral220702BCC5C1C54BEDED83D77E4E5425AFBCE65C;
 	}
 
 IL_012d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:838>
 		return _stringLiteralC3EC0475D7BECB6F89847EE0E364B00D04507118;
 	}
 
 IL_0133:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:840>
 		return _stringLiteral996E5360F80E16B2189CC1E536C91CE68083F694;
 	}
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:842>
 		return _stringLiteral1B62E5629805E3224249BCAA0D9ECBB4C84AE48B;
 	}
 
 IL_013f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:844>
 		return _stringLiteral0C45DB50527FCFAD456E74EB416B617329505309;
 	}
 
 IL_0145:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:846>
 		return _stringLiteral4B0E509E3481549FC8F096287EFB425FAAFC38A4;
 	}
 
 IL_014b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:848>
 		return _stringLiteralFA3B5499785CBEEA66513CEE09402FBF10AF5FBF;
 	}
 
 IL_0151:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:850>
 		return _stringLiteral35B44AA64754DEDC52915E7F763C081CF5B004D9;
 	}
 
 IL_0157:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:852>
 		return _stringLiteral7BFA33A11F0B12AF1B7FA1D9BA996EAE1EF77B49;
 	}
 
 IL_015d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:854>
 		return _stringLiteralD744E0023ACB34526A1B142EFA90B5CFF45FDC53;
 	}
 
 IL_0163:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:856>
 		return _stringLiteral17A5AD13F3B52AA01A6CBB2F9F414BE34E8AB9A9;
 	}
 
 IL_0169:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:858>
 		return _stringLiteral09DBABCF47D177922630CF7626523A2E035CFB16;
 	}
 
 IL_016f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:860>
 		return _stringLiteralC295AE7F3D676E2CAA3DE0DC641EF335E57A2E37;
 	}
 
 IL_0175:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:862>
 		return _stringLiteral824A9D9A2BAC4D0020E78F328C3A5908C950B369;
 	}
 
 IL_017b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:864>
 		return _stringLiteral82F3BE480580F58EE08D437D524BB2A9AD438EE4;
 	}
 
 IL_0181:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:866>
 		return _stringLiteralC4729ED69061AF5587EABEA577EE432AC85A94DB;
 	}
 
 IL_0187:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:868>
 		return _stringLiteral77EE5971434CDE6F74A1DAE44D94954E1624D77C;
 	}
 
 IL_018d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:870>
 		return _stringLiteralA3DC94CE2E4ADB08254413E0E3386625CB614D76;
 	}
 
 IL_0193:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:872>
 		return _stringLiteral2BAE1EC4AD1D2DAA7FBBE5C17BB3EC9CC7AB734A;
 	}
 
 IL_0199:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:874>
 		return _stringLiteral68475E64D3943C9BB7F5E25BD175FCA30A7BAB36;
 	}
 
 IL_019f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:876>
 		return _stringLiteralA31F29C367D53AD7C824C843BE0DEB228E4B5EBC;
 	}
 
 IL_01a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:878>
 		return _stringLiteralC6DE535D828F30C374EB3BE3FFDE520228FC3096;
 	}
 
 IL_01ab:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:880>
 		return _stringLiteral8D927104AAFE48366762B70DC5E7CA34D1C0D5BE;
 	}
 
 IL_01b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:882>
 		return _stringLiteralC6DE535D828F30C374EB3BE3FFDE520228FC3096;
 	}
 }
@@ -6681,12 +6965,13 @@ IL_01b1:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83749
+// Method Definition Index: 83847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccessToken__ctor_mF0FFEA24AE43BC5D1AE578BBBE1EECC562527529 (AccessToken_tA22B4D42E107684FB6C371CC4C72D0D2DCB93E1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:10>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:10>
 		return;
 	}
 }
@@ -6698,7 +6983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccessToken__ctor_mF0FFEA24AE43BC5D1AE57
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83750
+// Method Definition Index: 83848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* JwtDecoder_Base64UrlDecode_mE97C7DF77ABD6AABF87350C7A20E3B87E86EB361 (String_t* ___0_input, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6708,27 +6993,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:24>
 		String_t* L_0 = ___0_input;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:25>
 		String_t* L_1 = V_0;
 		NullCheck(L_1);
 		String_t* L_2;
 		L_2 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_1, ((int32_t)45), ((int32_t)43), NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:26>
 		String_t* L_3 = V_0;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = String_Replace_m86403DC5F422D8D5E1CFAAF255B103CB807EDAAF(L_3, ((int32_t)95), ((int32_t)47), NULL);
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:28>
 		String_t* L_5 = ___0_input;
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
 		V_1 = ((int32_t)(L_6%4));
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:29>
 		int32_t L_7 = V_1;
 		if ((((int32_t)L_7) <= ((int32_t)0)))
 		{
@@ -6736,6 +7025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:31>
 		String_t* L_8 = V_0;
 		int32_t L_9 = V_1;
 		String_t* L_10;
@@ -6747,14 +7037,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:34>
 		String_t* L_12 = V_0;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13;
 		L_13 = Convert_FromBase64String_m267327B074B41D93C9622D142B95CFAA4ACCCA9C(L_12, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/JwtDecoder.cs:35>
 		return L_13;
 	}
 }
-// Method Definition Index: 83751
+// Method Definition Index: 83849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__ctor_m2C7AAA5E558EE27EAFAE7EE983E154C7D2AD789E (JwtDecoder_t8A00047850ECC5A1D87A2D60A58F121273644148* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6771,31 +7063,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JwtDecoder__ctor_m2C7AAA5E558EE27EAFAE7E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83752
+// Method Definition Index: 83850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:13>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = __this->___U3C_unityWebRequestU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83753
+// Method Definition Index: 83851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set__unityWebRequest_mD30BFDA538D7E3ABC4C7DC948EF1A99776AD7744 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:13>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_value;
 		__this->___U3C_unityWebRequestU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3C_unityWebRequestU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83754
+// Method Definition Index: 83852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isHttpError_m473772197A7B4CF41D4F1BAD384817E23EE7FE39 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:18>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6804,11 +7096,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isHttpError_m47377
 		return L_1;
 	}
 }
-// Method Definition Index: 83755
+// Method Definition Index: 83853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RCUnityWebRequest_get_downloadProgress_mE29ABBB6315115F756C1C75A0D5791E44D45FAD4 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:23>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6817,11 +7109,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RCUnityWebRequest_get_downloadProgress_
 		return L_1;
 	}
 }
-// Method Definition Index: 83756
+// Method Definition Index: 83854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t RCUnityWebRequest_get_uploadedBytes_mA898C691A883A763470F48D4FEC5A40C827E2AB6 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:28>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6830,11 +7122,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t RCUnityWebRequest_get_uploadedBytes_
 		return L_1;
 	}
 }
-// Method Definition Index: 83757
+// Method Definition Index: 83855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t RCUnityWebRequest_get_downloadedBytes_m989A3425A26CD136497FE7480671D87A35B5EC92 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:33>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6843,11 +7135,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t RCUnityWebRequest_get_downloadedByte
 		return L_1;
 	}
 }
-// Method Definition Index: 83758
+// Method Definition Index: 83856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RCUnityWebRequest_get_redirectLimit_m56A623502D35214C41BAE7DE019DB9AAC1E289A7 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:40>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6856,21 +7148,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RCUnityWebRequest_get_redirectLimit_m
 		return L_1;
 	}
 }
-// Method Definition Index: 83759
+// Method Definition Index: 83857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_redirectLimit_mF50EC345147039F24DA1C8D3CC25C0582A099446 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:41>
 		int32_t L_0 = ___0_value;
 		RCUnityWebRequest_set_redirectLimit_mF50EC345147039F24DA1C8D3CC25C0582A099446(__this, L_0, NULL);
 		return;
 	}
 }
-// Method Definition Index: 83760
+// Method Definition Index: 83858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isDone_m4886A1BA8E2506D358521D63D43683CE75753AE3 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:47>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6879,11 +7171,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isDone_m4886A1BA8E
 		return L_1;
 	}
 }
-// Method Definition Index: 83761
+// Method Definition Index: 83859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isNetworkError_mF9707F510CCA37B85CEE172A268314328C258709 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:52>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6892,11 +7184,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isNetworkError_mF9
 		return L_1;
 	}
 }
-// Method Definition Index: 83762
+// Method Definition Index: 83860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_url_mA62EFF393A395DC8B29EC5FF2F18A06B9D8B521D (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:59>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6905,11 +7197,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_url_mA62EFF39
 		return L_1;
 	}
 }
-// Method Definition Index: 83763
+// Method Definition Index: 83861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_url_m55EB5B57801B4CD4F90DD1C1095B742C5069D85A (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:60>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		String_t* L_1 = ___0_value;
@@ -6918,11 +7210,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_url_m55EB5B57801B4
 		return;
 	}
 }
-// Method Definition Index: 83764
+// Method Definition Index: 83862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* RCUnityWebRequest_get_uri_mB73EE117134CD1F8FA9C32BFC30954CB0A916BD6 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:68>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6931,11 +7223,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E
 		return L_1;
 	}
 }
-// Method Definition Index: 83765
+// Method Definition Index: 83863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_uri_mA0351D571D215BB9F68898FB2167B23207712B95 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:69>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_1 = ___0_value;
@@ -6944,11 +7236,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_uri_mA0351D571D215
 		return;
 	}
 }
-// Method Definition Index: 83766
+// Method Definition Index: 83864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t RCUnityWebRequest_get_responseCode_m885735BE7198EE1C56D3675A0AA43D3F869050A2 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:75>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6957,11 +7249,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t RCUnityWebRequest_get_responseCode_m8
 		return L_1;
 	}
 }
-// Method Definition Index: 83767
+// Method Definition Index: 83865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RCUnityWebRequest_get_uploadProgress_m4C3E6C0EB57D1F9549A4B98CB0E5B5D5B0B072FB (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:80>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6970,11 +7262,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RCUnityWebRequest_get_uploadProgress_m4
 		return L_1;
 	}
 }
-// Method Definition Index: 83768
+// Method Definition Index: 83866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isModifiable_m3878CC9CA84F9CA89AE90403E343BC7E18DE24D4 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:85>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6983,11 +7275,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_isModifiable_m3878
 		return L_1;
 	}
 }
-// Method Definition Index: 83769
+// Method Definition Index: 83867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeUploadHandlerOnDispose_mF1C53F3E5A7D9A38EE8A43E64C88015BA2D01459 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:92>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6996,11 +7288,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeUploadHandl
 		return L_1;
 	}
 }
-// Method Definition Index: 83770
+// Method Definition Index: 83868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeUploadHandlerOnDispose_m816073D719F8DA197A427583C84F2CB0B30EB4D2 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:93>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		bool L_1 = ___0_value;
@@ -7009,11 +7301,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeUploadHandl
 		return;
 	}
 }
-// Method Definition Index: 83771
+// Method Definition Index: 83869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_method_m86D30DFEA977D7D169CD8974ED39B37723A8401F (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:101>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7022,11 +7314,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_method_m86D30
 		return L_1;
 	}
 }
-// Method Definition Index: 83772
+// Method Definition Index: 83870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_method_mF103B233613B44EA4D6B0AA151D63FEBF267FFE8 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:102>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		String_t* L_1 = ___0_value;
@@ -7035,11 +7327,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_method_mF103B23361
 		return;
 	}
 }
-// Method Definition Index: 83773
+// Method Definition Index: 83871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_error_m302446EFE8916B86E1FB1F7155311F59359EBF86 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:108>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7048,11 +7340,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_get_error_m302446
 		return L_1;
 	}
 }
-// Method Definition Index: 83774
+// Method Definition Index: 83872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_useHttpContinue_m0746DD4E914EE141D95D4DECCDFE4625FF544724 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:115>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7061,11 +7353,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_useHttpContinue_m0
 		return L_1;
 	}
 }
-// Method Definition Index: 83775
+// Method Definition Index: 83873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_useHttpContinue_m0F209B7BF86917435EC2F3B0F26B8049D4E2D34F (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:116>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		bool L_1 = ___0_value;
@@ -7074,31 +7366,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_useHttpContinue_m0
 		return;
 	}
 }
-// Method Definition Index: 83776
+// Method Definition Index: 83874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* RCUnityWebRequest_get_unityWebRequest_mB6E483DAADC1310AC1641B22ED05DBE4DB602A03 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:124>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 83777
+// Method Definition Index: 83875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_unityWebRequest_m305C6C54603D987B9AB57CB14E359D20E20AA37A (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:125>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_value;
 		RCUnityWebRequest_set__unityWebRequest_mD30BFDA538D7E3ABC4C7DC948EF1A99776AD7744_inline(__this, L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 83778
+// Method Definition Index: 83876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeCertificateHandlerOnDispose_mC49E26C127FFCB484BA3583D69703C545EA2547B (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:133>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7107,11 +7400,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeCertificate
 		return L_1;
 	}
 }
-// Method Definition Index: 83779
+// Method Definition Index: 83877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeCertificateHandlerOnDispose_m3C50CEA1F4ED94A9789DA944FC0F7E1428A5636E (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:134>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		bool L_1 = ___0_value;
@@ -7120,11 +7413,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeCertificate
 		return;
 	}
 }
-// Method Definition Index: 83780
+// Method Definition Index: 83878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeDownloadHandlerOnDispose_m42E1AF9D42431BD2B16741052E4EF1BBECE2EB0B (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:142>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7133,11 +7426,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RCUnityWebRequest_get_disposeDownloadHan
 		return L_1;
 	}
 }
-// Method Definition Index: 83781
+// Method Definition Index: 83879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeDownloadHandlerOnDispose_m9CD57B8D90EFBDF9BCC6F0EAC66E3B9B4128449F (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:143>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		bool L_1 = ___0_value;
@@ -7146,11 +7439,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_disposeDownloadHan
 		return;
 	}
 }
-// Method Definition Index: 83782
+// Method Definition Index: 83880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* RCUnityWebRequest_get_downloadHandler_m57E3C971F120676830AF0D22AAA9B172DC8FC180 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:151>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7159,24 +7452,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E
 		return L_1;
 	}
 }
-// Method Definition Index: 83783
+// Method Definition Index: 83881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_downloadHandler_mB0E357B8316685C77A197EF6533678FBABA0103B (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:152>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_1 = ___0_value;
 		NullCheck(L_0);
 		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:152>
 		return;
 	}
 }
-// Method Definition Index: 83784
+// Method Definition Index: 83882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804* RCUnityWebRequest_get_certificateHandler_m8DC880AC6F4B038341AC371E4E3394CB8DCCC739 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:160>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7185,11 +7479,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CertificateHandler_t148B524FA5DB39F3ABADB181C
 		return L_1;
 	}
 }
-// Method Definition Index: 83785
+// Method Definition Index: 83883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_certificateHandler_m6B58985EB2CFED556690352AAF6DA976617565E4 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:161>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804* L_1 = ___0_value;
@@ -7198,11 +7492,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_certificateHandler
 		return;
 	}
 }
-// Method Definition Index: 83786
+// Method Definition Index: 83884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RCUnityWebRequest_get_timeout_m0C1BA1CC93C8C37E579E28D5CE30248E6E7C653D (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:169>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7211,11 +7505,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RCUnityWebRequest_get_timeout_m0C1BA1
 		return L_1;
 	}
 }
-// Method Definition Index: 83787
+// Method Definition Index: 83885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_timeout_mB36DC47E6ACA7E782C5830E8288FA2FF383A25B6 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:170>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		int32_t L_1 = ___0_value;
@@ -7224,23 +7518,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_timeout_mB36DC47E6
 		return;
 	}
 }
-// Method Definition Index: 83788
+// Method Definition Index: 83886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_Dispose_mC740F51FD8D575F489BED7DFB524B72763DD230C (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:178>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
 		UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:179>
 		return;
 	}
 }
-// Method Definition Index: 83789
+// Method Definition Index: 83887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6* RCUnityWebRequest_get_uploadHandler_m0CBCD22D92F9D385439549CFF989C5B407DA75C6 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:186>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7249,24 +7544,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UploadHandler_t7E504B1A83346248A0C8C4AF73A893
 		return L_1;
 	}
 }
-// Method Definition Index: 83790
+// Method Definition Index: 83888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_set_uploadHandler_m452F8B86B0A3D2322090B284DE055A1461BC1F92 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:187>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6* L_1 = ___0_value;
 		NullCheck(L_0);
 		UnityWebRequest_set_uploadHandler_m68F346550136DE178C79238944985892196027FE(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:187>
 		return;
 	}
 }
-// Method Definition Index: 83791
+// Method Definition Index: 83889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* RCUnityWebRequest_SendWebRequest_m772B55045E4E3C37E02657AAB18178647C650670 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:198>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7275,23 +7571,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityWebRequestAsyncOperation_t14BE94558FF3A2
 		return L_1;
 	}
 }
-// Method Definition Index: 83792
+// Method Definition Index: 83890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_Abort_m19296E6CEE7F12C55A31B6570CD0E6C3FF41A882 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:206>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
 		UnityWebRequest_Abort_m466E8B88BC90F64CE614561BAA88B9412BDB7E8B(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:207>
 		return;
 	}
 }
-// Method Definition Index: 83793
+// Method Definition Index: 83891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_GetRequestHeader_m53A8C3CDAA5A36E5DEDE2E0ACCCA282FADEF007D (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:218>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		String_t* L_1 = ___0_name;
@@ -7301,25 +7598,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_GetRequestHeader_
 		return L_2;
 	}
 }
-// Method Definition Index: 83794
+// Method Definition Index: 83892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest_SetRequestHeader_m1C69F106CAECBFA169C3D4D5DAFC19E46BFBA58E (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:228>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		String_t* L_1 = ___0_name;
 		String_t* L_2 = ___1_value;
 		NullCheck(L_0);
 		UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:229>
 		return;
 	}
 }
-// Method Definition Index: 83795
+// Method Definition Index: 83893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_GetResponseHeader_mA7A7A7057AA1AC204BFE742B7C38D55D006100D8 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:240>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		String_t* L_1 = ___0_name;
@@ -7329,11 +7627,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RCUnityWebRequest_GetResponseHeader
 		return L_2;
 	}
 }
-// Method Definition Index: 83796
+// Method Definition Index: 83894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* RCUnityWebRequest_GetResponseHeaders_m30711456F3BA3F00CBEE85E5BF1906A350C12A64 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:251>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0;
 		L_0 = RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline(__this, NULL);
 		NullCheck(L_0);
@@ -7342,7 +7640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F31
 		return L_1;
 	}
 }
-// Method Definition Index: 83797
+// Method Definition Index: 83895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest__ctor_m94E1BB65A50203050B2F1908A904ACAE32E3B035 (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7359,7 +7657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RCUnityWebRequest__ctor_m94E1BB65A502030
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83798
+// Method Definition Index: 83896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigInitializer_Register_m42320F389F3D56C5550A9D872764D192DE0B8723 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7374,10 +7672,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigInitializer_Register_m42320F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:23>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:25>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:29>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0;
 		L_0 = CoreRegistry_get_Instance_m73A64BD3CB78EF5AC698D1635B5872CEB9F9AFE2_inline(NULL);
 		RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E* L_1 = (RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E*)il2cpp_codegen_object_new(RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E_il2cpp_TypeInfo_var);
@@ -7400,10 +7704,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigInitializer_Register_m42320F
 		V_0 = L_6;
 		CoreRegistration_tD2BD53556CAA48BD5E0D32CB92C6494C0EB85581 L_7;
 		L_7 = CoreRegistration_DependsOn_TisIExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_mCABAC7BD58204E9E5B80544CF9D413AEC53772DD((&V_0), CoreRegistration_DependsOn_TisIExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_mCABAC7BD58204E9E5B80544CF9D413AEC53772DD_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:30>
 		return;
 	}
 }
-// Method Definition Index: 83799
+// Method Definition Index: 83897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* RemoteConfigInitializer_Initialize_mD6E4B2D608659704CE28FF69DFA328A2C83B9B90 (RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E* __this, CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* ___0_registry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7425,7 +7730,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 	}
 	CHECKED_LOCAL(U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330_StaticInit);
 	CHECKED_LOCAL(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
@@ -7435,36 +7739,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA857
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
 	RuntimeObject* G_B1_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:45>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ___0_registry;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
 		L_1 = CoreRegistry_GetServiceComponent_TisIExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_m943FC6CF014F0065DD2E93EC1C7830093F6B1918(L_0, CoreRegistry_GetServiceComponent_TisIExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_m943FC6CF014F0065DD2E93EC1C7830093F6B1918_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:46>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_2 = ___0_registry;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
 		L_3 = CoreRegistry_GetServiceComponent_TisIInstallationId_tCE6DEEEBAFABEB9EC621BD1646D82BC9D82BFB0C_m154CDEFCDF91B08E20C3D0DAE197A8AD04AAE70F(L_2, CoreRegistry_GetServiceComponent_TisIInstallationId_tCE6DEEEBAFABEB9EC621BD1646D82BC9D82BFB0C_m154CDEFCDF91B08E20C3D0DAE197A8AD04AAE70F_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:47>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_4 = ___0_registry;
 		NullCheck(L_4);
 		RuntimeObject* L_5;
 		L_5 = CoreRegistry_GetServiceComponent_TisIPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_mAA43670CFBC53A1BB132782BB187BE8BF0D90BEC(L_4, CoreRegistry_GetServiceComponent_TisIPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_mAA43670CFBC53A1BB132782BB187BE8BF0D90BEC_RuntimeMethod_var);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:48>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_6 = ___0_registry;
 		NullCheck(L_6);
 		RuntimeObject* L_7;
 		L_7 = CoreRegistry_GetServiceComponent_TisIAccessToken_t8A8955010FD3200218D16D50699C60F922877720_m4125AAF16E0C255FB3B1560FAEB5D04A1BFF1D66(L_6, CoreRegistry_GetServiceComponent_TisIAccessToken_t8A8955010FD3200218D16D50699C60F922877720_m4125AAF16E0C255FB3B1560FAEB5D04A1BFF1D66_RuntimeMethod_var);
 		V_2 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:49>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_8 = ___0_registry;
 		NullCheck(L_8);
 		RuntimeObject* L_9;
 		L_9 = CoreRegistry_GetServiceComponent_TisIEnvironmentId_t41F57B8598672793A24D18451997BDAE37C3867F_m02C0B2B67186662D0D385092A14556708E38987C(L_8, CoreRegistry_GetServiceComponent_TisIEnvironmentId_t41F57B8598672793A24D18451997BDAE37C3867F_m02C0B2B67186662D0D385092A14556708E38987C_RuntimeMethod_var);
 		V_3 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:54>
 		RuntimeObject* L_10 = L_1;
 		NullCheck(L_10);
 		String_t* L_11;
 		L_11 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_il2cpp_TypeInfo_var, L_10);
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId), (void*)L_11);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:55>
 		CHECKED_LOCAL_INIT(U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330_StaticInit,(U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_12 = ((U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330_il2cpp_TypeInfo_var))->___U3CU3E9__1_0;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_13 = L_12;
@@ -7493,28 +7804,33 @@ IL_004c:
 	{
 		NullCheck(G_B2_1);
 		InterfaceActionInvoker1< Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* >::Invoke(1, IExternalUserId_t50A07D7165D254D971AA529FFE55B4A595A75F25_il2cpp_TypeInfo_var, G_B2_1, G_B2_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:56>
 		RuntimeObject* L_17 = V_0;
 		NullCheck(L_17);
 		String_t* L_18;
 		L_18 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IInstallationId_tCE6DEEEBAFABEB9EC621BD1646D82BC9D82BFB0C_il2cpp_TypeInfo_var, L_17);
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___installationId = L_18;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___installationId), (void*)L_18);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:57>
 		RuntimeObject* L_19 = V_2;
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___Itoken = L_19;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___Itoken), (void*)L_19);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:58>
 		RuntimeObject* L_20 = V_1;
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IplayerId = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IplayerId), (void*)L_20);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:59>
 		RuntimeObject* L_21 = V_3;
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IenvironmentId = L_21;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IenvironmentId), (void*)L_21);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:62>
 		CHECKED_LOCAL_INIT(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_StaticInit,(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_22;
 		L_22 = Task_get_CompletedTask_m1567097D0142D009DC8F9B70DA2C55DA651D55E9_inline(NULL);
 		return L_22;
 	}
 }
-// Method Definition Index: 83800
+// Method Definition Index: 83898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigInitializer__ctor_mAB5BF45E025B1C9962306586AD0FC0A550C89B2F (RemoteConfigInitializer_tC7C0AE40BB1CA1C70A5AD414375A1820B3408C9E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7531,7 +7847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigInitializer__ctor_mAB5BF45E0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83801
+// Method Definition Index: 83899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mF411DD0639E05D4221530FBFA9E16F0FAD2ECE9F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7549,7 +7865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mF411DD0639E05D4221530FBF
 		return;
 	}
 }
-// Method Definition Index: 83802
+// Method Definition Index: 83900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m811EFFBA64AF235AFD7534BFB560EF6BA9C2F844 (U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7558,7 +7874,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m811EFFBA64AF235AFD7534BFB
 		return;
 	}
 }
-// Method Definition Index: 83803
+// Method Definition Index: 83901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CInitializeU3Eb__1_0_m2E79DBCE5DD1A33DC38A352122D53ABE3CC4B155 (U3CU3Ec_tCEE92FA22B8099DE72C2C16387629A448B2AB330* __this, String_t* ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7567,8 +7883,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CInitializeU3Eb__1_0_m2E79DBCE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigInitializer.cs:55>
 		String_t* L_0 = ___0_id;
 		((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId), (void*)L_0);
@@ -7591,17 +7907,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CInitializeU3Eb__1_0_m2E79DBCE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83804
+// Method Definition Index: 83902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService__ctor_mF0C27DF4FFDB1B5A46621FE96BA8013A5A065CD0 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:47>
 		__this->____autoLoadEnvironment = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:23>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 83805
+// Method Definition Index: 83903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* RemoteConfigService_get_Instance_m7F25ACE40E2233C338510AB4D89869A87121529E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7611,11 +7929,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RemoteConfigService_t73AF8A66A973AC058EAF2F17
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* V_2 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:34>
 		CHECKED_LOCAL_INIT(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit,(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0 = ((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___padlock;
 		V_0 = L_0;
@@ -7650,6 +7968,7 @@ IL_0032:
 			{
 				RuntimeObject* L_3 = V_0;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:36>
 				CHECKED_LOCAL_INIT(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit,(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* L_4 = ((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___instance;
 				if (L_4)
@@ -7658,6 +7977,7 @@ IL_0032:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:38>
 				RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* L_5 = (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD*)il2cpp_codegen_object_new(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var);
 				RemoteConfigService__ctor_mF0C27DF4FFDB1B5A46621FE96BA8013A5A065CD0(L_5, NULL);
 				CHECKED_LOCAL_INIT(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit,(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7667,6 +7987,7 @@ IL_0032:
 
 IL_0021_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:40>
 				CHECKED_LOCAL_INIT(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit,(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* L_6 = ((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___instance;
 				V_2 = L_6;
@@ -7685,11 +8006,12 @@ IL_0021_1:
 
 IL_0033:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:42>
 		RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* L_7 = V_2;
 		return L_7;
 	}
 }
-// Method Definition Index: 83806
+// Method Definition Index: 83904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7710,7 +8032,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(U3CU3Ec_t4D0B63A3055AF1DAA0FB7F66280B3603B1E8AED9_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -7720,6 +8041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0
 	Func_2_tAB9727E0C937894E19032D575D98A8A9AB5EE47D* G_B7_0 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B7_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:54>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0 = __this->____configManagerImpl;
 		if (L_0)
 		{
@@ -7735,6 +8057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0
 
 IL_0022:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:56>
 		RuntimeObject* L_2 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___Itoken;
 		if (!L_2)
 		{
@@ -7742,15 +8065,18 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:58>
 		RuntimeObject* L_3 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___Itoken;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IAccessToken_t8A8955010FD3200218D16D50699C60F922877720_il2cpp_TypeInfo_var, L_3);
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:60>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_5 = __this->____configManagerImpl;
 		String_t* L_6 = V_0;
 		NullCheck(L_5);
 		ConfigManagerImpl_SetPlayerIdentityToken_m9A889A4170C7EB9BB3DE07EF7615050CB2A51BEC_inline(L_5, L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:62>
 		bool L_7 = __this->____autoLoadEnvironment;
 		if (!L_7)
 		{
@@ -7777,6 +8103,7 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:64>
 		String_t* L_13 = V_0;
 		NullCheck(L_13);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14;
@@ -7785,6 +8112,7 @@ IL_0022:
 		int32_t L_15 = 1;
 		String_t* L_16 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
 		V_1 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:65>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_17;
 		L_17 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
 		String_t* L_18 = V_1;
@@ -7793,8 +8121,10 @@ IL_0022:
 		NullCheck(L_17);
 		String_t* L_20;
 		L_20 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(35, L_17, L_19);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:66>
 		AccessToken_tA22B4D42E107684FB6C371CC4C72D0D2DCB93E1A* L_21;
 		L_21 = JsonUtility_FromJson_TisAccessToken_tA22B4D42E107684FB6C371CC4C72D0D2DCB93E1A_m7CDC8DE0F36F428FD97D86FAD0ECBDC26F0C74AD(L_20, JsonUtility_FromJson_TisAccessToken_tA22B4D42E107684FB6C371CC4C72D0D2DCB93E1A_m7CDC8DE0F36F428FD97D86FAD0ECBDC26F0C74AD_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:67>
 		NullCheck(L_21);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = L_21->___aud;
 		CHECKED_LOCAL_INIT(U3CU3Ec_t4D0B63A3055AF1DAA0FB7F66280B3603B1E8AED9_StaticInit,(U3CU3Ec_t4D0B63A3055AF1DAA0FB7F66280B3603B1E8AED9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7829,11 +8159,14 @@ IL_00a9:
 		String_t* L_29;
 		L_29 = String_Substring_m6BA4A3FA3800FE92662D0847CC8E1EEF940DF472(L_28, 6, NULL);
 		V_2 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:69>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_30 = __this->____configManagerImpl;
 		String_t* L_31 = V_2;
 		NullCheck(L_30);
 		ConfigManagerImpl_SetEnvironmentID_mA5162421A70BF0CF008074160AF74B99A8588F24(L_30, L_31, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:70>
 		__this->____autoLoadEnvironment = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:71>
 		String_t* L_32 = V_0;
 		__this->____lastToken = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lastToken), (void*)L_32);
@@ -7841,6 +8174,7 @@ IL_00a9:
 
 IL_00cf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:76>
 		RuntimeObject* L_33 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IplayerId;
 		if (!L_33)
 		{
@@ -7848,11 +8182,13 @@ IL_00cf:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:78>
 		RuntimeObject* L_34 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___IplayerId;
 		NullCheck(L_34);
 		String_t* L_35;
 		L_35 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IPlayerId_t6A7BAE55B4D78E87B15B9261828E897BAACBF913_il2cpp_TypeInfo_var, L_34);
 		V_3 = L_35;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:79>
 		String_t* L_36 = V_3;
 		bool L_37;
 		L_37 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_36, NULL);
@@ -7862,6 +8198,7 @@ IL_00cf:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:81>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_38 = __this->____configManagerImpl;
 		String_t* L_39 = V_3;
 		NullCheck(L_38);
@@ -7870,6 +8207,7 @@ IL_00cf:
 
 IL_00f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:85>
 		String_t* L_40 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___installationId;
 		bool L_41;
 		L_41 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_40, NULL);
@@ -7879,10 +8217,12 @@ IL_00f5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:87>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_42 = __this->____configManagerImpl;
 		String_t* L_43 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___installationId;
 		NullCheck(L_42);
 		ConfigManagerImpl_SetUserID_mF71B30A323C7BCD36EE8FBAF2C4A58CAD449B562(L_42, L_43, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:88>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_44 = __this->____configManagerImpl;
 		String_t* L_45 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___installationId;
 		NullCheck(L_44);
@@ -7891,6 +8231,7 @@ IL_00f5:
 
 IL_0121:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:91>
 		String_t* L_46 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId;
 		bool L_47;
 		L_47 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_46, NULL);
@@ -7900,6 +8241,7 @@ IL_0121:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:93>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_48 = __this->____configManagerImpl;
 		String_t* L_49 = ((CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_StaticFields*)il2cpp_codegen_static_fields_for(CoreConfig_t73592DB96FA64062DF9059B3BAE9AEEBBCFFC13F_il2cpp_TypeInfo_var))->___analyticsUserId;
 		NullCheck(L_48);
@@ -7908,15 +8250,16 @@ IL_0121:
 
 IL_013d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:96>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_50 = __this->____configManagerImpl;
 		return L_50;
 	}
 }
-// Method Definition Index: 83807
+// Method Definition Index: 83905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RemoteConfigService_get_requestStatus_m0AAFC484CA43EB816863487C00EDB65737BE2C37 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:108>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		NullCheck(L_0);
@@ -7927,11 +8270,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RemoteConfigService_get_requestStatus
 		return L_2;
 	}
 }
-// Method Definition Index: 83808
+// Method Definition Index: 83906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_set_requestStatus_m2494AA5C52B21E337C0E611377E9F627374BA1AA (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:109>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		NullCheck(L_0);
@@ -7940,40 +8283,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_set_requestStatus_m2
 		int32_t L_2 = ___0_value;
 		NullCheck(L_1);
 		L_1->___RequestStatus = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 83809
+// Method Definition Index: 83907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_add_FetchCompleted_mECE72894977F2B01B1FC8AD38D854D422A54551B (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:117>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_1 = ___0_value;
 		NullCheck(L_0);
 		ConfigManagerImpl_add_FetchCompleted_m65707630219F03C6DB716C41C2C103A139101440(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:117>
 		return;
 	}
 }
-// Method Definition Index: 83810
+// Method Definition Index: 83908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_remove_FetchCompleted_m7C6B775D8470AAB8206EC66F9160AAB42FD69A72 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:118>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_1 = ___0_value;
 		NullCheck(L_0);
 		ConfigManagerImpl_remove_FetchCompleted_m5C18C3553581703927DAD05142A2282A0B9547FB(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 83811
+// Method Definition Index: 83909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* RemoteConfigService_get_appConfig_m4C371A4CF911A664200D3DA5838D495DFDE9E570 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:141>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		NullCheck(L_0);
@@ -7982,24 +8328,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		return L_1;
 	}
 }
-// Method Definition Index: 83812
+// Method Definition Index: 83910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_set_appConfig_mD9D948577058E7B133124CF25B0A4EAA888D7932 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:142>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_1 = ___0_value;
 		NullCheck(L_0);
 		ConfigManagerImpl_set_appConfig_m6D7ED30773A10FE18EFBB6B959087FC8ABC82887(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 83813
+// Method Definition Index: 83911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* RemoteConfigService_GetConfig_m5BC8986189DCFF2D1B638663F3469CFF77A83854 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_configType, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:154>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_configType;
@@ -8009,105 +8356,113 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB
 		return L_2;
 	}
 }
-// Method Definition Index: 83814
+// Method Definition Index: 83912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetCustomUserID_m2C21DC3C81725A7CDB34112CC62822CCA4DD05BF (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_customUserID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:163>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_customUserID;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetCustomUserID_m841154FCCD1069B4378E164AA9E2320A715C86AF(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:164>
 		return;
 	}
 }
-// Method Definition Index: 83815
+// Method Definition Index: 83913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetEnvironmentID_m84FAA4D05C23FBA33F7843AF9D12F5EC5F7F5145 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_environmentID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:172>
 		__this->____autoLoadEnvironment = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:173>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_environmentID;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetEnvironmentID_mA5162421A70BF0CF008074160AF74B99A8588F24(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:174>
 		return;
 	}
 }
-// Method Definition Index: 83816
+// Method Definition Index: 83914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetPlayerIdentityToken_mD826B057A42AC581CDC1AC9D75954AB983C7BCE2 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_playerIdentityToken, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:182>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_playerIdentityToken;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetPlayerIdentityToken_m9A889A4170C7EB9BB3DE07EF7615050CB2A51BEC_inline(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:183>
 		return;
 	}
 }
-// Method Definition Index: 83817
+// Method Definition Index: 83915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetUserID_m3CF6519B9E112C61C2862576ADA75EAAC5A8DF17 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_iid, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:191>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_iid;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetUserID_mF71B30A323C7BCD36EE8FBAF2C4A58CAD449B562(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:192>
 		return;
 	}
 }
-// Method Definition Index: 83818
+// Method Definition Index: 83916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetPlayerID_m41C43D92E86B020120DED3D5D8558010A064F91C (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_playerID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:200>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_playerID;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetPlayerID_m4171B6FE79DEF462209415D397CE0767DABD30F9(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:201>
 		return;
 	}
 }
-// Method Definition Index: 83819
+// Method Definition Index: 83917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetAnalyticsUserID_mA8C543A7A4C6FB38A07ABAEF0B2020C92A11B697 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_analyticsUserID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:209>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_analyticsUserID;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetAnalyticsUserID_m7049A84C0FAC176339F3C87A6C50E8850E2B7DDC(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:210>
 		return;
 	}
 }
-// Method Definition Index: 83820
+// Method Definition Index: 83918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SetConfigAssignmentHash_mA02326922DFC7FB8C3B8717A4A333F508E29D907 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, String_t* ___0_configAssignmentHashID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:218>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		String_t* L_1 = ___0_configAssignmentHashID;
 		NullCheck(L_0);
 		ConfigManagerImpl_SetConfigAssignmentHash_m1495954985A497B87BC78833AB4C4B36C4E3B5C7(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:219>
 		return;
 	}
 }
-// Method Definition Index: 83829
+// Method Definition Index: 83927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SaveCache_mBEB8801376EF58E904409C69F50DB7204D388701 (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, int32_t ___0_origin, Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___1_headers, String_t* ___2_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:350>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		int32_t L_1 = ___0_origin;
@@ -8117,27 +8472,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_SaveCache_mBEB880137
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_4;
 		L_4 = ConfigManagerImpl_ParseResponse_m1BAAEA99FD79D835BFF9ABABB95C8C2D323E6D7C(L_0, L_1, L_2, L_3, NULL);
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:351>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_5;
 		L_5 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_6 = V_0;
 		NullCheck(L_5);
 		ConfigManagerImpl_SaveCache_m4B9C827691DE2373BC59EBE72E392B29ACD93942(L_5, L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:352>
 		return;
 	}
 }
-// Method Definition Index: 83830
+// Method Definition Index: 83928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService_LoadFromCache_m7E40DAC5F62DCAF0FF6BA7F3E27779AA1D7DB60D (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:359>
 		ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* L_0;
 		L_0 = RemoteConfigService_get_ConfigManagerImpl_m6648C0D82104876BE82CE76EE4F358BF7A1A957A(__this, NULL);
 		NullCheck(L_0);
 		ConfigManagerImpl_LoadFromCache_m50DEB2A06C49E20BB136C2C955BD19D916418DD9(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:360>
 		return;
 	}
 }
-// Method Definition Index: 83831
+// Method Definition Index: 83929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService__cctor_mE5FCF6193A1FB732927114DB8CAED46102D02225 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8146,10 +8504,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService__cctor_mE5FCF6193A1F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:20>
 		((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___instance = (RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___instance), (void*)(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:21>
 		RuntimeObject* L_0 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_0, NULL);
 		((RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticFields*)il2cpp_codegen_static_fields_for(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var))->___padlock = L_0;
@@ -8165,7 +8524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigService__cctor_mE5FCF6193A1F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83832
+// Method Definition Index: 83930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m400B29CAC51DA051F46D10718C3BEFB51D49910C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8183,7 +8542,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m400B29CAC51DA051F46D1071
 		return;
 	}
 }
-// Method Definition Index: 83833
+// Method Definition Index: 83931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mEF769C37E69E2FED88C427FD6141188670847169 (U3CU3Ec_t4D0B63A3055AF1DAA0FB7F66280B3603B1E8AED9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8192,7 +8551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mEF769C37E69E2FED88C427FD6
 		return;
 	}
 }
-// Method Definition Index: 83834
+// Method Definition Index: 83932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3Cget_ConfigManagerImplU3Eb__9_0_m5AFFE3845216F939A08AC00F28BEAABEB2C33A56 (U3CU3Ec_t4D0B63A3055AF1DAA0FB7F66280B3603B1E8AED9* __this, String_t* ___0_s, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8201,8 +8560,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3Cget_ConfigManagerImplU3Eb__9_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3EC88D38D30295ACC007AF41EA6369A9C7D096CB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RemoteConfigService.cs:67>
 		String_t* L_0 = ___0_s;
 		NullCheck(L_0);
 		bool L_1;
@@ -8218,86 +8577,86 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3Cget_ConfigManagerImplU3Eb__9_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83835
+// Method Definition Index: 83933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RuntimeConfig_get_origin_mBFE9520F1D49B710C7450DFE4A44E5F8418BFF01 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:19>
 		int32_t L_0 = __this->___U3CoriginU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83836
+// Method Definition Index: 83934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_set_origin_m7D3661E0F06A083A4BEFF4F6D681D40829BFD160 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:19>
 		int32_t L_0 = ___0_value;
 		__this->___U3CoriginU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83837
+// Method Definition Index: 83935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_get_environmentId_m5442065B30BF2165EE5C4D40CBA45E1157526168 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:26>
 		String_t* L_0 = __this->___U3CenvironmentIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83838
+// Method Definition Index: 83936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_set_environmentId_m8E00CFA8EA949C61D11D6DE9A29EDAC94B63492E (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:26>
 		String_t* L_0 = ___0_value;
 		__this->___U3CenvironmentIdU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CenvironmentIdU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83839
+// Method Definition Index: 83937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_get_assignmentId_m4E3DAC256F16665398DB71199EE216919EA3BCF8 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:33>
 		String_t* L_0 = __this->___U3CassignmentIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83840
+// Method Definition Index: 83938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_set_assignmentId_m4DFBCBF339184F3BBB7D6B10E31A1D7132FC1173 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:33>
 		String_t* L_0 = ___0_value;
 		__this->___U3CassignmentIdU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CassignmentIdU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83841
+// Method Definition Index: 83939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_get_configAssignmentHash_m8D2C01EE81E29BCA3F3F9E4FC981F329B7EA0D5B (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:40>
 		String_t* L_0 = __this->___U3CconfigAssignmentHashU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83842
+// Method Definition Index: 83940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_set_configAssignmentHash_m2F6171F45C355A60E4645FDE2DBE554255407A31 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:40>
 		String_t* L_0 = ___0_value;
 		__this->___U3CconfigAssignmentHashU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CconfigAssignmentHashU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83843
+// Method Definition Index: 83941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* RuntimeConfig_get_config_m46E382E6E9F5218F80E199B7FB74EB01E30F396C (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8306,8 +8665,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB505
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:62>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		NullCheck(L_0);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_1;
@@ -8315,7 +8674,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB505
 		return ((JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1*)CastclassClass((RuntimeObject*)L_1, JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 83844
+// Method Definition Index: 83942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_add_FetchCompleted_mE540FD9811F988918F0B87437FC5B95CAF26B5EA (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8359,7 +8718,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 83845
+// Method Definition Index: 83943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_remove_FetchCompleted_m2554F595D6348F666552AACB8C340151DDACC25B (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8403,7 +8762,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 83846
+// Method Definition Index: 83944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig__ctor_m518F402EFC5A2B02A9F699005C865DCEB194DE39 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_configType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8414,8 +8773,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig__ctor_m518F402EFC5A2B02A9F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:53>
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_0 = (JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF*)il2cpp_codegen_object_new(JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF_il2cpp_TypeInfo_var);
 		JsonSerializerSettings__ctor_mE1C9A90375BA88DF7F6911F1F96AEEC6A98CD22F(L_0, NULL);
 		JsonSerializerSettings_t152F58F4E62A8349D748C945AF1699F84546D3FF* L_1 = L_0;
@@ -8423,25 +8782,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig__ctor_m518F402EFC5A2B02A9F
 		JsonSerializerSettings_set_DateParseHandling_mB406892CFC183EC516945AB10AE3C8BF239A2698(L_1, 0, NULL);
 		__this->___rawDateSettings = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___rawDateSettings), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:71>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:73>
 		String_t* L_2 = ___0_configType;
 		__this->___configType = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___configType), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:74>
 		__this->___RequestStatus = 0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:75>
 		RuntimeConfig_set_origin_m7D3661E0F06A083A4BEFF4F6D681D40829BFD160_inline(__this, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:76>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_3 = (JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1*)il2cpp_codegen_object_new(JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var);
 		JObject__ctor_mF7F801B6729F7309319FF97690BCC68C7CA81CE4(L_3, NULL);
 		__this->____config = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____config), (void*)L_3);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:77>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C* L_4 = (ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C*)(&__this->___ConfigResponse);
 		il2cpp_codegen_initobj(L_4, sizeof(ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C));
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:78>
 		RuntimeConfig_set_environmentId_m8E00CFA8EA949C61D11D6DE9A29EDAC94B63492E_inline(__this, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:79>
 		RuntimeConfig_set_assignmentId_m4DFBCBF339184F3BBB7D6B10E31A1D7132FC1173_inline(__this, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:80>
 		RuntimeConfig_set_configAssignmentHash_m2F6171F45C355A60E4645FDE2DBE554255407A31_inline(__this, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:81>
 		return;
 	}
 }
-// Method Definition Index: 83847
+// Method Definition Index: 83945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_HandleConfigResponse_m9DF6E6191F15F8F452910DE34E1BEC5A75E49537 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C ___0_configResponse, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8455,7 +8824,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_HandleConfigResponse_m9DF6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCD8C0871ADAE319947AA8BA890CC94E7926A9C70);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* V_0 = NULL;
 	Nullable_1_t98A9DFD38F91A6E94A91C0EA86F332B55B6499CB V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -8499,21 +8867,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_HandleConfigResponse_m9DF6
 	Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* G_B27_0 = NULL;
 	Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* G_B26_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:85>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_0 = ___0_configResponse;
 		__this->___ConfigResponse = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___ConfigResponse))->___body), (void*)NULL);
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___ConfigResponse))->___headers), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:86>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C* L_1 = (ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C*)(&__this->___ConfigResponse);
 		int32_t L_2 = L_1->___status;
 		__this->___RequestStatus = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:87>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C* L_3 = (ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C*)(&__this->___ConfigResponse);
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_4 = L_3->___body;
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:88>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_5 = ___0_configResponse;
 		int32_t L_6 = L_5.___requestOrigin;
 		RuntimeConfig_set_origin_m7D3661E0F06A083A4BEFF4F6D681D40829BFD160_inline(__this, L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:90>
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_7 = ___0_configResponse;
 		int32_t L_8 = L_7.___status;
 		if ((!(((uint32_t)L_8) == ((uint32_t)2))))
@@ -8522,6 +8895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeConfig_HandleConfigResponse_m9DF6
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:92>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_9 = V_0;
 		NullCheck(L_9);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_10;
@@ -8587,11 +8961,13 @@ IL_0080:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:92>
 		return;
 	}
 
 IL_0083:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:93>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_19 = V_0;
 		NullCheck(L_19);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_20;
@@ -8602,6 +8978,7 @@ IL_0083:
 		L_22 = VirtualFuncInvoker1< JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*, RuntimeObject* >::Invoke(17, L_20, L_21);
 		__this->____config = ((JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1*)CastclassClass((RuntimeObject*)L_22, JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____config), (void*)((JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1*)CastclassClass((RuntimeObject*)L_22, JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:94>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_23 = V_0;
 		NullCheck(L_23);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_24;
@@ -8656,6 +9033,7 @@ IL_00cd:
 	{
 		NullCheck(G_B14_1);
 		RuntimeConfig_set_environmentId_m8E00CFA8EA949C61D11D6DE9A29EDAC94B63492E_inline(G_B14_1, G_B14_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:95>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_29 = V_0;
 		NullCheck(L_29);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_30;
@@ -8710,6 +9088,7 @@ IL_00fb:
 	{
 		NullCheck(G_B19_1);
 		RuntimeConfig_set_assignmentId_m4DFBCBF339184F3BBB7D6B10E31A1D7132FC1173_inline(G_B19_1, G_B19_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:96>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_35 = V_0;
 		NullCheck(L_35);
 		JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3* L_36;
@@ -8768,6 +9147,7 @@ IL_0129:
 
 IL_012e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:98>
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_41 = __this->___FetchCompleted;
 		Action_1_tE4D855825772E1ED2B488AAF1F84858C00A9415E* L_42 = L_41;
 		if (L_42)
@@ -8786,10 +9166,11 @@ IL_0139:
 		ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C L_43 = __this->___ConfigResponse;
 		NullCheck(G_B27_0);
 		Action_1_Invoke_mBA33C4CCC949C8F1270DCC9E8FD137E38835F4EF_inline(G_B27_0, L_43, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 83848
+// Method Definition Index: 83946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RuntimeConfig_GetBool_m964789D9DCD93071E79A489CC80899401549A0D4 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, bool ___1_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8798,11 +9179,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RuntimeConfig_GetBool_m964789D9DCD93071E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Extensions_Value_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m6F33BFDD9619BE9A97F09F8811B6A2FA44396408_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:111>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		String_t* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -8826,6 +9207,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RuntimeConfig_GetBool_m964789D9DCD93071E
 CATCH_0014:
 	{
 		RuntimeObject* L_4 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:113>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:115>
 		bool L_5 = ___1_defaultValue;
 		V_0 = L_5;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -8834,11 +9217,12 @@ CATCH_0014:
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:117>
 		bool L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 83849
+// Method Definition Index: 83947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RuntimeConfig_GetFloat_m3529D13C5CB0A2006E7463234C00BFFFB63594CF (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, float ___1_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8847,11 +9231,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RuntimeConfig_GetFloat_m3529D13C5CB0A20
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Extensions_Value_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m5880A5D86B2830AC0C2FF25D0C46D5861776BFE6_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:129>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		String_t* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -8875,6 +9259,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RuntimeConfig_GetFloat_m3529D13C5CB0A20
 CATCH_0014:
 	{
 		RuntimeObject* L_4 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:131>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:133>
 		float L_5 = ___1_defaultValue;
 		V_0 = L_5;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -8883,11 +9269,12 @@ CATCH_0014:
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:135>
 		float L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 83850
+// Method Definition Index: 83948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RuntimeConfig_GetInt_m1ED0299F0C6F3F2DEDBBE8F265504B75171CA7D7 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, int32_t ___1_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8896,11 +9283,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RuntimeConfig_GetInt_m1ED0299F0C6F3F2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Extensions_Value_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mCCC05EA9B86407E7E62E482BFF27A5F1E89A9AD8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:147>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		String_t* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -8924,6 +9311,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RuntimeConfig_GetInt_m1ED0299F0C6F3F2
 CATCH_0014:
 	{
 		RuntimeObject* L_4 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:149>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:151>
 		int32_t L_5 = ___1_defaultValue;
 		V_0 = L_5;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -8932,11 +9321,12 @@ CATCH_0014:
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:153>
 		int32_t L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 83851
+// Method Definition Index: 83949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_GetString_m37603B21F7049B86C6E89DE523C2846D84A80ED9 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, String_t* ___1_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8951,7 +9341,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_GetString_m37603B21F7
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
 	CHECKED_LOCAL(JsonConvert_t01281FFED14CC2AEFABB6608315D90ED5C46E0C2_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -8961,6 +9350,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_GetString_m37603B21F7
 	try
 	{
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:165>
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 			String_t* L_1 = ___0_key;
 			NullCheck(L_0);
@@ -8995,6 +9385,7 @@ IL_002b_1:
 IL_0030_1:
 		{
 			V_0 = G_B3_0;
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:167>
 			String_t* L_9 = V_0;
 			CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			bool L_10;
@@ -9005,6 +9396,7 @@ IL_0030_1:
 			}
 		}
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:169>
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_11 = __this->____config;
 			String_t* L_12 = ___0_key;
 			NullCheck(L_11);
@@ -9022,6 +9414,7 @@ IL_0030_1:
 
 IL_0062_1:
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:171>
 			String_t* L_17 = V_0;
 			V_2 = L_17;
 			goto IL_006b;
@@ -9040,6 +9433,8 @@ IL_0062_1:
 CATCH_0066:
 	{
 		RuntimeObject* L_18 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:175>
 		String_t* L_19 = ___1_defaultValue;
 		V_2 = L_19;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -9048,11 +9443,12 @@ CATCH_0066:
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:177>
 		String_t* L_20 = V_2;
 		return L_20;
 	}
 }
-// Method Definition Index: 83852
+// Method Definition Index: 83950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t RuntimeConfig_GetLong_mDA926B0A5BB5A4099DA7521FD0C6B61E26CF6AB2 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, int64_t ___1_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9061,11 +9457,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t RuntimeConfig_GetLong_mDA926B0A5BB5A4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Extensions_Value_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mBCC30EB828055F86DA42ED79B565EE273643156A_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:189>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		String_t* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -9089,6 +9485,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t RuntimeConfig_GetLong_mDA926B0A5BB5A4
 CATCH_0014:
 	{
 		RuntimeObject* L_4 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:193>
 		int64_t L_5 = ___1_defaultValue;
 		V_0 = L_5;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -9097,15 +9495,16 @@ CATCH_0014:
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:195>
 		int64_t L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 83853
+// Method Definition Index: 83951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RuntimeConfig_HasKey_mA362452854E6D038407DD9C5289BC00C8553468F (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:204>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		if (L_0)
 		{
@@ -9113,11 +9512,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RuntimeConfig_HasKey_mA362452854E6D03840
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:206>
 		return (bool)0;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:208>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_1 = __this->____config;
 		String_t* L_2 = ___0_key;
 		NullCheck(L_1);
@@ -9126,7 +9527,7 @@ IL_000a:
 		return (bool)((!(((RuntimeObject*)(JToken_tFD7D9015F3F97A09AD93E439ACE894D12C06E8B3*)L_3) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 83854
+// Method Definition Index: 83952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* RuntimeConfig_GetKeys_m2F5FDEC4458277DEE76802DAF894BF19AE417849 (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9140,7 +9541,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(U3CU3Ec_t7BB4050CDB4D72B7547947AE7FF8B6C504D51904_StaticInit);
-	//<source_info:<no-source>:1>
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	Func_2_tBCC30F25C9CD2807ACAE54010A7329FB594FC879* G_B2_0 = NULL;
@@ -9150,6 +9550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F
 	try
 	{
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:219>
 			JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 			NullCheck(L_0);
 			RuntimeObject* L_1;
@@ -9201,6 +9602,8 @@ IL_002a_1:
 CATCH_0037:
 	{
 		RuntimeObject* L_9 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:221>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:223>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)0);
 		V_0 = L_10;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -9209,18 +9612,19 @@ CATCH_0037:
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:225>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = V_0;
 		return L_11;
 	}
 }
-// Method Definition Index: 83855
+// Method Definition Index: 83953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_GetJson_mBA59E467850DF9A87972DDDC94C2FA13CCE0039B (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_key, String_t* ___1_defaultValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:237>
 		JObject_t22BBBA7A90517B7E66E8C9D8D16DE84CB5054DE1* L_0 = __this->____config;
 		String_t* L_1 = ___0_key;
 		NullCheck(L_0);
@@ -9245,6 +9649,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RuntimeConfig_GetJson_mBA59E467850D
 CATCH_0014:
 	{
 		RuntimeObject* L_4 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:239>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:241>
 		String_t* L_5 = ___1_defaultValue;
 		V_0 = L_5;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -9253,6 +9659,7 @@ CATCH_0014:
 
 IL_0019:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:243>
 		String_t* L_6 = V_0;
 		return L_6;
 	}
@@ -9265,7 +9672,7 @@ IL_0019:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83856
+// Method Definition Index: 83954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mCE30BCAE1BBD2CC3E8917B154A6A6C3DDC86C44E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9283,7 +9690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mCE30BCAE1BBD2CC3E8917B15
 		return;
 	}
 }
-// Method Definition Index: 83857
+// Method Definition Index: 83955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m3408B25A26064702CDAAC57FADED67DDA2BDEFAE (U3CU3Ec_t7BB4050CDB4D72B7547947AE7FF8B6C504D51904* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9292,11 +9699,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m3408B25A26064702CDAAC57FA
 		return;
 	}
 }
-// Method Definition Index: 83858
+// Method Definition Index: 83956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CGetKeysU3Eb__34_0_mDD13D97C7308DE54873A472A3DDB91B7D9C86B87 (U3CU3Ec_t7BB4050CDB4D72B7547947AE7FF8B6C504D51904* __this, JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* ___0_prop, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:219>
 		JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* L_0 = ___0_prop;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -9312,7 +9719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3CU3Ec_U3CGetKeysU3Eb__34_0_mDD13D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83859
+// Method Definition Index: 83957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Utilities_CheckForInternetConnection_mB5908FE60D66E07E6BBDFD4CF351FEB6F22F4BD4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9323,7 +9730,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Utilities_CheckForInternetConnection_mB5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0669931F69D896A78AD50625CA5B6928D5876AA9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	WebClient_tDAF482E6631A91D5FDF2138E6932A323B913F268* V_0 = NULL;
 	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* V_1 = NULL;
 	bool V_2 = false;
@@ -9331,6 +9737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Utilities_CheckForInternetConnection_mB5
 	try
 	{
 		{
+			//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:20>
 			WebClient_tDAF482E6631A91D5FDF2138E6932A323B913F268* L_0 = (WebClient_tDAF482E6631A91D5FDF2138E6932A323B913F268*)il2cpp_codegen_object_new(WebClient_tDAF482E6631A91D5FDF2138E6932A323B913F268_il2cpp_TypeInfo_var);
 			WebClient__ctor_mC6890BD603C98D56E8D475D0D11180980F228C3F(L_0, NULL);
 			V_0 = L_0;
@@ -9363,6 +9770,7 @@ IL_0029_1:
 			try
 			{
 				{
+					//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:21>
 					WebClient_tDAF482E6631A91D5FDF2138E6932A323B913F268* L_3 = V_0;
 					NullCheck(L_3);
 					Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* L_4;
@@ -9396,6 +9804,7 @@ IL_001f_2:
 					});
 					try
 					{
+						//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:22>
 						V_2 = (bool)1;
 						goto IL_002f;
 					}
@@ -9432,6 +9841,8 @@ IL_001f_2:
 CATCH_002a:
 	{
 		RuntimeObject* L_7 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:24>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:26>
 		V_2 = (bool)0;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002f;
@@ -9439,6 +9850,7 @@ CATCH_002a:
 
 IL_002f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/Utilities.cs:28>
 		bool L_8 = V_2;
 		return L_8;
 	}
@@ -9451,46 +9863,50 @@ IL_002f:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83860
+// Method Definition Index: 83958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* WebRequestException_get_Response_mB2E451A431B57C7E1A0E0017490CCC2402126FE8 (WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:11>
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_0 = __this->___U3CResponseU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83861
+// Method Definition Index: 83959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_m96553DD33D37D571307DDB8257E3FF355AF704E3 (WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B* __this, WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* ___0_response, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Exception_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:13>
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_0 = ___0_response;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = WebRequestResponse_get_ErrorMessage_mD231DF19D244E0A4FC9E2243B1C30F686DC992E2_inline(L_0, NULL);
 		CHECKED_LOCAL_INIT(Exception_t_StaticInit,(Exception_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:15>
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_2 = ___0_response;
 		__this->___U3CResponseU3Ek__BackingField = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CResponseU3Ek__BackingField), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 83862
+// Method Definition Index: 83960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_mDB8482C14EC42CB362CBC8195BDB1205E5F98ED8 (WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B* __this, WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* ___0_response, String_t* ___1_message, Exception_t* ___2_innerException, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Exception_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:18>
 		String_t* L_0 = ___1_message;
 		Exception_t* L_1 = ___2_innerException;
 		CHECKED_LOCAL_INIT(Exception_t_StaticInit,(Exception_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Exception__ctor_m9BC141AAB08F47C34B7ED40C1A6C0C1ADDEC5CB3(__this, L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:20>
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_2 = ___0_response;
 		__this->___U3CResponseU3Ek__BackingField = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CResponseU3Ek__BackingField), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestException.cs:21>
 		return;
 	}
 }
@@ -9502,7 +9918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestException__ctor_mDB8482C14EC42
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83863
+// Method Definition Index: 83961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t00B8ACB25BEFF815B458396CAC4BC15CB771A750 WebRequestExtensions_GetAwaiter_mF736FA5B16591CF5695CBA9C624AEA6987DD5CCF (UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* ___0_asyncOp, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9515,18 +9931,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t00B8ACB25BEFF815B458396CAC4BC1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* V_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* L_0 = (U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass0_0__ctor_m8B59B0327A16DFFE27A4C0E6D1792F524BE2586D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:22>
 		U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* L_1 = V_0;
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_2 = (TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F*)il2cpp_codegen_object_new(TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F_il2cpp_TypeInfo_var);
 		TaskCompletionSource_1__ctor_m01D9A3D162FAD2022954D69B8C07664C2587D3B8(L_2, TaskCompletionSource_1__ctor_m01D9A3D162FAD2022954D69B8C07664C2587D3B8_RuntimeMethod_var);
 		NullCheck(L_1);
 		L_1->___tcs = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___tcs), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:24>
 		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_3 = ___0_asyncOp;
 		NullCheck(L_3);
 		bool L_4;
@@ -9537,6 +9954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t00B8ACB25BEFF815B458396CAC4BC1
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:26>
 		U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* L_5 = V_0;
 		NullCheck(L_5);
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_6 = L_5->___tcs;
@@ -9547,6 +9965,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TaskAwaiter_1_t00B8ACB25BEFF815B458396CAC4BC1
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:32>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:33>
 		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_8 = ___0_asyncOp;
 		U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* L_9 = V_0;
 		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_10 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
@@ -9557,6 +9979,7 @@ IL_0027:
 
 IL_0039:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:36>
 		U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* L_11 = V_0;
 		NullCheck(L_11);
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_12 = L_11->___tcs;
@@ -9569,7 +9992,7 @@ IL_0039:
 		return L_14;
 	}
 }
-// Method Definition Index: 83866
+// Method Definition Index: 83964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestExtensions_OnCompleted_m13124B96D02E748AC125464442AC17BB0D6A1FA7 (TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* ___0_tcs, UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* ___1_asyncOperation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9578,13 +10001,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestExtensions_OnCompleted_m13124B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:64>
 		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_0 = ___1_asyncOperation;
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_1;
 		L_1 = WebRequestExtensions_CreateWebRequestResponse_m1866474664F077970CCECC3B7298E09EE8045D3B(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:66>
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_2 = V_0;
 		NullCheck(L_2);
 		bool L_3;
@@ -9607,6 +10031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestExtensions_OnCompleted_m13124B
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:68>
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_6 = ___0_tcs;
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_7 = V_0;
 		WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B* L_8 = (WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B*)il2cpp_codegen_object_new(WebRequestException_tE3C57A2A512083BA7F4B73ED281940293D04FA5B_il2cpp_TypeInfo_var);
@@ -9618,14 +10043,16 @@ IL_0017:
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:72>
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_9 = ___0_tcs;
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_10 = V_0;
 		NullCheck(L_9);
 		TaskCompletionSource_1_SetResult_m2575069F3C65B042253448F5633455DE6154B2AE(L_9, L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 83867
+// Method Definition Index: 83965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* WebRequestExtensions_CreateWebRequestResponse_m1866474664F077970CCECC3B7298E09EE8045D3B (UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* ___0_unityResponse, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9634,7 +10061,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebRequestResponse_tAC9356478FFB736367ED39A89
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* V_0 = NULL;
 	DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* G_B2_0 = NULL;
 	int32_t G_B2_1 = 0;
@@ -9652,11 +10078,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WebRequestResponse_tAC9356478FFB736367ED39A89
 	int64_t G_B3_3 = 0;
 	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* G_B3_4 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:78>
 		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_0 = ___0_unityResponse;
 		NullCheck(L_0);
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_1;
 		L_1 = UnityWebRequestAsyncOperation_get_webRequest_mF67D15420C7C1C4DCA1BD6F839048A0542998BC3_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:80>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:81>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:82>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:85>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:91>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_2 = V_0;
 		NullCheck(L_2);
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_3;
@@ -9722,6 +10161,7 @@ IL_0037:
 		L_15 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_14, NULL);
 		WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* L_16 = (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C*)il2cpp_codegen_object_new(WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C_il2cpp_TypeInfo_var);
 		WebRequestResponse__ctor_m4094A263C99CF2B72ECF5505431C931E5D939B7A(L_16, G_B3_4, G_B3_3, (bool)G_B3_2, (bool)G_B3_1, G_B3_0, L_15, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:93>
 		return L_16;
 	}
 }
@@ -9733,7 +10173,7 @@ IL_0037:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83868
+// Method Definition Index: 83966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass0_0__ctor_m8B59B0327A16DFFE27A4C0E6D1792F524BE2586D (U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9742,7 +10182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass0_0__ctor_m8B59B032
 		return;
 	}
 }
-// Method Definition Index: 83869
+// Method Definition Index: 83967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass0_0_U3CGetAwaiterU3Eb__0_m8EC340E3AB331AC6DE8C5FA9C6F56CAF73A67C2A (U3CU3Ec__DisplayClass0_0_t734CCA73D301AFB8E8E961D199013D8253A2BA90* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_asyncOperation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9751,11 +10191,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass0_0_U3CGetAwaiterU3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:32>
 		TaskCompletionSource_1_t03CEB727DE22B14DFF6F018D62021E792397441F* L_0 = __this->___tcs;
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_1 = ___0_asyncOperation;
 		WebRequestExtensions_OnCompleted_m13124B96D02E748AC125464442AC17BB0D6A1FA7(L_0, ((UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C*)CastclassClass((RuntimeObject*)L_1, UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C_il2cpp_TypeInfo_var)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestExtensions.cs:33>
 		return;
 	}
 }
@@ -9767,119 +10208,126 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass0_0_U3CGetAwaiterU3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83872
+// Method Definition Index: 83970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* WebRequestResponse_get_Headers_mBA3765616004A97DF7FB5F94F406ED8FB7D7140C (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:12>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = __this->___U3CHeadersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83873
+// Method Definition Index: 83971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t WebRequestResponse_get_StatusCode_mD3802576C6AD980F2AFC47EE2FD4456D3FCB3EB1 (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:14>
 		int64_t L_0 = __this->___U3CStatusCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83874
+// Method Definition Index: 83972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequestResponse_get_IsHttpError_m58F89AD9CE2677507A64CE3A78A12DF13BEFB3AB (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:16>
 		bool L_0 = __this->___U3CIsHttpErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83875
+// Method Definition Index: 83973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool WebRequestResponse_get_IsNetworkError_mA7D06C3E028BD1AFBDB4A4EB2C13F6AEDA534099 (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:18>
 		bool L_0 = __this->___U3CIsNetworkErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83876
+// Method Definition Index: 83974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* WebRequestResponse_get_Data_m6B6A28414FDF1E5D359DEDA1FA0068ACE767A00B (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:20>
 		String_t* L_0 = __this->___U3CDataU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83877
+// Method Definition Index: 83975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* WebRequestResponse_get_ErrorMessage_mD231DF19D244E0A4FC9E2243B1C30F686DC992E2 (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:22>
 		String_t* L_0 = __this->___U3CErrorMessageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83878
+// Method Definition Index: 83976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebRequestResponse__ctor_m4094A263C99CF2B72ECF5505431C931E5D939B7A (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___0_headers, int64_t ___1_statusCode, bool ___2_isHttpError, bool ___3_isNetworkError, String_t* ___4_data, String_t* ___5_errorMessage, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:33>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:35>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = ___0_headers;
 		__this->___U3CHeadersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CHeadersU3Ek__BackingField), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:36>
 		int64_t L_1 = ___1_statusCode;
 		__this->___U3CStatusCodeU3Ek__BackingField = L_1;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:37>
 		bool L_2 = ___2_isHttpError;
 		__this->___U3CIsHttpErrorU3Ek__BackingField = L_2;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:38>
 		bool L_3 = ___3_isNetworkError;
 		__this->___U3CIsNetworkErrorU3Ek__BackingField = L_3;
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:39>
 		String_t* L_4 = ___4_data;
 		__this->___U3CDataU3Ek__BackingField = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDataU3Ek__BackingField), (void*)L_4);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:40>
 		String_t* L_5 = ___5_errorMessage;
 		__this->___U3CErrorMessageU3Ek__BackingField = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CErrorMessageU3Ek__BackingField), (void*)L_5);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:41>
 		return;
 	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 82119
+// Method Definition Index: 82216
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* UnityWebRequestAsyncOperation_get_webRequest_mF67D15420C7C1C4DCA1BD6F839048A0542998BC3_inline (UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:23>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = __this->___U3CwebRequestU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83874
+// Method Definition Index: 83972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WebRequestResponse_get_IsHttpError_m58F89AD9CE2677507A64CE3A78A12DF13BEFB3AB_inline (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:16>
 		bool L_0 = __this->___U3CIsHttpErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 83875
+// Method Definition Index: 83973
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool WebRequestResponse_get_IsNetworkError_mA7D06C3E028BD1AFBDB4A4EB2C13F6AEDA534099_inline (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:18>
 		bool L_0 = __this->___U3CIsNetworkErrorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 82189
+// Method Definition Index: 82286
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:629>
 		DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_0 = __this->___m_DownloadHandler;
 		return L_0;
 	}
@@ -9893,102 +10341,102 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 83752
+// Method Definition Index: 83850
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* RCUnityWebRequest_get__unityWebRequest_mC75476E8555CB58C1F97EAE15F988DB78D367372_inline (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:13>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = __this->___U3C_unityWebRequestU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 82128
+// Method Definition Index: 82225
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UnityWebRequest_get_disposeUploadHandlerOnDispose_m909CC9BEACAC26C87F44AA957B8F5E5CD10F5761_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:141>
 		bool L_0 = __this->___U3CdisposeUploadHandlerOnDisposeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 82129
+// Method Definition Index: 82226
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityWebRequest_set_disposeUploadHandlerOnDispose_mFE16234F005357FECF4A45F842D17C0C52B7CA6E_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:141>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposeUploadHandlerOnDisposeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83753
+// Method Definition Index: 83851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RCUnityWebRequest_set__unityWebRequest_mD30BFDA538D7E3ABC4C7DC948EF1A99776AD7744_inline (RCUnityWebRequest_t6384191ACA8DE4CE012699C2EA59D038FFB89ECA* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RCUnityWebRequest.cs:13>
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_value;
 		__this->___U3C_unityWebRequestU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3C_unityWebRequestU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 82124
+// Method Definition Index: 82221
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UnityWebRequest_get_disposeCertificateHandlerOnDispose_m5BF6519F2982ABA7912948690570F7729EDF25E9_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:137>
 		bool L_0 = __this->___U3CdisposeCertificateHandlerOnDisposeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 82125
+// Method Definition Index: 82222
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityWebRequest_set_disposeCertificateHandlerOnDispose_m5EFCAF91A547716C4ACA5FB546E991B79E3D0E2A_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:137>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposeCertificateHandlerOnDisposeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 82126
+// Method Definition Index: 82223
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UnityWebRequest_get_disposeDownloadHandlerOnDispose_mA5E23BB2B931F6EF089C732D0E56E1B7F9FC1C54_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:139>
 		bool L_0 = __this->___U3CdisposeDownloadHandlerOnDisposeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 82127
+// Method Definition Index: 82224
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnityWebRequest_set_disposeDownloadHandlerOnDispose_m1BF640E233D231F8C0333864C0FE5D9E1DC2E7C6_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:139>
 		bool L_0 = ___0_value;
 		__this->___U3CdisposeDownloadHandlerOnDisposeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 82192
+// Method Definition Index: 82289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804* UnityWebRequest_get_certificateHandler_m928A7BE34EB3725EA1D977877B7362E813918D7D_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:648>
 		CertificateHandler_t148B524FA5DB39F3ABADB181CD420FC505C33804* L_0 = __this->___m_CertificateHandler;
 		return L_0;
 	}
 }
-// Method Definition Index: 82186
+// Method Definition Index: 82283
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6* UnityWebRequest_get_uploadHandler_mF92ED2E0410E7F720B8775B467CFD86B60909CF5_inline (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/UnityWebRequest/Public/UnityWebRequest.bindings.cs:610>
 		UploadHandler_t7E504B1A83346248A0C8C4AF73A893226CB83EF6* L_0 = __this->___m_UploadHandler;
 		return L_0;
 	}
 }
-// Method Definition Index: 80741
+// Method Definition Index: 80838
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* CoreRegistry_get_Instance_m73A64BD3CB78EF5AC698D1635B5872CEB9F9AFE2_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9997,8 +10445,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CoreRegistry_t7B61538793CE940CE3A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.services.core@3464cb68d709/Runtime/Core.Internal/Registry/CoreRegistry.cs:16>
 		CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA* L_0 = ((CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA_StaticFields*)il2cpp_codegen_static_fields_for(CoreRegistry_t7B61538793CE940CE3A391364C163F1078C9F2BA_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
@@ -10020,61 +10468,62 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DF
 		return L_0;
 	}
 }
-// Method Definition Index: 83669
+// Method Definition Index: 83767
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfigManagerImpl_SetPlayerIdentityToken_m9A889A4170C7EB9BB3DE07EF7615050CB2A51BEC_inline (ConfigManagerImpl_t9DD5CFA38DB9E5ADAA9ED13CD0A3FE3A6050742E* __this, String_t* ___0_identityToken, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:199>
 		String_t* L_0 = ___0_identityToken;
 		__this->____playerIdentityToken = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____playerIdentityToken), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/ConfigManagerImpl.cs:200>
 		return;
 	}
 }
-// Method Definition Index: 83836
+// Method Definition Index: 83934
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RuntimeConfig_set_origin_m7D3661E0F06A083A4BEFF4F6D681D40829BFD160_inline (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:19>
 		int32_t L_0 = ___0_value;
 		__this->___U3CoriginU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 83838
+// Method Definition Index: 83936
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RuntimeConfig_set_environmentId_m8E00CFA8EA949C61D11D6DE9A29EDAC94B63492E_inline (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:26>
 		String_t* L_0 = ___0_value;
 		__this->___U3CenvironmentIdU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CenvironmentIdU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83840
+// Method Definition Index: 83938
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RuntimeConfig_set_assignmentId_m4DFBCBF339184F3BBB7D6B10E31A1D7132FC1173_inline (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:33>
 		String_t* L_0 = ___0_value;
 		__this->___U3CassignmentIdU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CassignmentIdU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 83842
+// Method Definition Index: 83940
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RuntimeConfig_set_configAssignmentHash_m2F6171F45C355A60E4645FDE2DBE554255407A31_inline (RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/RuntimeConfig.cs:40>
 		String_t* L_0 = ___0_value;
 		__this->___U3CconfigAssignmentHashU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CconfigAssignmentHashU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 58195
+// Method Definition Index: 58252
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* JProperty_get_Name_m96280838000C5E193121125A503BA9108DB707CA_inline (JProperty_t1B8E99236F2BD537EC4A7A63ACDB60D7C709C5F4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10083,16 +10532,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* JProperty_get_Name_m962
 		return L_0;
 	}
 }
-// Method Definition Index: 83877
+// Method Definition Index: 83975
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* WebRequestResponse_get_ErrorMessage_mD231DF19D244E0A4FC9E2243B1C30F686DC992E2_inline (WebRequestResponse_tAC9356478FFB736367ED39A89D81C27EE645674C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.remote-config-runtime@06ad4d20f49e/Runtime/WebRequest/WebRequestResponse.cs:22>
 		String_t* L_0 = __this->___U3CErrorMessageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 11326
+// Method Definition Index: 11327
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10122,7 +10571,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mBA33C4CCC94
 	typedef void (*FunctionPointerType) (RuntimeObject*, ConfigResponse_tA7E6F23A11BFF18BA7E1BFC3153DE2D624F3EF3C, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11196
+// Method Definition Index: 11197
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mDE7049A4F4EF94CC128A62BC0E4374F922DB3A12_gshared_inline (Enumerator_t52B223A2F4EFD06AFCB26FC95CEFBFF959030B26* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10131,7 +10580,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumer
 		return L_0;
 	}
 }
-// Method Definition Index: 11256
+// Method Definition Index: 11257
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Key_m652AB26F17E6ECED100EADCA06D2352D6612B42B_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10140,7 +10589,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyVal
 		return L_0;
 	}
 }
-// Method Definition Index: 11257
+// Method Definition Index: 11258
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* KeyValuePair_2_get_Value_mC4437F96887FBE0C954234394562430C0CE7747C_gshared_inline (KeyValuePair_2_tEB5CFC17B6D8F2A082613AF75FCB091A2A4EB826* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

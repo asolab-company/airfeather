@@ -782,7 +782,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t BitConverter_DoubleToInt6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82657
+// Method Definition Index: 82755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m8B35C4D96B18394D6F74B566AF53545B83A364E0 (EmbeddedAttribute_t2E8BA2C984BAA289B515AF32381DBAAB1D26A02E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -799,7 +799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m8B35C4D96B18394
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82658
+// Method Definition Index: 82756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mEB439C6C15D2C8C462739F36A2A9C8BD7CC46340 (RefSafetyRulesAttribute_t905D9EA2CADDFBEF6BC6DFC54E78DC653168692C* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -818,11 +818,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mEB439C6C1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82659
+// Method Definition Index: 82757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mB23D33C6FAC66F33DD1F31DDB6A0E4C199F7411C (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:532>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0;
 		L_0 = math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B_inline(((int32_t)-1868397125), ((int32_t)1561977301), NULL);
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
@@ -835,11 +835,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mB23D33C6FAC66F33DD1F31DDB
 		return L_4;
 	}
 }
-// Method Definition Index: 82660
+// Method Definition Index: 82758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mEAC0EAC4FEF3E8C89E27F6D83CCC6388C7101E69 (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3560>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0;
 		L_0 = math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D_inline(((int32_t)1610574617), ((int32_t)1584185147), ((int32_t)-1253641563), ((int32_t)-1144036377), NULL);
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
@@ -852,11 +852,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mEAC0EAC4FEF3E8C89E27F6D83
 		return L_4;
 	}
 }
-// Method Definition Index: 82661
+// Method Definition Index: 82759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m2C0615D0DE3046CC10E6C2B14DCC864F45570BFD (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:904>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_fold_to_uint_m28DE98AF78213520461FC350E5669F3546B23754_inline(L_0, NULL);
@@ -869,11 +869,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m2C0615D0DE3046CC10E6C2B14
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1694968275)));
 	}
 }
-// Method Definition Index: 82662
+// Method Definition Index: 82760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_float2_mD073A04971211E520A5A1A290433B7AF5686DF3B (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:824>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -882,11 +882,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82663
+// Method Definition Index: 82761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mED7AD23FCE4CE802A9EDAF47B76191ACB374C09B (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:904>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_asuint_m7EE4926D1830811EE1F269370C8FCF3B0546D3C1_inline(L_0, NULL);
@@ -899,11 +899,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mED7AD23FCE4CE802A9EDAF47B
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-589475007)));
 	}
 }
-// Method Definition Index: 82664
+// Method Definition Index: 82762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A math_float2x2_m2EA0CEE3B2CC356367ED957BA530DD230FA1B065 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_c0, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_c1, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:522>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_c0;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_c1;
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_2;
@@ -912,40 +912,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB
 		return L_2;
 	}
 }
-// Method Definition Index: 82665
+// Method Definition Index: 82763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m239CA078444DC5A7DEDB4CC84EF5706EE385841F (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A ___0_m, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:625>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0 = ___0_m;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___c0;
 		float L_2 = L_1.___x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:626>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_3 = ___0_m;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = L_3.___c1;
 		float L_5 = L_4.___x;
 		V_0 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:627>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_6 = ___0_m;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = L_6.___c0;
 		float L_8 = L_7.___y;
 		V_1 = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:628>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_9 = ___0_m;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = L_9.___c1;
 		float L_11 = L_10.___y;
 		V_2 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:630>
 		float L_12 = V_2;
 		float L_13 = V_0;
 		float L_14 = V_1;
 		return ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_2, L_12)), ((float)il2cpp_codegen_multiply(L_13, L_14))));
 	}
 }
-// Method Definition Index: 82666
+// Method Definition Index: 82764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m72825532C8BC311A187EF4B51614535D4541C665 (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:639>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0 = ___0_v;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___c0;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2;
@@ -969,11 +973,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m72825532C8BC311A187EF4B51
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_11, ((int32_t)-814826979)));
 	}
 }
-// Method Definition Index: 82667
+// Method Definition Index: 82765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_float3_mFB6ECE6AE47671B0CC93626B46FFE2F0BF090492 (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1686>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float L_2 = ___2_z;
@@ -983,11 +987,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82668
+// Method Definition Index: 82766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_float3_mE9473957F32ED109A141BB97CAA8CF90B0B8E093 (float ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_yz, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1693>
 		float L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_yz;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -996,11 +1000,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_2;
 	}
 }
-// Method Definition Index: 82669
+// Method Definition Index: 82767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_float3_m4917036F5BC4609E43975EA4720719158B5B71CB (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1700>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = ___1_z;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -1009,11 +1013,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_2;
 	}
 }
-// Method Definition Index: 82670
+// Method Definition Index: 82768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m0EE06EE6FF9EEF06D205AB2D263E847235B54DAD (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1780>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_asuint_m141BD5078B867A9A45944762484A15B782CA1695_inline(L_0, NULL);
@@ -1026,11 +1030,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m0EE06EE6FF9EEF06D205AB2D2
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-682290183)));
 	}
 }
-// Method Definition Index: 82671
+// Method Definition Index: 82769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m1469CA8ECD03CDD48578DE5D4D17FFD8CAB17A79 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_c0, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_c1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_c2, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:543>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_c1;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_c2;
@@ -1040,11 +1044,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_3;
 	}
 }
-// Method Definition Index: 82672
+// Method Definition Index: 82770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m46671D27F28E322280720CA2A14E6D871F810060 (float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:561>
 		float L_0 = ___0_m00;
 		float L_1 = ___1_m01;
 		float L_2 = ___2_m02;
@@ -1060,11 +1064,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_9;
 	}
 }
-// Method Definition Index: 82673
+// Method Definition Index: 82771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_transpose_m7176AD0C141A69160DE22125B5B6E911973BE58A (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:626>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		float L_2 = L_1.___x;
@@ -1097,10 +1101,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_27;
 	}
 }
-// Method Definition Index: 82674
+// Method Definition Index: 82772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB05C7832EA3BF4B97F2A (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_m, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
@@ -1111,15 +1114,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB
 	float V_4 = 0.0f;
 	float V_5 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:659>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_m;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:660>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_2 = ___0_m;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = L_2.___c1;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:661>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_4 = ___0_m;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = L_4.___c2;
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:663>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = V_1;
 		float L_7 = L_6.___y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8 = V_2;
@@ -1129,6 +1136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = V_2;
 		float L_13 = L_12.___y;
 		V_3 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_7, L_9)), ((float)il2cpp_codegen_multiply(L_11, L_13))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:664>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_0;
 		float L_15 = L_14.___y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16 = V_2;
@@ -1138,6 +1146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_20 = V_2;
 		float L_21 = L_20.___y;
 		V_4 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_15, L_17)), ((float)il2cpp_codegen_multiply(L_19, L_21))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:665>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_22 = V_0;
 		float L_23 = L_22.___y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_24 = V_1;
@@ -1147,6 +1156,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_28 = V_1;
 		float L_29 = L_28.___y;
 		V_5 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_23, L_25)), ((float)il2cpp_codegen_multiply(L_27, L_29))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:667>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_30 = V_0;
 		float L_31 = L_30.___x;
 		float L_32 = V_3;
@@ -1159,11 +1169,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_determinant_m15BF57F11CD78BC3BB7EB
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_31, L_32)), ((float)il2cpp_codegen_multiply(L_34, L_35)))), ((float)il2cpp_codegen_multiply(L_37, L_38))));
 	}
 }
-// Method Definition Index: 82675
+// Method Definition Index: 82773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mA58280159734CBDE0FD56BE7D001E9F9CF2231C6 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:676>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2;
@@ -1197,11 +1207,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mA58280159734CBDE0FD56BE7D
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_17, ((int32_t)1338588197)));
 	}
 }
-// Method Definition Index: 82676
+// Method Definition Index: 82774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF (float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3825>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float L_2 = ___2_z;
@@ -1212,11 +1222,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82677
+// Method Definition Index: 82775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m7BF1F2E343FC97DB8EDFDC65F6555A3B79635376 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, float ___2_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3856>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = ___1_z;
 		float L_2 = ___2_w;
@@ -1226,11 +1236,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_3;
 	}
 }
-// Method Definition Index: 82678
+// Method Definition Index: 82776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m7C12BD7A43251FBE669D925A14F20AD5AEBB29F5 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_zw, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3863>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_zw;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -1239,11 +1249,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_2;
 	}
 }
-// Method Definition Index: 82679
+// Method Definition Index: 82777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3870>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float L_1 = ___1_w;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -1252,11 +1262,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_2;
 	}
 }
-// Method Definition Index: 82680
+// Method Definition Index: 82778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m77002BAC4D5BD65F8044E508898F03411C3EB3A7 (float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3882>
 		float L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -1264,11 +1274,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_1;
 	}
 }
-// Method Definition Index: 82681
+// Method Definition Index: 82779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mC00A0CB86D92D481AB250AA69D64686DD747F97B (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3950>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -1281,11 +1291,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mC00A0CB86D92D481AB250AA69
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1350340895)));
 	}
 }
-// Method Definition Index: 82682
+// Method Definition Index: 82780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_left, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_right, uint8_t ___2_x, uint8_t ___3_y, uint8_t ___4_z, uint8_t ___5_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4018>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_left;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_right;
 		uint8_t L_2 = ___2_x;
@@ -1311,10 +1321,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_16;
 	}
 }
-// Method Definition Index: 82683
+// Method Definition Index: 82781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_select_shuffle_component_m6B9D873D0F044C8B064A02EA2D058590951683EE (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, uint8_t ___2_component, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		uint8_t L_0 = ___2_component;
 		switch (L_0)
@@ -1359,6 +1368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_select_shuffle_component_m6B9D873D
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4031>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_a;
 		float L_2 = L_1.___x;
 		return L_2;
@@ -1366,6 +1376,7 @@ IL_0028:
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4033>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_a;
 		float L_4 = L_3.___y;
 		return L_4;
@@ -1373,6 +1384,7 @@ IL_002f:
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4035>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_5 = ___0_a;
 		float L_6 = L_5.___z;
 		return L_6;
@@ -1380,6 +1392,7 @@ IL_0036:
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4037>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = ___0_a;
 		float L_8 = L_7.___w;
 		return L_8;
@@ -1387,6 +1400,7 @@ IL_003d:
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4039>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = ___1_b;
 		float L_10 = L_9.___x;
 		return L_10;
@@ -1394,6 +1408,7 @@ IL_0044:
 
 IL_004b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4041>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_11 = ___1_b;
 		float L_12 = L_11.___y;
 		return L_12;
@@ -1401,6 +1416,7 @@ IL_004b:
 
 IL_0052:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4043>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_13 = ___1_b;
 		float L_14 = L_13.___z;
 		return L_14;
@@ -1408,6 +1424,7 @@ IL_0052:
 
 IL_0059:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4045>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_15 = ___1_b;
 		float L_16 = L_15.___w;
 		return L_16;
@@ -1415,6 +1432,7 @@ IL_0059:
 
 IL_0060:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4047>
 		Il2CppFakeBox<uint8_t> L_17(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ShuffleComponent_tB0EF141018C1F90F97826DC4FE4BE4E9C4D6F080_il2cpp_TypeInfo_var)), ___2_component);
 		String_t* L_18;
 		L_18 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_17), NULL);
@@ -1425,11 +1443,11 @@ IL_0060:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&math_select_shuffle_component_m6B9D873D0F044C8B064A02EA2D058590951683EE_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 82684
+// Method Definition Index: 82782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA math_float4x4_mA1861671629A92ABF85A0304B0A0D9DEABCFA31C (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_c0, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_c1, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_c2, float4_t545A994996126766890C1F28B43EA823F2410190 ___3_c3, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:566>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_c0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_c1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___2_c2;
@@ -1440,13 +1458,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		return L_4;
 	}
 }
-// Method Definition Index: 82685
+// Method Definition Index: 82783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_transform_m18C0BD2654B18AFEED98BFC78D9C7F0F54FA5B98 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:669>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_b;
@@ -1479,10 +1497,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_20;
 	}
 }
-// Method Definition Index: 82686
+// Method Definition Index: 82784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA math_inverse_m6A7E04835C8428D70E7DA8B672BA59D7F6A048EC (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_m, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_1;
@@ -1546,82 +1563,100 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_30;
 	memset((&V_30), 0, sizeof(V_30));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:690>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_m;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:691>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_2 = ___0_m;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = L_2.___c1;
 		V_1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:692>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_4 = ___0_m;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_5 = L_4.___c2;
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:693>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_6 = ___0_m;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = L_6.___c3;
 		V_3 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:695>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = V_1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_10;
 		L_10 = math_movelh_m679BB78F72B35B5215DF0AF81621BE204A3D76B8_inline(L_8, L_9, NULL);
 		V_4 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:696>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_11 = V_2;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_12 = V_3;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_13;
 		L_13 = math_movelh_m679BB78F72B35B5215DF0AF81621BE204A3D76B8_inline(L_11, L_12, NULL);
 		V_5 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:697>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_14 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_15 = V_1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_16;
 		L_16 = math_movehl_m74EFBA24BD22EAB4A29C2F4674141F475908B97B_inline(L_14, L_15, NULL);
 		V_6 = L_16;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:698>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_17 = V_3;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_18 = V_2;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_19;
 		L_19 = math_movehl_m74EFBA24BD22EAB4A29C2F4674141F475908B97B_inline(L_17, L_18, NULL);
 		V_7 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:700>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_20 = V_1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_21 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_22;
 		L_22 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_20, L_21, 1, 2, 5, 6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:701>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_23 = V_2;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_24 = V_3;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_25;
 		L_25 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_23, L_24, 1, 2, 5, 6, NULL);
 		V_8 = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:702>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_26 = V_1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_27 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_28;
 		L_28 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_26, L_27, 3, 0, 7, 4, NULL);
 		V_9 = L_28;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:703>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_29 = V_2;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_30 = V_3;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_31;
 		L_31 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_29, L_30, 3, 0, 7, 4, NULL);
 		V_10 = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:705>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_32 = V_5;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_33 = V_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_34;
 		L_34 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_32, L_33, 2, 0, 4, 6, NULL);
 		V_11 = L_34;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:706>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_35 = V_5;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_36 = V_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_37;
 		L_37 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_35, L_36, 3, 1, 5, 7, NULL);
 		V_12 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:707>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_38 = V_7;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_39 = V_6;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_40;
 		L_40 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_38, L_39, 2, 0, 4, 6, NULL);
 		V_13 = L_40;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:708>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_41 = V_7;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_42 = V_6;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_43;
 		L_43 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_41, L_42, 3, 1, 5, 7, NULL);
 		V_14 = L_43;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:709>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_44 = V_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_45 = V_5;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_46;
 		L_46 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_44, L_45, 2, 0, 4, 6, NULL);
 		V_15 = L_46;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:712>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_47 = V_7;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_48;
 		L_48 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_22, L_47, NULL);
@@ -1631,6 +1666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		L_51 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_49, L_50, NULL);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_52;
 		L_52 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_48, L_51, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:713>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_53 = V_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_54 = V_7;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_55;
@@ -1642,6 +1678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_59;
 		L_59 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_55, L_58, NULL);
 		V_16 = L_59;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:714>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_60 = V_10;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_61 = V_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_62;
@@ -1653,25 +1690,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_66;
 		L_66 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_62, L_65, NULL);
 		V_17 = L_66;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:717>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_67 = L_52;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_68 = L_67;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_69;
 		L_69 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_68, L_68, 0, 2, 6, 4, NULL);
 		V_18 = L_69;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:718>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_70 = L_67;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_71;
 		L_71 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_70, L_70, 1, 3, 7, 5, NULL);
 		V_19 = L_71;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:720>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_72 = V_16;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_73 = V_16;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_74;
 		L_74 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_72, L_73, 0, 2, 6, 4, NULL);
 		V_20 = L_74;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:721>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_75 = V_16;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_76 = V_16;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_77;
 		L_77 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_75, L_76, 1, 3, 7, 5, NULL);
 		V_21 = L_77;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:724>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_78 = V_14;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_79 = V_18;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_80;
@@ -1689,11 +1731,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_88;
 		L_88 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_84, L_87, NULL);
 		V_22 = L_88;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:726>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_89 = V_15;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_90 = V_22;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_91;
 		L_91 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_89, L_90, NULL);
 		V_23 = L_91;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:729>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_92 = V_23;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_93 = V_23;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_94 = V_23;
@@ -1702,6 +1746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_96;
 		L_96 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_92, L_95, NULL);
 		V_23 = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:730>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_97 = V_23;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_98 = V_23;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_99 = V_23;
@@ -1710,27 +1755,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_101;
 		L_101 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_97, L_100, NULL);
 		V_23 = L_101;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:732>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_102;
 		L_102 = math_float4_m77002BAC4D5BD65F8044E508898F03411C3EB3A7_inline((1.0f), NULL);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_103 = V_23;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_104;
 		L_104 = float4_op_Division_m2FBFF60FBDA02A802E54DB5CEA71228EF7C5B5F7_inline(L_102, L_103, NULL);
 		V_24 = L_104;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:734>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_105 = V_22;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_106 = V_24;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_107;
 		L_107 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_105, L_106, NULL);
 		(&V_25)->___c0 = L_107;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:736>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_108 = V_17;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_109 = V_17;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_110;
 		L_110 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_108, L_109, 0, 2, 6, 4, NULL);
 		V_26 = L_110;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:737>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_111 = V_17;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_112 = V_17;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_113;
 		L_113 = math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline(L_111, L_112, 1, 3, 7, 5, NULL);
 		V_27 = L_113;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:739>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_114 = V_13;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_115 = V_26;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_116;
@@ -1748,11 +1798,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_124;
 		L_124 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_120, L_123, NULL);
 		V_28 = L_124;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:740>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_125 = V_28;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_126 = V_24;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_127;
 		L_127 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_125, L_126, NULL);
 		(&V_25)->___c1 = L_127;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:742>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_128 = V_11;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_129 = V_21;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_130;
@@ -1770,11 +1822,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_138;
 		L_138 = float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline(L_134, L_137, NULL);
 		V_29 = L_138;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:743>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_139 = V_29;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_140 = V_24;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_141;
 		L_141 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_139, L_140, NULL);
 		(&V_25)->___c2 = L_141;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:745>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_142 = V_12;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_143 = V_20;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_144;
@@ -1792,20 +1846,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_152;
 		L_152 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_148, L_151, NULL);
 		V_30 = L_152;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:746>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_153 = V_30;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_154 = V_24;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_155;
 		L_155 = float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline(L_153, L_154, NULL);
 		(&V_25)->___c3 = L_155;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:747>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_156 = V_25;
 		return L_156;
 	}
 }
-// Method Definition Index: 82687
+// Method Definition Index: 82785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mEE4B611FBD97C1B5DA15158DEE478BAA58843DCE (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:801>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2;
@@ -1849,11 +1905,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mEE4B611FBD97C1B5DA15158DE
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_23, ((int32_t)1391928079)));
 	}
 }
-// Method Definition Index: 82688
+// Method Definition Index: 82786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D math_int2_mE0AB4EFEBEBD4A5D78EAA143088A962E220460B5 (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:881>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -1862,11 +1918,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_2;
 	}
 }
-// Method Definition Index: 82689
+// Method Definition Index: 82787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m3757F3F8FDD4A6E6FF892759AFF7B27CDE2A42D1 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:949>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_asuint_mDC203ADBA03E4CB052327F5C23C9B4BFFB48A359_inline(L_0, NULL);
@@ -1879,11 +1935,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m3757F3F8FDD4A6E6FF892759A
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1445389889)));
 	}
 }
-// Method Definition Index: 82690
+// Method Definition Index: 82788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mD02F63DD6062C48806CE7B8AD337EDF8A9D4BDF0 (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1823>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_asuint_m63C4692691A0C4B8848B437F6B75A8B0EEE7A85D_inline(L_0, NULL);
@@ -1896,11 +1952,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mD02F63DD6062C48806CE7B8AD
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-769849019)));
 	}
 }
-// Method Definition Index: 82691
+// Method Definition Index: 82789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m422B16AEC34CAEC1B7BFAC10DA060E64931D0101 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3991>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mDDF9DB2868A8F040B52D73CAFB5767636DE17377_inline(L_0, NULL);
@@ -1913,142 +1969,142 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m422B16AEC34CAEC1B7BFAC10D
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)1167706003)));
 	}
 }
-// Method Definition Index: 82692
+// Method Definition Index: 82790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_asuint_mDC203ADBA03E4CB052327F5C23C9B4BFFB48A359 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:315>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int2_tB123E869131C6102341F8F9AA01726E0E7C2768D*,intptr_t,false,false>((&___0_x),NULL));
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82693
+// Method Definition Index: 82791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_asuint_m63C4692691A0C4B8848B437F6B75A8B0EEE7A85D (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:327>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5*,intptr_t,false,false>((&___0_x),NULL));
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82694
+// Method Definition Index: 82792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mDDF9DB2868A8F040B52D73CAFB5767636DE17377 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:339>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90*,intptr_t,false,false>((&___0_x),NULL));
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82695
+// Method Definition Index: 82793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:351>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_x),NULL));
 		int32_t L_1 = ((int32_t)*(((uint32_t*)L_0)));
 		return L_1;
 	}
 }
-// Method Definition Index: 82696
+// Method Definition Index: 82794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_asuint_m7EE4926D1830811EE1F269370C8FCF3B0546D3C1 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:363>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*,intptr_t,false,false>((&___0_x),NULL));
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82697
+// Method Definition Index: 82795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_asuint_m141BD5078B867A9A45944762484A15B782CA1695 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:375>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float3_t7600B73F092B37F484B12910A5269F30C778D31E*,intptr_t,false,false>((&___0_x),NULL));
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82698
+// Method Definition Index: 82796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:387>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float4_t545A994996126766890C1F28B43EA823F2410190*,intptr_t,false,false>((&___0_x),NULL));
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82699
+// Method Definition Index: 82797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240 (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:423>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>((&___0_x),NULL));
 		int64_t L_1 = *(((int64_t*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 82700
+// Method Definition Index: 82798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8 (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:483>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>((&___0_x),NULL));
 		float L_1 = *(((float*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 82701
+// Method Definition Index: 82799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_asfloat_mCBFCBAF2C2875FBB895074CB5F487AB8CB6D1844 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:507>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*,intptr_t,false,false>((&___0_x),NULL));
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = (*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82702
+// Method Definition Index: 82800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:519>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*,intptr_t,false,false>((&___0_x),NULL));
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82703
+// Method Definition Index: 82801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_asdouble_mC5FC17B5AC6B7499B8F4A41452ED96FE42CD47FE (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:564>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>((&___0_x),NULL));
 		double L_1 = *(((double*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 82704
+// Method Definition Index: 82802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_isinf_mA647848BE0B9F3CBFEADC9D8D4C4442E3DE9C81D (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:646>
 		double L_0 = ___0_x;
 		double L_1;
 		L_1 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_0, NULL);
 		return (bool)((((double)L_1) == ((double)(std::numeric_limits<double>::infinity())))? 1 : 0);
 	}
 }
-// Method Definition Index: 82705
+// Method Definition Index: 82803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A math_isnan_m5523E33A46C07C48AC951E13E046DADCA7880654 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:701>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -2059,11 +2115,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF1719371
 		return L_3;
 	}
 }
-// Method Definition Index: 82706
+// Method Definition Index: 82804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1 (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:856>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -2082,11 +2138,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82707
+// Method Definition Index: 82805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_min_m57533CB76CEB129BCA055B6AA27016A72F5A39D9 (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:885>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		if ((!(((uint32_t)L_0) >= ((uint32_t)L_1))))
@@ -2105,11 +2161,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82708
+// Method Definition Index: 82806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t math_min_m6674C357E84B2452F6CB1C0E4DE6156C6BDEFA2F (int64_t ___0_x, int64_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:914>
 		int64_t L_0 = ___0_x;
 		int64_t L_1 = ___1_y;
 		if ((((int64_t)L_0) < ((int64_t)L_1)))
@@ -2128,11 +2184,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82709
+// Method Definition Index: 82807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21 (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:930>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -2160,11 +2216,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82710
+// Method Definition Index: 82808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_min_m048603FD9C3E91AC2163518F4E1701A663C981F6 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:937>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -2183,11 +2239,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_10;
 	}
 }
-// Method Definition Index: 82711
+// Method Definition Index: 82809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_min_m1C31F3BEE7AED1257BD4CF3E0F5F7DA6877A55A8 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:944>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -2212,11 +2268,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_15;
 	}
 }
-// Method Definition Index: 82712
+// Method Definition Index: 82810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_min_mEEE8B29192679773991D96E6849AB22D43ACF4F3 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:951>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -2247,11 +2303,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_20;
 	}
 }
-// Method Definition Index: 82713
+// Method Definition Index: 82811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_min_m0FE602D1D067A088CD976F627157B646C58C4324 (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:959>
 		double L_0 = ___1_y;
 		bool L_1;
 		L_1 = Double_IsNaN_mF2BC6D1FD4813179B2CAE58D29770E42830D0883_inline(L_0, NULL);
@@ -2279,11 +2335,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82714
+// Method Definition Index: 82812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 math_min_mF6B469CC259B3ED64BA40F2C40B54D64AD856E8D (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:966>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_y;
@@ -2302,11 +2358,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA
 		return L_10;
 	}
 }
-// Method Definition Index: 82715
+// Method Definition Index: 82813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651 (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:988>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -2325,11 +2381,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82716
+// Method Definition Index: 82814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D math_max_m9A89D41175D89BCFAE8017390D95023AF9A18BA4 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:995>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_x;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_y;
@@ -2348,11 +2404,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_10;
 	}
 }
-// Method Definition Index: 82717
+// Method Definition Index: 82815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_max_mF1AFEAA317F96FB02E4F67A7DFABCE010319F114 (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1017>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		if ((!(((uint32_t)L_0) <= ((uint32_t)L_1))))
@@ -2371,11 +2427,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82718
+// Method Definition Index: 82816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t math_max_mC58900240F2A88F08AD67CA1F3F4360987100521 (int64_t ___0_x, int64_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1046>
 		int64_t L_0 = ___0_x;
 		int64_t L_1 = ___1_y;
 		if ((((int64_t)L_0) > ((int64_t)L_1)))
@@ -2394,11 +2450,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82719
+// Method Definition Index: 82817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64 (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1062>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -2426,11 +2482,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82720
+// Method Definition Index: 82818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_max_mD5DA0B0F664A8F718F353242119B3A8006CEFEC7 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1069>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -2449,11 +2505,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_10;
 	}
 }
-// Method Definition Index: 82721
+// Method Definition Index: 82819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_max_m8A745DC1433FC84848284C52AD2D006A281D7510 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1076>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -2478,11 +2534,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_15;
 	}
 }
-// Method Definition Index: 82722
+// Method Definition Index: 82820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_max_m48566843BFF427BC535E1559DF0B06E93D43DA3A (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1083>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -2513,11 +2569,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_20;
 	}
 }
-// Method Definition Index: 82723
+// Method Definition Index: 82821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_max_mF58F6ED9043E325EE6954C4211C54A9932AFE761 (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1091>
 		double L_0 = ___1_y;
 		bool L_1;
 		L_1 = Double_IsNaN_mF2BC6D1FD4813179B2CAE58D29770E42830D0883_inline(L_0, NULL);
@@ -2545,11 +2601,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82724
+// Method Definition Index: 82822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE (float ___0_start, float ___1_end, float ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1124>
 		float L_0 = ___0_start;
 		float L_1 = ___2_t;
 		float L_2 = ___1_end;
@@ -2557,11 +2613,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B2474820FE4F1
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(L_1, ((float)il2cpp_codegen_subtract(L_2, L_3))))));
 	}
 }
-// Method Definition Index: 82725
+// Method Definition Index: 82823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_lerp_mC44143852AACD99C79CE0F74CCAA482818913B67 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_start, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_end, float ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1146>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_start;
 		float L_1 = ___2_t;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_end;
@@ -2575,11 +2631,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_6;
 	}
 }
-// Method Definition Index: 82726
+// Method Definition Index: 82824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_clamp_mAC089580E6D865AEFD963A6629C5D63F79FFED80 (int32_t ___0_valueToClamp, int32_t ___1_lowerBound, int32_t ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1617>
 		int32_t L_0 = ___1_lowerBound;
 		int32_t L_1 = ___2_upperBound;
 		int32_t L_2 = ___0_valueToClamp;
@@ -2590,11 +2646,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_clamp_mAC089580E6D865AEFD963A662
 		return L_4;
 	}
 }
-// Method Definition Index: 82727
+// Method Definition Index: 82825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_clamp_mF7A7DE3F70CCF4183115E7763F89CA1E0805640D (uint32_t ___0_valueToClamp, uint32_t ___1_lowerBound, uint32_t ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1650>
 		uint32_t L_0 = ___1_lowerBound;
 		uint32_t L_1 = ___2_upperBound;
 		uint32_t L_2 = ___0_valueToClamp;
@@ -2605,11 +2661,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_clamp_mF7A7DE3F70CCF4183115E776
 		return L_4;
 	}
 }
-// Method Definition Index: 82728
+// Method Definition Index: 82826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8 (float ___0_valueToClamp, float ___1_lowerBound, float ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1700>
 		float L_0 = ___1_lowerBound;
 		float L_1 = ___2_upperBound;
 		float L_2 = ___0_valueToClamp;
@@ -2620,11 +2676,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF903
 		return L_4;
 	}
 }
-// Method Definition Index: 82729
+// Method Definition Index: 82827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_clamp_m94785847293830A5D0178CF63D3D678042597ED3 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_valueToClamp, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_lowerBound, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1724>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___1_lowerBound;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___2_upperBound;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___0_valueToClamp;
@@ -2635,11 +2691,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82730
+// Method Definition Index: 82828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_clamp_m0472D32F1D584E45FC67DDDDD28F85E21E59FF36 (double ___0_valueToClamp, double ___1_lowerBound, double ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1733>
 		double L_0 = ___1_lowerBound;
 		double L_1 = ___2_upperBound;
 		double L_2 = ___0_valueToClamp;
@@ -2650,11 +2706,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_clamp_m0472D32F1D584E45FC67DDDDD2
 		return L_4;
 	}
 }
-// Method Definition Index: 82731
+// Method Definition Index: 82829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDDECDF8445E2DA227F0A9F5FD51 (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1814>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___0_x;
 		int32_t L_2;
@@ -2662,11 +2718,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDDECDF8445E2DA
 		return L_2;
 	}
 }
-// Method Definition Index: 82732
+// Method Definition Index: 82830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1845>
 		float L_0 = ___0_x;
 		uint32_t L_1;
 		L_1 = math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline(L_0, NULL);
@@ -2675,11 +2731,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D
 		return L_2;
 	}
 }
-// Method Definition Index: 82733
+// Method Definition Index: 82831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_abs_mBF98DB520A69EFE27943E4EAE90BFC3F1AD541C0 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1857>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_asuint_m141BD5078B867A9A45944762484A15B782CA1695_inline(L_0, NULL);
@@ -2690,11 +2746,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82734
+// Method Definition Index: 82832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_abs_mAD68F0BDF8089C8E9831822FA37BC2D38D48A265 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1863>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -2705,11 +2761,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_3;
 	}
 }
-// Method Definition Index: 82735
+// Method Definition Index: 82833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874 (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1870>
 		double L_0 = ___0_x;
 		uint64_t L_1;
 		L_1 = math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240_inline(L_0, NULL);
@@ -2718,11 +2774,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382E004559E9651
 		return L_2;
 	}
 }
-// Method Definition Index: 82736
+// Method Definition Index: 82834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1961>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -2734,11 +2790,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF552341051B0A
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 82737
+// Method Definition Index: 82835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1968>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -2754,11 +2810,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED673360
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 82738
+// Method Definition Index: 82836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1975>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -2778,11 +2834,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4538985CEA900
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 82739
+// Method Definition Index: 82837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA14F5ABB9561B64981E205319 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1990>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_y;
@@ -2794,7 +2850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA14F5ABB9561B
 		return ((double)il2cpp_codegen_add(((double)il2cpp_codegen_multiply(L_1, L_3)), ((double)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 82740
+// Method Definition Index: 82838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD1B1C8CCFF5028516403A5D04 (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2804,8 +2860,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD1B1C8CCFF502
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2111>
 		float L_0 = ___0_x;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -2815,11 +2871,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD1B1C8CCFF502
 		return L_3;
 	}
 }
-// Method Definition Index: 82741
+// Method Definition Index: 82839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_atan_m620165FB99693F9ECF96FD1245787993235C7DD2 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2117>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -2834,7 +2890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82742
+// Method Definition Index: 82840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan2_m567253DCF99098405BC6ED5AA010EE6DE75E8531 (float ___0_y, float ___1_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2844,8 +2900,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan2_m567253DCF99098405BC6ED5AA01
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2162>
 		float L_0 = ___0_y;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		float L_2 = ___1_x;
@@ -2857,7 +2913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_atan2_m567253DCF99098405BC6ED5AA01
 		return L_5;
 	}
 }
-// Method Definition Index: 82743
+// Method Definition Index: 82841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977 (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2867,8 +2923,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2219>
 		float L_0 = ___0_x;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -2878,11 +2934,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9
 		return L_3;
 	}
 }
-// Method Definition Index: 82744
+// Method Definition Index: 82842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cos_mF1FD9C4CB84D372B61492B9A185CE6ACED80675F (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2231>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -2901,7 +2957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_9;
 	}
 }
-// Method Definition Index: 82745
+// Method Definition Index: 82843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_acos_m1107667E019AFEB38E6FEE2369091274862D1BCC (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2911,8 +2967,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_acos_m1107667E019AFEB38E6FEE236909
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2319>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -2923,7 +2979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_acos_m1107667E019AFEB38E6FEE236909
 		return L_4;
 	}
 }
-// Method Definition Index: 82746
+// Method Definition Index: 82844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2933,8 +2989,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2369>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -2945,11 +3001,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB
 		return L_4;
 	}
 }
-// Method Definition Index: 82747
+// Method Definition Index: 82845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_sin_mBB07ED5E3CAECAD19607DB0BE7759034981E7001 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2381>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -2968,7 +3024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_9;
 	}
 }
-// Method Definition Index: 82748
+// Method Definition Index: 82846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_floor_mA14E7C30508D82A8766C2C6EC71948DA38E20EC4 (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2978,8 +3034,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_floor_mA14E7C30508D82A8766C2C6EC71
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2519>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -2990,7 +3046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_floor_mA14E7C30508D82A8766C2C6EC71
 		return L_4;
 	}
 }
-// Method Definition Index: 82749
+// Method Definition Index: 82847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_floor_m82A3819CF975715D8FDF70781D740B4CB28969DD (double ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3000,8 +3056,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_floor_m82A3819CF975715D8FDF70781D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2544>
 		double L_0 = ___0_x;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_1;
@@ -3009,36 +3065,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_floor_m82A3819CF975715D8FDF70781D
 		return L_1;
 	}
 }
-// Method Definition Index: 82750
+// Method Definition Index: 82848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_rcp_mEDAEAE3019FB351196D7C4E1ABA72FABC16845ED (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2769>
 		float L_0 = ___0_x;
 		return ((float)((1.0f)/L_0));
 	}
 }
-// Method Definition Index: 82751
+// Method Definition Index: 82849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_rcp_m76CF963CAF42770551F146C1B539368A2D011157 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2775>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
 		L_1 = float2_op_Division_m2DE269E0AA1369E6B9CE37CE7D96EBB1097FF06E_inline((1.0f), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 82752
+// Method Definition Index: 82850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sign_mC92E4454575AEA84C33470DEE1F286E2873C3D18 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float G_B3_0 = 0.0f;
 	float G_B5_0 = 0.0f;
 	float G_B4_0 = 0.0f;
 	float G_B6_0 = 0.0f;
 	float G_B6_1 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2842>
 		float L_0 = ___0_x;
 		if ((((float)L_0) > ((float)(0.0f))))
 		{
@@ -3082,7 +3138,7 @@ IL_0028:
 		return ((float)il2cpp_codegen_subtract(G_B6_1, G_B6_0));
 	}
 }
-// Method Definition Index: 82753
+// Method Definition Index: 82851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403963ED647A40 (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3092,8 +3148,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2893>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -3107,7 +3163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403
 		return L_7;
 	}
 }
-// Method Definition Index: 82754
+// Method Definition Index: 82852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_log2_m693EB3F3533F1DEE201F479B62BCEE7E96142F23 (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3117,8 +3173,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_log2_m693EB3F3533F1DEE201F479B62BC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3150>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -3129,7 +3185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_log2_m693EB3F3533F1DEE201F479B62BC
 		return L_4;
 	}
 }
-// Method Definition Index: 82755
+// Method Definition Index: 82853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_log2_m155E334E424C2B00341B1CE23559E8D74DF881B0 (double ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3139,8 +3195,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_log2_m155E334E424C2B00341B1CE2355
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3175>
 		double L_0 = ___0_x;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_1;
@@ -3148,7 +3204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_log2_m155E334E424C2B00341B1CE2355
 		return L_1;
 	}
 }
-// Method Definition Index: 82756
+// Method Definition Index: 82854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217 (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3158,8 +3214,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3383>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -3170,7 +3226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582
 		return L_4;
 	}
 }
-// Method Definition Index: 82757
+// Method Definition Index: 82855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D5EDFE9ACDD5A73C52A7B26E3B (double ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3180,8 +3236,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D5EDFE9ACDD5A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3408>
 		double L_0 = ___0_x;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_1;
@@ -3189,22 +3245,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D5EDFE9ACDD5A
 		return L_1;
 	}
 }
-// Method Definition Index: 82758
+// Method Definition Index: 82856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3433>
 		float L_0 = ___0_x;
 		float L_1;
 		L_1 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_0, NULL);
 		return ((float)((1.0f)/L_1));
 	}
 }
-// Method Definition Index: 82759
+// Method Definition Index: 82857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_normalize_m66BCED8E7F561E2EDACE149C8E0C1E9D9C984F9C (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3483>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -3217,11 +3273,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_5;
 	}
 }
-// Method Definition Index: 82760
+// Method Definition Index: 82858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_normalize_m4D1B19FBF19DA53FD9183A7AA8B014EA44535D61 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3489>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -3234,17 +3290,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_5;
 	}
 }
-// Method Definition Index: 82761
+// Method Definition Index: 82859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_normalizesafe_m77296CD84682048A6D239FB280BBA08EDC81BFED (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_defaultvalue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3527>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
 		L_2 = math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3528>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___1_defaultvalue;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___0_x;
 		float L_5 = V_0;
@@ -3258,11 +3315,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_9;
 	}
 }
-// Method Definition Index: 82762
+// Method Definition Index: 82860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA796A7AE60037E20FD5884A47DE9A (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3613>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -3272,11 +3329,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA796A7AE60037E2
 		return L_3;
 	}
 }
-// Method Definition Index: 82763
+// Method Definition Index: 82861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3619>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -3286,11 +3343,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1
 		return L_3;
 	}
 }
-// Method Definition Index: 82764
+// Method Definition Index: 82862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_mFC5CD28B99A0DD3C34E65BD9DBADF69E20A3BD12 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3625>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_x;
 		float L_2;
@@ -3300,11 +3357,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_length_mFC5CD28B99A0DD3C34E65BD9DB
 		return L_3;
 	}
 }
-// Method Definition Index: 82765
+// Method Definition Index: 82863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B625DC89A4DD620711F8D5D07F23 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3638>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_x;
 		double L_2;
@@ -3314,21 +3371,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B625DC89A4DD6
 		return L_3;
 	}
 }
-// Method Definition Index: 82766
+// Method Definition Index: 82864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_mA4C5AF493879F5A883677592763C79FBD6DAC460 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3657>
 		float L_0 = ___0_x;
 		float L_1 = ___0_x;
 		return ((float)il2cpp_codegen_multiply(L_0, L_1));
 	}
 }
-// Method Definition Index: 82767
+// Method Definition Index: 82865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_mFF230AAFFC0CD00CB153A87955A11F28DE03B94E (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3663>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -3336,11 +3393,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_mFF230AAFFC0CD00CB153A879
 		return L_2;
 	}
 }
-// Method Definition Index: 82768
+// Method Definition Index: 82866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3669>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -3348,11 +3405,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C00
 		return L_2;
 	}
 }
-// Method Definition Index: 82769
+// Method Definition Index: 82867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_mD6AF5947E2018BD68FC0329C571E26B0C90FE0F8 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3675>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_x;
 		float L_2;
@@ -3360,11 +3417,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_lengthsq_mD6AF5947E2018BD68FC0329C
 		return L_2;
 	}
 }
-// Method Definition Index: 82770
+// Method Definition Index: 82868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3715>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___1_y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -3374,11 +3431,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distance_m389C70E2E13972E30066C60F
 		return L_3;
 	}
 }
-// Method Definition Index: 82771
+// Method Definition Index: 82869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distance_m6A0AA304D025447EB2232CF1718E464818F2A3C4 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3722>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -3388,11 +3445,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distance_m6A0AA304D025447EB2232CF1
 		return L_3;
 	}
 }
-// Method Definition Index: 82772
+// Method Definition Index: 82870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_distance_m5074AF0C14449C8E73F3848A696C0AC0A4529856 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3744>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___1_y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2;
@@ -3402,11 +3459,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double math_distance_m5074AF0C14449C8E73F3848
 		return L_3;
 	}
 }
-// Method Definition Index: 82773
+// Method Definition Index: 82871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distancesq_m82B447AFA5E058746E03DAC2659BB205855A1A1D (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3780>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -3416,11 +3473,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distancesq_m82B447AFA5E058746E03DA
 		return L_3;
 	}
 }
-// Method Definition Index: 82774
+// Method Definition Index: 82872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distancesq_m342391ADFDA861CB29653B900D8FFF274F8ECDAB (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3787>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___1_y;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -3430,13 +3487,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_distancesq_m342391ADFDA861CB29653B
 		return L_3;
 	}
 }
-// Method Definition Index: 82775
+// Method Definition Index: 82873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3824>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___1_y), NULL);
@@ -3455,11 +3512,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_7;
 	}
 }
-// Method Definition Index: 82776
+// Method Definition Index: 82874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_any_m0041B1CDB2610A26D81997A930BF07B2B8C6D106 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3936>
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_0 = ___0_x;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -3478,11 +3535,11 @@ IL_000f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 82777
+// Method Definition Index: 82875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_any_mB8E05F748420A29CFA7126C42C93108F520C1A41 (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3948>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___0_x;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -3517,11 +3574,11 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 82778
+// Method Definition Index: 82876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_any_mBD8A9FC848E44CFECECD1F3561BB6210FC501601 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3993>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		if ((!(((float)L_1) == ((float)(0.0f)))))
@@ -3540,11 +3597,11 @@ IL_001e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 82779
+// Method Definition Index: 82877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_any_m077F2A270988FC1B7BCE4AC832B8C85CE8AB2366 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4005>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		if ((!(((float)L_1) == ((float)(0.0f)))))
@@ -3579,11 +3636,11 @@ IL_0038:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 82780
+// Method Definition Index: 82878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool math_all_m4AFCBD6747682C39BB283CA35B4351D6B578335A (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4050>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_x;
 		int32_t L_1 = L_0.___x;
 		if (!L_1)
@@ -3602,11 +3659,11 @@ IL_0012:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82781
+// Method Definition Index: 82879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_select_mED0B241C12084CE6A281C094820E7FCF0233448C (uint32_t ___0_falseValue, uint32_t ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4195>
 		bool L_0 = ___2_test;
 		if (L_0)
 		{
@@ -3624,16 +3681,16 @@ IL_0005:
 		return L_2;
 	}
 }
-// Method Definition Index: 82782
+// Method Definition Index: 82880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_select_m46A4C4959A85C518A12D88FBB4E3D9E277024D20 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_falseValue, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_trueValue, bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t G_B3_0 = 0;
 	uint32_t G_B5_0 = 0;
 	uint32_t G_B4_0 = 0;
 	uint32_t G_B6_0 = 0;
 	uint32_t G_B6_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4231>
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_0 = ___2_test;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -3690,10 +3747,9 @@ IL_002c:
 		return L_12;
 	}
 }
-// Method Definition Index: 82783
+// Method Definition Index: 82881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_select_m3056BC82C350A470CA62A359006778BB44120048 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_falseValue, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_trueValue, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t G_B3_0 = 0;
 	uint32_t G_B5_0 = 0;
 	uint32_t G_B4_0 = 0;
@@ -3717,6 +3773,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 	uint32_t G_B12_2 = 0;
 	uint32_t G_B12_3 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4253>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___2_test;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -3839,11 +3896,11 @@ IL_0058:
 		return L_24;
 	}
 }
-// Method Definition Index: 82784
+// Method Definition Index: 82882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_select_m6A8B2ADE5118FB0C761F81C62362202E04A75B6C (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_falseValue, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4287>
 		bool L_0 = ___2_test;
 		if (L_0)
 		{
@@ -3861,86 +3918,92 @@ IL_0005:
 		return L_2;
 	}
 }
-// Method Definition Index: 82785
+// Method Definition Index: 82883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void math_sincos_m6565300F3719A21129D60B0108D4CE3C791AE338 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___1_s, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___2_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_0 = ___1_s;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
 		L_2 = math_sin_mBB07ED5E3CAECAD19607DB0BE7759034981E7001_inline(L_1, NULL);
 		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_3 = ___2_c;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
 		L_5 = math_cos_mF1FD9C4CB84D372B61492B9A185CE6ACED80675F_inline(L_4, NULL);
 		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_3 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		return;
 	}
 }
-// Method Definition Index: 82786
+// Method Definition Index: 82884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_countbits_m8C222645695F691CBD5E47A8838616195C28A634 (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4968>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___0_x;
 		___0_x = ((int32_t)il2cpp_codegen_subtract((int32_t)L_0, ((int32_t)(((int32_t)((uint32_t)L_1>>1))&((int32_t)1431655765)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4969>
 		uint32_t L_2 = ___0_x;
 		uint32_t L_3 = ___0_x;
 		___0_x = ((int32_t)il2cpp_codegen_add(((int32_t)((int32_t)L_2&((int32_t)858993459))), ((int32_t)(((int32_t)((uint32_t)L_3>>2))&((int32_t)858993459)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4970>
 		uint32_t L_4 = ___0_x;
 		uint32_t L_5 = ___0_x;
 		return ((int32_t)((uint32_t)((int32_t)il2cpp_codegen_multiply(((int32_t)(((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)((uint32_t)L_5>>4))))&((int32_t)252645135))), ((int32_t)16843009)))>>((int32_t)24)));
 	}
 }
-// Method Definition Index: 82787
+// Method Definition Index: 82885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_countbits_m32A893C04A384BD79B1D61983453C832408A7F38 (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5012>
 		uint64_t L_0 = ___0_x;
 		uint64_t L_1 = ___0_x;
 		___0_x = ((int64_t)il2cpp_codegen_subtract((int64_t)L_0, ((int64_t)(((int64_t)((uint64_t)L_1>>1))&((int64_t)6148914691236517205LL)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5013>
 		uint64_t L_2 = ___0_x;
 		uint64_t L_3 = ___0_x;
 		___0_x = ((int64_t)il2cpp_codegen_add(((int64_t)((int64_t)L_2&((int64_t)3689348814741910323LL))), ((int64_t)(((int64_t)((uint64_t)L_3>>2))&((int64_t)3689348814741910323LL)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5014>
 		uint64_t L_4 = ___0_x;
 		uint64_t L_5 = ___0_x;
 		int32_t L_6 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)((uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)(((int64_t)il2cpp_codegen_add((int64_t)L_4, ((int64_t)((uint64_t)L_5>>4))))&((int64_t)1085102592571150095LL))), ((int64_t)72340172838076673LL)))>>((int32_t)56))),NULL));
 		return L_6;
 	}
 }
-// Method Definition Index: 82788
+// Method Definition Index: 82886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_countbits_mFF7C59284E0F2377D459ACC1E5288254ADF36178 (int64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5021>
 		int64_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_countbits_m32A893C04A384BD79B1D61983453C832408A7F38_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 82789
+// Method Definition Index: 82887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_m4BDBABBBAA2F9B553AE1155DFBDB552E23BB2F73 (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5028>
 		int32_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 82790
+// Method Definition Index: 82888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0 (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5055>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -3948,29 +4011,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E8533316BC0238E
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5056>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5058>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5059>
 		uint32_t L_1 = ___0_x;
 		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_1,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_2));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5060>
 		double* L_3 = (double*)(&(&V_0)->___doubleValue);
 		double* L_4 = L_3;
 		double L_5 = *(L_4);
 		*(L_4) = ((double)il2cpp_codegen_subtract(L_5, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5061>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_6 = V_0;
 		int64_t L_7 = L_6.___longValue;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)1054), L_8));
 	}
 }
-// Method Definition Index: 82791
+// Method Definition Index: 82889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_mC8A89E2D7B836022E4C7C50893F7BD885ABD5416 (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_2;
@@ -3978,6 +4045,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_mC8A89E2D7B836022E4C7C5089
 	uint32_t G_B5_0 = 0;
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5096>
 		uint64_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -3985,14 +4053,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_lzcnt_mC8A89E2D7B836022E4C7C5089
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5097>
 		return ((int32_t)64);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5099>
 		uint64_t L_1 = ___0_x;
 		uint32_t L_2 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((uint64_t)L_1>>((int32_t)32))),NULL));
 		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5100>
 		uint32_t L_3 = V_0;
 		if (L_3)
 		{
@@ -4015,6 +4086,7 @@ IL_0013:
 IL_0014:
 	{
 		V_1 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5101>
 		uint32_t L_7 = V_0;
 		if (L_7)
 		{
@@ -4033,38 +4105,42 @@ IL_001f:
 
 IL_0024:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5104>
 		(&V_2)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5105>
 		uint32_t L_8 = V_1;
 		uint64_t L_9 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_8,NULL));
 		(&V_2)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_9));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5106>
 		double* L_10 = (double*)(&(&V_2)->___doubleValue);
 		double* L_11 = L_10;
 		double L_12 = *(L_11);
 		*(L_11) = ((double)il2cpp_codegen_subtract(L_12, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5107>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_13 = V_2;
 		int64_t L_14 = L_13.___longValue;
 		int32_t L_15 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_14>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(G_B8_0, L_15));
 	}
 }
-// Method Definition Index: 82792
+// Method Definition Index: 82890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_m25573278D92DAE1280EBFACAAB6BB50CFF4172CD (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5121>
 		int32_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_tzcnt_m9318C63D3F5FC4DE0F7ACB372307134237D52DA9_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 82793
+// Method Definition Index: 82891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC4DE0F7ACB372307134237D52DA9 (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5176>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -4072,45 +4148,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC4DE0F7ACB372
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5177>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5179>
 		uint32_t L_1 = ___0_x;
 		uint32_t L_2 = ___0_x;
 		uint64_t L_3 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_2,NULL));
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((-((int64_t)L_3))),NULL));
 		___0_x = ((int32_t)((int32_t)L_1&(int32_t)L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5181>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5182>
 		uint32_t L_5 = ___0_x;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_5,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5183>
 		double* L_7 = (double*)(&(&V_0)->___doubleValue);
 		double* L_8 = L_7;
 		double L_9 = *(L_8);
 		*(L_8) = ((double)il2cpp_codegen_subtract(L_9, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5184>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_10 = V_0;
 		int64_t L_11 = L_10.___longValue;
 		int32_t L_12 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_11>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(L_12, ((int32_t)1023)));
 	}
 }
-// Method Definition Index: 82794
+// Method Definition Index: 82892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_mCBA6E1FE254986687309DD297C3C8290C08DE63D (int64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5237>
 		int64_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_tzcnt_mF6C8DD435C1FEA1C426B8F9EB357D6CC1B3B9555_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 82795
+// Method Definition Index: 82893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FEA1C426B8F9EB357D6CC1B3B9555 (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -4119,6 +4200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FEA1C426B8F9EB
 	uint32_t G_B5_0 = 0;
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5252>
 		uint64_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -4126,17 +4208,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FEA1C426B8F9EB
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5253>
 		return ((int32_t)64);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5255>
 		uint64_t L_1 = ___0_x;
 		uint64_t L_2 = ___0_x;
 		___0_x = ((int64_t)((int64_t)L_1&((-((int64_t)L_2)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5256>
 		uint64_t L_3 = ___0_x;
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_3,NULL));
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5258>
 		uint32_t L_5 = V_0;
 		if (L_5)
 		{
@@ -4159,6 +4245,7 @@ IL_0019:
 IL_001a:
 	{
 		V_1 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5259>
 		uint32_t L_9 = V_0;
 		if (L_9)
 		{
@@ -4178,14 +4265,18 @@ IL_0025:
 IL_002a:
 	{
 		V_2 = G_B8_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5262>
 		(&V_3)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5263>
 		uint32_t L_10 = V_1;
 		uint64_t L_11 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_10,NULL));
 		(&V_3)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5264>
 		double* L_12 = (double*)(&(&V_3)->___doubleValue);
 		double* L_13 = L_12;
 		double L_14 = *(L_13);
 		*(L_13) = ((double)il2cpp_codegen_subtract(L_14, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5265>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_15 = V_3;
 		int64_t L_16 = L_15.___longValue;
 		int32_t L_17 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_16>>((int32_t)52))),NULL));
@@ -4193,11 +4284,11 @@ IL_002a:
 		return ((int32_t)il2cpp_codegen_subtract(L_17, L_18));
 	}
 }
-// Method Definition Index: 82796
+// Method Definition Index: 82894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_rol_mD0D4C9250983DBDBECAA6E860B1086091570E951 (uint32_t ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5404>
 		uint32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_n;
 		uint32_t L_2 = ___0_x;
@@ -4205,41 +4296,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_rol_mD0D4C9250983DBDBECAA6E860B
 		return ((int32_t)(((int32_t)((int32_t)L_0<<((int32_t)(L_1&((int32_t)31)))))|((int32_t)((uint32_t)L_2>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)32), L_3))&((int32_t)31)))))));
 	}
 }
-// Method Definition Index: 82797
+// Method Definition Index: 82895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_ceilpow2_m6873BD56787A2362EE6780DD54A9847561B11629 (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5525>
 		int32_t L_0 = ___0_x;
 		___0_x = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5526>
 		int32_t L_1 = ___0_x;
 		int32_t L_2 = ___0_x;
 		___0_x = ((int32_t)(L_1|((int32_t)(L_2>>1))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5527>
 		int32_t L_3 = ___0_x;
 		int32_t L_4 = ___0_x;
 		___0_x = ((int32_t)(L_3|((int32_t)(L_4>>2))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5528>
 		int32_t L_5 = ___0_x;
 		int32_t L_6 = ___0_x;
 		___0_x = ((int32_t)(L_5|((int32_t)(L_6>>4))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5529>
 		int32_t L_7 = ___0_x;
 		int32_t L_8 = ___0_x;
 		___0_x = ((int32_t)(L_7|((int32_t)(L_8>>8))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5530>
 		int32_t L_9 = ___0_x;
 		int32_t L_10 = ___0_x;
 		___0_x = ((int32_t)(L_9|((int32_t)(L_10>>((int32_t)16)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5531>
 		int32_t L_11 = ___0_x;
 		return ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 }
-// Method Definition Index: 82798
+// Method Definition Index: 82896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D math_ceilpow2_mE6FDA69683B99C2DBFB4D8AF772D184E7EE75E48 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5541>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1;
 		L_1 = int2_op_Subtraction_m3B43ABAA7A2E3612D9A88D7C79DB296D18ECA853_inline(L_0, 1, NULL);
 		___0_x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5542>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_4;
@@ -4247,6 +4345,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_5;
 		L_5 = int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline(L_2, L_4, NULL);
 		___0_x = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5543>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_7 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_8;
@@ -4254,6 +4353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_9;
 		L_9 = int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline(L_6, L_8, NULL);
 		___0_x = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5544>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_10 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_11 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_12;
@@ -4261,6 +4361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_13;
 		L_13 = int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline(L_10, L_12, NULL);
 		___0_x = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5545>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_14 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_15 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_16;
@@ -4268,6 +4369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_17;
 		L_17 = int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline(L_14, L_16, NULL);
 		___0_x = L_17;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5546>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_18 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_19 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_20;
@@ -4275,105 +4377,119 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_21;
 		L_21 = int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline(L_18, L_20, NULL);
 		___0_x = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5547>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_22 = ___0_x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_23;
 		L_23 = int2_op_Addition_m43A794723F6EEBEA0A49B072693FF846167C25F7_inline(L_22, 1, NULL);
 		return L_23;
 	}
 }
-// Method Definition Index: 82799
+// Method Definition Index: 82897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_ceilpow2_m55F757254B1339A2FAC288807A06BFF24898B214 (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5590>
 		uint32_t L_0 = ___0_x;
 		___0_x = ((int32_t)il2cpp_codegen_subtract((int32_t)L_0, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5591>
 		uint32_t L_1 = ___0_x;
 		uint32_t L_2 = ___0_x;
 		___0_x = ((int32_t)((int32_t)L_1|((int32_t)((uint32_t)L_2>>1))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5592>
 		uint32_t L_3 = ___0_x;
 		uint32_t L_4 = ___0_x;
 		___0_x = ((int32_t)((int32_t)L_3|((int32_t)((uint32_t)L_4>>2))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5593>
 		uint32_t L_5 = ___0_x;
 		uint32_t L_6 = ___0_x;
 		___0_x = ((int32_t)((int32_t)L_5|((int32_t)((uint32_t)L_6>>4))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5594>
 		uint32_t L_7 = ___0_x;
 		uint32_t L_8 = ___0_x;
 		___0_x = ((int32_t)((int32_t)L_7|((int32_t)((uint32_t)L_8>>8))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5595>
 		uint32_t L_9 = ___0_x;
 		uint32_t L_10 = ___0_x;
 		___0_x = ((int32_t)((int32_t)L_9|((int32_t)((uint32_t)L_10>>((int32_t)16)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5596>
 		uint32_t L_11 = ___0_x;
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_11, 1));
 	}
 }
-// Method Definition Index: 82800
+// Method Definition Index: 82898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t math_ceilpow2_m8691C3C194B41660E1FB2E694F7D209BE60DDCC7 (int64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5655>
 		int64_t L_0 = ___0_x;
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		___0_x = ((int64_t)il2cpp_codegen_subtract(L_0, L_1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5656>
 		int64_t L_2 = ___0_x;
 		int64_t L_3 = ___0_x;
 		___0_x = ((int64_t)(L_2|((int64_t)(L_3>>1))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5657>
 		int64_t L_4 = ___0_x;
 		int64_t L_5 = ___0_x;
 		___0_x = ((int64_t)(L_4|((int64_t)(L_5>>2))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5658>
 		int64_t L_6 = ___0_x;
 		int64_t L_7 = ___0_x;
 		___0_x = ((int64_t)(L_6|((int64_t)(L_7>>4))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5659>
 		int64_t L_8 = ___0_x;
 		int64_t L_9 = ___0_x;
 		___0_x = ((int64_t)(L_8|((int64_t)(L_9>>8))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5660>
 		int64_t L_10 = ___0_x;
 		int64_t L_11 = ___0_x;
 		___0_x = ((int64_t)(L_10|((int64_t)(L_11>>((int32_t)16)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5661>
 		int64_t L_12 = ___0_x;
 		int64_t L_13 = ___0_x;
 		___0_x = ((int64_t)(L_12|((int64_t)(L_13>>((int32_t)32)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5662>
 		int64_t L_14 = ___0_x;
 		int64_t L_15 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		return ((int64_t)il2cpp_codegen_add(L_14, L_15));
 	}
 }
-// Method Definition Index: 82801
+// Method Definition Index: 82899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_ceillog2_m0723FD0ED8836325B8BFEE38106B8059EB47A205 (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5694>
 		int32_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline(((int32_t)il2cpp_codegen_subtract(L_0, 1)), NULL);
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)32), L_1));
 	}
 }
-// Method Definition Index: 82802
+// Method Definition Index: 82900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t math_floorlog2_m16DDA230A510E64BB66CBD38E0E7D513DF6E2A62 (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5804>
 		int32_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline(L_0, NULL);
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)31), L_1));
 	}
 }
-// Method Definition Index: 82803
+// Method Definition Index: 82901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_radians_mD76E3CBB2291421B333121216E0099C37B8E02A6 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5895>
 		float L_0 = ___0_x;
 		return ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
 	}
 }
-// Method Definition Index: 82804
+// Method Definition Index: 82902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_mD00CB7DB26A5CB54592C95DEBD80722875DD0937 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6166>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___0_x;
@@ -4381,11 +4497,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_mD00CB7DB26A5CB54592C95DEB
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3));
 	}
 }
-// Method Definition Index: 82805
+// Method Definition Index: 82903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_m223FC32CDFA7A82D9E2D7978CEAA5DB3E5447588 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6172>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___0_x;
@@ -4395,11 +4511,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_m223FC32CDFA7A82D9E2D7978C
 		return ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3)), (int32_t)L_5));
 	}
 }
-// Method Definition Index: 82806
+// Method Definition Index: 82904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_m2E6771A9D91DDB7919E67980F552EC52BC7EE03F (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6178>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___0_x;
@@ -4411,11 +4527,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_csum_m2E6771A9D91DDB7919E67980F
 		return ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3)), (int32_t)L_5)), (int32_t)L_7));
 	}
 }
-// Method Definition Index: 82807
+// Method Definition Index: 82905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_csum_m541C5B43786C7B6204A7F9487040250AF984186C (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6191>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_x;
@@ -4425,28 +4541,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_csum_m541C5B43786C7B6204A7F9487040
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1, L_3)), L_5));
 	}
 }
-// Method Definition Index: 82808
+// Method Definition Index: 82906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_square_m9FA87FDF6EBAA2EFE74ED5E0181D31D1C59A9783 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6226>
 		float L_0 = ___0_x;
 		float L_1 = ___0_x;
 		return ((float)il2cpp_codegen_multiply(L_0, L_1));
 	}
 }
-// Method Definition Index: 82809
+// Method Definition Index: 82907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6502>
 		uint32_t L_0 = ___0_x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6503>
 		int32_t L_1 = ((int32_t)(((int32_t)((int32_t)L_0&((int32_t)32767)))<<((int32_t)13)));
 		V_0 = ((int32_t)(L_1&((int32_t)260046848)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6504>
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6505>
 		uint32_t L_2 = V_0;
 		uint32_t L_3;
 		L_3 = math_select_mED0B241C12084CE6A281C094820E7FCF0233448C_inline(0, ((int32_t)939524096), (bool)((((int32_t)L_2) == ((int32_t)((int32_t)260046848)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6506>
 		int32_t L_4 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_1, ((int32_t)939524096))), (int32_t)L_3));
 		float L_5;
 		L_5 = math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline(((int32_t)il2cpp_codegen_add(L_4, ((int32_t)8388608))), NULL);
@@ -4455,16 +4575,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float math_f16tof32_m3893A7053FE430E3216E25A9
 		uint32_t L_7 = V_0;
 		uint32_t L_8;
 		L_8 = math_select_mED0B241C12084CE6A281C094820E7FCF0233448C_inline(L_4, L_6, (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6507>
 		uint32_t L_9 = ___0_x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6508>
 		float L_10;
 		L_10 = math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline(((int32_t)((int32_t)L_8|((int32_t)(((int32_t)((int32_t)L_9&((int32_t)32768)))<<((int32_t)16))))), NULL);
 		return L_10;
 	}
 }
-// Method Definition Index: 82810
+// Method Definition Index: 82908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_with_unaligned_loads_mCEDD133792087800D44DB0AD0FD84C82F4E365CB (void* ___0_pBuffer, int32_t ___1_numBytes, uint32_t ___2_seed, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* V_0 = NULL;
 	uint32_t V_1 = 0;
 	uint32_t* V_2 = NULL;
@@ -4476,10 +4597,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_with_unaligned_loads_mCEDD
 	int32_t V_7 = 0;
 	int32_t V_8 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6731>
 		void* L_0 = ___0_pBuffer;
 		V_0 = (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6732>
 		uint32_t L_1 = ___2_seed;
 		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_1, ((int32_t)374761393)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6733>
 		int32_t L_2 = ___1_numBytes;
 		if ((((int32_t)L_2) < ((int32_t)((int32_t)16))))
 		{
@@ -4487,6 +4611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_with_unaligned_loads_mCEDD
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6735>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline((&L_3), ((int32_t)606290984), ((int32_t)-2048144777), 0, ((int32_t)1640531535), NULL);
@@ -4494,14 +4619,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_with_unaligned_loads_mCEDD
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_5;
 		L_5 = uint4_op_Addition_m17A12EF70EE41031EF3B6AC67B476FED16CABFE4_inline(L_3, L_4, NULL);
 		V_4 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6737>
 		int32_t L_6 = ___1_numBytes;
 		V_5 = ((int32_t)(L_6>>4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6738>
 		V_6 = 0;
 		goto IL_0088;
 	}
 
 IL_0039:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6740>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_7 = V_4;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* L_8 = V_0;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* L_9 = L_8;
@@ -4513,6 +4641,7 @@ IL_0039:
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_13;
 		L_13 = uint4_op_Addition_mFC95CD6D79C181A03A4A9AD4EA19DF3DAE57A605_inline(L_7, L_12, NULL);
 		V_4 = L_13;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6741>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_14 = V_4;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_15;
 		L_15 = uint4_op_LeftShift_mFFAD81BEE22B0590A721328A190750CA3CA37FCC_inline(L_14, ((int32_t)13), NULL);
@@ -4522,16 +4651,19 @@ IL_0039:
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_18;
 		L_18 = uint4_op_BitwiseOr_m56407AD8FEF70C810C88B7AD477E9A1B06BC205E_inline(L_15, L_17, NULL);
 		V_4 = L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6742>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_19 = V_4;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_20;
 		L_20 = uint4_op_Multiply_mEAD3CAFD6B7D303AE2DBDD7F740B4FBEC2743E21_inline(L_19, ((int32_t)-1640531535), NULL);
 		V_4 = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6738>
 		int32_t L_21 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0088:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6738>
 		int32_t L_22 = V_6;
 		int32_t L_23 = V_5;
 		if ((((int32_t)L_22) < ((int32_t)L_23)))
@@ -4540,6 +4672,7 @@ IL_0088:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6745>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_24 = V_4;
 		uint32_t L_25 = L_24.___x;
 		uint32_t L_26;
@@ -4561,33 +4694,40 @@ IL_0088:
 
 IL_00c8:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6748>
 		uint32_t L_36 = V_1;
 		int32_t L_37 = ___1_numBytes;
 		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_36, L_37));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6750>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* L_38 = V_0;
 		V_2 = (uint32_t*)L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6751>
 		V_7 = 0;
 		goto IL_00f7;
 	}
 
 IL_00d3:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6753>
 		uint32_t L_39 = V_1;
 		uint32_t* L_40 = V_2;
 		uint32_t* L_41 = L_40;
 		V_2 = ((uint32_t*)il2cpp_codegen_add((intptr_t)L_41, 4));
 		int32_t L_42 = ((int32_t)*(L_41));
 		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_39, ((int32_t)il2cpp_codegen_multiply(L_42, ((int32_t)-1028477379)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6754>
 		uint32_t L_43 = V_1;
 		uint32_t L_44;
 		L_44 = math_rol_mD0D4C9250983DBDBECAA6E860B1086091570E951_inline(L_43, ((int32_t)17), NULL);
 		V_1 = ((int32_t)il2cpp_codegen_multiply((int32_t)L_44, ((int32_t)668265263)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6751>
 		int32_t L_45 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 	}
 
 IL_00f7:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6751>
 		int32_t L_46 = V_7;
 		int32_t L_47 = ___1_numBytes;
 		if ((((int32_t)L_46) < ((int32_t)((int32_t)(((int32_t)(L_47>>2))&3)))))
@@ -4596,30 +4736,36 @@ IL_00f7:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6757>
 		uint32_t* L_48 = V_2;
 		V_3 = (uint8_t*)L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6758>
 		V_8 = 0;
 		goto IL_012b;
 	}
 
 IL_0107:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6760>
 		uint32_t L_49 = V_1;
 		uint8_t* L_50 = V_3;
 		uint8_t* L_51 = L_50;
 		V_3 = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_51, 1));
 		int32_t L_52 = ((int32_t)*(L_51));
 		V_1 = ((int32_t)il2cpp_codegen_add((int32_t)L_49, ((int32_t)il2cpp_codegen_multiply(L_52, ((int32_t)374761393)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6761>
 		uint32_t L_53 = V_1;
 		uint32_t L_54;
 		L_54 = math_rol_mD0D4C9250983DBDBECAA6E860B1086091570E951_inline(L_53, ((int32_t)11), NULL);
 		V_1 = ((int32_t)il2cpp_codegen_multiply((int32_t)L_54, ((int32_t)-1640531535)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6758>
 		int32_t L_55 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_55, 1));
 	}
 
 IL_012b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6758>
 		int32_t L_56 = V_8;
 		int32_t L_57 = ___1_numBytes;
 		if ((((int32_t)L_56) < ((int32_t)((int32_t)(L_57&3)))))
@@ -4628,28 +4774,34 @@ IL_012b:
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6764>
 		uint32_t L_58 = V_1;
 		uint32_t L_59 = V_1;
 		V_1 = ((int32_t)((int32_t)L_58^((int32_t)((uint32_t)L_59>>((int32_t)15)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6765>
 		uint32_t L_60 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_multiply((int32_t)L_60, ((int32_t)-2048144777)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6766>
 		uint32_t L_61 = V_1;
 		uint32_t L_62 = V_1;
 		V_1 = ((int32_t)((int32_t)L_61^((int32_t)((uint32_t)L_62>>((int32_t)13)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6767>
 		uint32_t L_63 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_multiply((int32_t)L_63, ((int32_t)-1028477379)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6768>
 		uint32_t L_64 = V_1;
 		uint32_t L_65 = V_1;
 		V_1 = ((int32_t)((int32_t)L_64^((int32_t)((uint32_t)L_65>>((int32_t)16)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6770>
 		uint32_t L_66 = V_1;
 		return L_66;
 	}
 }
-// Method Definition Index: 82811
+// Method Definition Index: 82909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m6B2DA1970907623FBD2E159B5157362A209F8A52 (void* ___0_pBuffer, int32_t ___1_numBytes, uint32_t ___2_seed, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6839>
 		void* L_0 = ___0_pBuffer;
 		int32_t L_1 = ___1_numBytes;
 		uint32_t L_2 = ___2_seed;
@@ -4658,11 +4810,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m6B2DA1970907623FBD2E159B5
 		return L_3;
 	}
 }
-// Method Definition Index: 82812
+// Method Definition Index: 82910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_movelh_m679BB78F72B35B5215DF0AF81621BE204A3D76B8 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7216>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_b;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -4670,11 +4822,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_2;
 	}
 }
-// Method Definition Index: 82813
+// Method Definition Index: 82911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_movehl_m74EFBA24BD22EAB4A29C2F4674141F475908B97B (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7229>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___1_b;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -4682,17 +4834,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_2;
 	}
 }
-// Method Definition Index: 82814
+// Method Definition Index: 82912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_fold_to_uint_m791A0CA568994E2C73C2D695F615306AB1AF3E98 (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7242>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		(&V_0)->___longValue = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7243>
 		double L_1 = ___0_x;
 		(&V_0)->___doubleValue = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7244>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_2 = V_0;
 		int64_t L_3 = L_2.___longValue;
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)(L_3>>((int32_t)32))),NULL));
@@ -4702,11 +4856,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_fold_to_uint_m791A0CA568994E2C7
 		return ((int32_t)((int32_t)L_4^(int32_t)L_7));
 	}
 }
-// Method Definition Index: 82815
+// Method Definition Index: 82913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_fold_to_uint_m28DE98AF78213520461FC350E5669F3546B23754 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7248>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		uint32_t L_2;
@@ -4720,11 +4874,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E0
 		return L_6;
 	}
 }
-// Method Definition Index: 82816
+// Method Definition Index: 82914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m5115177C072AD44CDB18853604920216BEF19F08 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_rotation, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:1038>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_rotation;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -4732,11 +4886,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_1;
 	}
 }
-// Method Definition Index: 82817
+// Method Definition Index: 82915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_mul_m256CFD321A807D0A58CA67FB5DF75E8220C78974 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.gen.cs:376>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_a;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_b;
@@ -4762,11 +4916,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_16;
 	}
 }
-// Method Definition Index: 82818
+// Method Definition Index: 82916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_mul_m953FD50E3AEDE3559AE34E57C937F3F1B61EEB32 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_a, float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.gen.cs:398>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_a;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_2 = ___1_b;
@@ -4847,11 +5001,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_60;
 	}
 }
-// Method Definition Index: 82819
+// Method Definition Index: 82917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_mul_mACDAB21442ECFF0D9DFE26E244E2BDC9E9170C0A (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.gen.cs:572>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_b;
@@ -4885,11 +5039,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_22;
 	}
 }
-// Method Definition Index: 82820
+// Method Definition Index: 82918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA math_mul_m0BC68E71EFB4848F4E7662A5BEDFF3B84C98D6E0 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_a, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.gen.cs:607>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_2 = ___1_b;
@@ -5031,11 +5185,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		return L_108;
 	}
 }
-// Method Definition Index: 82821
+// Method Definition Index: 82919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:475>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -5043,11 +5197,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABC
 		return L_1;
 	}
 }
-// Method Definition Index: 82822
+// Method Definition Index: 82920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_mul_m6A4CC556E38C7230745BB7637AF34A8867A4335C (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_a, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:632>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_a)->___value);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
 		L_1 = float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C_inline(L_0, NULL);
@@ -5094,13 +5248,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABC
 		return L_25;
 	}
 }
-// Method Definition Index: 82823
+// Method Definition Index: 82921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_rotate_m2A8A1B1B30F6D9C64481FD70DC5887063031195F (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:653>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_q)->___value);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_0, NULL);
@@ -5110,6 +5264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4;
 		L_4 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline((2.0f), L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:654>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5 = ___1_v;
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_6 = ___0_q;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = L_6.___value;
@@ -5130,11 +5285,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_16;
 	}
 }
-// Method Definition Index: 82824
+// Method Definition Index: 82922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m4FD2D1CB5648839A9804CE5726CEA5715C1ECD59 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:764>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
 		uint32_t L_2;
@@ -5142,11 +5297,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m4FD2D1CB5648839A9804CE572
 		return L_2;
 	}
 }
-// Method Definition Index: 82825
+// Method Definition Index: 82923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:881>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2;
@@ -5155,11 +5310,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E0
 		return L_2;
 	}
 }
-// Method Definition Index: 82826
+// Method Definition Index: 82924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mF2637235088B000662E1029FA5804DD0E326111B (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:949>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B_inline(((int32_t)1148435377), ((int32_t)-878633633), NULL);
@@ -5170,11 +5325,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mF2637235088B000662E1029FA
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_3, ((int32_t)1750611407)));
 	}
 }
-// Method Definition Index: 82827
+// Method Definition Index: 82925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1 (uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1741>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint32_t L_2 = ___2_z;
@@ -5184,11 +5339,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03
 		return L_3;
 	}
 }
-// Method Definition Index: 82828
+// Method Definition Index: 82926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mCB16CE57C94533FF1BE82208309A68E5908B6AD8 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1823>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline(((int32_t)-853119863), ((int32_t)-242931149), ((int32_t)2011389559), NULL);
@@ -5199,11 +5354,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_mCB16CE57C94533FF1BE822083
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_3, ((int32_t)-2042742999)));
 	}
 }
-// Method Definition Index: 82829
+// Method Definition Index: 82927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D (uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3878>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint32_t L_2 = ___2_z;
@@ -5214,11 +5369,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_4;
 	}
 }
-// Method Definition Index: 82830
+// Method Definition Index: 82928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m5DC20D06328F8913581E597B21D6079BCD0E9DB6 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3991>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D_inline(((int32_t)-1265451243), ((int32_t)-747495197), ((int32_t)2057487037), ((int32_t)-513029987), NULL);
@@ -5253,23 +5408,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t math_hash_m5DC20D06328F8913581E597B2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82831
+// Method Definition Index: 82929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void bool2__ctor_m3A8072A3A3FA1F2ABBF20DFD1E801C083D8AE617 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, bool ___0_x, bool ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:39>
 		bool L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:40>
 		bool L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 82832
+// Method Definition Index: 82930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool bool2_Equals_m1379505A2C5B7E0FDFFA247DD85DB3D34C6BDE89 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:470>
 		bool L_0 = __this->___x;
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_1 = ___0_rhs;
 		bool L_2 = L_1.___x;
@@ -5298,13 +5455,13 @@ IL2CPP_EXTERN_C  bool bool2_Equals_m1379505A2C5B7E0FDFFA247DD85DB3D34C6BDE89_Adj
 	_returnValue = bool2_Equals_m1379505A2C5B7E0FDFFA247DD85DB3D34C6BDE89_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82833
+// Method Definition Index: 82931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool bool2_Equals_mB86339F3B6EA32182E3D064614934DD419F2C4B0 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:475>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394_il2cpp_TypeInfo_var)))
 		{
@@ -5333,11 +5490,11 @@ IL2CPP_EXTERN_C  bool bool2_Equals_mB86339F3B6EA32182E3D064614934DD419F2C4B0_Adj
 	_returnValue = bool2_Equals_mB86339F3B6EA32182E3D064614934DD419F2C4B0(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82834
+// Method Definition Index: 82932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t bool2_GetHashCode_m2F80B221EA0E01295E5E53E34B60A34484D3ABE5 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:481>
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_0 = (*(bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mB23D33C6FAC66F33DD1F31DDB6A0E4C199F7411C_inline(L_0, NULL);
@@ -5352,7 +5509,7 @@ IL2CPP_EXTERN_C  int32_t bool2_GetHashCode_m2F80B221EA0E01295E5E53E34B60A34484D3
 	_returnValue = bool2_GetHashCode_m2F80B221EA0E01295E5E53E34B60A34484D3ABE5_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82835
+// Method Definition Index: 82933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* bool2_ToString_m35CC2A05CEAF498233AC5A894F57636F9FFB2596 (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5361,8 +5518,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* bool2_ToString_m35CC2A05CEAF498233A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral739256EBD3B0210C63BC2A3FF583D2A395D7FF6B);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:489>
 		bool L_0 = __this->___x;
 		bool L_1 = L_0;
 		RuntimeObject* L_2 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_1);
@@ -5398,43 +5555,51 @@ IL2CPP_EXTERN_C  String_t* bool2_ToString_m35CC2A05CEAF498233AC5A894F57636F9FFB2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82836
+// Method Definition Index: 82934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void bool4__ctor_m5C3922AD2310B4F00173DD9C03865AB14A3C81BE (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool ___0_x, bool ___1_y, bool ___2_z, bool ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:47>
 		bool L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:48>
 		bool L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:49>
 		bool L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:50>
 		bool L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 82837
+// Method Definition Index: 82935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void bool4__ctor_m9E4A5DCECD2755F78C1ED276EFA3DC789A18F48E (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:144>
 		bool L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:145>
 		bool L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:146>
 		bool L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:147>
 		bool L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 82838
+// Method Definition Index: 82936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A bool4_op_BitwiseOr_m490D3BEF112D7CA517069DDA24B329FE9394A14F (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_lhs, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:236>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___0_lhs;
 		bool L_1 = L_0.___x;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_2 = ___1_rhs;
@@ -5457,11 +5622,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF1719371
 		return L_16;
 	}
 }
-// Method Definition Index: 82839
+// Method Definition Index: 82937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool bool4_Equals_mE90CD8EA7516F88AD757ABE60EDF512F083B8F45 (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3447>
 		bool L_0 = __this->___x;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_1 = ___0_rhs;
 		bool L_2 = L_1.___x;
@@ -5508,13 +5673,13 @@ IL2CPP_EXTERN_C  bool bool4_Equals_mE90CD8EA7516F88AD757ABE60EDF512F083B8F45_Adj
 	_returnValue = bool4_Equals_mE90CD8EA7516F88AD757ABE60EDF512F083B8F45_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82840
+// Method Definition Index: 82938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool bool4_Equals_m5D900325654237589A984D56C66901A65D322F1D (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3452>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A_il2cpp_TypeInfo_var)))
 		{
@@ -5543,11 +5708,11 @@ IL2CPP_EXTERN_C  bool bool4_Equals_m5D900325654237589A984D56C66901A65D322F1D_Adj
 	_returnValue = bool4_Equals_m5D900325654237589A984D56C66901A65D322F1D(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82841
+// Method Definition Index: 82939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t bool4_GetHashCode_m4AF522E435F0BD123151D845985214764C5F7D03 (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3458>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = (*(bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mEAC0EAC4FEF3E8C89E27F6D83CCC6388C7101E69_inline(L_0, NULL);
@@ -5562,7 +5727,7 @@ IL2CPP_EXTERN_C  int32_t bool4_GetHashCode_m4AF522E435F0BD123151D845985214764C5F
 	_returnValue = bool4_GetHashCode_m4AF522E435F0BD123151D845985214764C5F7D03_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82842
+// Method Definition Index: 82940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* bool4_ToString_mC893D5DEFC823C949152A65752DD3060C6E5403E (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5572,8 +5737,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* bool4_ToString_mC893D5DEFC823C94915
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD8A1E69BC0ACE1F8F06E216A922900CB77EEE155);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3466>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		bool L_2 = __this->___x;
@@ -5632,39 +5797,43 @@ IL2CPP_EXTERN_C  String_t* bool4_ToString_mC893D5DEFC823C949152A65752DD3060C6E54
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82843
+// Method Definition Index: 82941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void double2__ctor_m487A8F3AC9F7351E0245C42A4F1C30A8E81D3DCC (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:38>
 		double L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:39>
 		double L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82844
+// Method Definition Index: 82942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void double2__ctor_mD8205F92ACC18C6C1DF8519B506B2CAF64F13EFE (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:146>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:147>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___0_v;
 		float L_4 = L_3.___y;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 82845
+// Method Definition Index: 82943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 double2_op_Implicit_m74C9A4D7F53C16A3EA78193E678BB59876072EC4 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:215>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -5672,11 +5841,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA
 		return L_1;
 	}
 }
-// Method Definition Index: 82846
+// Method Definition Index: 82944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 double2_op_Subtraction_m67502A42893C82380E2D7EBA93BBA38608EE165C (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_lhs, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:267>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_lhs;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_rhs;
@@ -5691,11 +5860,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA
 		return L_8;
 	}
 }
-// Method Definition Index: 82847
+// Method Definition Index: 82945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool double2_Equals_m114EF43DBA4858E023E9941B2D0BFFDA585C96A7 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:772>
 		double L_0 = __this->___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_rhs;
 		double L_2 = L_1.___x;
@@ -5724,13 +5893,13 @@ IL2CPP_EXTERN_C  bool double2_Equals_m114EF43DBA4858E023E9941B2D0BFFDA585C96A7_A
 	_returnValue = double2_Equals_m114EF43DBA4858E023E9941B2D0BFFDA585C96A7_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82848
+// Method Definition Index: 82946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool double2_Equals_mD15F75B4C5CBB4A74BF60EE0F9AC9E603C3DBDFE (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:777>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83_il2cpp_TypeInfo_var)))
 		{
@@ -5759,11 +5928,11 @@ IL2CPP_EXTERN_C  bool double2_Equals_mD15F75B4C5CBB4A74BF60EE0F9AC9E603C3DBDFE_A
 	_returnValue = double2_Equals_mD15F75B4C5CBB4A74BF60EE0F9AC9E603C3DBDFE(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82849
+// Method Definition Index: 82947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t double2_GetHashCode_mACDFED70C5BA92F3CA9907E69C7FD8C708B8FB64 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:783>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = (*(double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m2C0615D0DE3046CC10E6C2B14DCC864F45570BFD_inline(L_0, NULL);
@@ -5778,7 +5947,7 @@ IL2CPP_EXTERN_C  int32_t double2_GetHashCode_mACDFED70C5BA92F3CA9907E69C7FD8C708
 	_returnValue = double2_GetHashCode_mACDFED70C5BA92F3CA9907E69C7FD8C708B8FB64_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82850
+// Method Definition Index: 82948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* double2_ToString_m352A6DDB9BE6F75EBB3AB1AC252916DB42B2D7BE (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5787,8 +5956,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* double2_ToString_m352A6DDB9BE6F75EB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral883751E909D54A07ADD34BDB14762981B80900CF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:791>
 		double L_0 = __this->___x;
 		double L_1 = L_0;
 		RuntimeObject* L_2 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_1);
@@ -5808,7 +5977,7 @@ IL2CPP_EXTERN_C  String_t* double2_ToString_m352A6DDB9BE6F75EBB3AB1AC252916DB42B
 	_returnValue = double2_ToString_m352A6DDB9BE6F75EBB3AB1AC252916DB42B2D7BE_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82851
+// Method Definition Index: 82949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* double2_ToString_m0A2CFEBA798DED7411537400905DB82684A7608B (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5817,8 +5986,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* double2_ToString_m0A2CFEBA798DED741
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral883751E909D54A07ADD34BDB14762981B80900CF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:801>
 		double* L_0 = (double*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -5858,83 +6027,93 @@ IL2CPP_EXTERN_C  String_t* double2_ToString_m0A2CFEBA798DED7411537400905DB82684A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82852
+// Method Definition Index: 82950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:38>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:39>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82853
+// Method Definition Index: 82951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2__ctor_m57D9937F4E9D6120696E1FFB2EF8B3FF799E900B (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:56>
 		float L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:57>
 		float L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 82854
+// Method Definition Index: 82952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2__ctor_m4CD324B5B46CE1FEB18E753FAA5A236B26E92E94 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:83>
 		int32_t L_0 = ___0_v;
 		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:84>
 		int32_t L_2 = ___0_v;
 		float L_3 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2,NULL));
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 82855
+// Method Definition Index: 82953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2__ctor_m298248793A989EBD20981E2D022F1B945BD712CC (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:92>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_v;
 		int32_t L_1 = L_0.___x;
 		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:93>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3 = ___0_v;
 		int32_t L_4 = L_3.___y;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 82856
+// Method Definition Index: 82954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2__ctor_m9249F484A1356803E3C0A75D4D0063FB1B2E79D6 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:110>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_v;
 		uint32_t L_1 = L_0.___x;
 		double L_2 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_1,NULL));
 		float L_3 = (il2cpp_codegen_conv<float,double,double,false,false>(L_2,NULL));
 		__this->___x = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:111>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_4 = ___0_v;
 		uint32_t L_5 = L_4.___y;
 		double L_6 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_5,NULL));
 		float L_7 = (il2cpp_codegen_conv<float,double,double,false,false>(L_6,NULL));
 		__this->___y = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:112>
 		return;
 	}
 }
-// Method Definition Index: 82857
+// Method Definition Index: 82955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Implicit_m556B45325E6E92C72F15D3924A90D1824A0A6A8D (int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:173>
 		int32_t L_0 = ___0_v;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -5942,11 +6121,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_1;
 	}
 }
-// Method Definition Index: 82858
+// Method Definition Index: 82956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Implicit_m816F03DF17D810259790DD561C300AA3F5D3156F (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:179>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_v;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -5954,11 +6133,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_1;
 	}
 }
-// Method Definition Index: 82859
+// Method Definition Index: 82957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Implicit_mCFCFBA504997A286FAFABA6A266580703F1D17E6 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:191>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_v;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -5966,11 +6145,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_1;
 	}
 }
-// Method Definition Index: 82860
+// Method Definition Index: 82958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m6000FE9070006FE2677CC038BB82CB262BEC57A2 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:223>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -5985,11 +6164,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_8;
 	}
 }
-// Method Definition Index: 82861
+// Method Definition Index: 82959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:230>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -6002,11 +6181,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82862
+// Method Definition Index: 82960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m0D5759DD1EB5A83DEFE04FE7033DFED6ACE24965 (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:237>
 		float L_0 = ___0_lhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -6019,11 +6198,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82863
+// Method Definition Index: 82961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:245>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -6038,11 +6217,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_8;
 	}
 }
-// Method Definition Index: 82864
+// Method Definition Index: 82962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_mB49E7BDACEBE69385321B886655F0411185A92D3 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:252>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -6055,11 +6234,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82865
+// Method Definition Index: 82963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_m342816AC1D7E7DB0E9F655AF57725DD20AFE17EC (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:259>
 		float L_0 = ___0_lhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -6072,11 +6251,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82866
+// Method Definition Index: 82964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:267>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -6091,11 +6270,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_8;
 	}
 }
-// Method Definition Index: 82867
+// Method Definition Index: 82965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Division_m8861B615C7E4A8C28A4299337166DD991E0F2F7A (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:289>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -6110,11 +6289,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_8;
 	}
 }
-// Method Definition Index: 82868
+// Method Definition Index: 82966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Division_m0BDAEF95F8BFBD6A8C44402E534AA625E3920DFB (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:296>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -6127,11 +6306,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82869
+// Method Definition Index: 82967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Division_m2DE269E0AA1369E6B9CE37CE7D96EBB1097FF06E (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:303>
 		float L_0 = ___0_lhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -6144,11 +6323,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_6;
 	}
 }
-// Method Definition Index: 82870
+// Method Definition Index: 82968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_UnaryNegation_m042129DB11F0AFA0A658F8E27A5ADC339CF55F04 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:434>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_val;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_val;
@@ -6159,11 +6338,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_4;
 	}
 }
-// Method Definition Index: 82871
+// Method Definition Index: 82969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float2_get_xyx_m5E7546FEF44D8460BDB05507AC4CEE95C1F8E59F (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:657>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___x;
@@ -6173,11 +6352,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82872
+// Method Definition Index: 82970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_get_yx_m659F845C11EA916650180FDA47835A6B39925EF6 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:731>
 		float L_0 = __this->___y;
 		float L_1 = __this->___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -6186,11 +6365,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82873
+// Method Definition Index: 82971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float2_Equals_mEC26CC3305FBABDA61A8A5FD2D0EFA6A33F4DC26 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:772>
 		float L_0 = __this->___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -6219,13 +6398,13 @@ IL2CPP_EXTERN_C  bool float2_Equals_mEC26CC3305FBABDA61A8A5FD2D0EFA6A33F4DC26_Ad
 	_returnValue = float2_Equals_mEC26CC3305FBABDA61A8A5FD2D0EFA6A33F4DC26_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82874
+// Method Definition Index: 82972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float2_Equals_m06B4EC83CFE6F1B5749D41C5346229C5EE75F233 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:777>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_il2cpp_TypeInfo_var)))
 		{
@@ -6254,11 +6433,11 @@ IL2CPP_EXTERN_C  bool float2_Equals_m06B4EC83CFE6F1B5749D41C5346229C5EE75F233_Ad
 	_returnValue = float2_Equals_m06B4EC83CFE6F1B5749D41C5346229C5EE75F233(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82875
+// Method Definition Index: 82973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float2_GetHashCode_m2EF256EB699DA1BC20253387C642FF6F6FC408F6 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:783>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = (*(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mED7AD23FCE4CE802A9EDAF47B76191ACB374C09B_inline(L_0, NULL);
@@ -6273,7 +6452,7 @@ IL2CPP_EXTERN_C  int32_t float2_GetHashCode_m2EF256EB699DA1BC20253387C642FF6F6FC
 	_returnValue = float2_GetHashCode_m2EF256EB699DA1BC20253387C642FF6F6FC408F6_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82876
+// Method Definition Index: 82974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2_ToString_mF956963732523BE64E035C2747BC95277D11AA83 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6282,8 +6461,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2_ToString_mF956963732523BE64E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral50EDAD5CFB15084F3338C313ED64018C8F78CD58);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:791>
 		float L_0 = __this->___x;
 		float L_1 = L_0;
 		RuntimeObject* L_2 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_1);
@@ -6303,7 +6482,7 @@ IL2CPP_EXTERN_C  String_t* float2_ToString_mF956963732523BE64E035C2747BC95277D11
 	_returnValue = float2_ToString_mF956963732523BE64E035C2747BC95277D11AA83_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82877
+// Method Definition Index: 82975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2_ToString_m56096D3461CA2D0CE2A5681424EC7ADD3431AF83 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6312,8 +6491,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2_ToString_m56096D3461CA2D0CE2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral50EDAD5CFB15084F3338C313ED64018C8F78CD58);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:801>
 		float* L_0 = (float*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -6353,43 +6532,47 @@ IL2CPP_EXTERN_C  String_t* float2_ToString_m56096D3461CA2D0CE2A5681424EC7ADD3431
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82878
+// Method Definition Index: 82976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2x2__ctor_m05885222BFAA058E3D194F774FDDF4E595B3ECAE (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_c0, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_c1, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:39>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:40>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 82879
+// Method Definition Index: 82977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2x2__ctor_mD2529D0286B076C7941F11CD3A5F5F246A59C4C0 (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float ___0_m00, float ___1_m01, float ___2_m10, float ___3_m11, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:52>
 		float L_0 = ___0_m00;
 		float L_1 = ___2_m10;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), L_0, L_1, NULL);
 		__this->___c0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:53>
 		float L_3 = ___1_m01;
 		float L_4 = ___3_m11;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_5), L_3, L_4, NULL);
 		__this->___c1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 82880
+// Method Definition Index: 82978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float2x2_Equals_mAD113D30C1FA36C3BCF45FD69D4C2EE2FAEC8D6F (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:481>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_0 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_1 = ___0_rhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = L_1.___c0;
@@ -6422,13 +6605,13 @@ IL2CPP_EXTERN_C  bool float2x2_Equals_mAD113D30C1FA36C3BCF45FD69D4C2EE2FAEC8D6F_
 	_returnValue = float2x2_Equals_mAD113D30C1FA36C3BCF45FD69D4C2EE2FAEC8D6F_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82881
+// Method Definition Index: 82979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float2x2_Equals_m51A03BF15E7A2F32692925EFFEC9AC8926000DAD (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:486>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A_il2cpp_TypeInfo_var)))
 		{
@@ -6457,11 +6640,11 @@ IL2CPP_EXTERN_C  bool float2x2_Equals_m51A03BF15E7A2F32692925EFFEC9AC8926000DAD_
 	_returnValue = float2x2_Equals_m51A03BF15E7A2F32692925EFFEC9AC8926000DAD(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82882
+// Method Definition Index: 82980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float2x2_GetHashCode_mD0EFCC0B9A3A961D7C8C2CF381F43F346FCC1852 (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:492>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0 = (*(float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m72825532C8BC311A187EF4B51614535D4541C665_inline(L_0, NULL);
@@ -6476,7 +6659,7 @@ IL2CPP_EXTERN_C  int32_t float2x2_GetHashCode_mD0EFCC0B9A3A961D7C8C2CF381F43F346
 	_returnValue = float2x2_GetHashCode_mD0EFCC0B9A3A961D7C8C2CF381F43F346FCC1852_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82883
+// Method Definition Index: 82981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mBB9F3B1C3BE48798D489CA97B177797B96FA0F1F (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6486,8 +6669,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mBB9F3B1C3BE48798
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC59DED963919AC32988382DD09FD52605E06CB45);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:500>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_2 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
@@ -6534,7 +6717,7 @@ IL2CPP_EXTERN_C  String_t* float2x2_ToString_mBB9F3B1C3BE48798D489CA97B177797B96
 	_returnValue = float2x2_ToString_mBB9F3B1C3BE48798D489CA97B177797B96FA0F1F_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82884
+// Method Definition Index: 82982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mCE34EF9866C55EFA8AD61B7B5BBD589E1C54C65B (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6544,8 +6727,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mCE34EF9866C55EFA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC59DED963919AC32988382DD09FD52605E06CB45);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:510>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_2 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
@@ -6600,11 +6783,11 @@ IL2CPP_EXTERN_C  String_t* float2x2_ToString_mCE34EF9866C55EFA8AD61B7B5BBD589E1C
 	_returnValue = float2x2_ToString_mCE34EF9866C55EFA8AD61B7B5BBD589E1C54C65B_inline(_thisAdjusted, ___0_format, ___1_formatProvider, method);
 	return _returnValue;
 }
-// Method Definition Index: 82885
+// Method Definition Index: 82983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2x2__cctor_m69306F10BC2F76ADC8EC4718AAD7F47B18DDDE6B (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:28>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		float2x2__ctor_mD2529D0286B076C7941F11CD3A5F5F246A59C4C0_inline((&L_0), (1.0f), (0.0f), (0.0f), (1.0f), NULL);
@@ -6620,88 +6803,103 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float2x2__cctor_m69306F10BC2F76ADC8EC471
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82886
+// Method Definition Index: 82984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:41>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:42>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:43>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 82887
+// Method Definition Index: 82985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3__ctor_m2E783105BC5DB9B239927AA4E77D6D98AC681B39 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_yz, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:52>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:53>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_yz;
 		float L_2 = L_1.___x;
 		__this->___y = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:54>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___1_yz;
 		float L_4 = L_3.___y;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 82888
+// Method Definition Index: 82986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3__ctor_mBFE3ADFC88BDC9BAF63219FDAEC96CD0E1331289 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:63>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:64>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:65>
 		float L_4 = ___1_z;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 82889
+// Method Definition Index: 82987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3__ctor_m9346B33351E0DE85999821E4873657FAB6A4CC5D (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:83>
 		float L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:84>
 		float L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:85>
 		float L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 82890
+// Method Definition Index: 82988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3__ctor_m10AEB87EEC9A04DDAA2868BC7E84F4751E13DC0C (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:113>
 		int32_t L_0 = ___0_v;
 		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:114>
 		int32_t L_2 = ___0_v;
 		float L_3 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2,NULL));
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:115>
 		int32_t L_4 = ___0_v;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 82891
+// Method Definition Index: 82989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Implicit_m040FCA97192E8ACF8DC585AE73FAD82D9685F066 (float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:193>
 		float L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -6709,11 +6907,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_1;
 	}
 }
-// Method Definition Index: 82892
+// Method Definition Index: 82990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Implicit_m1EE7C0B38E0382C2C8D1C26122A739C8349172AF (int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:211>
 		int32_t L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -6721,11 +6919,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_1;
 	}
 }
-// Method Definition Index: 82893
+// Method Definition Index: 82991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:261>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -6744,11 +6942,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_12;
 	}
 }
-// Method Definition Index: 82894
+// Method Definition Index: 82992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:268>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -6764,11 +6962,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_9;
 	}
 }
-// Method Definition Index: 82895
+// Method Definition Index: 82993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3 (float ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:275>
 		float L_0 = ___0_lhs;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -6784,11 +6982,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_9;
 	}
 }
-// Method Definition Index: 82896
+// Method Definition Index: 82994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:283>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -6807,11 +7005,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_12;
 	}
 }
-// Method Definition Index: 82897
+// Method Definition Index: 82995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:305>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -6830,11 +7028,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_12;
 	}
 }
-// Method Definition Index: 82898
+// Method Definition Index: 82996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Division_m8ECDC026F0002206FD83D6BF773FD8CA6A9F2160 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:327>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -6853,11 +7051,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_12;
 	}
 }
-// Method Definition Index: 82899
+// Method Definition Index: 82997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Division_m155D5B84EA3B673FFD55D6156C2440D69132A05E (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:334>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -6873,11 +7071,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_9;
 	}
 }
-// Method Definition Index: 82900
+// Method Definition Index: 82998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_UnaryNegation_m237D382C382D2DFED375B53FBC320A841D6C24D6 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:472>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_val;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_val;
@@ -6890,11 +7088,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_6;
 	}
 }
-// Method Definition Index: 82901
+// Method Definition Index: 82999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_xxxx_mD895F9F9850301D4F1A620F7ADF0FE923D3C02DB (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:533>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___x;
@@ -6905,11 +7103,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82902
+// Method Definition Index: 83000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_yxxy_m439D918703B70BB8C23361837A87CD1574E75F67 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:785>
 		float L_0 = __this->___y;
 		float L_1 = __this->___x;
 		float L_2 = __this->___x;
@@ -6920,11 +7118,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82903
+// Method Definition Index: 83001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_yyyy_mD41DEA5AC83127906C81E4BA7841817ABB9E34A2 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:893>
 		float L_0 = __this->___y;
 		float L_1 = __this->___y;
 		float L_2 = __this->___y;
@@ -6935,11 +7133,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82904
+// Method Definition Index: 83002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_zzyz_m56E438C1ECB9BE1ABD4C99F74AC0B21FD3333B70 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1226>
 		float L_0 = __this->___z;
 		float L_1 = __this->___z;
 		float L_2 = __this->___y;
@@ -6950,11 +7148,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82905
+// Method Definition Index: 83003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_zzzz_m730F9FF3450D637A18A1619963C2956A0E2888A8 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1253>
 		float L_0 = __this->___z;
 		float L_1 = __this->___z;
 		float L_2 = __this->___z;
@@ -6965,11 +7163,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82906
+// Method Definition Index: 83004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_xyz_m6536A2F8CD3AFE80DE84C5D33C1987D0E83992F8 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1307>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -6979,11 +7177,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82907
+// Method Definition Index: 83005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1403>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -6993,11 +7191,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82908
+// Method Definition Index: 83006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xy_m7CA762E4D0DDBD1E1B95DD701DAAFDE04DC4A905 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1526>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -7006,11 +7204,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82909
+// Method Definition Index: 83007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xz_m9B656C9FCF618A2B09E3F862806217B1FD49322D (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1537>
 		float L_0 = __this->___x;
 		float L_1 = __this->___z;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -7019,11 +7217,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82910
+// Method Definition Index: 83008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_yz_m8FE0615B9944B60B2955721DD2665687B45D9561 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1568>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -7032,30 +7230,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82911
+// Method Definition Index: 83009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3_set_Item_m30E844F9F7C9ECF2D8E6AF64FAA2BB1F1B0697CB (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, int32_t ___0_index, float ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1618>
 		float* L_0 = (float*)(&__this->___x);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1623>
 		float* L_1 = V_0;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>(L_1,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1623>
 		int32_t L_3 = ___0_index;
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_3,NULL));
 		float L_5 = ___1_value;
 		*(((float*)((intptr_t)il2cpp_codegen_add((intptr_t)L_2, ((intptr_t)il2cpp_codegen_multiply(L_4, 4)))))) = L_5;
 		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_0 = (float*)L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1624>
 		return;
 	}
 }
-// Method Definition Index: 82912
+// Method Definition Index: 83010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1631>
 		float L_0 = __this->___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -7093,13 +7294,13 @@ IL2CPP_EXTERN_C  bool float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_Ad
 	_returnValue = float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82913
+// Method Definition Index: 83011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float3_Equals_mB8C990E25CD7BA59CB5A19B369B442C57B3E4BF3 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1636>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var)))
 		{
@@ -7128,11 +7329,11 @@ IL2CPP_EXTERN_C  bool float3_Equals_mB8C990E25CD7BA59CB5A19B369B442C57B3E4BF3_Ad
 	_returnValue = float3_Equals_mB8C990E25CD7BA59CB5A19B369B442C57B3E4BF3(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82914
+// Method Definition Index: 83012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float3_GetHashCode_m1BB7EC4F7685E8B61DE54C614EBF1437E2B14248 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1642>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = (*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m0EE06EE6FF9EEF06D205AB2D263E847235B54DAD_inline(L_0, NULL);
@@ -7147,7 +7348,7 @@ IL2CPP_EXTERN_C  int32_t float3_GetHashCode_m1BB7EC4F7685E8B61DE54C614EBF1437E2B
 	_returnValue = float3_GetHashCode_m1BB7EC4F7685E8B61DE54C614EBF1437E2B14248_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82915
+// Method Definition Index: 83013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3_ToString_m9CF3C3C3FC7AE2AF9C582C57E84F9D260F2C50B4 (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7156,8 +7357,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3_ToString_m9CF3C3C3FC7AE2AF9C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1578CABA4FF62AC9986DD5D0BA4C26A5CCB44A6A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1650>
 		float L_0 = __this->___x;
 		float L_1 = L_0;
 		RuntimeObject* L_2 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_1);
@@ -7180,7 +7381,7 @@ IL2CPP_EXTERN_C  String_t* float3_ToString_m9CF3C3C3FC7AE2AF9C582C57E84F9D260F2C
 	_returnValue = float3_ToString_m9CF3C3C3FC7AE2AF9C582C57E84F9D260F2C50B4_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82916
+// Method Definition Index: 83014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3_ToString_m9BD6B812A80FC7DDCFD96A1959FB76FA35A956DB (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7189,8 +7390,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3_ToString_m9BD6B812A80FC7DDCF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1578CABA4FF62AC9986DD5D0BA4C26A5CCB44A6A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1660>
 		float* L_0 = (float*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -7235,25 +7436,28 @@ IL2CPP_EXTERN_C  String_t* float3_ToString_m9BD6B812A80FC7DDCFD96A1959FB76FA35A9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82917
+// Method Definition Index: 83015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_m70972C2727DE998AB6473B051E95248AA09F74F2 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_c0, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_c1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_c2, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:42>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:43>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:44>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_c2;
 		__this->___c2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 82918
+// Method Definition Index: 83016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB3CC7FC2F995420E8 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:62>
 		float L_0 = ___0_m00;
 		float L_1 = ___3_m10;
 		float L_2 = ___6_m20;
@@ -7261,6 +7465,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB
 		memset((&L_3), 0, sizeof(L_3));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_3), L_0, L_1, L_2, NULL);
 		__this->___c0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:63>
 		float L_4 = ___1_m01;
 		float L_5 = ___4_m11;
 		float L_6 = ___7_m21;
@@ -7268,6 +7473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB
 		memset((&L_7), 0, sizeof(L_7));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_7), L_4, L_5, L_6, NULL);
 		__this->___c1 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:64>
 		float L_8 = ___2_m02;
 		float L_9 = ___5_m12;
 		float L_10 = ___8_m22;
@@ -7275,14 +7481,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB
 		memset((&L_11), 0, sizeof(L_11));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_11), L_8, L_9, L_10, NULL);
 		__this->___c2 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 82919
+// Method Definition Index: 83017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float3x3_Equals_m10BD14B42AE9F58868BC5174EF25050075D0BF61 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:501>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_0 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1 = ___0_rhs;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = L_1.___c0;
@@ -7326,13 +7533,13 @@ IL2CPP_EXTERN_C  bool float3x3_Equals_m10BD14B42AE9F58868BC5174EF25050075D0BF61_
 	_returnValue = float3x3_Equals_m10BD14B42AE9F58868BC5174EF25050075D0BF61_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82920
+// Method Definition Index: 83018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float3x3_Equals_m20738DE988FE6237E22280C465CFD54F2D77A5ED (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:506>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0_il2cpp_TypeInfo_var)))
 		{
@@ -7361,11 +7568,11 @@ IL2CPP_EXTERN_C  bool float3x3_Equals_m20738DE988FE6237E22280C465CFD54F2D77A5ED_
 	_returnValue = float3x3_Equals_m20738DE988FE6237E22280C465CFD54F2D77A5ED(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82921
+// Method Definition Index: 83019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float3x3_GetHashCode_m233CC6AC24EAE984ACB3583D4A8CB4EE0E8E5857 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:512>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = (*(float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mA58280159734CBDE0FD56BE7D001E9F9CF2231C6_inline(L_0, NULL);
@@ -7380,7 +7587,7 @@ IL2CPP_EXTERN_C  int32_t float3x3_GetHashCode_m233CC6AC24EAE984ACB3583D4A8CB4EE0
 	_returnValue = float3x3_GetHashCode_m233CC6AC24EAE984ACB3583D4A8CB4EE0E8E5857_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82922
+// Method Definition Index: 83020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mB1F5F182E67A7AF54E320551C004BC1FB131E089 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7390,8 +7597,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mB1F5F182E67A7AF5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0F176C880F59619C10D21EBC009D1D86005352E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:520>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_2 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
@@ -7478,7 +7685,7 @@ IL2CPP_EXTERN_C  String_t* float3x3_ToString_mB1F5F182E67A7AF54E320551C004BC1FB1
 	_returnValue = float3x3_ToString_mB1F5F182E67A7AF54E320551C004BC1FB131E089_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82923
+// Method Definition Index: 83021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mAB6BD5501A9F85318304390FA923EB720422B537 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7488,8 +7695,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mAB6BD5501A9F8531
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0F176C880F59619C10D21EBC009D1D86005352E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:530>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_2 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
@@ -7594,30 +7801,32 @@ IL2CPP_EXTERN_C  String_t* float3x3_ToString_mAB6BD5501A9F85318304390FA923EB7204
 	_returnValue = float3x3_ToString_mAB6BD5501A9F85318304390FA923EB720422B537_inline(_thisAdjusted, ___0_format, ___1_formatProvider, method);
 	return _returnValue;
 }
-// Method Definition Index: 82924
+// Method Definition Index: 83022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_m915EC440D716E677C3A198F1BC9888381AA90D67 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_f4x4, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:65>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_f4x4)->___c0);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_0, NULL);
 		__this->___c0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:66>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_f4x4)->___c1);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3;
 		L_3 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_2, NULL);
 		__this->___c1 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:67>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_4 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&___0_f4x4)->___c2);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
 		L_5 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_4, NULL);
 		__this->___c2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 82925
+// Method Definition Index: 83023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mE8EB8FA058AEC917A3F92167E70F549AEA365788 (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_1;
@@ -7629,23 +7838,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mE8EB8FA058AEC917A3F92167
 	uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:74>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:75>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = V_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
 		L_4 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_2, L_3, NULL);
 		V_1 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:77>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_5;
 		L_5 = math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline(((int32_t)-2147483648LL), 0, ((int32_t)-2147483648LL), NULL);
 		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:78>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_6;
 		L_6 = math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline(((int32_t)-2147483648LL), ((int32_t)-2147483648LL), 0, NULL);
 		V_3 = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:79>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_7;
 		L_7 = math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline(0, ((int32_t)-2147483648LL), ((int32_t)-2147483648LL), NULL);
 		V_4 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:80>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = V_1;
 		float L_9 = L_8.___y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10;
@@ -7679,6 +7894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mE8EB8FA058AEC917A3F92167
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_26;
 		L_26 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_24, L_25, NULL);
 		__this->___c0 = L_26;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:81>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_27 = V_1;
 		float L_28 = L_27.___z;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29;
@@ -7712,6 +7928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mE8EB8FA058AEC917A3F92167
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_45;
 		L_45 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_43, L_44, NULL);
 		__this->___c1 = L_45;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:82>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_46 = V_1;
 		float L_47 = L_46.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_48;
@@ -7745,14 +7962,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__ctor_mE8EB8FA058AEC917A3F92167
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_64;
 		L_64 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_62, L_63, NULL);
 		__this->___c2 = L_64;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 82926
+// Method Definition Index: 83024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 float3x3_op_Explicit_mB292DFB5B5FCC0C09BE3C36B57BCA5AABE6DC708 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_f4x4, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:479>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_f4x4;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -7760,11 +7978,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B6
 		return L_1;
 	}
 }
-// Method Definition Index: 82927
+// Method Definition Index: 83025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__cctor_mC6B42409C2D4DFE981FCADEC0749764F1F6CC881 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:30>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB3CC7FC2F995420E8_inline((&L_0), (1.0f), (0.0f), (0.0f), (0.0f), (1.0f), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
@@ -7780,124 +7998,148 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float3x3__cctor_mC6B42409C2D4DFE981FCADE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82928
+// Method Definition Index: 83026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:44>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:45>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:46>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:47>
 		float L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 82929
+// Method Definition Index: 83027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_mFC4311C59919A4AAB22EC3C54F17071FB99B8ED8 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, float ___2_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:95>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:96>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:97>
 		float L_4 = ___1_z;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:98>
 		float L_5 = ___2_w;
 		__this->___w = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 82930
+// Method Definition Index: 83028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_m0DF1A218C82F145F15B1AC54C6AF4F22B8E7F541 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_zw, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:107>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:108>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:109>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___1_zw;
 		float L_5 = L_4.___x;
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:110>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___1_zw;
 		float L_7 = L_6.___y;
 		__this->___w = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 82931
+// Method Definition Index: 83029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:119>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:120>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_xyz;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:121>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_xyz;
 		float L_5 = L_4.___z;
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:122>
 		float L_6 = ___1_w;
 		__this->___w = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:123>
 		return;
 	}
 }
-// Method Definition Index: 82932
+// Method Definition Index: 83030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_mB47AC969301DDDCD2166857FD7D41CFC3EDF4DC6 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:141>
 		float L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:142>
 		float L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:143>
 		float L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:144>
 		float L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 82933
+// Method Definition Index: 83031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4__ctor_m6BF08BB7AE95AD653EE4B9BC28A7D207483676D7 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:185>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_v;
 		int32_t L_1 = L_0.___x;
 		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:186>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_3 = ___0_v;
 		int32_t L_4 = L_3.___y;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:187>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_6 = ___0_v;
 		int32_t L_7 = L_6.___z;
 		float L_8 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_7,NULL));
 		__this->___z = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:188>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_9 = ___0_v;
 		int32_t L_10 = L_9.___w;
 		float L_11 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_10,NULL));
 		__this->___w = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:189>
 		return;
 	}
 }
-// Method Definition Index: 82934
+// Method Definition Index: 83032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Implicit_m745C7C14D51DB492FBC9AD15446AEB54CF64BB00 (float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:262>
 		float L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -7905,11 +8147,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_1;
 	}
 }
-// Method Definition Index: 82935
+// Method Definition Index: 83033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Implicit_mB54C564A697DE97653010A0679B9FB3356066498 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:286>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -7917,11 +8159,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_1;
 	}
 }
-// Method Definition Index: 82936
+// Method Definition Index: 83034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:330>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -7944,11 +8186,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_16;
 	}
 }
-// Method Definition Index: 82937
+// Method Definition Index: 83035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:337>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -7967,11 +8209,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_12;
 	}
 }
-// Method Definition Index: 82938
+// Method Definition Index: 83036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:352>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -7994,11 +8236,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_16;
 	}
 }
-// Method Definition Index: 82939
+// Method Definition Index: 83037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:374>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -8021,11 +8263,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_16;
 	}
 }
-// Method Definition Index: 82940
+// Method Definition Index: 83038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Division_m2FBFF60FBDA02A802E54DB5CEA71228EF7C5B5F7 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:396>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -8048,11 +8290,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_16;
 	}
 }
-// Method Definition Index: 82941
+// Method Definition Index: 83039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Division_m21F8B2D9C70D6FF07AEB1D7C5EB950FF38B9E472 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:403>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -8071,11 +8313,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_12;
 	}
 }
-// Method Definition Index: 82942
+// Method Definition Index: 83040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A float4_op_LessThan_m24E43553F8AF3A7A11765352A578405D14D9BB79 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:454>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -8098,11 +8340,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF1719371
 		return L_16;
 	}
 }
-// Method Definition Index: 82943
+// Method Definition Index: 83041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_xyzx_m9EB69E286C917FC47F6CF3576FC8FCB882296C95 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:818>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -8113,11 +8355,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82944
+// Method Definition Index: 83042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxy_m92DD96E3E2E5E7D4552F851A41FCE18FB5060DDE (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1491>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -8128,11 +8370,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82945
+// Method Definition Index: 83043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxz_m5F535060CD0153991DDDB62C37AA915E55A72E4E (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1500>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -8143,11 +8385,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82946
+// Method Definition Index: 83044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyy_m1DE7F31E56B8ED4C1CA289AD7E8842683651DCEF (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1823>
 		float L_0 = __this->___z;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -8158,11 +8400,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82947
+// Method Definition Index: 83045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyz_m81D9961812BA1F3340117CD09AD9BA833E0B622F (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1832>
 		float L_0 = __this->___z;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -8173,11 +8415,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82948
+// Method Definition Index: 83046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwwx_mB742DAA776D6AEB294105BDA03F6F8ADF411A3FF (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:2918>
 		float L_0 = __this->___w;
 		float L_1 = __this->___w;
 		float L_2 = __this->___w;
@@ -8188,11 +8430,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82949
+// Method Definition Index: 83047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:2945>
 		float L_0 = __this->___w;
 		float L_1 = __this->___w;
 		float L_2 = __this->___w;
@@ -8203,11 +8445,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_4;
 	}
 }
-// Method Definition Index: 82950
+// Method Definition Index: 83048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3008>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -8217,11 +8459,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82951
+// Method Definition Index: 83049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_yxw_mAD04732DF52AA22C5CA9FD65FB477FE278C001D7 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3139>
 		float L_0 = __this->___y;
 		float L_1 = __this->___x;
 		float L_2 = __this->___w;
@@ -8231,11 +8473,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82952
+// Method Definition Index: 83050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_zwx_m22D5DD0781390D5DC42C6B76A75027E722CE71FE (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3382>
 		float L_0 = __this->___z;
 		float L_1 = __this->___w;
 		float L_2 = __this->___x;
@@ -8245,11 +8487,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82953
+// Method Definition Index: 83051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_wzy_m4A0176E771DC3D5E7420A1704E64908704003C5B (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3513>
 		float L_0 = __this->___w;
 		float L_1 = __this->___z;
 		float L_2 = __this->___y;
@@ -8259,11 +8501,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_3;
 	}
 }
-// Method Definition Index: 82954
+// Method Definition Index: 83052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float4_get_xy_mC5D255137B1EDEC277A9CF9AA3FBC2EAFD19AC5A (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3587>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -8272,11 +8514,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82955
+// Method Definition Index: 83053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float4_get_zw_m2353C64B78F5930B4FB475B63251974D4DF3D025 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3693>
 		float L_0 = __this->___z;
 		float L_1 = __this->___w;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -8285,26 +8527,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B
 		return L_2;
 	}
 }
-// Method Definition Index: 82956
+// Method Definition Index: 83054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float float4_get_Item_mBB6EA3F3042E31FE7AACD39057D3C0BDE128F937 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3746>
 		V_0 = __this;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3751>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = V_0;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,float4_t545A994996126766890C1F28B43EA823F2410190*,intptr_t,false,false>(L_0,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3751>
 		int32_t L_2 = ___0_index;
 		intptr_t L_3 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_2,NULL));
 		float L_4 = *(((float*)((intptr_t)il2cpp_codegen_add((intptr_t)L_1, ((intptr_t)il2cpp_codegen_multiply(L_3, 4))))));
 		return L_4;
 	}
 }
-// Method Definition Index: 82957
+// Method Definition Index: 83055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float4_Equals_m1567E11F547B2FED9A8F0A0BF4BE06C2469E6799 (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3767>
 		float L_0 = __this->___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -8351,13 +8595,13 @@ IL2CPP_EXTERN_C  bool float4_Equals_m1567E11F547B2FED9A8F0A0BF4BE06C2469E6799_Ad
 	_returnValue = float4_Equals_m1567E11F547B2FED9A8F0A0BF4BE06C2469E6799_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82958
+// Method Definition Index: 83056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float4_Equals_m33C1F6B3829EEA4CA876B9690F385408D326FE0B (float4_t545A994996126766890C1F28B43EA823F2410190* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3772>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float4_t545A994996126766890C1F28B43EA823F2410190_il2cpp_TypeInfo_var)))
 		{
@@ -8386,11 +8630,11 @@ IL2CPP_EXTERN_C  bool float4_Equals_m33C1F6B3829EEA4CA876B9690F385408D326FE0B_Ad
 	_returnValue = float4_Equals_m33C1F6B3829EEA4CA876B9690F385408D326FE0B(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82959
+// Method Definition Index: 83057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float4_GetHashCode_mC776AC08A9287C65CEE6535D176F9DC1608D13DC (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3778>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mC00A0CB86D92D481AB250AA69D64686DD747F97B_inline(L_0, NULL);
@@ -8405,7 +8649,7 @@ IL2CPP_EXTERN_C  int32_t float4_GetHashCode_mC776AC08A9287C65CEE6535D176F9DC1608
 	_returnValue = float4_GetHashCode_mC776AC08A9287C65CEE6535D176F9DC1608D13DC_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82960
+// Method Definition Index: 83058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4_ToString_m3D552050B3B3794852A2855D522DA6D22753717F (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8415,8 +8659,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4_ToString_m3D552050B3B3794852
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral43DDB8ABCD260FFF159CAB7520989AEB22E45033);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3786>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float L_2 = __this->___x;
@@ -8459,7 +8703,7 @@ IL2CPP_EXTERN_C  String_t* float4_ToString_m3D552050B3B3794852A2855D522DA6D22753
 	_returnValue = float4_ToString_m3D552050B3B3794852A2855D522DA6D22753717F_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82961
+// Method Definition Index: 83059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4_ToString_mA49941F96C13B5CBE3E199A95B1C574655CD6A5F (float4_t545A994996126766890C1F28B43EA823F2410190* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8469,8 +8713,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4_ToString_mA49941F96C13B5CBE3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral43DDB8ABCD260FFF159CAB7520989AEB22E45033);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3796>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float* L_2 = (float*)(&__this->___x);
@@ -8537,27 +8781,31 @@ IL2CPP_EXTERN_C  String_t* float4_ToString_mA49941F96C13B5CBE3E199A95B1C574655CD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82962
+// Method Definition Index: 83060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_mAF0F440319ED9DFB1A95CC6277C7923594EEF1A5 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_c0, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_c1, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_c2, float4_t545A994996126766890C1F28B43EA823F2410190 ___3_c3, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:45>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:46>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:47>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___2_c2;
 		__this->___c2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:48>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___3_c3;
 		__this->___c3 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 82963
+// Method Definition Index: 83061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9E39FF617A24836F8 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m03, float ___4_m10, float ___5_m11, float ___6_m12, float ___7_m13, float ___8_m20, float ___9_m21, float ___10_m22, float ___11_m23, float ___12_m30, float ___13_m31, float ___14_m32, float ___15_m33, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:74>
 		float L_0 = ___0_m00;
 		float L_1 = ___4_m10;
 		float L_2 = ___8_m20;
@@ -8566,6 +8814,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9
 		memset((&L_4), 0, sizeof(L_4));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
 		__this->___c0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:75>
 		float L_5 = ___1_m01;
 		float L_6 = ___5_m11;
 		float L_7 = ___9_m21;
@@ -8574,6 +8823,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9
 		memset((&L_9), 0, sizeof(L_9));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_9), L_5, L_6, L_7, L_8, NULL);
 		__this->___c1 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:76>
 		float L_10 = ___2_m02;
 		float L_11 = ___6_m12;
 		float L_12 = ___10_m22;
@@ -8582,6 +8832,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9
 		memset((&L_14), 0, sizeof(L_14));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_14), L_10, L_11, L_12, L_13, NULL);
 		__this->___c2 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:77>
 		float L_15 = ___3_m03;
 		float L_16 = ___7_m13;
 		float L_17 = ___11_m23;
@@ -8590,29 +8841,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9
 		memset((&L_19), 0, sizeof(L_19));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_19), L_15, L_16, L_17, L_18, NULL);
 		__this->___c3 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 82964
+// Method Definition Index: 83062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190* float4x4_get_Item_mA4BF5E6087512078BF4F8B2522A0C34D06DB4FA3 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:510>
 		V_0 = __this;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:515>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* L_0 = V_0;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA*,intptr_t,false,false>(L_0,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:515>
 		int32_t L_2 = ___0_index;
 		intptr_t L_3 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_2,NULL));
 		uint32_t L_4 = sizeof(float4_t545A994996126766890C1F28B43EA823F2410190);
 		return (float4_t545A994996126766890C1F28B43EA823F2410190*)(((intptr_t)il2cpp_codegen_add((intptr_t)L_1, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))));
 	}
 }
-// Method Definition Index: 82965
+// Method Definition Index: 83063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float4x4_Equals_mD52436A4A0F674E26FC5869428597BA146C18F4D (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:523>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_1 = ___0_rhs;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = L_1.___c0;
@@ -8667,13 +8921,13 @@ IL2CPP_EXTERN_C  bool float4x4_Equals_mD52436A4A0F674E26FC5869428597BA146C18F4D_
 	_returnValue = float4x4_Equals_mD52436A4A0F674E26FC5869428597BA146C18F4D_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82966
+// Method Definition Index: 83064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool float4x4_Equals_m5BFD4509C02FC04EF452F5D68D9C512798628119 (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:528>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA_il2cpp_TypeInfo_var)))
 		{
@@ -8702,11 +8956,11 @@ IL2CPP_EXTERN_C  bool float4x4_Equals_m5BFD4509C02FC04EF452F5D68D9C512798628119_
 	_returnValue = float4x4_Equals_m5BFD4509C02FC04EF452F5D68D9C512798628119(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82967
+// Method Definition Index: 83065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t float4x4_GetHashCode_m6F18C2EA0A172812335653405644FA21CA15640B (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:534>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = (*(float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mEE4B611FBD97C1B5DA15158DEE478BAA58843DCE_inline(L_0, NULL);
@@ -8721,7 +8975,7 @@ IL2CPP_EXTERN_C  int32_t float4x4_GetHashCode_m6F18C2EA0A172812335653405644FA21C
 	_returnValue = float4x4_GetHashCode_m6F18C2EA0A172812335653405644FA21CA15640B_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82968
+// Method Definition Index: 83066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m2C3F34E7EC2E68BBEEFBF914A48634BC965B664E (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8731,8 +8985,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m2C3F34E7EC2E68BB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7E2930F09BF167DEB7CA0E99AC2A430763B191E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:542>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
@@ -8875,7 +9129,7 @@ IL2CPP_EXTERN_C  String_t* float4x4_ToString_m2C3F34E7EC2E68BBEEFBF914A48634BC96
 	_returnValue = float4x4_ToString_m2C3F34E7EC2E68BBEEFBF914A48634BC965B664E_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82969
+// Method Definition Index: 83067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m6B32A1502788375DB24E8EDBA690E58E81C9622F (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8885,8 +9139,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m6B32A1502788375D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7E2930F09BF167DEB7CA0E99AC2A430763B191E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:552>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
@@ -9061,50 +9315,56 @@ IL2CPP_EXTERN_C  String_t* float4x4_ToString_m6B32A1502788375DB24E8EDBA690E58E81
 	_returnValue = float4x4_ToString_m6B32A1502788375DB24E8EDBA690E58E81C9622F_inline(_thisAdjusted, ___0_format, ___1_formatProvider, method);
 	return _returnValue;
 }
-// Method Definition Index: 82970
+// Method Definition Index: 83068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__ctor_mB78F84F70BDFF77FAFB3B6B1CCE540525FCC2C0F (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_rotation, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_translation, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:500>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_rotation;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1;
 		L_1 = math_float3x3_m5115177C072AD44CDB18853604920216BEF19F08_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:501>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_2 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = L_2.___c0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_4;
 		L_4 = math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline(L_3, (0.0f), NULL);
 		__this->___c0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:502>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_5 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_6 = L_5.___c1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_7;
 		L_7 = math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline(L_6, (0.0f), NULL);
 		__this->___c1 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:503>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_8 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_9 = L_8.___c2;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_10;
 		L_10 = math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline(L_9, (0.0f), NULL);
 		__this->___c2 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:504>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = ___1_translation;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_12;
 		L_12 = math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline(L_11, (1.0f), NULL);
 		__this->___c3 = L_12;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:505>
 		return;
 	}
 }
-// Method Definition Index: 82971
+// Method Definition Index: 83069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA float4x4_TRS_m12286049CEDF74A9D1E5997D3C40F88F8743606B (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_translation, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___1_rotation, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_scale, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:1011>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___1_rotation;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1;
 		L_1 = math_float3x3_m5115177C072AD44CDB18853604920216BEF19F08_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:1012>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_2 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = L_2.___c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___2_scale;
@@ -9137,11 +9397,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F0
 		return L_22;
 	}
 }
-// Method Definition Index: 82972
+// Method Definition Index: 83070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__cctor_mBD0E77D9298220B28B542F585A9964865326B365 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:32>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		float4x4__ctor_m42E19A373877E8EA8E5A07F9E39FF617A24836F8_inline((&L_0), (1.0f), (0.0f), (0.0f), (0.0f), (0.0f), (1.0f), (0.0f), (0.0f), (0.0f), (0.0f), (1.0f), (0.0f), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
@@ -9157,19 +9417,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void float4x4__cctor_mBD0E77D9298220B28B542F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82973
+// Method Definition Index: 83071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float half_get_MinValue_mB579DD13D2E06010FECBD6B78646C91CE5624AEE (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:30>
 		return (-65504.0f);
 	}
 }
-// Method Definition Index: 82974
+// Method Definition Index: 83072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool half_Equals_m75B1BF894EBF9F7F99D1820B5E749E42689511FE (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:110>
 		uint16_t L_0 = __this->___value;
 		half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579 L_1 = ___0_rhs;
 		uint16_t L_2 = L_1.___value;
@@ -9184,13 +9444,13 @@ IL2CPP_EXTERN_C  bool half_Equals_m75B1BF894EBF9F7F99D1820B5E749E42689511FE_Adju
 	_returnValue = half_Equals_m75B1BF894EBF9F7F99D1820B5E749E42689511FE_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82975
+// Method Definition Index: 83073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool half_Equals_m78792486C1941A5097724D4B650233F0DAD199E3 (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:115>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579_il2cpp_TypeInfo_var)))
 		{
@@ -9219,11 +9479,11 @@ IL2CPP_EXTERN_C  bool half_Equals_m78792486C1941A5097724D4B650233F0DAD199E3_Adju
 	_returnValue = half_Equals_m78792486C1941A5097724D4B650233F0DAD199E3(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82976
+// Method Definition Index: 83074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t half_GetHashCode_m11E1A80A19B9090968DF71B24DACA9FCA08E91A8 (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:120>
 		uint16_t L_0 = __this->___value;
 		return (int32_t)L_0;
 	}
@@ -9236,12 +9496,12 @@ IL2CPP_EXTERN_C  int32_t half_GetHashCode_m11E1A80A19B9090968DF71B24DACA9FCA08E9
 	_returnValue = half_GetHashCode_m11E1A80A19B9090968DF71B24DACA9FCA08E91A8_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82977
+// Method Definition Index: 83075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* half_ToString_m2FBF153411C82B9DC6F7F7E4EF44A59A92196EAB (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:127>
 		uint16_t L_0 = __this->___value;
 		float L_1;
 		L_1 = math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D_inline(L_0, NULL);
@@ -9259,12 +9519,12 @@ IL2CPP_EXTERN_C  String_t* half_ToString_m2FBF153411C82B9DC6F7F7E4EF44A59A92196E
 	_returnValue = half_ToString_m2FBF153411C82B9DC6F7F7E4EF44A59A92196EAB_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82978
+// Method Definition Index: 83076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* half_ToString_mF72853BED678EBD02907FFADD0C8D4A413F64229 (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:137>
 		uint16_t L_0 = __this->___value;
 		float L_1;
 		L_1 = math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D_inline(L_0, NULL);
@@ -9292,35 +9552,39 @@ IL2CPP_EXTERN_C  String_t* half_ToString_mF72853BED678EBD02907FFADD0C8D4A413F642
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82979
+// Method Definition Index: 83077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:38>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:39>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82980
+// Method Definition Index: 83078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void int2__ctor_m700383DB2D3A62B5AF3BD44178B369C4B0CBDB37 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:56>
 		int32_t L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:57>
 		int32_t L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 82981
+// Method Definition Index: 83079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Implicit_m9890864D47339825C986703A62499D2B7F12B4C4 (int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:137>
 		int32_t L_0 = ___0_v;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -9328,11 +9592,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_1;
 	}
 }
-// Method Definition Index: 82982
+// Method Definition Index: 83080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Addition_m683D768556C6C96617B204C6F280DC6D174F92C6 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:215>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_rhs;
@@ -9347,11 +9611,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_8;
 	}
 }
-// Method Definition Index: 82983
+// Method Definition Index: 83081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Addition_m43A794723F6EEBEA0A49B072693FF846167C25F7 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:222>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_rhs;
@@ -9364,11 +9628,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_6;
 	}
 }
-// Method Definition Index: 82984
+// Method Definition Index: 83082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Subtraction_m3B43ABAA7A2E3612D9A88D7C79DB296D18ECA853 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:244>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_rhs;
@@ -9381,11 +9645,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_6;
 	}
 }
-// Method Definition Index: 82985
+// Method Definition Index: 83083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Division_m5CDA39E087913448D872A4F479B3B32D1E0B9FF6 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:266>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_rhs;
@@ -9398,11 +9662,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_6;
 	}
 }
-// Method Definition Index: 82986
+// Method Definition Index: 83084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 int2_op_LessThan_mDBBECCF163AA7383061C185B0864349F2E7BCEDE (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:317>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_rhs;
@@ -9417,11 +9681,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A3
 		return L_8;
 	}
 }
-// Method Definition Index: 82987
+// Method Definition Index: 83085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_RightShift_m46F378FB34780AB20A2682BF1B94A355BBB3E4C7 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:426>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_x;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -9434,11 +9698,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_6;
 	}
 }
-// Method Definition Index: 82988
+// Method Definition Index: 83086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:506>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_rhs;
@@ -9453,11 +9717,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_8;
 	}
 }
-// Method Definition Index: 82989
+// Method Definition Index: 83087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 int2_get_xyxy_mE6503737B07C2397332B693D97ADFE0A148DFFB0 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:597>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = __this->___y;
 		int32_t L_2 = __this->___x;
@@ -9468,11 +9732,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB9
 		return L_4;
 	}
 }
-// Method Definition Index: 82990
+// Method Definition Index: 83088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int2_Equals_mDEBE92DA9EB74804B553E7BF48F77AFFCCF83731 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:829>
 		int32_t L_0 = __this->___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -9501,13 +9765,13 @@ IL2CPP_EXTERN_C  bool int2_Equals_mDEBE92DA9EB74804B553E7BF48F77AFFCCF83731_Adju
 	_returnValue = int2_Equals_mDEBE92DA9EB74804B553E7BF48F77AFFCCF83731_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82991
+// Method Definition Index: 83089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int2_Equals_m89052DA2E71CE2FF8C51701F9F140A91B6272EF4 (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:834>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D_il2cpp_TypeInfo_var)))
 		{
@@ -9536,11 +9800,11 @@ IL2CPP_EXTERN_C  bool int2_Equals_m89052DA2E71CE2FF8C51701F9F140A91B6272EF4_Adju
 	_returnValue = int2_Equals_m89052DA2E71CE2FF8C51701F9F140A91B6272EF4(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82992
+// Method Definition Index: 83090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t int2_GetHashCode_mC54C2B3F44A49D5F680B8501D3ECEBD29509007D (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:840>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = (*(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m3757F3F8FDD4A6E6FF892759AFF7B27CDE2A42D1_inline(L_0, NULL);
@@ -9555,7 +9819,7 @@ IL2CPP_EXTERN_C  int32_t int2_GetHashCode_mC54C2B3F44A49D5F680B8501D3ECEBD295090
 	_returnValue = int2_GetHashCode_mC54C2B3F44A49D5F680B8501D3ECEBD29509007D_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82993
+// Method Definition Index: 83091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int2_ToString_m029FC7C4DE3DFBFA777982436F5DBCEA7163C29C (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9564,8 +9828,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int2_ToString_m029FC7C4DE3DFBFA7779
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral039B19E6A63E9AA22F1AF2817559D285768A7B4A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:848>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
@@ -9585,7 +9849,7 @@ IL2CPP_EXTERN_C  String_t* int2_ToString_m029FC7C4DE3DFBFA777982436F5DBCEA7163C2
 	_returnValue = int2_ToString_m029FC7C4DE3DFBFA777982436F5DBCEA7163C29C_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 82994
+// Method Definition Index: 83092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int2_ToString_mF248975F28D5F157DBBB03B0B56433511F5F61EC (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9594,8 +9858,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int2_ToString_mF248975F28D5F157DBBB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral039B19E6A63E9AA22F1AF2817559D285768A7B4A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:858>
 		int32_t* L_0 = (int32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -9635,25 +9899,28 @@ IL2CPP_EXTERN_C  String_t* int2_ToString_mF248975F28D5F157DBBB03B0B56433511F5F61
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 82995
+// Method Definition Index: 83093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void int3__ctor_m728D5259FC6D7A9F27902F843AA4DE8D18BA699A (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:41>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:42>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:43>
 		int32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 82996
+// Method Definition Index: 83094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int3_get_yz_m1791BAE56B71308CE717958C0BFC55B248120181 (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1623>
 		int32_t L_0 = __this->___y;
 		int32_t L_1 = __this->___z;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -9662,11 +9929,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_2;
 	}
 }
-// Method Definition Index: 82997
+// Method Definition Index: 83095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int3_Equals_m8820813A1B913A801FDE80D786F0225DD4673F75 (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1686>
 		int32_t L_0 = __this->___x;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -9704,13 +9971,13 @@ IL2CPP_EXTERN_C  bool int3_Equals_m8820813A1B913A801FDE80D786F0225DD4673F75_Adju
 	_returnValue = int3_Equals_m8820813A1B913A801FDE80D786F0225DD4673F75_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 82998
+// Method Definition Index: 83096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int3_Equals_mFE5A9DFE071F4E3C20CC7A5A87A771838E539C0E (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1691>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5_il2cpp_TypeInfo_var)))
 		{
@@ -9739,11 +10006,11 @@ IL2CPP_EXTERN_C  bool int3_Equals_mFE5A9DFE071F4E3C20CC7A5A87A771838E539C0E_Adju
 	_returnValue = int3_Equals_mFE5A9DFE071F4E3C20CC7A5A87A771838E539C0E(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 82999
+// Method Definition Index: 83097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t int3_GetHashCode_mF48273D4C11075917B588C21545F2CA6D90DD646 (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1697>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_0 = (*(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mD02F63DD6062C48806CE7B8AD337EDF8A9D4BDF0_inline(L_0, NULL);
@@ -9758,7 +10025,7 @@ IL2CPP_EXTERN_C  int32_t int3_GetHashCode_mF48273D4C11075917B588C21545F2CA6D90DD
 	_returnValue = int3_GetHashCode_mF48273D4C11075917B588C21545F2CA6D90DD646_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83000
+// Method Definition Index: 83098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int3_ToString_m70740B4687BAFADC7435467E2B8F8CF1B87C9D6F (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9767,8 +10034,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int3_ToString_m70740B4687BAFADC7435
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0245A598901314C98F3EE8F1FABA26B281081D8E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1705>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
@@ -9791,7 +10058,7 @@ IL2CPP_EXTERN_C  String_t* int3_ToString_m70740B4687BAFADC7435467E2B8F8CF1B87C9D
 	_returnValue = int3_ToString_m70740B4687BAFADC7435467E2B8F8CF1B87C9D6F_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83001
+// Method Definition Index: 83099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int3_ToString_m6682052B0363A5BB0FAE970043D20EA79B53BA8A (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9800,8 +10067,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int3_ToString_m6682052B0363A5BB0FAE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0245A598901314C98F3EE8F1FABA26B281081D8E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1715>
 		int32_t* L_0 = (int32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -9846,51 +10113,59 @@ IL2CPP_EXTERN_C  String_t* int3_ToString_m6682052B0363A5BB0FAE970043D20EA79B53BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83002
+// Method Definition Index: 83100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_z, int32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:44>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:45>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:46>
 		int32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:47>
 		int32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 83003
+// Method Definition Index: 83101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void int4__ctor_mF6E1269258166F8CBEE0BAC9E8F9C4BCA49511D0 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:207>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:208>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_v;
 		float L_4 = L_3.___y;
 		int32_t L_5 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:209>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___0_v;
 		float L_7 = L_6.___z;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_7,NULL));
 		__this->___z = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:210>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = ___0_v;
 		float L_10 = L_9.___w;
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_10,NULL));
 		__this->___w = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:211>
 		return;
 	}
 }
-// Method Definition Index: 83004
+// Method Definition Index: 83102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 int4_op_Explicit_m1225B871D6D7AE38FB9A5D3B0CD599C717E29553 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:276>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -9898,11 +10173,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB9
 		return L_1;
 	}
 }
-// Method Definition Index: 83005
+// Method Definition Index: 83103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int4_get_xy_m55CA71CA632C0B58285AB89B7B8BCF70FB709A75 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3640>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = __this->___y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -9911,11 +10186,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_2;
 	}
 }
-// Method Definition Index: 83006
+// Method Definition Index: 83104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int4_get_xw_m0CED65D9061BC21BEBA174863F86AFE0D43854FE (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3662>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = __this->___w;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -9924,11 +10199,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_2;
 	}
 }
-// Method Definition Index: 83007
+// Method Definition Index: 83105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int4_get_zw_m7288B21BD8FA4C46D19EA83E9D9EAB8745D307B2 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3746>
 		int32_t L_0 = __this->___z;
 		int32_t L_1 = __this->___w;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -9937,26 +10212,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768
 		return L_2;
 	}
 }
-// Method Definition Index: 83008
+// Method Definition Index: 83106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t int4_get_Item_m7AA32CE239AA982F45FB40F18696D992F8E57834 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3799>
 		V_0 = __this;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3804>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* L_0 = V_0;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90*,intptr_t,false,false>(L_0,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3804>
 		int32_t L_2 = ___0_index;
 		intptr_t L_3 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_2,NULL));
 		int32_t L_4 = *(((int32_t*)((intptr_t)il2cpp_codegen_add((intptr_t)L_1, ((intptr_t)il2cpp_codegen_multiply(L_3, 4))))));
 		return L_4;
 	}
 }
-// Method Definition Index: 83009
+// Method Definition Index: 83107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int4_Equals_mC20BE3EC0BEE0295B8E58F358CE9DDB5850ABEC9 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3820>
 		int32_t L_0 = __this->___x;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -10003,13 +10280,13 @@ IL2CPP_EXTERN_C  bool int4_Equals_mC20BE3EC0BEE0295B8E58F358CE9DDB5850ABEC9_Adju
 	_returnValue = int4_Equals_mC20BE3EC0BEE0295B8E58F358CE9DDB5850ABEC9_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 83010
+// Method Definition Index: 83108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool int4_Equals_mB6BB6C8E92180C54E6B782AD52C5BAC7464CFD46 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3825>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90_il2cpp_TypeInfo_var)))
 		{
@@ -10038,11 +10315,11 @@ IL2CPP_EXTERN_C  bool int4_Equals_mB6BB6C8E92180C54E6B782AD52C5BAC7464CFD46_Adju
 	_returnValue = int4_Equals_mB6BB6C8E92180C54E6B782AD52C5BAC7464CFD46(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 83011
+// Method Definition Index: 83109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t int4_GetHashCode_mF9660748FD3154266D87DB75C5A04E47DE948D84 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3831>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = (*(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m422B16AEC34CAEC1B7BFAC10DA060E64931D0101_inline(L_0, NULL);
@@ -10057,7 +10334,7 @@ IL2CPP_EXTERN_C  int32_t int4_GetHashCode_mF9660748FD3154266D87DB75C5A04E47DE948
 	_returnValue = int4_GetHashCode_mF9660748FD3154266D87DB75C5A04E47DE948D84_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83012
+// Method Definition Index: 83110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int4_ToString_m6F8B113B467C31DC04F51D26BF2E67D6822D0C7B (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10067,8 +10344,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int4_ToString_m6F8B113B467C31DC04F5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1A3E5FB6190816CC196322B8E72BE4E64C6811E6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3839>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		int32_t L_2 = __this->___x;
@@ -10111,7 +10388,7 @@ IL2CPP_EXTERN_C  String_t* int4_ToString_m6F8B113B467C31DC04F51D26BF2E67D6822D0C
 	_returnValue = int4_ToString_m6F8B113B467C31DC04F51D26BF2E67D6822D0C7B_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83013
+// Method Definition Index: 83111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int4_ToString_m779293FEF7E717848C3F7D2971A1D50F7E4A1725 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10121,8 +10398,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* int4_ToString_m779293FEF7E717848C3F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1A3E5FB6190816CC196322B8E72BE4E64C6811E6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3849>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		int32_t* L_2 = (int32_t*)(&__this->___x);
@@ -10189,49 +10466,55 @@ IL2CPP_EXTERN_C  String_t* int4_ToString_m779293FEF7E717848C3F7D2971A1D50F7E4A17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83014
+// Method Definition Index: 83112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_1 = ___0_x;
 		L_0->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_3 = ___1_y;
 		L_2->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_4 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_5 = ___2_z;
 		L_4->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_6 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_7 = ___3_w;
 		L_6->___w = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		return;
 	}
 }
-// Method Definition Index: 83015
+// Method Definition Index: 83113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:34>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
 		__this->___value = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 83016
+// Method Definition Index: 83114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_EulerXYZ_mB575CCCCC819A01022B4FBA86B6592B3AB3EF819 (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:117>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline((0.5f), L_0, NULL);
 		math_sincos_m6565300F3719A21129D60B0108D4CE3C791AE338_inline(L_1, (&V_0), (&V_1), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:118>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
 		L_2 = float3_get_xyz_m6536A2F8CD3AFE80DE84C5D33C1987D0E83992F8_inline((&V_0), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = V_1;
@@ -10271,11 +10554,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABC
 		return L_21;
 	}
 }
-// Method Definition Index: 83017
+// Method Definition Index: 83115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_EulerXYZ_m3D40217CC29BF712F19D4953083479112DADA83A (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:242>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float L_2 = ___2_z;
@@ -10286,11 +10569,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABC
 		return L_4;
 	}
 }
-// Method Definition Index: 83018
+// Method Definition Index: 83116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool quaternion_Equals_m76A30472ADEE2172211A45884866303FEA683E23 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:428>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_1 = L_0->___x;
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_2 = ___0_x;
@@ -10345,13 +10628,13 @@ IL2CPP_EXTERN_C  bool quaternion_Equals_m76A30472ADEE2172211A45884866303FEA683E2
 	_returnValue = quaternion_Equals_m76A30472ADEE2172211A45884866303FEA683E23_inline(_thisAdjusted, ___0_x, method);
 	return _returnValue;
 }
-// Method Definition Index: 83019
+// Method Definition Index: 83117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool quaternion_Equals_m49A157BEC8D48F3D82E72F1D0099916366018428 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, RuntimeObject* ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:434>
 		RuntimeObject* L_0 = ___0_x;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var)))
 		{
@@ -10380,11 +10663,11 @@ IL2CPP_EXTERN_C  bool quaternion_Equals_m49A157BEC8D48F3D82E72F1D009991636601842
 	_returnValue = quaternion_Equals_m49A157BEC8D48F3D82E72F1D0099916366018428_inline(_thisAdjusted, ___0_x, method);
 	return _returnValue;
 }
-// Method Definition Index: 83020
+// Method Definition Index: 83118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t quaternion_GetHashCode_m1EC7F7E4DC2ABA6DA97AC07B462AD790F30CC8C6 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:439>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = (*(quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m4FD2D1CB5648839A9804CE5726CEA5715C1ECD59_inline(L_0, NULL);
@@ -10399,7 +10682,7 @@ IL2CPP_EXTERN_C  int32_t quaternion_GetHashCode_m1EC7F7E4DC2ABA6DA97AC07B462AD79
 	_returnValue = quaternion_GetHashCode_m1EC7F7E4DC2ABA6DA97AC07B462AD790F30CC8C6_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83021
+// Method Definition Index: 83119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m51FF0057F61251AB0B579EC468CC38BA5EB5FC15 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10409,8 +10692,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m51FF0057F61251
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB053C5834963E3619E9D2CE282B5B20239AF72CB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:446>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
@@ -10457,7 +10740,7 @@ IL2CPP_EXTERN_C  String_t* quaternion_ToString_m51FF0057F61251AB0B579EC468CC38BA
 	_returnValue = quaternion_ToString_m51FF0057F61251AB0B579EC468CC38BA5EB5FC15_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83022
+// Method Definition Index: 83120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m089F73E3C2F9060B1AE6CDFFC1589312341881B4 (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10467,8 +10750,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m089F73E3C2F906
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB053C5834963E3619E9D2CE282B5B20239AF72CB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:456>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
@@ -10523,11 +10806,11 @@ IL2CPP_EXTERN_C  String_t* quaternion_ToString_m089F73E3C2F9060B1AE6CDFFC1589312
 	_returnValue = quaternion_ToString_m089F73E3C2F9060B1AE6CDFFC1589312341881B4_inline(_thisAdjusted, ___0_format, ___1_formatProvider, method);
 	return _returnValue;
 }
-// Method Definition Index: 83023
+// Method Definition Index: 83121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void quaternion__cctor_m0D1A66F71B972733413DF0F1B29E7460BF3D1547 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:21>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
@@ -10543,27 +10826,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void quaternion__cctor_m0D1A66F71B972733413DF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83024
+// Method Definition Index: 83122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Random__ctor_m7D04F63E843F5339307E401ED6794A892FD5FDE2 (Random_t510268629082DA9D50D7179AD7F09443494BD11D* __this, uint32_t ___0_seed, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:31>
 		uint32_t L_0 = ___0_seed;
 		__this->___state = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:33>
 		uint32_t L_1;
 		L_1 = Random_NextState_m42D68DAB9BF418B8890C0BC7A4009D93CA238C3C_inline(__this, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 83025
+// Method Definition Index: 83123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_NextInt_mE7B9356D707F8813E05677F27A7771D10AAC9A3E (Random_t510268629082DA9D50D7179AD7F09443494BD11D* __this, int32_t ___0_min, int32_t ___1_max, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:222>
 		int32_t L_0 = ___1_max;
 		int32_t L_1 = ___0_min;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_0, L_1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:223>
 		uint32_t L_2;
 		L_2 = Random_NextState_m42D68DAB9BF418B8890C0BC7A4009D93CA238C3C_inline(__this, NULL);
 		uint64_t L_3 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_2,NULL));
@@ -10574,21 +10860,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_NextInt_mE7B9356D707F8813E0567
 		return ((int32_t)il2cpp_codegen_add(L_6, L_7));
 	}
 }
-// Method Definition Index: 83026
+// Method Definition Index: 83124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Random_NextState_m42D68DAB9BF418B8890C0BC7A4009D93CA238C3C (Random_t510268629082DA9D50D7179AD7F09443494BD11D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:681>
 		uint32_t L_0 = __this->___state;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:682>
 		uint32_t L_1 = __this->___state;
 		uint32_t L_2 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_1^((int32_t)((int32_t)L_2<<((int32_t)13)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:683>
 		uint32_t L_3 = __this->___state;
 		uint32_t L_4 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_3^((int32_t)((uint32_t)L_4>>((int32_t)17)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:684>
 		uint32_t L_5 = __this->___state;
 		uint32_t L_6 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_5^((int32_t)((int32_t)L_6<<5))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:685>
 		return L_0;
 	}
 }
@@ -10600,23 +10890,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Random_NextState_m42D68DAB9BF418B889
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83027
+// Method Definition Index: 83125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void uint2__ctor_m86AC9CE09A0324CE1DA1CF82DD7D6F710ECD0281 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:38>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:39>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 83028
+// Method Definition Index: 83126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 uint2_op_Multiply_m472A27BAA6FE7C4E22D8E00E633608D89B1518EC (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_lhs, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:193>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___1_rhs;
@@ -10631,11 +10923,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E0
 		return L_8;
 	}
 }
-// Method Definition Index: 83029
+// Method Definition Index: 83127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 uint2_op_Addition_mC7B2B0569E793FCE7CFDC2B4E26ED5788FFE6D6A (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_lhs, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:215>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___1_rhs;
@@ -10650,11 +10942,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E0
 		return L_8;
 	}
 }
-// Method Definition Index: 83030
+// Method Definition Index: 83128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint2_Equals_mB9660E9CB4D1DB9BABCE390C860EA9B0E1219501 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:829>
 		uint32_t L_0 = __this->___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -10683,13 +10975,13 @@ IL2CPP_EXTERN_C  bool uint2_Equals_mB9660E9CB4D1DB9BABCE390C860EA9B0E1219501_Adj
 	_returnValue = uint2_Equals_mB9660E9CB4D1DB9BABCE390C860EA9B0E1219501_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 83031
+// Method Definition Index: 83129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint2_Equals_m534887D0DB04D6AAE09BBCD5DFED361596D03EE3 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:834>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082_il2cpp_TypeInfo_var)))
 		{
@@ -10718,11 +11010,11 @@ IL2CPP_EXTERN_C  bool uint2_Equals_m534887D0DB04D6AAE09BBCD5DFED361596D03EE3_Adj
 	_returnValue = uint2_Equals_m534887D0DB04D6AAE09BBCD5DFED361596D03EE3(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 83032
+// Method Definition Index: 83130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t uint2_GetHashCode_m702585F7D76F19474E4CC76080314D253424D6DC (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:840>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mF2637235088B000662E1029FA5804DD0E326111B_inline(L_0, NULL);
@@ -10737,7 +11029,7 @@ IL2CPP_EXTERN_C  int32_t uint2_GetHashCode_m702585F7D76F19474E4CC76080314D253424
 	_returnValue = uint2_GetHashCode_m702585F7D76F19474E4CC76080314D253424D6DC_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83033
+// Method Definition Index: 83131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint2_ToString_m8C2E809D5CEACDA33334DBA032C087A626CC126E (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10746,8 +11038,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint2_ToString_m8C2E809D5CEACDA3333
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE368123B559BBC0EC2335D3AF9EC37C25C8B5945);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:848>
 		uint32_t L_0 = __this->___x;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var, &L_1);
@@ -10767,7 +11059,7 @@ IL2CPP_EXTERN_C  String_t* uint2_ToString_m8C2E809D5CEACDA33334DBA032C087A626CC1
 	_returnValue = uint2_ToString_m8C2E809D5CEACDA33334DBA032C087A626CC126E_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83034
+// Method Definition Index: 83132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint2_ToString_m4901AA54111AB4DD975763B6BE8D864D2C7E7463 (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10776,8 +11068,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint2_ToString_m4901AA54111AB4DD975
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE368123B559BBC0EC2335D3AF9EC37C25C8B5945);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:858>
 		uint32_t* L_0 = (uint32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -10817,25 +11109,28 @@ IL2CPP_EXTERN_C  String_t* uint2_ToString_m4901AA54111AB4DD975763B6BE8D864D2C7E7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83035
+// Method Definition Index: 83133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void uint3__ctor_m3ECC7FD260D46510120B932BFC78E7C8D5614692 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:41>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:42>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:43>
 		uint32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 83036
+// Method Definition Index: 83134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_Multiply_mC46336AA5449DA8778AAC794EAA57C0B0109AE9A (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:229>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -10854,11 +11149,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03
 		return L_12;
 	}
 }
-// Method Definition Index: 83037
+// Method Definition Index: 83135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_Addition_m8EB46D5AA5EB773508115914F91240EFA46D39E6 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:251>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -10877,11 +11172,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03
 		return L_12;
 	}
 }
-// Method Definition Index: 83038
+// Method Definition Index: 83136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_BitwiseAnd_m57881981000FB164FD47C8FFE7B44CE93CD70DCF (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:527>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -10897,11 +11192,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03
 		return L_9;
 	}
 }
-// Method Definition Index: 83039
+// Method Definition Index: 83137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_ExclusiveOr_m6D78515303816E9EEE2D284D96FE883E59BB73B4 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:564>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -10920,11 +11215,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03
 		return L_12;
 	}
 }
-// Method Definition Index: 83040
+// Method Definition Index: 83138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint3_Equals_mB2F671E6A98EA996BD1D83F34E9B030120D7A575 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1686>
 		uint32_t L_0 = __this->___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -10962,13 +11257,13 @@ IL2CPP_EXTERN_C  bool uint3_Equals_mB2F671E6A98EA996BD1D83F34E9B030120D7A575_Adj
 	_returnValue = uint3_Equals_mB2F671E6A98EA996BD1D83F34E9B030120D7A575_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 83041
+// Method Definition Index: 83139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint3_Equals_mACE16B1799BB88A351652ABF5A686848AC77BAC5 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1691>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6_il2cpp_TypeInfo_var)))
 		{
@@ -10997,11 +11292,11 @@ IL2CPP_EXTERN_C  bool uint3_Equals_mACE16B1799BB88A351652ABF5A686848AC77BAC5_Adj
 	_returnValue = uint3_Equals_mACE16B1799BB88A351652ABF5A686848AC77BAC5(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 83042
+// Method Definition Index: 83140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t uint3_GetHashCode_mC7CA5931136AE0D629DE33039F391F83326FEFDE (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1697>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mCB16CE57C94533FF1BE82208309A68E5908B6AD8_inline(L_0, NULL);
@@ -11016,7 +11311,7 @@ IL2CPP_EXTERN_C  int32_t uint3_GetHashCode_mC7CA5931136AE0D629DE33039F391F83326F
 	_returnValue = uint3_GetHashCode_mC7CA5931136AE0D629DE33039F391F83326FEFDE_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83043
+// Method Definition Index: 83141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint3_ToString_mEAB28071545C0DA2DA23B54B358E7896BE232006 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11025,8 +11320,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint3_ToString_mEAB28071545C0DA2DA2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFEC52A4F763D4C868968D018DEC2AF8064D4C8E2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1705>
 		uint32_t L_0 = __this->___x;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var, &L_1);
@@ -11049,7 +11344,7 @@ IL2CPP_EXTERN_C  String_t* uint3_ToString_mEAB28071545C0DA2DA23B54B358E7896BE232
 	_returnValue = uint3_ToString_mEAB28071545C0DA2DA23B54B358E7896BE232006_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83044
+// Method Definition Index: 83142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint3_ToString_m1832D48609409C38946847DE74FE63C579C334D3 (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11058,8 +11353,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint3_ToString_m1832D48609409C38946
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFEC52A4F763D4C868968D018DEC2AF8064D4C8E2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1715>
 		uint32_t* L_0 = (uint32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -11104,43 +11399,51 @@ IL2CPP_EXTERN_C  String_t* uint3_ToString_m1832D48609409C38946847DE74FE63C579C33
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 83045
+// Method Definition Index: 83143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:44>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:45>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:46>
 		uint32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:47>
 		uint32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 83046
+// Method Definition Index: 83144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void uint4__ctor_m2EDCD3835ED019A92D89B5750F583BE96001F3FA (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:141>
 		uint32_t L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:142>
 		uint32_t L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:143>
 		uint32_t L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:144>
 		uint32_t L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 83047
+// Method Definition Index: 83145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Implicit_m92F1B1FFFD8366E50DE88A8908F7916BC8FBD40A (uint32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:240>
 		uint32_t L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -11148,11 +11451,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_1;
 	}
 }
-// Method Definition Index: 83048
+// Method Definition Index: 83146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Multiply_mB6E5E9340526D98B7143C3E87D6FE9D7069FF229 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:296>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -11175,11 +11478,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_16;
 	}
 }
-// Method Definition Index: 83049
+// Method Definition Index: 83147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Multiply_mEAD3CAFD6B7D303AE2DBDD7F740B4FBEC2743E21 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:303>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -11198,11 +11501,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_12;
 	}
 }
-// Method Definition Index: 83050
+// Method Definition Index: 83148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Addition_mFC95CD6D79C181A03A4A9AD4EA19DF3DAE57A605 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:318>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -11225,11 +11528,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_16;
 	}
 }
-// Method Definition Index: 83051
+// Method Definition Index: 83149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Addition_m17A12EF70EE41031EF3B6AC67B476FED16CABFE4 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:325>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -11248,11 +11551,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_12;
 	}
 }
-// Method Definition Index: 83052
+// Method Definition Index: 83150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A uint4_op_GreaterThan_m84EAF20D202EC67215BE93846B92F410FF65E60C (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:471>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -11271,11 +11574,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF1719371
 		return L_12;
 	}
 }
-// Method Definition Index: 83053
+// Method Definition Index: 83151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_LeftShift_mFFAD81BEE22B0590A721328A190750CA3CA37FCC (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:522>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -11294,11 +11597,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_12;
 	}
 }
-// Method Definition Index: 83054
+// Method Definition Index: 83152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_RightShift_mED5DA291D8F4748B1618FC0B1E367ADCBEB022AA (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:529>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -11317,11 +11620,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_12;
 	}
 }
-// Method Definition Index: 83055
+// Method Definition Index: 83153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:594>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -11340,11 +11643,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_12;
 	}
 }
-// Method Definition Index: 83056
+// Method Definition Index: 83154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseOr_m56407AD8FEF70C810C88B7AD477E9A1B06BC205E (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:609>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -11367,30 +11670,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC
 		return L_16;
 	}
 }
-// Method Definition Index: 83057
+// Method Definition Index: 83155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void uint4_set_Item_m1555E4EC3DAAB1EEF376D790D935C618C7C71D0A (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, int32_t ___0_index, uint32_t ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t* V_0 = NULL;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3807>
 		uint32_t* L_0 = (uint32_t*)(&__this->___x);
 		V_0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3812>
 		uint32_t* L_1 = V_0;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>(L_1,NULL));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3812>
 		int32_t L_3 = ___0_index;
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_3,NULL));
 		uint32_t L_5 = ___1_value;
 		*(((int32_t*)((intptr_t)il2cpp_codegen_add((intptr_t)L_2, ((intptr_t)il2cpp_codegen_multiply(L_4, 4)))))) = ((int32_t)L_5);
 		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_0 = (uint32_t*)L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3813>
 		return;
 	}
 }
-// Method Definition Index: 83058
+// Method Definition Index: 83156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint4_Equals_mC510D55711901DA42AE406011D4DAA98CD57D71E (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3820>
 		uint32_t L_0 = __this->___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -11437,13 +11743,13 @@ IL2CPP_EXTERN_C  bool uint4_Equals_mC510D55711901DA42AE406011D4DAA98CD57D71E_Adj
 	_returnValue = uint4_Equals_mC510D55711901DA42AE406011D4DAA98CD57D71E_inline(_thisAdjusted, ___0_rhs, method);
 	return _returnValue;
 }
-// Method Definition Index: 83059
+// Method Definition Index: 83157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool uint4_Equals_m51F1FEF3F92878D4597D2F0C28F2C7E7F65BF22A (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, RuntimeObject* ___0_o, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3825>
 		RuntimeObject* L_0 = ___0_o;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E_il2cpp_TypeInfo_var)))
 		{
@@ -11472,11 +11778,11 @@ IL2CPP_EXTERN_C  bool uint4_Equals_m51F1FEF3F92878D4597D2F0C28F2C7E7F65BF22A_Adj
 	_returnValue = uint4_Equals_m51F1FEF3F92878D4597D2F0C28F2C7E7F65BF22A(_thisAdjusted, ___0_o, method);
 	return _returnValue;
 }
-// Method Definition Index: 83060
+// Method Definition Index: 83158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t uint4_GetHashCode_m8383D94A87BEC6DE607DAA5C37B0A258DA508050 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3831>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m5DC20D06328F8913581E597B21D6079BCD0E9DB6_inline(L_0, NULL);
@@ -11491,7 +11797,7 @@ IL2CPP_EXTERN_C  int32_t uint4_GetHashCode_m8383D94A87BEC6DE607DAA5C37B0A258DA50
 	_returnValue = uint4_GetHashCode_m8383D94A87BEC6DE607DAA5C37B0A258DA508050_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83061
+// Method Definition Index: 83159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint4_ToString_mFD379C10C2B05F428F014C00EFC72EAE3D98B562 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11501,8 +11807,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint4_ToString_mFD379C10C2B05F428F0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE134155080D59FDE2A83A55D0BB359039175A4EA);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3839>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		uint32_t L_2 = __this->___x;
@@ -11545,7 +11851,7 @@ IL2CPP_EXTERN_C  String_t* uint4_ToString_mFD379C10C2B05F428F014C00EFC72EAE3D98B
 	_returnValue = uint4_ToString_mFD379C10C2B05F428F014C00EFC72EAE3D98B562_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 83062
+// Method Definition Index: 83160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint4_ToString_m2FDE68CC51CE066FAB4B52F28301CDD04CCC09D0 (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11555,8 +11861,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* uint4_ToString_m2FDE68CC51CE066FAB4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE134155080D59FDE2A83A55D0BB359039175A4EA);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3849>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		uint32_t* L_2 = (uint32_t*)(&__this->___x);
@@ -11618,11 +11924,11 @@ IL2CPP_EXTERN_C  String_t* uint4_ToString_m2FDE68CC51CE066FAB4B52F28301CDD04CCC0
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 82825
+// Method Definition Index: 82923
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B_inline (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:881>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2;
@@ -11631,16 +11937,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA
 		return L_2;
 	}
 }
-// Method Definition Index: 82782
+// Method Definition Index: 82880
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_select_m46A4C4959A85C518A12D88FBB4E3D9E277024D20_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_falseValue, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_trueValue, bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t G_B3_0 = 0;
 	uint32_t G_B5_0 = 0;
 	uint32_t G_B4_0 = 0;
 	uint32_t G_B6_0 = 0;
 	uint32_t G_B6_1 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4231>
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_0 = ___2_test;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -11697,11 +12003,11 @@ IL_002c:
 		return L_12;
 	}
 }
-// Method Definition Index: 82804
+// Method Definition Index: 82902
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_mD00CB7DB26A5CB54592C95DEBD80722875DD0937_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6166>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___0_x;
@@ -11709,11 +12015,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_mD00CB7DB26A5C
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3));
 	}
 }
-// Method Definition Index: 82829
+// Method Definition Index: 82927
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D_inline (uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3878>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint32_t L_2 = ___2_z;
@@ -11724,10 +12030,9 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_4;
 	}
 }
-// Method Definition Index: 82783
+// Method Definition Index: 82881
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_select_m3056BC82C350A470CA62A359006778BB44120048_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_falseValue, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_trueValue, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t G_B3_0 = 0;
 	uint32_t G_B5_0 = 0;
 	uint32_t G_B4_0 = 0;
@@ -11751,6 +12056,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 	uint32_t G_B12_2 = 0;
 	uint32_t G_B12_3 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4253>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___2_test;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -11873,11 +12179,11 @@ IL_0058:
 		return L_24;
 	}
 }
-// Method Definition Index: 82806
+// Method Definition Index: 82904
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_m2E6771A9D91DDB7919E67980F552EC52BC7EE03F_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6178>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___0_x;
@@ -11889,11 +12195,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_m2E6771A9D91DD
 		return ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3)), (int32_t)L_5)), (int32_t)L_7));
 	}
 }
-// Method Definition Index: 82815
+// Method Definition Index: 82913
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_fold_to_uint_m28DE98AF78213520461FC350E5669F3546B23754_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7248>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		uint32_t L_2;
@@ -11907,11 +12213,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA
 		return L_6;
 	}
 }
-// Method Definition Index: 83028
+// Method Definition Index: 83126
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 uint2_op_Multiply_m472A27BAA6FE7C4E22D8E00E633608D89B1518EC_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_lhs, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:193>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___1_rhs;
@@ -11926,45 +12232,49 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA
 		return L_8;
 	}
 }
-// Method Definition Index: 82852
+// Method Definition Index: 82950
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:38>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:39>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82696
+// Method Definition Index: 82794
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_asuint_m7EE4926D1830811EE1F269370C8FCF3B0546D3C1_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:363>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*,intptr_t,false,false>((&___0_x),NULL));
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82878
+// Method Definition Index: 82976
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2x2__ctor_m05885222BFAA058E3D194F774FDDF4E595B3ECAE_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_c0, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_c1, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:39>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:40>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 83029
+// Method Definition Index: 83127
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 uint2_op_Addition_mC7B2B0569E793FCE7CFDC2B4E26ED5788FFE6D6A_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_lhs, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:215>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2 = ___1_rhs;
@@ -11979,67 +12289,76 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA
 		return L_8;
 	}
 }
-// Method Definition Index: 82886
+// Method Definition Index: 82984
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:41>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:42>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:43>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 82887
+// Method Definition Index: 82985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m2E783105BC5DB9B239927AA4E77D6D98AC681B39_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_yz, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:52>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:53>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_yz;
 		float L_2 = L_1.___x;
 		__this->___y = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:54>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___1_yz;
 		float L_4 = L_3.___y;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 82888
+// Method Definition Index: 82986
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_mBFE3ADFC88BDC9BAF63219FDAEC96CD0E1331289_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:63>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:64>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:65>
 		float L_4 = ___1_z;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 82697
+// Method Definition Index: 82795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_asuint_m141BD5078B867A9A45944762484A15B782CA1695_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:375>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float3_t7600B73F092B37F484B12910A5269F30C778D31E*,intptr_t,false,false>((&___0_x),NULL));
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82827
+// Method Definition Index: 82925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline (uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1741>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		uint32_t L_2 = ___2_z;
@@ -12049,11 +12368,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7
 		return L_3;
 	}
 }
-// Method Definition Index: 83036
+// Method Definition Index: 83134
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_Multiply_mC46336AA5449DA8778AAC794EAA57C0B0109AE9A_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:229>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -12072,11 +12391,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7
 		return L_12;
 	}
 }
-// Method Definition Index: 82805
+// Method Definition Index: 82903
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_m223FC32CDFA7A82D9E2D7978CEAA5DB3E5447588_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6172>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___0_x;
@@ -12086,25 +12405,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_csum_m223FC32CDFA7A
 		return ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add((int32_t)L_1, (int32_t)L_3)), (int32_t)L_5));
 	}
 }
-// Method Definition Index: 82917
+// Method Definition Index: 83015
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_m70972C2727DE998AB6473B051E95248AA09F74F2_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_c0, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_c1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_c2, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:42>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:43>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:44>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_c2;
 		__this->___c2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 82918
+// Method Definition Index: 83016
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB3CC7FC2F995420E8_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:62>
 		float L_0 = ___0_m00;
 		float L_1 = ___3_m10;
 		float L_2 = ___6_m20;
@@ -12112,6 +12434,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_3), 0, sizeof(L_3));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_3), L_0, L_1, L_2, NULL);
 		__this->___c0 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:63>
 		float L_4 = ___1_m01;
 		float L_5 = ___4_m11;
 		float L_6 = ___7_m21;
@@ -12119,6 +12442,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_7), 0, sizeof(L_7));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_7), L_4, L_5, L_6, NULL);
 		__this->___c1 = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:64>
 		float L_8 = ___2_m02;
 		float L_9 = ___5_m12;
 		float L_10 = ___8_m22;
@@ -12126,14 +12450,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_11), 0, sizeof(L_11));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_11), L_8, L_9, L_10, NULL);
 		__this->___c2 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 82672
+// Method Definition Index: 82770
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m46671D27F28E322280720CA2A14E6D871F810060_inline (float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:561>
 		float L_0 = ___0_m00;
 		float L_1 = ___1_m01;
 		float L_2 = ___2_m02;
@@ -12149,11 +12474,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F5
 		return L_9;
 	}
 }
-// Method Definition Index: 83037
+// Method Definition Index: 83135
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_Addition_m8EB46D5AA5EB773508115914F91240EFA46D39E6_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:251>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -12172,110 +12497,130 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7
 		return L_12;
 	}
 }
-// Method Definition Index: 82928
+// Method Definition Index: 83026
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:44>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:45>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:46>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:47>
 		float L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 82929
+// Method Definition Index: 83027
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mFC4311C59919A4AAB22EC3C54F17071FB99B8ED8_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float ___1_z, float ___2_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:95>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:96>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:97>
 		float L_4 = ___1_z;
 		__this->___z = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:98>
 		float L_5 = ___2_w;
 		__this->___w = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 82930
+// Method Definition Index: 83028
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m0DF1A218C82F145F15B1AC54C6AF4F22B8E7F541_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_xy, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_zw, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:107>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_xy;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:108>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_xy;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:109>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___1_zw;
 		float L_5 = L_4.___x;
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:110>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___1_zw;
 		float L_7 = L_6.___y;
 		__this->___w = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 82931
+// Method Definition Index: 83029
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:119>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:120>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_xyz;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:121>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_xyz;
 		float L_5 = L_4.___z;
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:122>
 		float L_6 = ___1_w;
 		__this->___w = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:123>
 		return;
 	}
 }
-// Method Definition Index: 82932
+// Method Definition Index: 83030
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mB47AC969301DDDCD2166857FD7D41CFC3EDF4DC6_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:141>
 		float L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:142>
 		float L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:143>
 		float L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:144>
 		float L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 82698
+// Method Definition Index: 82796
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:387>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float4_t545A994996126766890C1F28B43EA823F2410190*,intptr_t,false,false>((&___0_x),NULL));
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 83048
+// Method Definition Index: 83146
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Multiply_mB6E5E9340526D98B7143C3E87D6FE9D7069FF229_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:296>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -12298,10 +12643,9 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_16;
 	}
 }
-// Method Definition Index: 82683
+// Method Definition Index: 82781
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_select_shuffle_component_m6B9D873D0F044C8B064A02EA2D058590951683EE_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, uint8_t ___2_component, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		uint8_t L_0 = ___2_component;
 		switch (L_0)
@@ -12346,6 +12690,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_select_shuffle_compone
 
 IL_0028:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4031>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_a;
 		float L_2 = L_1.___x;
 		return L_2;
@@ -12353,6 +12698,7 @@ IL_0028:
 
 IL_002f:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4033>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_a;
 		float L_4 = L_3.___y;
 		return L_4;
@@ -12360,6 +12706,7 @@ IL_002f:
 
 IL_0036:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4035>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_5 = ___0_a;
 		float L_6 = L_5.___z;
 		return L_6;
@@ -12367,6 +12714,7 @@ IL_0036:
 
 IL_003d:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4037>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_7 = ___0_a;
 		float L_8 = L_7.___w;
 		return L_8;
@@ -12374,6 +12722,7 @@ IL_003d:
 
 IL_0044:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4039>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = ___1_b;
 		float L_10 = L_9.___x;
 		return L_10;
@@ -12381,6 +12730,7 @@ IL_0044:
 
 IL_004b:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4041>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_11 = ___1_b;
 		float L_12 = L_11.___y;
 		return L_12;
@@ -12388,6 +12738,7 @@ IL_004b:
 
 IL_0052:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4043>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_13 = ___1_b;
 		float L_14 = L_13.___z;
 		return L_14;
@@ -12395,6 +12746,7 @@ IL_0052:
 
 IL_0059:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4045>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_15 = ___1_b;
 		float L_16 = L_15.___w;
 		return L_16;
@@ -12402,6 +12754,7 @@ IL_0059:
 
 IL_0060:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4047>
 		Il2CppFakeBox<uint8_t> L_17(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ShuffleComponent_tB0EF141018C1F90F97826DC4FE4BE4E9C4D6F080_il2cpp_TypeInfo_var)), ___2_component);
 		String_t* L_18;
 		L_18 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_17), NULL);
@@ -12412,11 +12765,11 @@ IL_0060:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_20, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&math_select_shuffle_component_m6B9D873D0F044C8B064A02EA2D058590951683EE_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 82676
+// Method Definition Index: 82774
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m44A0A01625A8A85F3AB810F54AE81A3EAB3D00CF_inline (float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3825>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float L_2 = ___2_z;
@@ -12427,27 +12780,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82962
+// Method Definition Index: 83060
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_mAF0F440319ED9DFB1A95CC6277C7923594EEF1A5_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_c0, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_c1, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_c2, float4_t545A994996126766890C1F28B43EA823F2410190 ___3_c3, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:45>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:46>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:47>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___2_c2;
 		__this->___c2 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:48>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___3_c3;
 		__this->___c3 = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 82937
+// Method Definition Index: 83035
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_mAA4690B34DDCC53BBF039B82BFF732BA1FB3764B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:337>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -12466,11 +12823,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_12;
 	}
 }
-// Method Definition Index: 82938
+// Method Definition Index: 83036
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:352>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -12493,11 +12850,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 82950
+// Method Definition Index: 83048
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3008>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -12507,11 +12864,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82812
+// Method Definition Index: 82910
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_movelh_m679BB78F72B35B5215DF0AF81621BE204A3D76B8_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7216>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_b;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -12519,11 +12876,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_2;
 	}
 }
-// Method Definition Index: 82813
+// Method Definition Index: 82911
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_movehl_m74EFBA24BD22EAB4A29C2F4674141F475908B97B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7229>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___1_b;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_a;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -12531,11 +12888,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_2;
 	}
 }
-// Method Definition Index: 82682
+// Method Definition Index: 82780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_shuffle_m734A20EA197ED431DD720631A038B1C79A27370B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_left, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_right, uint8_t ___2_x, uint8_t ___3_y, uint8_t ___4_z, uint8_t ___5_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:4018>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_left;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_right;
 		uint8_t L_2 = ___2_x;
@@ -12561,11 +12918,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 82936
+// Method Definition Index: 83034
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:330>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -12588,11 +12945,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 82939
+// Method Definition Index: 83037
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Subtraction_mA4AD6B9D1FD4221A5307D6413A8AE4EEC5BBDCDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:374>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -12615,11 +12972,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 82680
+// Method Definition Index: 82778
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_m77002BAC4D5BD65F8044E508898F03411C3EB3A7_inline (float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3882>
 		float L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -12627,11 +12984,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_1;
 	}
 }
-// Method Definition Index: 82940
+// Method Definition Index: 83038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Division_m2FBFF60FBDA02A802E54DB5CEA71228EF7C5B5F7_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:396>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -12654,11 +13011,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 83050
+// Method Definition Index: 83148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Addition_mFC95CD6D79C181A03A4A9AD4EA19DF3DAE57A605_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:318>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -12681,53 +13038,55 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_16;
 	}
 }
-// Method Definition Index: 82979
+// Method Definition Index: 83077
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:38>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:39>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82692
+// Method Definition Index: 82790
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 math_asuint_mDC203ADBA03E4CB052327F5C23C9B4BFFB48A359_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:315>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int2_tB123E869131C6102341F8F9AA01726E0E7C2768D*,intptr_t,false,false>((&___0_x),NULL));
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82693
+// Method Definition Index: 82791
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 math_asuint_m63C4692691A0C4B8848B437F6B75A8B0EEE7A85D_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:327>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5*,intptr_t,false,false>((&___0_x),NULL));
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82694
+// Method Definition Index: 82792
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mDDF9DB2868A8F040B52D73CAFB5767636DE17377_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:339>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90*,intptr_t,false,false>((&___0_x),NULL));
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82735
+// Method Definition Index: 82833
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1870>
 		double L_0 = ___0_x;
 		uint64_t L_1;
 		L_1 = math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240_inline(L_0, NULL);
@@ -12736,11 +13095,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382
 		return L_2;
 	}
 }
-// Method Definition Index: 83055
+// Method Definition Index: 83153
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:594>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -12759,11 +13118,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 83052
+// Method Definition Index: 83150
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A uint4_op_GreaterThan_m84EAF20D202EC67215BE93846B92F410FF65E60C_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:471>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -12793,11 +13152,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F76
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
-// Method Definition Index: 82709
+// Method Definition Index: 82807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:930>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -12836,11 +13195,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsNaN_mF2BC6D1FD48131
 		return (bool)((((int64_t)((int64_t)(L_1&((int64_t)(std::numeric_limits<int64_t>::max)())))) > ((int64_t)((int64_t)9218868437227405312LL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 82713
+// Method Definition Index: 82811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_min_m0FE602D1D067A088CD976F627157B646C58C4324_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:959>
 		double L_0 = ___1_y;
 		bool L_1;
 		L_1 = Double_IsNaN_mF2BC6D1FD4813179B2CAE58D29770E42830D0883_inline(L_0, NULL);
@@ -12868,23 +13227,25 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82843
+// Method Definition Index: 82941
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void double2__ctor_m487A8F3AC9F7351E0245C42A4F1C30A8E81D3DCC_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:38>
 		double L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:39>
 		double L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 82715
+// Method Definition Index: 82813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:988>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -12903,11 +13264,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82719
+// Method Definition Index: 82817
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1062>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -12935,11 +13296,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82897
+// Method Definition Index: 82995
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:305>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -12958,11 +13319,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 82895
+// Method Definition Index: 82993
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline (float ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:275>
 		float L_0 = ___0_lhs;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -12978,11 +13339,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 82896
+// Method Definition Index: 82994
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:283>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -13001,11 +13362,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 82706
+// Method Definition Index: 82804
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:856>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -13024,11 +13385,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82707
+// Method Definition Index: 82805
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_min_m57533CB76CEB129BCA055B6AA27016A72F5A39D9_inline (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:885>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		if ((!(((uint32_t)L_0) >= ((uint32_t)L_1))))
@@ -13047,11 +13408,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82717
+// Method Definition Index: 82815
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_max_mF1AFEAA317F96FB02E4F67A7DFABCE010319F114_inline (uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1017>
 		uint32_t L_0 = ___0_x;
 		uint32_t L_1 = ___1_y;
 		if ((!(((uint32_t)L_0) <= ((uint32_t)L_1))))
@@ -13070,11 +13431,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 82712
+// Method Definition Index: 82810
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_min_mEEE8B29192679773991D96E6849AB22D43ACF4F3_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:951>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -13105,11 +13466,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_20;
 	}
 }
-// Method Definition Index: 82722
+// Method Definition Index: 82820
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_max_m48566843BFF427BC535E1559DF0B06E93D43DA3A_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1083>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -13140,11 +13501,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_20;
 	}
 }
-// Method Definition Index: 82723
+// Method Definition Index: 82821
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_max_mF58F6ED9043E325EE6954C4211C54A9932AFE761_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1091>
 		double L_0 = ___1_y;
 		bool L_1;
 		L_1 = Double_IsNaN_mF2BC6D1FD4813179B2CAE58D29770E42830D0883_inline(L_0, NULL);
@@ -13172,31 +13533,31 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 82695
+// Method Definition Index: 82793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:351>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_x),NULL));
 		int32_t L_1 = ((int32_t)*(((uint32_t*)L_0)));
 		return L_1;
 	}
 }
-// Method Definition Index: 82700
+// Method Definition Index: 82798
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:483>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>((&___0_x),NULL));
 		float L_1 = *(((float*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 83038
+// Method Definition Index: 83136
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_BitwiseAnd_m57881981000FB164FD47C8FFE7B44CE93CD70DCF_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:527>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -13212,47 +13573,47 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7
 		return L_9;
 	}
 }
-// Method Definition Index: 82701
+// Method Definition Index: 82799
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_asfloat_mCBFCBAF2C2875FBB895074CB5F487AB8CB6D1844_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:507>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*,intptr_t,false,false>((&___0_x),NULL));
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = (*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82702
+// Method Definition Index: 82800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:519>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*,intptr_t,false,false>((&___0_x),NULL));
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 82699
+// Method Definition Index: 82797
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:423>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>((&___0_x),NULL));
 		int64_t L_1 = *(((int64_t*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 82703
+// Method Definition Index: 82801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_asdouble_mC5FC17B5AC6B7499B8F4A41452ED96FE42CD47FE_inline (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:564>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>((&___0_x),NULL));
 		double L_1 = *(((double*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 82740
+// Method Definition Index: 82838
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD1B1C8CCFF5028516403A5D04_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13262,8 +13623,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2111>
 		float L_0 = ___0_x;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -13273,7 +13634,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_atan_m8EB431B6CE1C3CCD
 		return L_3;
 	}
 }
-// Method Definition Index: 82743
+// Method Definition Index: 82841
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117C6F16968FFD9C180BDCE977_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13283,8 +13644,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2219>
 		float L_0 = ___0_x;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -13294,7 +13655,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_cos_m1C1646929703A1117
 		return L_3;
 	}
 }
-// Method Definition Index: 82746
+// Method Definition Index: 82844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE70C18C13B6AB9349EC9085C_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13304,8 +13665,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2369>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -13316,11 +13677,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sin_mB183FA89F7F2A28BE
 		return L_4;
 	}
 }
-// Method Definition Index: 82869
+// Method Definition Index: 82967
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Division_m2DE269E0AA1369E6B9CE37CE7D96EBB1097FF06E_inline (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:303>
 		float L_0 = ___0_lhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -13333,7 +13694,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 82756
+// Method Definition Index: 82854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13343,8 +13704,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3383>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -13355,11 +13716,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		return L_4;
 	}
 }
-// Method Definition Index: 82736
+// Method Definition Index: 82834
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1961>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -13371,22 +13732,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 82758
+// Method Definition Index: 82856
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_rsqrt_m869749B207460D31E707E1C52BF9E3579291D903_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3433>
 		float L_0 = ___0_x;
 		float L_1;
 		L_1 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_0, NULL);
 		return ((float)((1.0f)/L_1));
 	}
 }
-// Method Definition Index: 82862
+// Method Definition Index: 82960
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m0D5759DD1EB5A83DEFE04FE7033DFED6ACE24965_inline (float ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:237>
 		float L_0 = ___0_lhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -13399,11 +13760,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 82737
+// Method Definition Index: 82835
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1968>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -13419,11 +13780,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E64
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 82861
+// Method Definition Index: 82959
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:230>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -13436,11 +13797,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 82784
+// Method Definition Index: 82882
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 math_select_m6A8B2ADE5118FB0C761F81C62362202E04A75B6C_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_falseValue, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4287>
 		bool L_0 = ___2_test;
 		if (L_0)
 		{
@@ -13458,11 +13819,11 @@ IL_0005:
 		return L_2;
 	}
 }
-// Method Definition Index: 82738
+// Method Definition Index: 82836
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4538985CEA900A6D633E6ED4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1975>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_y;
@@ -13482,11 +13843,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m6582DCC0F8C0883A4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 82739
+// Method Definition Index: 82837
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA14F5ABB9561B64981E205319_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1990>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_y;
@@ -13498,7 +13859,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA
 		return ((double)il2cpp_codegen_add(((double)il2cpp_codegen_multiply(L_1, L_3)), ((double)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 82757
+// Method Definition Index: 82855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D5EDFE9ACDD5A73C52A7B26E3B_inline (double ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13508,8 +13869,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3408>
 		double L_0 = ___0_x;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_1;
@@ -13517,11 +13878,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D
 		return L_1;
 	}
 }
-// Method Definition Index: 82866
+// Method Definition Index: 82964
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:267>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -13536,11 +13897,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_8;
 	}
 }
-// Method Definition Index: 82762
+// Method Definition Index: 82860
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA796A7AE60037E20FD5884A47DE9A_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3613>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -13550,11 +13911,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA79
 		return L_3;
 	}
 }
-// Method Definition Index: 82763
+// Method Definition Index: 82861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3619>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -13564,11 +13925,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7
 		return L_3;
 	}
 }
-// Method Definition Index: 82846
+// Method Definition Index: 82944
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 double2_op_Subtraction_m67502A42893C82380E2D7EBA93BBA38608EE165C_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_lhs, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:267>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_lhs;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_rhs;
@@ -13583,11 +13944,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B8011
 		return L_8;
 	}
 }
-// Method Definition Index: 82765
+// Method Definition Index: 82863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B625DC89A4DD620711F8D5D07F23_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3638>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_x;
 		double L_2;
@@ -13597,11 +13958,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B
 		return L_3;
 	}
 }
-// Method Definition Index: 82768
+// Method Definition Index: 82866
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3669>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -13609,11 +13970,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79
 		return L_2;
 	}
 }
-// Method Definition Index: 82769
+// Method Definition Index: 82867
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_mD6AF5947E2018BD68FC0329C571E26B0C90FE0F8_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3675>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_x;
 		float L_2;
@@ -13621,11 +13982,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_mD6AF5947E201
 		return L_2;
 	}
 }
-// Method Definition Index: 82907
+// Method Definition Index: 83005
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1403>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -13635,11 +13996,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82893
+// Method Definition Index: 82991
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:261>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -13658,39 +14019,45 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 83027
+// Method Definition Index: 83125
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint2__ctor_m86AC9CE09A0324CE1DA1CF82DD7D6F710ECD0281_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, uint32_t ___0_x, uint32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:38>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:39>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 83045
+// Method Definition Index: 83143
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:44>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:45>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:46>
 		uint32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:47>
 		uint32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 82747
+// Method Definition Index: 82845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_sin_mBB07ED5E3CAECAD19607DB0BE7759034981E7001_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2381>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -13709,11 +14076,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 82744
+// Method Definition Index: 82842
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cos_mF1FD9C4CB84D372B61492B9A185CE6ACED80675F_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2231>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float L_2;
@@ -13732,30 +14099,32 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 82787
+// Method Definition Index: 82885
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_countbits_m32A893C04A384BD79B1D61983453C832408A7F38_inline (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5012>
 		uint64_t L_0 = ___0_x;
 		uint64_t L_1 = ___0_x;
 		___0_x = ((int64_t)il2cpp_codegen_subtract((int64_t)L_0, ((int64_t)(((int64_t)((uint64_t)L_1>>1))&((int64_t)6148914691236517205LL)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5013>
 		uint64_t L_2 = ___0_x;
 		uint64_t L_3 = ___0_x;
 		___0_x = ((int64_t)il2cpp_codegen_add(((int64_t)((int64_t)L_2&((int64_t)3689348814741910323LL))), ((int64_t)(((int64_t)((uint64_t)L_3>>2))&((int64_t)3689348814741910323LL)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5014>
 		uint64_t L_4 = ___0_x;
 		uint64_t L_5 = ___0_x;
 		int32_t L_6 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)((uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)(((int64_t)il2cpp_codegen_add((int64_t)L_4, ((int64_t)((uint64_t)L_5>>4))))&((int64_t)1085102592571150095LL))), ((int64_t)72340172838076673LL)))>>((int32_t)56))),NULL));
 		return L_6;
 	}
 }
-// Method Definition Index: 82790
+// Method Definition Index: 82888
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5055>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -13763,32 +14132,37 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E85
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5056>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5058>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5059>
 		uint32_t L_1 = ___0_x;
 		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_1,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_2));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5060>
 		double* L_3 = (double*)(&(&V_0)->___doubleValue);
 		double* L_4 = L_3;
 		double L_5 = *(L_4);
 		*(L_4) = ((double)il2cpp_codegen_subtract(L_5, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5061>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_6 = V_0;
 		int64_t L_7 = L_6.___longValue;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)1054), L_8));
 	}
 }
-// Method Definition Index: 82793
+// Method Definition Index: 82891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC4DE0F7ACB372307134237D52DA9_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5176>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -13796,34 +14170,39 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5177>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5179>
 		uint32_t L_1 = ___0_x;
 		uint32_t L_2 = ___0_x;
 		uint64_t L_3 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_2,NULL));
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((-((int64_t)L_3))),NULL));
 		___0_x = ((int32_t)((int32_t)L_1&(int32_t)L_4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5181>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5182>
 		uint32_t L_5 = ___0_x;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_5,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5183>
 		double* L_7 = (double*)(&(&V_0)->___doubleValue);
 		double* L_8 = L_7;
 		double L_9 = *(L_8);
 		*(L_8) = ((double)il2cpp_codegen_subtract(L_9, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5184>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_10 = V_0;
 		int64_t L_11 = L_10.___longValue;
 		int32_t L_12 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_11>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(L_12, ((int32_t)1023)));
 	}
 }
-// Method Definition Index: 82795
+// Method Definition Index: 82893
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FEA1C426B8F9EB357D6CC1B3B9555_inline (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	uint32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -13832,6 +14211,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FE
 	uint32_t G_B5_0 = 0;
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5252>
 		uint64_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -13839,17 +14219,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_mF6C8DD435C1FE
 		}
 	}
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5253>
 		return ((int32_t)64);
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5255>
 		uint64_t L_1 = ___0_x;
 		uint64_t L_2 = ___0_x;
 		___0_x = ((int64_t)((int64_t)L_1&((-((int64_t)L_2)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5256>
 		uint64_t L_3 = ___0_x;
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,uint64_t,int64_t,false,false>(L_3,NULL));
 		V_0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5258>
 		uint32_t L_5 = V_0;
 		if (L_5)
 		{
@@ -13872,6 +14256,7 @@ IL_0019:
 IL_001a:
 	{
 		V_1 = G_B5_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5259>
 		uint32_t L_9 = V_0;
 		if (L_9)
 		{
@@ -13891,14 +14276,18 @@ IL_0025:
 IL_002a:
 	{
 		V_2 = G_B8_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5262>
 		(&V_3)->___doubleValue = (0.0);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5263>
 		uint32_t L_10 = V_1;
 		uint64_t L_11 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_10,NULL));
 		(&V_3)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_11));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5264>
 		double* L_12 = (double*)(&(&V_3)->___doubleValue);
 		double* L_13 = L_12;
 		double L_14 = *(L_13);
 		*(L_13) = ((double)il2cpp_codegen_subtract(L_14, (4503599627370496.0)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5265>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_15 = V_3;
 		int64_t L_16 = L_15.___longValue;
 		int32_t L_17 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_16>>((int32_t)52))),NULL));
@@ -13906,11 +14295,11 @@ IL_002a:
 		return ((int32_t)il2cpp_codegen_subtract(L_17, L_18));
 	}
 }
-// Method Definition Index: 82984
+// Method Definition Index: 83082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Subtraction_m3B43ABAA7A2E3612D9A88D7C79DB296D18ECA853_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:244>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_rhs;
@@ -13923,11 +14312,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01
 		return L_6;
 	}
 }
-// Method Definition Index: 82987
+// Method Definition Index: 83085
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_RightShift_m46F378FB34780AB20A2682BF1B94A355BBB3E4C7_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:426>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_x;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -13940,11 +14329,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01
 		return L_6;
 	}
 }
-// Method Definition Index: 82988
+// Method Definition Index: 83086
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_BitwiseOr_m8C5B7F017C376955292B8FB0F9E0A5456060AD07_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:506>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_rhs;
@@ -13959,11 +14348,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01
 		return L_8;
 	}
 }
-// Method Definition Index: 82983
+// Method Definition Index: 83081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01726E0E7C2768D int2_op_Addition_m43A794723F6EEBEA0A49B072693FF846167C25F7_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_lhs, int32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:222>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_lhs;
 		int32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_rhs;
@@ -13976,11 +14365,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int2_tB123E869131C6102341F8F9AA01
 		return L_6;
 	}
 }
-// Method Definition Index: 82781
+// Method Definition Index: 82879
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_select_mED0B241C12084CE6A281C094820E7FCF0233448C_inline (uint32_t ___0_falseValue, uint32_t ___1_trueValue, bool ___2_test, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4195>
 		bool L_0 = ___2_test;
 		if (L_0)
 		{
@@ -13998,11 +14387,11 @@ IL_0005:
 		return L_2;
 	}
 }
-// Method Definition Index: 83051
+// Method Definition Index: 83149
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Addition_m17A12EF70EE41031EF3B6AC67B476FED16CABFE4_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:325>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -14021,11 +14410,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 83049
+// Method Definition Index: 83147
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_Multiply_mEAD3CAFD6B7D303AE2DBDD7F740B4FBEC2743E21_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:303>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -14044,11 +14433,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 83053
+// Method Definition Index: 83151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_LeftShift_mFFAD81BEE22B0590A721328A190750CA3CA37FCC_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:522>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -14067,11 +14456,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 83054
+// Method Definition Index: 83152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_RightShift_mED5DA291D8F4748B1618FC0B1E367ADCBEB022AA_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:529>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_x;
 		uint32_t L_1 = L_0.___x;
 		int32_t L_2 = ___1_n;
@@ -14090,11 +14479,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 83056
+// Method Definition Index: 83154
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseOr_m56407AD8FEF70C810C88B7AD477E9A1B06BC205E_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:609>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2 = ___1_rhs;
@@ -14117,11 +14506,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_16;
 	}
 }
-// Method Definition Index: 82796
+// Method Definition Index: 82894
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_rol_mD0D4C9250983DBDBECAA6E860B1086091570E951_inline (uint32_t ___0_x, int32_t ___1_n, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5404>
 		uint32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_n;
 		uint32_t L_2 = ___0_x;
@@ -14129,17 +14518,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_rol_mD0D4C9250983DB
 		return ((int32_t)(((int32_t)((int32_t)L_0<<((int32_t)(L_1&((int32_t)31)))))|((int32_t)((uint32_t)L_2>>((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)32), L_3))&((int32_t)31)))))));
 	}
 }
-// Method Definition Index: 82814
+// Method Definition Index: 82912
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_fold_to_uint_m791A0CA568994E2C73C2D695F615306AB1AF3E98_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7242>
 		int64_t L_0 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		(&V_0)->___longValue = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7243>
 		double L_1 = ___0_x;
 		(&V_0)->___doubleValue = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:7244>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_2 = V_0;
 		int64_t L_3 = L_2.___longValue;
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)(L_3>>((int32_t)32))),NULL));
@@ -14149,11 +14540,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_fold_to_uint_m791A0
 		return ((int32_t)((int32_t)L_4^(int32_t)L_7));
 	}
 }
-// Method Definition Index: 82894
+// Method Definition Index: 82992
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:268>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -14169,11 +14560,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 82671
+// Method Definition Index: 82769
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m1469CA8ECD03CDD48578DE5D4D17FFD8CAB17A79_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_c0, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_c1, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___2_c2, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:543>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_c1;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___2_c2;
@@ -14183,11 +14574,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F5
 		return L_3;
 	}
 }
-// Method Definition Index: 82684
+// Method Definition Index: 82782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA math_float4x4_mA1861671629A92ABF85A0304B0A0D9DEABCFA31C_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_c0, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_c1, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_c2, float4_t545A994996126766890C1F28B43EA823F2410190 ___3_c3, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:566>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_c0;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_c1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___2_c2;
@@ -14198,21 +14589,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2
 		return L_4;
 	}
 }
-// Method Definition Index: 83015
+// Method Definition Index: 83113
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m83A4AD6960040C90D6911B0F3AD54CE54DC5AF90_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:34>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
 		__this->___value = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 82949
+// Method Definition Index: 83047
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwww_mA40F84D6B6DF45F05298BC3D63ED696D0DA64D5C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:2945>
 		float L_0 = __this->___w;
 		float L_1 = __this->___w;
 		float L_2 = __this->___w;
@@ -14223,11 +14615,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82943
+// Method Definition Index: 83041
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_xyzx_m9EB69E286C917FC47F6CF3576FC8FCB882296C95_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:818>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -14238,11 +14630,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82948
+// Method Definition Index: 83046
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_wwwx_mB742DAA776D6AEB294105BDA03F6F8ADF411A3FF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:2918>
 		float L_0 = __this->___w;
 		float L_1 = __this->___w;
 		float L_2 = __this->___w;
@@ -14253,11 +14645,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82944
+// Method Definition Index: 83042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxy_m92DD96E3E2E5E7D4552F851A41FCE18FB5060DDE_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1491>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -14268,11 +14660,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82946
+// Method Definition Index: 83044
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyy_m1DE7F31E56B8ED4C1CA289AD7E8842683651DCEF_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1823>
 		float L_0 = __this->___z;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -14283,11 +14675,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82947
+// Method Definition Index: 83045
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_zxyz_m81D9961812BA1F3340117CD09AD9BA833E0B622F_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1832>
 		float L_0 = __this->___z;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -14298,11 +14690,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82945
+// Method Definition Index: 83043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_get_yzxz_m5F535060CD0153991DDDB62C37AA915E55A72E4E_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:1500>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -14313,11 +14705,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82821
+// Method Definition Index: 82919
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA math_quaternion_mE62A8FC9087230BEA736EDFFF8E08B49A3E1BEC4_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:475>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_value;
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -14325,13 +14717,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215
 		return L_1;
 	}
 }
-// Method Definition Index: 82775
+// Method Definition Index: 82873
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3824>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___1_y), NULL);
@@ -14350,11 +14742,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_7;
 	}
 }
-// Method Definition Index: 82681
+// Method Definition Index: 82779
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mC00A0CB86D92D481AB250AA69D64686DD747F97B_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3950>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -14367,25 +14759,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mC00A0CB86D92D
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1350340895)));
 	}
 }
-// Method Definition Index: 83035
+// Method Definition Index: 83133
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint3__ctor_m3ECC7FD260D46510120B932BFC78E7C8D5614692_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:41>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:42>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:43>
 		uint32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 82832
+// Method Definition Index: 82930
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool bool2_Equals_m1379505A2C5B7E0FDFFA247DD85DB3D34C6BDE89_inline (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:470>
 		bool L_0 = __this->___x;
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_1 = ___0_rhs;
 		bool L_2 = L_1.___x;
@@ -14406,11 +14801,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82659
+// Method Definition Index: 82757
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mB23D33C6FAC66F33DD1F31DDB6A0E4C199F7411C_inline (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:532>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0;
 		L_0 = math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B_inline(((int32_t)-1868397125), ((int32_t)1561977301), NULL);
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
@@ -14423,18 +14818,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mB23D33C6FAC66
 		return L_4;
 	}
 }
-// Method Definition Index: 82834
+// Method Definition Index: 82932
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t bool2_GetHashCode_m2F80B221EA0E01295E5E53E34B60A34484D3ABE5_inline (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:481>
 		bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394 L_0 = (*(bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mB23D33C6FAC66F33DD1F31DDB6A0E4C199F7411C_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82835
+// Method Definition Index: 82933
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool2_ToString_m35CC2A05CEAF498233AC5A894F57636F9FFB2596_inline (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14443,8 +14838,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool2_ToString_m35CC2A0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral739256EBD3B0210C63BC2A3FF583D2A395D7FF6B);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:489>
 		bool L_0 = __this->___x;
 		bool L_1 = L_0;
 		RuntimeObject* L_2 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_1);
@@ -14456,27 +14851,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool2_ToString_m35CC2A0
 		return L_6;
 	}
 }
-// Method Definition Index: 82836
+// Method Definition Index: 82934
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void bool4__ctor_m5C3922AD2310B4F00173DD9C03865AB14A3C81BE_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool ___0_x, bool ___1_y, bool ___2_z, bool ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:47>
 		bool L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:48>
 		bool L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:49>
 		bool L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:50>
 		bool L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 82839
+// Method Definition Index: 82937
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool bool4_Equals_mE90CD8EA7516F88AD757ABE60EDF512F083B8F45_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3447>
 		bool L_0 = __this->___x;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_1 = ___0_rhs;
 		bool L_2 = L_1.___x;
@@ -14515,11 +14914,11 @@ IL_0039:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82660
+// Method Definition Index: 82758
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mEAC0EAC4FEF3E8C89E27F6D83CCC6388C7101E69_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3560>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0;
 		L_0 = math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D_inline(((int32_t)1610574617), ((int32_t)1584185147), ((int32_t)-1253641563), ((int32_t)-1144036377), NULL);
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
@@ -14532,18 +14931,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mEAC0EAC4FEF3E
 		return L_4;
 	}
 }
-// Method Definition Index: 82841
+// Method Definition Index: 82939
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t bool4_GetHashCode_m4AF522E435F0BD123151D845985214764C5F7D03_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3458>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = (*(bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mEAC0EAC4FEF3E8C89E27F6D83CCC6388C7101E69_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82842
+// Method Definition Index: 82940
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool4_ToString_mC893D5DEFC823C949152A65752DD3060C6E5403E_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14553,8 +14952,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool4_ToString_mC893D5D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD8A1E69BC0ACE1F8F06E216A922900CB77EEE155);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:3466>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		bool L_2 = __this->___x;
@@ -14589,27 +14988,29 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* bool4_ToString_mC893D5D
 		return L_17;
 	}
 }
-// Method Definition Index: 82844
+// Method Definition Index: 82942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void double2__ctor_mD8205F92ACC18C6C1DF8519B506B2CAF64F13EFE_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:146>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:147>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___0_v;
 		float L_4 = L_3.___y;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 82847
+// Method Definition Index: 82945
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool double2_Equals_m114EF43DBA4858E023E9941B2D0BFFDA585C96A7_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:772>
 		double L_0 = __this->___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_rhs;
 		double L_2 = L_1.___x;
@@ -14630,11 +15031,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82661
+// Method Definition Index: 82759
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m2C0615D0DE3046CC10E6C2B14DCC864F45570BFD_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:904>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_fold_to_uint_m28DE98AF78213520461FC350E5669F3546B23754_inline(L_0, NULL);
@@ -14647,18 +15048,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m2C0615D0DE304
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1694968275)));
 	}
 }
-// Method Definition Index: 82849
+// Method Definition Index: 82947
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t double2_GetHashCode_mACDFED70C5BA92F3CA9907E69C7FD8C708B8FB64_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:783>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = (*(double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m2C0615D0DE3046CC10E6C2B14DCC864F45570BFD_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82850
+// Method Definition Index: 82948
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m352A6DDB9BE6F75EBB3AB1AC252916DB42B2D7BE_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14667,8 +15068,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m352A6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral883751E909D54A07ADD34BDB14762981B80900CF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:791>
 		double L_0 = __this->___x;
 		double L_1 = L_0;
 		RuntimeObject* L_2 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_1);
@@ -14680,7 +15081,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m352A6
 		return L_6;
 	}
 }
-// Method Definition Index: 82851
+// Method Definition Index: 82949
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m0A2CFEBA798DED7411537400905DB82684A7608B_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14689,8 +15090,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m0A2CF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral883751E909D54A07ADD34BDB14762981B80900CF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:801>
 		double* L_0 = (double*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -14706,59 +15107,65 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* double2_ToString_m0A2CF
 		return L_8;
 	}
 }
-// Method Definition Index: 82854
+// Method Definition Index: 82952
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m4CD324B5B46CE1FEB18E753FAA5A236B26E92E94_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:83>
 		int32_t L_0 = ___0_v;
 		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:84>
 		int32_t L_2 = ___0_v;
 		float L_3 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2,NULL));
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 82855
+// Method Definition Index: 82953
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m298248793A989EBD20981E2D022F1B945BD712CC_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:92>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_v;
 		int32_t L_1 = L_0.___x;
 		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:93>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3 = ___0_v;
 		int32_t L_4 = L_3.___y;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 82856
+// Method Definition Index: 82954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m9249F484A1356803E3C0A75D4D0063FB1B2E79D6_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:110>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_v;
 		uint32_t L_1 = L_0.___x;
 		double L_2 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_1,NULL));
 		float L_3 = (il2cpp_codegen_conv<float,double,double,false,false>(L_2,NULL));
 		__this->___x = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:111>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_4 = ___0_v;
 		uint32_t L_5 = L_4.___y;
 		double L_6 = (il2cpp_codegen_conv<double,uint32_t,int32_t,false,true>(L_5,NULL));
 		float L_7 = (il2cpp_codegen_conv<float,double,double,false,false>(L_6,NULL));
 		__this->___y = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:112>
 		return;
 	}
 }
-// Method Definition Index: 82873
+// Method Definition Index: 82971
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float2_Equals_mEC26CC3305FBABDA61A8A5FD2D0EFA6A33F4DC26_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:772>
 		float L_0 = __this->___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -14779,11 +15186,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82663
+// Method Definition Index: 82761
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mED7AD23FCE4CE802A9EDAF47B76191ACB374C09B_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:904>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_asuint_m7EE4926D1830811EE1F269370C8FCF3B0546D3C1_inline(L_0, NULL);
@@ -14796,18 +15203,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mED7AD23FCE4CE
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-589475007)));
 	}
 }
-// Method Definition Index: 82875
+// Method Definition Index: 82973
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float2_GetHashCode_m2EF256EB699DA1BC20253387C642FF6F6FC408F6_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:783>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = (*(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mED7AD23FCE4CE802A9EDAF47B76191ACB374C09B_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82876
+// Method Definition Index: 82974
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_mF956963732523BE64E035C2747BC95277D11AA83_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14816,8 +15223,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_mF95696
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral50EDAD5CFB15084F3338C313ED64018C8F78CD58);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:791>
 		float L_0 = __this->___x;
 		float L_1 = L_0;
 		RuntimeObject* L_2 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_1);
@@ -14829,7 +15236,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_mF95696
 		return L_6;
 	}
 }
-// Method Definition Index: 82877
+// Method Definition Index: 82975
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_m56096D3461CA2D0CE2A5681424EC7ADD3431AF83_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14838,8 +15245,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_m56096D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral50EDAD5CFB15084F3338C313ED64018C8F78CD58);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:801>
 		float* L_0 = (float*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -14855,11 +15262,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2_ToString_m56096D
 		return L_8;
 	}
 }
-// Method Definition Index: 82880
+// Method Definition Index: 82978
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float2x2_Equals_mAD113D30C1FA36C3BCF45FD69D4C2EE2FAEC8D6F_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:481>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_0 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_1 = ___0_rhs;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = L_1.___c0;
@@ -14884,11 +15291,11 @@ IL_0025:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82666
+// Method Definition Index: 82764
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m72825532C8BC311A187EF4B51614535D4541C665_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:639>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0 = ___0_v;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___c0;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_2;
@@ -14912,18 +15319,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m72825532C8BC3
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_11, ((int32_t)-814826979)));
 	}
 }
-// Method Definition Index: 82882
+// Method Definition Index: 82980
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float2x2_GetHashCode_mD0EFCC0B9A3A961D7C8C2CF381F43F346FCC1852_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:492>
 		float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A L_0 = (*(float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m72825532C8BC311A187EF4B51614535D4541C665_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82883
+// Method Definition Index: 82981
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mBB9F3B1C3BE48798D489CA97B177797B96FA0F1F_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14933,8 +15340,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mBB9F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC59DED963919AC32988382DD09FD52605E06CB45);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:500>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_2 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
@@ -14973,7 +15380,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mBB9F
 		return L_21;
 	}
 }
-// Method Definition Index: 82884
+// Method Definition Index: 82982
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mCE34EF9866C55EFA8AD61B7B5BBD589E1C54C65B_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14983,8 +15390,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mCE34
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC59DED963919AC32988382DD09FD52605E06CB45);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:510>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_2 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&__this->___c0);
@@ -15031,62 +15438,70 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float2x2_ToString_mCE34
 		return L_25;
 	}
 }
-// Method Definition Index: 82879
+// Method Definition Index: 82977
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2x2__ctor_mD2529D0286B076C7941F11CD3A5F5F246A59C4C0_inline (float2x2_t15ACB6E794A79860ECEBFDE46A9D49365EB9AE1A* __this, float ___0_m00, float ___1_m01, float ___2_m10, float ___3_m11, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:52>
 		float L_0 = ___0_m00;
 		float L_1 = ___2_m10;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_2), L_0, L_1, NULL);
 		__this->___c0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:53>
 		float L_3 = ___1_m01;
 		float L_4 = ___3_m11;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_5), L_3, L_4, NULL);
 		__this->___c1 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2x2.gen.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 82889
+// Method Definition Index: 82987
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m9346B33351E0DE85999821E4873657FAB6A4CC5D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:83>
 		float L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:84>
 		float L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:85>
 		float L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 82890
+// Method Definition Index: 82988
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m10AEB87EEC9A04DDAA2868BC7E84F4751E13DC0C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:113>
 		int32_t L_0 = ___0_v;
 		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
 		__this->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:114>
 		int32_t L_2 = ___0_v;
 		float L_3 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2,NULL));
 		__this->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:115>
 		int32_t L_4 = ___0_v;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 82912
+// Method Definition Index: 83010
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float3_Equals_m53E5496F35693B0B1082AF2D1C2A98629A743DF2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1631>
 		float L_0 = __this->___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -15116,11 +15531,11 @@ IL_002b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82670
+// Method Definition Index: 82768
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m0EE06EE6FF9EEF06D205AB2D263E847235B54DAD_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1780>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_asuint_m141BD5078B867A9A45944762484A15B782CA1695_inline(L_0, NULL);
@@ -15133,18 +15548,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m0EE06EE6FF9EE
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-682290183)));
 	}
 }
-// Method Definition Index: 82914
+// Method Definition Index: 83012
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float3_GetHashCode_m1BB7EC4F7685E8B61DE54C614EBF1437E2B14248_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1642>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = (*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m0EE06EE6FF9EEF06D205AB2D263E847235B54DAD_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82915
+// Method Definition Index: 83013
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9CF3C3C3FC7AE2AF9C582C57E84F9D260F2C50B4_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15153,8 +15568,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9CF3C3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1578CABA4FF62AC9986DD5D0BA4C26A5CCB44A6A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1650>
 		float L_0 = __this->___x;
 		float L_1 = L_0;
 		RuntimeObject* L_2 = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &L_1);
@@ -15169,7 +15584,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9CF3C3
 		return L_9;
 	}
 }
-// Method Definition Index: 82916
+// Method Definition Index: 83014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9BD6B812A80FC7DDCFD96A1959FB76FA35A956DB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15178,8 +15593,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9BD6B8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1578CABA4FF62AC9986DD5D0BA4C26A5CCB44A6A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1660>
 		float* L_0 = (float*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -15200,11 +15615,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3_ToString_m9BD6B8
 		return L_12;
 	}
 }
-// Method Definition Index: 82919
+// Method Definition Index: 83017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float3x3_Equals_m10BD14B42AE9F58868BC5174EF25050075D0BF61_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:501>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_0 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1 = ___0_rhs;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = L_1.___c0;
@@ -15240,11 +15655,11 @@ IL_0038:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82675
+// Method Definition Index: 82773
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mA58280159734CBDE0FD56BE7D001E9F9CF2231C6_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:676>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2;
@@ -15278,18 +15693,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mA58280159734C
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_17, ((int32_t)1338588197)));
 	}
 }
-// Method Definition Index: 82921
+// Method Definition Index: 83019
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float3x3_GetHashCode_m233CC6AC24EAE984ACB3583D4A8CB4EE0E8E5857_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:512>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = (*(float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mA58280159734CBDE0FD56BE7D001E9F9CF2231C6_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82922
+// Method Definition Index: 83020
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mB1F5F182E67A7AF54E320551C004BC1FB131E089_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15299,8 +15714,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mB1F5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0F176C880F59619C10D21EBC009D1D86005352E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:520>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_2 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
@@ -15379,7 +15794,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mB1F5
 		return L_46;
 	}
 }
-// Method Definition Index: 82923
+// Method Definition Index: 83021
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mAB6BD5501A9F85318304390FA923EB720422B537_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15389,8 +15804,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mAB6B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0F176C880F59619C10D21EBC009D1D86005352E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:530>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)9));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_2 = (float3_t7600B73F092B37F484B12910A5269F30C778D31E*)(&__this->___c0);
@@ -15487,11 +15902,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float3x3_ToString_mAB6B
 		return L_55;
 	}
 }
-// Method Definition Index: 82951
+// Method Definition Index: 83049
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_yxw_mAD04732DF52AA22C5CA9FD65FB477FE278C001D7_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3139>
 		float L_0 = __this->___y;
 		float L_1 = __this->___x;
 		float L_2 = __this->___w;
@@ -15501,11 +15916,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 83039
+// Method Definition Index: 83137
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 uint3_op_ExclusiveOr_m6D78515303816E9EEE2D284D96FE883E59BB73B4_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_lhs, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:564>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_2 = ___1_rhs;
@@ -15524,11 +15939,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint3_t45FFBC5BF37BC29A11A742B3E7
 		return L_12;
 	}
 }
-// Method Definition Index: 82952
+// Method Definition Index: 83050
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_zwx_m22D5DD0781390D5DC42C6B76A75027E722CE71FE_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3382>
 		float L_0 = __this->___z;
 		float L_1 = __this->___w;
 		float L_2 = __this->___x;
@@ -15538,11 +15953,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82667
+// Method Definition Index: 82765
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_float3_mFB6ECE6AE47671B0CC93626B46FFE2F0BF090492_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1686>
 		float L_0 = ___0_x;
 		float L_1 = ___1_y;
 		float L_2 = ___2_z;
@@ -15552,11 +15967,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82953
+// Method Definition Index: 83051
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_wzy_m4A0176E771DC3D5E7420A1704E64908704003C5B_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3513>
 		float L_0 = __this->___w;
 		float L_1 = __this->___z;
 		float L_2 = __this->___y;
@@ -15566,35 +15981,39 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82933
+// Method Definition Index: 83031
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m6BF08BB7AE95AD653EE4B9BC28A7D207483676D7_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:185>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_v;
 		int32_t L_1 = L_0.___x;
 		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:186>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_3 = ___0_v;
 		int32_t L_4 = L_3.___y;
 		float L_5 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:187>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_6 = ___0_v;
 		int32_t L_7 = L_6.___z;
 		float L_8 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_7,NULL));
 		__this->___z = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:188>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_9 = ___0_v;
 		int32_t L_10 = L_9.___w;
 		float L_11 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_10,NULL));
 		__this->___w = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:189>
 		return;
 	}
 }
-// Method Definition Index: 82957
+// Method Definition Index: 83055
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float4_Equals_m1567E11F547B2FED9A8F0A0BF4BE06C2469E6799_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3767>
 		float L_0 = __this->___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___0_rhs;
 		float L_2 = L_1.___x;
@@ -15633,18 +16052,18 @@ IL_0039:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82959
+// Method Definition Index: 83057
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float4_GetHashCode_mC776AC08A9287C65CEE6535D176F9DC1608D13DC_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3778>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mC00A0CB86D92D481AB250AA69D64686DD747F97B_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82960
+// Method Definition Index: 83058
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_m3D552050B3B3794852A2855D522DA6D22753717F_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15654,8 +16073,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_m3D5520
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral43DDB8ABCD260FFF159CAB7520989AEB22E45033);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3786>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float L_2 = __this->___x;
@@ -15690,7 +16109,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_m3D5520
 		return L_17;
 	}
 }
-// Method Definition Index: 82961
+// Method Definition Index: 83059
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_mA49941F96C13B5CBE3E199A95B1C574655CD6A5F_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15700,8 +16119,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_mA49941
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral43DDB8ABCD260FFF159CAB7520989AEB22E45033);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3796>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float* L_2 = (float*)(&__this->___x);
@@ -15744,11 +16163,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4_ToString_mA49941
 		return L_21;
 	}
 }
-// Method Definition Index: 82965
+// Method Definition Index: 83063
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool float4x4_Equals_mD52436A4A0F674E26FC5869428597BA146C18F4D_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:523>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_1 = ___0_rhs;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = L_1.___c0;
@@ -15795,11 +16214,11 @@ IL_004b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82687
+// Method Definition Index: 82785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mEE4B611FBD97C1B5DA15158DEE478BAA58843DCE_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:801>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = ___0_v;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___c0;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_2;
@@ -15843,18 +16262,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mEE4B611FBD97C
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_23, ((int32_t)1391928079)));
 	}
 }
-// Method Definition Index: 82967
+// Method Definition Index: 83065
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t float4x4_GetHashCode_m6F18C2EA0A172812335653405644FA21CA15640B_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:534>
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_0 = (*(float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mEE4B611FBD97C1B5DA15158DEE478BAA58843DCE_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82968
+// Method Definition Index: 83066
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m2C3F34E7EC2E68BBEEFBF914A48634BC965B664E_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15864,8 +16283,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m2C3F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7E2930F09BF167DEB7CA0E99AC2A430763B191E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:542>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
@@ -16000,7 +16419,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m2C3F
 		return L_81;
 	}
 }
-// Method Definition Index: 82969
+// Method Definition Index: 83067
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m6B32A1502788375DB24E8EDBA690E58E81C9622F_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16010,8 +16429,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m6B32
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7E2930F09BF167DEB7CA0E99AC2A430763B191E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:552>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___c0);
@@ -16178,11 +16597,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* float4x4_ToString_m6B32
 		return L_97;
 	}
 }
-// Method Definition Index: 82816
+// Method Definition Index: 82914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m5115177C072AD44CDB18853604920216BEF19F08_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_rotation, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.cs:1038>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_rotation;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -16190,11 +16609,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F5
 		return L_1;
 	}
 }
-// Method Definition Index: 82679
+// Method Definition Index: 82777
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_float4_mCEBDB227D809822F0054C7C742A203FB835F7B7A_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3870>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float L_1 = ___1_w;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
@@ -16203,11 +16622,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_2;
 	}
 }
-// Method Definition Index: 82963
+// Method Definition Index: 83061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877E8EA8E5A07F9E39FF617A24836F8_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m03, float ___4_m10, float ___5_m11, float ___6_m12, float ___7_m13, float ___8_m20, float ___9_m21, float ___10_m22, float ___11_m23, float ___12_m30, float ___13_m31, float ___14_m32, float ___15_m33, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:74>
 		float L_0 = ___0_m00;
 		float L_1 = ___4_m10;
 		float L_2 = ___8_m20;
@@ -16216,6 +16635,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877
 		memset((&L_4), 0, sizeof(L_4));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_4), L_0, L_1, L_2, L_3, NULL);
 		__this->___c0 = L_4;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:75>
 		float L_5 = ___1_m01;
 		float L_6 = ___5_m11;
 		float L_7 = ___9_m21;
@@ -16224,6 +16644,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877
 		memset((&L_9), 0, sizeof(L_9));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_9), L_5, L_6, L_7, L_8, NULL);
 		__this->___c1 = L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:76>
 		float L_10 = ___2_m02;
 		float L_11 = ___6_m12;
 		float L_12 = ___10_m22;
@@ -16232,6 +16653,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877
 		memset((&L_14), 0, sizeof(L_14));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_14), L_10, L_11, L_12, L_13, NULL);
 		__this->___c2 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:77>
 		float L_15 = ___3_m03;
 		float L_16 = ___7_m13;
 		float L_17 = ___11_m23;
@@ -16240,41 +16662,46 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_m42E19A373877
 		memset((&L_19), 0, sizeof(L_19));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_19), L_15, L_16, L_17, L_18, NULL);
 		__this->___c3 = L_19;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 82974
+// Method Definition Index: 83072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool half_Equals_m75B1BF894EBF9F7F99D1820B5E749E42689511FE_inline (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:110>
 		uint16_t L_0 = __this->___value;
 		half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579 L_1 = ___0_rhs;
 		uint16_t L_2 = L_1.___value;
 		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
 	}
 }
-// Method Definition Index: 82976
+// Method Definition Index: 83074
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t half_GetHashCode_m11E1A80A19B9090968DF71B24DACA9FCA08E91A8_inline (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:120>
 		uint16_t L_0 = __this->___value;
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 82809
+// Method Definition Index: 82907
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint32_t V_0 = 0;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6502>
 		uint32_t L_0 = ___0_x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6503>
 		int32_t L_1 = ((int32_t)(((int32_t)((int32_t)L_0&((int32_t)32767)))<<((int32_t)13)));
 		V_0 = ((int32_t)(L_1&((int32_t)260046848)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6504>
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6505>
 		uint32_t L_2 = V_0;
 		uint32_t L_3;
 		L_3 = math_select_mED0B241C12084CE6A281C094820E7FCF0233448C_inline(0, ((int32_t)939524096), (bool)((((int32_t)L_2) == ((int32_t)((int32_t)260046848)))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6506>
 		int32_t L_4 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_1, ((int32_t)939524096))), (int32_t)L_3));
 		float L_5;
 		L_5 = math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline(((int32_t)il2cpp_codegen_add(L_4, ((int32_t)8388608))), NULL);
@@ -16283,18 +16710,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_f16tof32_m3893A7053FE4
 		uint32_t L_7 = V_0;
 		uint32_t L_8;
 		L_8 = math_select_mED0B241C12084CE6A281C094820E7FCF0233448C_inline(L_4, L_6, (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6507>
 		uint32_t L_9 = ___0_x;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:6508>
 		float L_10;
 		L_10 = math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline(((int32_t)((int32_t)L_8|((int32_t)(((int32_t)((int32_t)L_9&((int32_t)32768)))<<((int32_t)16))))), NULL);
 		return L_10;
 	}
 }
-// Method Definition Index: 82977
+// Method Definition Index: 83075
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* half_ToString_m2FBF153411C82B9DC6F7F7E4EF44A59A92196EAB_inline (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:127>
 		uint16_t L_0 = __this->___value;
 		float L_1;
 		L_1 = math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D_inline(L_0, NULL);
@@ -16304,12 +16733,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* half_ToString_m2FBF1534
 		return L_2;
 	}
 }
-// Method Definition Index: 82978
+// Method Definition Index: 83076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* half_ToString_mF72853BED678EBD02907FFADD0C8D4A413F64229_inline (half_t8CDA1C7C4BBA15C1B8F35F4DC750E1E491691579* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/half.cs:137>
 		uint16_t L_0 = __this->___value;
 		float L_1;
 		L_1 = math_f16tof32_m3893A7053FE430E3216E25A97E9E9CFF5ABF650D_inline(L_0, NULL);
@@ -16321,51 +16750,59 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* half_ToString_mF72853BE
 		return L_4;
 	}
 }
-// Method Definition Index: 82980
+// Method Definition Index: 83078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int2__ctor_m700383DB2D3A62B5AF3BD44178B369C4B0CBDB37_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:56>
 		int32_t L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:57>
 		int32_t L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 82831
+// Method Definition Index: 82929
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void bool2__ctor_m3A8072A3A3FA1F2ABBF20DFD1E801C083D8AE617_inline (bool2_t7BECE6D999C7EB8AAECA4A093B8AE66AFDD5A394* __this, bool ___0_x, bool ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:39>
 		bool L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:40>
 		bool L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool2.gen.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 83002
+// Method Definition Index: 83100
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_z, int32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:44>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:45>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:46>
 		int32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:47>
 		int32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 82990
+// Method Definition Index: 83088
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool int2_Equals_mDEBE92DA9EB74804B553E7BF48F77AFFCCF83731_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:829>
 		int32_t L_0 = __this->___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -16386,11 +16823,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82689
+// Method Definition Index: 82787
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m3757F3F8FDD4A6E6FF892759AFF7B27CDE2A42D1_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:949>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_asuint_mDC203ADBA03E4CB052327F5C23C9B4BFFB48A359_inline(L_0, NULL);
@@ -16403,18 +16840,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m3757F3F8FDD4A
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-1445389889)));
 	}
 }
-// Method Definition Index: 82992
+// Method Definition Index: 83090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t int2_GetHashCode_mC54C2B3F44A49D5F680B8501D3ECEBD29509007D_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:840>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = (*(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m3757F3F8FDD4A6E6FF892759AFF7B27CDE2A42D1_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 82993
+// Method Definition Index: 83091
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_m029FC7C4DE3DFBFA777982436F5DBCEA7163C29C_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16423,8 +16860,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_m029FC7C4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral039B19E6A63E9AA22F1AF2817559D285768A7B4A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:848>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
@@ -16436,7 +16873,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_m029FC7C4
 		return L_6;
 	}
 }
-// Method Definition Index: 82994
+// Method Definition Index: 83092
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_mF248975F28D5F157DBBB03B0B56433511F5F61EC_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16445,8 +16882,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_mF248975F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral039B19E6A63E9AA22F1AF2817559D285768A7B4A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:858>
 		int32_t* L_0 = (int32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -16462,11 +16899,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int2_ToString_mF248975F
 		return L_8;
 	}
 }
-// Method Definition Index: 82997
+// Method Definition Index: 83095
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool int3_Equals_m8820813A1B913A801FDE80D786F0225DD4673F75_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1686>
 		int32_t L_0 = __this->___x;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -16496,11 +16933,11 @@ IL_002b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82690
+// Method Definition Index: 82788
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mD02F63DD6062C48806CE7B8AD337EDF8A9D4BDF0_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1823>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_asuint_m63C4692691A0C4B8848B437F6B75A8B0EEE7A85D_inline(L_0, NULL);
@@ -16513,18 +16950,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mD02F63DD6062C
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)-769849019)));
 	}
 }
-// Method Definition Index: 82999
+// Method Definition Index: 83097
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t int3_GetHashCode_mF48273D4C11075917B588C21545F2CA6D90DD646_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1697>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_0 = (*(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mD02F63DD6062C48806CE7B8AD337EDF8A9D4BDF0_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83000
+// Method Definition Index: 83098
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m70740B4687BAFADC7435467E2B8F8CF1B87C9D6F_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16533,8 +16970,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m70740B46
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0245A598901314C98F3EE8F1FABA26B281081D8E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1705>
 		int32_t L_0 = __this->___x;
 		int32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_1);
@@ -16549,7 +16986,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m70740B46
 		return L_9;
 	}
 }
-// Method Definition Index: 83001
+// Method Definition Index: 83099
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m6682052B0363A5BB0FAE970043D20EA79B53BA8A_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16558,8 +16995,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m6682052B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0245A598901314C98F3EE8F1FABA26B281081D8E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:1715>
 		int32_t* L_0 = (int32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -16580,35 +17017,39 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int3_ToString_m6682052B
 		return L_12;
 	}
 }
-// Method Definition Index: 83003
+// Method Definition Index: 83101
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int4__ctor_mF6E1269258166F8CBEE0BAC9E8F9C4BCA49511D0_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:207>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:208>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___0_v;
 		float L_4 = L_3.___y;
 		int32_t L_5 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:209>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_6 = ___0_v;
 		float L_7 = L_6.___z;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_7,NULL));
 		__this->___z = L_8;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:210>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_9 = ___0_v;
 		float L_10 = L_9.___w;
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(L_10,NULL));
 		__this->___w = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:211>
 		return;
 	}
 }
-// Method Definition Index: 83009
+// Method Definition Index: 83107
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool int4_Equals_mC20BE3EC0BEE0295B8E58F358CE9DDB5850ABEC9_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3820>
 		int32_t L_0 = __this->___x;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_1 = ___0_rhs;
 		int32_t L_2 = L_1.___x;
@@ -16647,11 +17088,11 @@ IL_0039:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82691
+// Method Definition Index: 82789
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m422B16AEC34CAEC1B7BFAC10DA060E64931D0101_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3991>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mDDF9DB2868A8F040B52D73CAFB5767636DE17377_inline(L_0, NULL);
@@ -16664,18 +17105,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m422B16AEC34CA
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_4, ((int32_t)1167706003)));
 	}
 }
-// Method Definition Index: 83011
+// Method Definition Index: 83109
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t int4_GetHashCode_mF9660748FD3154266D87DB75C5A04E47DE948D84_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3831>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = (*(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m422B16AEC34CAEC1B7BFAC10DA060E64931D0101_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83012
+// Method Definition Index: 83110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m6F8B113B467C31DC04F51D26BF2E67D6822D0C7B_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16685,8 +17126,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m6F8B113B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1A3E5FB6190816CC196322B8E72BE4E64C6811E6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3839>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		int32_t L_2 = __this->___x;
@@ -16721,7 +17162,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m6F8B113B
 		return L_17;
 	}
 }
-// Method Definition Index: 83013
+// Method Definition Index: 83111
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m779293FEF7E717848C3F7D2971A1D50F7E4A1725_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16731,8 +17172,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m779293FE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1A3E5FB6190816CC196322B8E72BE4E64C6811E6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:3849>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		int32_t* L_2 = (int32_t*)(&__this->___x);
@@ -16775,29 +17216,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* int4_ToString_m779293FE
 		return L_21;
 	}
 }
-// Method Definition Index: 82785
+// Method Definition Index: 82883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void math_sincos_m6565300F3719A21129D60B0108D4CE3C791AE338_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___1_s, float3_t7600B73F092B37F484B12910A5269F30C778D31E* ___2_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_0 = ___1_s;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
 		L_2 = math_sin_mBB07ED5E3CAECAD19607DB0BE7759034981E7001_inline(L_1, NULL);
 		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E* L_3 = ___2_c;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
 		L_5 = math_cos_mF1FD9C4CB84D372B61492B9A185CE6ACED80675F_inline(L_4, NULL);
 		*(float3_t7600B73F092B37F484B12910A5269F30C778D31E*)L_3 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:4893>
 		return;
 	}
 }
-// Method Definition Index: 82906
+// Method Definition Index: 83004
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_xyz_m6536A2F8CD3AFE80DE84C5D33C1987D0E83992F8_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1307>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -16807,11 +17250,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 82902
+// Method Definition Index: 83000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_yxxy_m439D918703B70BB8C23361837A87CD1574E75F67_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:785>
 		float L_0 = __this->___y;
 		float L_1 = __this->___x;
 		float L_2 = __this->___x;
@@ -16822,11 +17265,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 82904
+// Method Definition Index: 83002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_zzyz_m56E438C1ECB9BE1ABD4C99F74AC0B21FD3333B70_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1226>
 		float L_0 = __this->___z;
 		float L_1 = __this->___z;
 		float L_2 = __this->___y;
@@ -16837,19 +17280,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 83016
+// Method Definition Index: 83114
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA quaternion_EulerXYZ_mB575CCCCC819A01022B4FBA86B6592B3AB3EF819_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:117>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline((0.5f), L_0, NULL);
 		math_sincos_m6565300F3719A21129D60B0108D4CE3C791AE338_inline(L_1, (&V_0), (&V_1), NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:118>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
 		L_2 = float3_get_xyz_m6536A2F8CD3AFE80DE84C5D33C1987D0E83992F8_inline((&V_0), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_3 = V_1;
@@ -16889,11 +17333,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR quaternion_t9C8C2916B7359C174B215
 		return L_21;
 	}
 }
-// Method Definition Index: 83018
+// Method Definition Index: 83116
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool quaternion_Equals_m76A30472ADEE2172211A45884866303FEA683E23_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:428>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_1 = L_0->___x;
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_2 = ___0_x;
@@ -16940,13 +17384,13 @@ IL_0061:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 83019
+// Method Definition Index: 83117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool quaternion_Equals_m49A157BEC8D48F3D82E72F1D0099916366018428_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, RuntimeObject* ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:434>
 		RuntimeObject* L_0 = ___0_x;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA_il2cpp_TypeInfo_var)))
 		{
@@ -16967,11 +17411,11 @@ IL_0017:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82824
+// Method Definition Index: 82922
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m4FD2D1CB5648839A9804CE5726CEA5715C1ECD59_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA ___0_q, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:764>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = ___0_q;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = L_0.___value;
 		uint32_t L_2;
@@ -16979,18 +17423,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m4FD2D1CB56488
 		return L_2;
 	}
 }
-// Method Definition Index: 83020
+// Method Definition Index: 83118
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t quaternion_GetHashCode_m1EC7F7E4DC2ABA6DA97AC07B462AD790F30CC8C6_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:439>
 		quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA L_0 = (*(quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m4FD2D1CB5648839A9804CE5726CEA5715C1ECD59_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83021
+// Method Definition Index: 83119
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m51FF0057F61251AB0B579EC468CC38BA5EB5FC15_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17000,8 +17444,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m51
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB053C5834963E3619E9D2CE282B5B20239AF72CB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:446>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
@@ -17040,7 +17484,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m51
 		return L_21;
 	}
 }
-// Method Definition Index: 83022
+// Method Definition Index: 83120
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m089F73E3C2F9060B1AE6CDFFC1589312341881B4_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17050,8 +17494,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m08
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB053C5834963E3619E9D2CE282B5B20239AF72CB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:456>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
@@ -17098,49 +17542,57 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* quaternion_ToString_m08
 		return L_25;
 	}
 }
-// Method Definition Index: 83014
+// Method Definition Index: 83112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void quaternion__ctor_m3BF689C68443D2AC85FC6DC0F5AA125D34D3F6DC_inline (quaternion_t9C8C2916B7359C174B215BBB41F290ABCBEA8AEA* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_0 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_1 = ___0_x;
 		L_0->___x = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_2 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_3 = ___1_y;
 		L_2->___y = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_4 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_5 = ___2_z;
 		L_4->___z = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_6 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&__this->___value);
 		float L_7 = ___3_w;
 		L_6->___w = L_7;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/quaternion.cs:29>
 		return;
 	}
 }
-// Method Definition Index: 83026
+// Method Definition Index: 83124
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t Random_NextState_m42D68DAB9BF418B8890C0BC7A4009D93CA238C3C_inline (Random_t510268629082DA9D50D7179AD7F09443494BD11D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:681>
 		uint32_t L_0 = __this->___state;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:682>
 		uint32_t L_1 = __this->___state;
 		uint32_t L_2 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_1^((int32_t)((int32_t)L_2<<((int32_t)13)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:683>
 		uint32_t L_3 = __this->___state;
 		uint32_t L_4 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_3^((int32_t)((uint32_t)L_4>>((int32_t)17)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:684>
 		uint32_t L_5 = __this->___state;
 		uint32_t L_6 = __this->___state;
 		__this->___state = ((int32_t)((int32_t)L_5^((int32_t)((int32_t)L_6<<5))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/random.cs:685>
 		return L_0;
 	}
 }
-// Method Definition Index: 83030
+// Method Definition Index: 83128
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool uint2_Equals_mB9660E9CB4D1DB9BABCE390C860EA9B0E1219501_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:829>
 		uint32_t L_0 = __this->___x;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -17161,11 +17613,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82826
+// Method Definition Index: 82924
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mF2637235088B000662E1029FA5804DD0E326111B_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:949>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = ___0_v;
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_1;
 		L_1 = math_uint2_mDC223461EC6325BFF1EB06E4FFC619AF8E99330B_inline(((int32_t)1148435377), ((int32_t)-878633633), NULL);
@@ -17176,18 +17628,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mF2637235088B0
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_3, ((int32_t)1750611407)));
 	}
 }
-// Method Definition Index: 83032
+// Method Definition Index: 83130
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t uint2_GetHashCode_m702585F7D76F19474E4CC76080314D253424D6DC_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:840>
 		uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082 L_0 = (*(uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mF2637235088B000662E1029FA5804DD0E326111B_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83033
+// Method Definition Index: 83131
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m8C2E809D5CEACDA33334DBA032C087A626CC126E_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17196,8 +17648,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m8C2E809
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE368123B559BBC0EC2335D3AF9EC37C25C8B5945);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:848>
 		uint32_t L_0 = __this->___x;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var, &L_1);
@@ -17209,7 +17661,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m8C2E809
 		return L_6;
 	}
 }
-// Method Definition Index: 83034
+// Method Definition Index: 83132
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m4901AA54111AB4DD975763B6BE8D864D2C7E7463_inline (uint2_tB27E0548FBAD8AFF74840E32AA4362409E48E082* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17218,8 +17670,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m4901AA5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE368123B559BBC0EC2335D3AF9EC37C25C8B5945);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint2.gen.cs:858>
 		uint32_t* L_0 = (uint32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -17235,11 +17687,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint2_ToString_m4901AA5
 		return L_8;
 	}
 }
-// Method Definition Index: 83040
+// Method Definition Index: 83138
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool uint3_Equals_mB2F671E6A98EA996BD1D83F34E9B030120D7A575_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1686>
 		uint32_t L_0 = __this->___x;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -17269,11 +17721,11 @@ IL_002b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82828
+// Method Definition Index: 82926
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mCB16CE57C94533FF1BE82208309A68E5908B6AD8_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1823>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = ___0_v;
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_1;
 		L_1 = math_uint3_mBC208106BA6038F697D01D19AE19B3AB66F2FDE1_inline(((int32_t)-853119863), ((int32_t)-242931149), ((int32_t)2011389559), NULL);
@@ -17284,18 +17736,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_mCB16CE57C9453
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_3, ((int32_t)-2042742999)));
 	}
 }
-// Method Definition Index: 83042
+// Method Definition Index: 83140
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t uint3_GetHashCode_mC7CA5931136AE0D629DE33039F391F83326FEFDE_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1697>
 		uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6 L_0 = (*(uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_mCB16CE57C94533FF1BE82208309A68E5908B6AD8_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83043
+// Method Definition Index: 83141
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_mEAB28071545C0DA2DA23B54B358E7896BE232006_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17304,8 +17756,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_mEAB2807
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFEC52A4F763D4C868968D018DEC2AF8064D4C8E2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1705>
 		uint32_t L_0 = __this->___x;
 		uint32_t L_1 = L_0;
 		RuntimeObject* L_2 = Box(UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_il2cpp_TypeInfo_var, &L_1);
@@ -17320,7 +17772,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_mEAB2807
 		return L_9;
 	}
 }
-// Method Definition Index: 83044
+// Method Definition Index: 83142
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_m1832D48609409C38946847DE74FE63C579C334D3_inline (uint3_t45FFBC5BF37BC29A11A742B3E7650F7CA89B03B6* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17329,8 +17781,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_m1832D48
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFEC52A4F763D4C868968D018DEC2AF8064D4C8E2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint3.gen.cs:1715>
 		uint32_t* L_0 = (uint32_t*)(&__this->___x);
 		String_t* L_1 = ___0_format;
 		RuntimeObject* L_2 = ___1_formatProvider;
@@ -17351,27 +17803,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint3_ToString_m1832D48
 		return L_12;
 	}
 }
-// Method Definition Index: 83046
+// Method Definition Index: 83144
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint4__ctor_m2EDCD3835ED019A92D89B5750F583BE96001F3FA_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:141>
 		uint32_t L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:142>
 		uint32_t L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:143>
 		uint32_t L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:144>
 		uint32_t L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 83058
+// Method Definition Index: 83156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool uint4_Equals_mC510D55711901DA42AE406011D4DAA98CD57D71E_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3820>
 		uint32_t L_0 = __this->___x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = ___0_rhs;
 		uint32_t L_2 = L_1.___x;
@@ -17410,11 +17866,11 @@ IL_0039:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 82830
+// Method Definition Index: 82928
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m5DC20D06328F8913581E597B21D6079BCD0E9DB6_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3991>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_v;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_uint4_m5868470432D8A64212CCEA38AF5F380252FE811D_inline(((int32_t)-1265451243), ((int32_t)-747495197), ((int32_t)2057487037), ((int32_t)-513029987), NULL);
@@ -17425,18 +17881,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_hash_m5DC20D06328F8
 		return ((int32_t)il2cpp_codegen_add((int32_t)L_3, ((int32_t)2057338067)));
 	}
 }
-// Method Definition Index: 83060
+// Method Definition Index: 83158
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t uint4_GetHashCode_m8383D94A87BEC6DE607DAA5C37B0A258DA508050_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3831>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)__this);
 		uint32_t L_1;
 		L_1 = math_hash_m5DC20D06328F8913581E597B21D6079BCD0E9DB6_inline(L_0, NULL);
 		return (int32_t)L_1;
 	}
 }
-// Method Definition Index: 83061
+// Method Definition Index: 83159
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint4_ToString_mFD379C10C2B05F428F014C00EFC72EAE3D98B562_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17446,8 +17902,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint4_ToString_mFD379C1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE134155080D59FDE2A83A55D0BB359039175A4EA);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3839>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		uint32_t L_2 = __this->___x;
@@ -17482,7 +17938,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint4_ToString_mFD379C1
 		return L_17;
 	}
 }
-// Method Definition Index: 83062
+// Method Definition Index: 83160
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint4_ToString_m2FDE68CC51CE066FAB4B52F28301CDD04CCC09D0_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17492,8 +17948,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* uint4_ToString_m2FDE68C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE134155080D59FDE2A83A55D0BB359039175A4EA);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:3849>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = L_0;
 		uint32_t* L_2 = (uint32_t*)(&__this->___x);

@@ -2781,43 +2781,43 @@ inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75882
+// Method Definition Index: 75974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewChannelMethodMediaCapturePermission_get_Protocol_m3E6C1007FDD2FA718045B7AFCF4BB63F2ED0DFE0 (UniWebViewChannelMethodMediaCapturePermission_t4135B51EEA8F5481C00632BA58536A794DA6FE5F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewChannelMethod/UniWebViewChannelMethodMediaCapturePermission.cs:30>
 		String_t* L_0 = __this->___protocol;
 		return L_0;
 	}
 }
-// Method Definition Index: 75883
+// Method Definition Index: 75975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewChannelMethodMediaCapturePermission_get_Host_mB483DC711F5EF59593A9977DDA32ABD8AE48052F (UniWebViewChannelMethodMediaCapturePermission_t4135B51EEA8F5481C00632BA58536A794DA6FE5F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewChannelMethod/UniWebViewChannelMethodMediaCapturePermission.cs:31>
 		String_t* L_0 = __this->___host;
 		return L_0;
 	}
 }
-// Method Definition Index: 75884
+// Method Definition Index: 75976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewChannelMethodMediaCapturePermission_get_Port_m2FD9989925F10A11435D4DB343604AC8A5DE33F2 (UniWebViewChannelMethodMediaCapturePermission_t4135B51EEA8F5481C00632BA58536A794DA6FE5F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewChannelMethod/UniWebViewChannelMethodMediaCapturePermission.cs:32>
 		int32_t L_0 = __this->___port;
 		return L_0;
 	}
 }
-// Method Definition Index: 75885
+// Method Definition Index: 75977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* UniWebViewChannelMethodMediaCapturePermission_get_Resources_mA9FBA22028A911700A247DFBB180FE1C57160857 (UniWebViewChannelMethodMediaCapturePermission_t4135B51EEA8F5481C00632BA58536A794DA6FE5F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewChannelMethod/UniWebViewChannelMethodMediaCapturePermission.cs:33>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___resources;
 		return L_0;
 	}
 }
-// Method Definition Index: 75886
+// Method Definition Index: 75978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewChannelMethodMediaCapturePermission__ctor_m72283640480C03A8BA100F86D6AD6B75608A643F (UniWebViewChannelMethodMediaCapturePermission_t4135B51EEA8F5481C00632BA58536A794DA6FE5F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2850,71 +2850,75 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewChannelMethodMediaCapturePermi
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75887
+// Method Definition Index: 75979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_TopLeft_mE572222C4A3F85FD5D324B41BA08E81707E8B406 (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:20>
 		float L_0 = __this->___U3CTopLeftU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75888
+// Method Definition Index: 75980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_TopRight_m5224096AF9B8560694274C794D6FA98176E9B860 (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:21>
 		float L_0 = __this->___U3CTopRightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75889
+// Method Definition Index: 75981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_BottomLeft_m8078DBE415677E73BDB1DED939363C577ECD347F (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:22>
 		float L_0 = __this->___U3CBottomLeftU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75890
+// Method Definition Index: 75982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_BottomRight_m222F8355C7D593BD604007CCDCA710632AC79594 (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:23>
 		float L_0 = __this->___U3CBottomRightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75891
+// Method Definition Index: 75983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewCornerRadius__ctor_m5FCD6A398D923B5215A9012683453CB094C87C3C (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, float ___0_topLeft, float ___1_topRight, float ___2_bottomLeft, float ___3_bottomRight, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:27>
 		float L_0 = ___0_topLeft;
 		float L_1;
 		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_0, NULL);
 		__this->___U3CTopLeftU3Ek__BackingField = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:28>
 		float L_2 = ___1_topRight;
 		float L_3;
 		L_3 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_2, NULL);
 		__this->___U3CTopRightU3Ek__BackingField = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:29>
 		float L_4 = ___2_bottomLeft;
 		float L_5;
 		L_5 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_4, NULL);
 		__this->___U3CBottomLeftU3Ek__BackingField = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:30>
 		float L_6 = ___3_bottomRight;
 		float L_7;
 		L_7 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_6, NULL);
 		__this->___U3CBottomRightU3Ek__BackingField = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 75892
+// Method Definition Index: 75984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7 UniWebViewCornerRadius_Uniform_m640A5ACB2E5B6B2B2D07A550E80CFD49E0349BB7 (float ___0_radius, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:35>
 		float L_0 = ___0_radius;
 		float L_1 = ___0_radius;
 		float L_2 = ___0_radius;
@@ -2925,22 +2929,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC
 		return L_4;
 	}
 }
-// Method Definition Index: 75893
+// Method Definition Index: 75985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7 UniWebViewCornerRadius_get_Zero_m74FBDEA31557B92194A991D91AEA9D60FE60881F (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:38>
 		UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		UniWebViewCornerRadius__ctor_m5FCD6A398D923B5215A9012683453CB094C87C3C((&L_0), (0.0f), (0.0f), (0.0f), (0.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 75894
+// Method Definition Index: 75986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewCornerRadius_get_IsZero_m96B5853FAC57D2E87A83294C08E11473260D4FD5 (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:39>
 		float L_0;
 		L_0 = UniWebViewCornerRadius_get_TopLeft_mE572222C4A3F85FD5D324B41BA08E81707E8B406_inline(__this, NULL);
 		bool L_1;
@@ -2999,121 +3003,139 @@ IL_0047:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75895
+// Method Definition Index: 75987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbar_get_CurrentConfig_m4653B8D4335113788AC7C1CF400CBA3B2A2869BA (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:8>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1;
 		L_1 = UniWebViewEmbeddedToolbar_CloneConfig_mB865172BCAC7CD1E74155E1DFD7B8C38BE37E958(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 75896
+// Method Definition Index: 75988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar__ctor_m7CBB69E687EB68427C75CD9698C94264747ABCA4 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* ___0_listener, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:10>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:12>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_0 = ___0_listener;
 		__this->___listener = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___listener), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:13>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1;
 		L_1 = UniWebViewEmbeddedToolbarConfig_get_Default_m859775FBD057698EE4F2F928F1111FF8B6F60F3F(NULL);
 		__this->___currentConfig = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentConfig), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:14>
 		__this->___lastAppliedJson = (String_t*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastAppliedJson), (void*)(String_t*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 75897
+// Method Definition Index: 75989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetPosition_mF56BF83AE72254E5F2FE814DB36970F0EFEFB5C7 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, int32_t ___0_position, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:19>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		int32_t L_1 = ___0_position;
 		NullCheck(L_0);
 		L_0->___Position = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:20>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:21>
 		return;
 	}
 }
-// Method Definition Index: 75898
+// Method Definition Index: 75990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_Show_m47D208353D55C002F66DAC933C9B726409A7A5E0 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:25>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		NullCheck(L_0);
 		L_0->___Visible = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:26>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 75899
+// Method Definition Index: 75991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_Hide_mD87011E94EECFFC68950224C46F958041C249C5F (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:31>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		NullCheck(L_0);
 		L_0->___Visible = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:32>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 75900
+// Method Definition Index: 75992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetDoneButtonText_m0246183BEB6DBF6B5C8E97499B7B8B33754D6EB1 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:37>
 		String_t* L_0 = ___0_text;
 		UniWebViewEmbeddedToolbar_SetBuiltInTitle_mD88A0F9C99EE24A8B10E587D0979F062E63DE612(__this, 2, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:38>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 75901
+// Method Definition Index: 75993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetGoBackButtonText_mE9C46529A1CF038148FF2AC1C31979D8E4232251 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:43>
 		String_t* L_0 = ___0_text;
 		UniWebViewEmbeddedToolbar_SetBuiltInTitle_mD88A0F9C99EE24A8B10E587D0979F062E63DE612(__this, 0, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:44>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 75902
+// Method Definition Index: 75994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetGoForwardButtonText_mA0FCA92A93D50325C49A23B4F58D8BE498E206C6 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:49>
 		String_t* L_0 = ___0_text;
 		UniWebViewEmbeddedToolbar_SetBuiltInTitle_mD88A0F9C99EE24A8B10E587D0979F062E63DE612(__this, 1, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:50>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 75903
+// Method Definition Index: 75995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetTitleText_m82835BB181B5859F9959252B3F65DC2802814B01 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:55>
 		String_t* L_0 = ___0_text;
 		UniWebViewEmbeddedToolbar_SetBuiltInTitle_mD88A0F9C99EE24A8B10E587D0979F062E63DE612(__this, 4, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:56>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 75904
+// Method Definition Index: 75996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBackgroundColor_mD728868B533EE1C75314D8F014F256E69F9586D1 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:61>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___0_color;
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_2;
@@ -3121,15 +3143,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBackgroundC
 		NullCheck(L_0);
 		L_0->___BackgroundColor = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___BackgroundColor), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:62>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 75905
+// Method Definition Index: 75997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetButtonTextColor_m82011BA49FEF9C2E11ADBB07487477F5FBE0B115 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:67>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___0_color;
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_2;
@@ -3137,15 +3161,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetButtonTextC
 		NullCheck(L_0);
 		L_0->___ButtonTextColor = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___ButtonTextColor), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:68>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:69>
 		return;
 	}
 }
-// Method Definition Index: 75906
+// Method Definition Index: 75998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetTitleTextColor_mE9F2A15C7953B922D5AB2AF76D5A7A9FF60E5E24 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:73>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1 = ___0_color;
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_2;
@@ -3153,37 +3179,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetTitleTextCo
 		NullCheck(L_0);
 		L_0->___TitleTextColor = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___TitleTextColor), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:74>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:75>
 		return;
 	}
 }
-// Method Definition Index: 75907
+// Method Definition Index: 75999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_HideNavigationButtons_m44553CC63772BF4A5FBB30FD645067532FDE14BA (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:79>
 		UniWebViewEmbeddedToolbar_SetBuiltInVisible_mD6088373C821C56BB0FE23B481EF39A2E007CC28(__this, 0, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:80>
 		UniWebViewEmbeddedToolbar_SetBuiltInVisible_mD6088373C821C56BB0FE23B481EF39A2E007CC28(__this, 1, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:81>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:82>
 		return;
 	}
 }
-// Method Definition Index: 75908
+// Method Definition Index: 76000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ShowNavigationButtons_m4185F4E0F4F432EA059595B958442CD97DF0B060 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:86>
 		UniWebViewEmbeddedToolbar_SetBuiltInVisible_mD6088373C821C56BB0FE23B481EF39A2E007CC28(__this, 0, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:87>
 		UniWebViewEmbeddedToolbar_SetBuiltInVisible_mD6088373C821C56BB0FE23B481EF39A2E007CC28(__this, 1, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:88>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 75909
+// Method Definition Index: 76001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetMaxHeight_mCD74083E71A5B58F31F34619FDCD780F3A0A9157 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, float ___0_height, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:93>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		float L_1 = ___0_height;
 		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_2;
@@ -3191,19 +3225,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetMaxHeight_m
 		Nullable_1__ctor_mF3D65C30ACED71826A2F8078A5D10F3CC827E420((&L_2), L_1, NULL);
 		NullCheck(L_0);
 		L_0->___MaxHeight = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:94>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:95>
 		return;
 	}
 }
-// Method Definition Index: 75910
+// Method Definition Index: 76002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ApplyConfig_m71BA492252073AD995F1624F6CF4A01D8069F012 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* ___0_config, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* G_B2_0 = NULL;
 	UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* G_B2_1 = NULL;
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* G_B1_0 = NULL;
 	UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:99>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = ___0_config;
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1 = L_0;
 		if (L_1)
@@ -3229,20 +3265,23 @@ IL_000b:
 		NullCheck(G_B2_1);
 		G_B2_1->___currentConfig = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___currentConfig), (void*)L_3);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:100>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfigDirectly_m88A3A49D40E37F2AFE0AEE36A424B4F227CB7B0A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:101>
 		return;
 	}
 }
-// Method Definition Index: 75911
+// Method Definition Index: 76003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ApplyCurrentConfig_m3C0716DD9B61B4DD59DC4B9E2B68AC98EFB9D891 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:105>
 		UniWebViewEmbeddedToolbar_ApplyCurrentConfigDirectly_m88A3A49D40E37F2AFE0AEE36A424B4F227CB7B0A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 75912
+// Method Definition Index: 76004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ApplyCurrentConfigDirectly_m88A3A49D40E37F2AFE0AEE36A424B4F227CB7B0A (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3252,14 +3291,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ApplyCurrentCo
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:110>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = UniWebViewEmbeddedToolbarConfig_ToJson_mB880130072EA81E0CAFFB32C5362298E5B7D63C6(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:111>
 		String_t* L_2 = V_0;
 		String_t* L_3 = __this->___lastAppliedJson;
 		bool L_4;
@@ -3270,11 +3310,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_ApplyCurrentCo
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:113>
 		return;
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:116>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_5 = __this->___listener;
 		NullCheck(L_5);
 		String_t* L_6;
@@ -3283,30 +3325,34 @@ IL_001b:
 		CHECKED_LOCAL_INIT(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit,(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
 		L_8 = UniWebViewEmbeddedToolbarConfigApplier_ApplyJson_mBE647C42378AFDFA4C0A3F9CD70BAFBFC0C5307B(L_6, L_7, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:117>
 		if (L_8)
 		{
 			goto IL_002f;
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:119>
 		return;
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:122>
 		String_t* L_9 = V_0;
 		__this->___lastAppliedJson = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastAppliedJson), (void*)L_9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:123>
 		return;
 	}
 }
-// Method Definition Index: 75913
+// Method Definition Index: 76005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbar_CloneConfig_mB865172BCAC7CD1E74155E1DFD7B8C38BE37E958 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* ___0_config, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* G_B4_0 = NULL;
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* G_B3_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:127>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = ___0_config;
 		if (L_0)
 		{
@@ -3314,6 +3360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:129>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1;
 		L_1 = UniWebViewEmbeddedToolbarConfig_get_Default_m859775FBD057698EE4F2F928F1111FF8B6F60F3F(NULL);
 		return L_1;
@@ -3321,12 +3368,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:132>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_2 = ___0_config;
 		NullCheck(L_2);
 		String_t* L_3;
 		L_3 = UniWebViewEmbeddedToolbarConfig_ToJson_mB880130072EA81E0CAFFB32C5362298E5B7D63C6(L_2, NULL);
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_4;
 		L_4 = UniWebViewEmbeddedToolbarConfig_FromJson_m3EBE52F91137FB1570AC47BF4CF301EACCD65ED6(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:133>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_5 = L_4;
 		if (L_5)
 		{
@@ -3346,18 +3395,19 @@ IL_001d:
 		return G_B4_0;
 	}
 }
-// Method Definition Index: 75914
+// Method Definition Index: 76006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBuiltInTitle_mD88A0F9C99EE24A8B10E587D0979F062E63DE612 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, int32_t ___0_kind, String_t* ___1_title, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:138>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		int32_t L_1 = ___0_kind;
 		NullCheck(L_0);
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_2;
 		L_2 = UniWebViewEmbeddedToolbarConfig_FindFirstBuiltInItem_mB922BB26E20316B1B76050322E5F3556DF4C6D13(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:139>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_3 = V_0;
 		if (L_3)
 		{
@@ -3365,31 +3415,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBuiltInTitl
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:141>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:144>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_4 = V_0;
 		String_t* L_5 = ___1_title;
 		NullCheck(L_4);
 		L_4->___Title = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___Title), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:145>
 		return;
 	}
 }
-// Method Definition Index: 75915
+// Method Definition Index: 76007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBuiltInVisible_mD6088373C821C56BB0FE23B481EF39A2E007CC28 (UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* __this, int32_t ___0_kind, bool ___1_visible, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:149>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = __this->___currentConfig;
 		int32_t L_1 = ___0_kind;
 		NullCheck(L_0);
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_2;
 		L_2 = UniWebViewEmbeddedToolbarConfig_FindFirstBuiltInItem_mB922BB26E20316B1B76050322E5F3556DF4C6D13(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:150>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_3 = V_0;
 		if (L_3)
 		{
@@ -3397,11 +3451,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbar_SetBuiltInVisi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:152>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:155>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_4 = V_0;
 		bool L_5 = ___1_visible;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_6;
@@ -3409,6 +3465,7 @@ IL_0011:
 		Nullable_1__ctor_m4FAA8281CB4EFFD8B817734351FB3AC20A0CD6F5((&L_6), L_5, NULL);
 		NullCheck(L_4);
 		L_4->___Visible = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbar.cs:156>
 		return;
 	}
 }
@@ -3420,11 +3477,11 @@ IL_0011:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75916
+// Method Definition Index: 76008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_get_DefaultJson_m16848118C120C2B3BA9FB45EA1AE35C2847BC708 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:129>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0;
 		L_0 = UniWebViewEmbeddedToolbarConfig_CreateDefault_m218D209C079D0A4FEE34041E8DD5063F636CBB7A(NULL);
 		NullCheck(L_0);
@@ -3433,21 +3490,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_get
 		return L_1;
 	}
 }
-// Method Definition Index: 75917
+// Method Definition Index: 76009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbarConfig_get_Default_m859775FBD057698EE4F2F928F1111FF8B6F60F3F (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:130>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0;
 		L_0 = UniWebViewEmbeddedToolbarConfig_CreateDefault_m218D209C079D0A4FEE34041E8DD5063F636CBB7A(NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 75918
+// Method Definition Index: 76010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_ToJson_mB880130072EA81E0CAFFB32C5362298E5B7D63C6 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:145>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0;
 		L_0 = UniWebViewEmbeddedToolbarConfig_ToDictionary_m249F72EDFCAD8BB695D41BE35A51240954F8C516(__this, NULL);
 		String_t* L_1;
@@ -3455,7 +3512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_ToJ
 		return L_1;
 	}
 }
-// Method Definition Index: 75919
+// Method Definition Index: 76011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* UniWebViewEmbeddedToolbarConfig_ToDictionary_m249F72EDFCAD8BB695D41BE35A51240954F8C516 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3476,7 +3533,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF26F502B14F503952C33ADFF928357DED0388E8D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B2_1 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B2_2 = NULL;
@@ -3488,6 +3544,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B3_2 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B3_3 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:150>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:151>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:152>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:153>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:154>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:155>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:156>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:157>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:158>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:159>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:160>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:161>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:162>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:163>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:164>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:165>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:166>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:167>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:168>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:169>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:170>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:171>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:172>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:173>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:174>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:175>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:176>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:177>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:178>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:179>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:180>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:181>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:182>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:183>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:184>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:185>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:186>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:187>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:188>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:189>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:190>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:191>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:192>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_0, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = L_0;
@@ -3584,10 +3683,11 @@ IL_006d:
 		L_36 = UniWebViewEmbeddedToolbarConfig_SerializeItems_m5E53BF26C33B5AD8C0F3FD576490181354A1A3ED(L_35, NULL);
 		NullCheck(L_34);
 		Dictionary_2_Add_m5875DF2ACE933D734119C088B2E7C9C63F49B443(L_34, _stringLiteralB1E5119D36EC43B340C0A0DDC99F1156546EA9DF, L_36, Dictionary_2_Add_m5875DF2ACE933D734119C088B2E7C9C63F49B443_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:193>
 		return L_34;
 	}
 }
-// Method Definition Index: 75920
+// Method Definition Index: 76012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbarConfig_FromJson_m3EBE52F91137FB1570AC47BF4CF301EACCD65ED6 (String_t* ___0_json, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3596,11 +3696,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_0 = NULL;
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* V_1 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:198>
 		String_t* L_0 = ___0_json;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -3610,6 +3710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:200>
 		return (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)NULL;
 	}
 
@@ -3619,10 +3720,12 @@ IL_000a:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:205>
 			String_t* L_2 = ___0_json;
 			RuntimeObject* L_3;
 			L_3 = Json_Deserialize_m9ADEF1CD374102A6CD4A0F4527137EFC135F7AE8(L_2, NULL);
 			V_0 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_3, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:206>
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_4 = V_0;
 			if (L_4)
 			{
@@ -3630,12 +3733,14 @@ IL_000a:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:208>
 			V_1 = (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)NULL;
 			goto IL_002c;
 		}
 
 IL_001e_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:211>
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_5 = V_0;
 			UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_6;
 			L_6 = UniWebViewEmbeddedToolbarConfig_FromDictionary_m6E2F581EC835F361134299BABCD786CDB3D69A55(L_5, NULL);
@@ -3656,6 +3761,8 @@ IL_001e_1:
 CATCH_0027:
 	{
 		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:213>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:215>
 		V_1 = (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)NULL;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_002c;
@@ -3663,11 +3770,12 @@ CATCH_0027:
 
 IL_002c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:217>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 75921
+// Method Definition Index: 76013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbarConfig_FromDictionary_m6E2F581EC835F361134299BABCD786CDB3D69A55 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3686,8 +3794,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF26F502B14F503952C33ADFF928357DED0388E8D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:221>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		if (L_0)
 		{
@@ -3695,11 +3803,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:223>
 		return (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:226>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:227>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:228>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:229>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:230>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:231>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:232>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:233>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:234>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:235>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1 = (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)il2cpp_codegen_object_new(UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183_il2cpp_TypeInfo_var);
 		UniWebViewEmbeddedToolbarConfig__ctor_m2C2D84A171B7B38B213A67F83BEDBC7119729B38(L_1, NULL);
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_2 = L_1;
@@ -3749,6 +3868,7 @@ IL_0005:
 		NullCheck(L_21);
 		L_21->___TitleTextColor = L_23;
 		Il2CppCodeGenWriteBarrier((void**)(&L_21->___TitleTextColor), (void*)L_23);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:236>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_24 = L_21;
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_25 = ___0_dict;
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_26;
@@ -3756,6 +3876,7 @@ IL_0005:
 		NullCheck(L_24);
 		L_24->___Left = L_26;
 		Il2CppCodeGenWriteBarrier((void**)(&L_24->___Left), (void*)L_26);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:237>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_27 = L_24;
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_28 = ___0_dict;
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_29;
@@ -3763,6 +3884,7 @@ IL_0005:
 		NullCheck(L_27);
 		L_27->___Center = L_29;
 		Il2CppCodeGenWriteBarrier((void**)(&L_27->___Center), (void*)L_29);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:238>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_30 = L_27;
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_31 = ___0_dict;
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_32;
@@ -3770,10 +3892,11 @@ IL_0005:
 		NullCheck(L_30);
 		L_30->___Right = L_32;
 		Il2CppCodeGenWriteBarrier((void**)(&L_30->___Right), (void*)L_32);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:239>
 		return L_30;
 	}
 }
-// Method Definition Index: 75922
+// Method Definition Index: 76014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfig_EnumerateItems_m9AE8969D8FF5ECCEC1BAE9CF0EE754E740F01C85 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3793,7 +3916,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		return L_1;
 	}
 }
-// Method Definition Index: 75923
+// Method Definition Index: 76015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* UniWebViewEmbeddedToolbarConfig_FindFirstBuiltInItem_mB922BB26E20316B1B76050322E5F3556DF4C6D13 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* __this, int32_t ___0_kind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3805,11 +3928,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_1 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:262>
 		RuntimeObject* L_0;
 		L_0 = UniWebViewEmbeddedToolbarConfig_EnumerateItems_m9AE8969D8FF5ECCEC1BAE9CF0EE754E740F01C85(__this, NULL);
 		NullCheck(L_0);
@@ -3850,11 +3973,13 @@ IL_0052:
 
 IL_000e_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:262>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_5;
 				L_5 = InterfaceFuncInvoker0< Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* >::Invoke(0, IEnumerator_1_tF9F097866CC23EEBF02413866FA1CC8B1B114DB7_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:264>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_6 = V_1;
 				if (!L_6)
 				{
@@ -3882,6 +4007,7 @@ IL_000e_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:269>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_12 = V_1;
 				NullCheck(L_12);
 				Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F* L_13 = (Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F*)(&L_12->___Kind);
@@ -3894,6 +4020,7 @@ IL_000e_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:271>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_16 = V_1;
 				V_2 = L_16;
 				goto IL_0055;
@@ -3901,6 +4028,7 @@ IL_000e_1:
 
 IL_003f_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:262>
 				RuntimeObject* L_17 = V_0;
 				NullCheck(L_17);
 				bool L_18;
@@ -3926,16 +4054,18 @@ IL_003f_1:
 
 IL_0053:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:275>
 		return (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8*)NULL;
 	}
 
 IL_0055:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:276>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_19 = V_2;
 		return L_19;
 	}
 }
-// Method Definition Index: 75924
+// Method Definition Index: 76016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* UniWebViewEmbeddedToolbarConfig_CreateDefault_m218D209C079D0A4FEE34041E8DD5063F636CBB7A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3947,10 +4077,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:280>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:281>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:282>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:283>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:284>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:285>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:286>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:287>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:288>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:289>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:290>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:291>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:292>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:293>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:294>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:295>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:296>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:297>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:298>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:299>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:300>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:301>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:302>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_0 = (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183*)il2cpp_codegen_object_new(UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183_il2cpp_TypeInfo_var);
 		UniWebViewEmbeddedToolbarConfig__ctor_m2C2D84A171B7B38B213A67F83BEDBC7119729B38(L_0, NULL);
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1 = L_0;
@@ -4028,7 +4180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbarConfig_t0310431775AA
 		return L_23;
 	}
 }
-// Method Definition Index: 75925
+// Method Definition Index: 76017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_IdentifierForBuiltInKind_mE48F95FA9FEB8CC14D5152F0A00EE65232C74AED (int32_t ___0_kind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4041,7 +4193,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ide
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral94251A951063A53DFAB2FD160541F0094BC7D309);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_kind;
 		switch (L_0)
@@ -4074,36 +4225,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ide
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:310>
 		return _stringLiteral21A333487DBD20C43A9DDFA830D57C2A4D2E07CE;
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:312>
 		return _stringLiteral47861106D689E53EA2D40E88CA802BE0CAA55C57;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:314>
 		return _stringLiteral7F0DF1B72389B6056CC99E93A9F8AA9D608F2738;
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:316>
 		return _stringLiteral94251A951063A53DFAB2FD160541F0094BC7D309;
 	}
 
 IL_0034:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:318>
 		return _stringLiteral2157A1351EEF435E252768577C8A8FD8C8C39BAC;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:320>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		return L_1;
 	}
 }
-// Method Definition Index: 75926
+// Method Definition Index: 76018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_SerializePosition_m276D3BB82813B7ECD8D569F2355B93C211CC037D (int32_t ___0_position, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4113,8 +4270,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA11BC0AB16491B5DAEE99EAA33CF52FE6BC826E3);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:326>
 		int32_t L_0 = ___0_position;
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
@@ -4130,7 +4287,7 @@ IL_000a:
 		return _stringLiteral0DFA9AA29082727751167EB3C54FCAD0F9EDC665;
 	}
 }
-// Method Definition Index: 75927
+// Method Definition Index: 76019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ParsePosition_m94208161E655B9E67157F1883CB46AFE25FB6F0D (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4139,8 +4296,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_Parse
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0DFA9AA29082727751167EB3C54FCAD0F9EDC665);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:331>
 		String_t* L_0 = ___0_value;
 		bool L_1;
 		L_1 = String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B(L_0, _stringLiteral0DFA9AA29082727751167EB3C54FCAD0F9EDC665, 5, NULL);
@@ -4158,7 +4315,7 @@ IL_0010:
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 75928
+// Method Definition Index: 76020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_SerializeItemType_m2F497CB331913E0D99FD3260A3A0131F4FFA61AF (int32_t ___0_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4168,8 +4325,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral56BABB08C1CBADF2827B847DC03C46FDCB01FBFF);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:336>
 		int32_t L_0 = ___0_type;
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
@@ -4185,7 +4342,7 @@ IL_000a:
 		return _stringLiteral0F86125484EB61730C7D2CC0345ED41825CBFC02;
 	}
 }
-// Method Definition Index: 75929
+// Method Definition Index: 76021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ParseItemType_m34EC3C34F40C370851CA02B7E60F4BFDD371D1FC (String_t* ___0_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4194,8 +4351,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_Parse
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0F86125484EB61730C7D2CC0345ED41825CBFC02);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:341>
 		String_t* L_0 = ___0_type;
 		bool L_1;
 		L_1 = String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B(L_0, _stringLiteral0F86125484EB61730C7D2CC0345ED41825CBFC02, 5, NULL);
@@ -4213,7 +4370,7 @@ IL_0010:
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 75930
+// Method Definition Index: 76022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_SerializeBuiltInKind_m0CF320B66DA44142E561513617F06F5F34396F80 (Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F ___0_kind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4226,9 +4383,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE18B612F2CEC49FD22137D4676C2F419D6CF46D5);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:346>
 		bool L_0;
 		L_0 = Nullable_1_get_HasValue_m92663BB4B9D6A8B6FF88AB00EC2E2576BDB456A9_inline((&___0_kind), NULL);
 		if (L_0)
@@ -4237,11 +4394,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:348>
 		return (String_t*)NULL;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:351>
 		int32_t L_1;
 		L_1 = Nullable_1_get_Value_m57CA3AA15A3FE27A0ECDB81D9B084AF9E9747B37((&___0_kind), NULL);
 		V_0 = L_1;
@@ -4276,35 +4435,41 @@ IL_000b:
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:354>
 		return _stringLiteral381617D1A1C0C848CBE085A3C3BF523A03E9659F;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:356>
 		return _stringLiteralC523255E90EB47A1EB569A0D1D9BE0675B746B65;
 	}
 
 IL_003b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:358>
 		return _stringLiteralDB7A330309BFA84FB156E4FBA6A35A48D3B78C3A;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:360>
 		return _stringLiteralE18B612F2CEC49FD22137D4676C2F419D6CF46D5;
 	}
 
 IL_0047:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:362>
 		return _stringLiteralC7B4D926EF9532A71B25AEC040A33D52C926425F;
 	}
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:364>
 		return (String_t*)NULL;
 	}
 }
-// Method Definition Index: 75931
+// Method Definition Index: 76023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F UniWebViewEmbeddedToolbarConfig_ParseBuiltInKind_m22475B0D4A31F8B19C79F8BCADDDB25F1914F5A0 (String_t* ___0_kind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4317,11 +4482,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C456
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE18B612F2CEC49FD22137D4676C2F419D6CF46D5);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:370>
 		String_t* L_0 = ___0_kind;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -4331,6 +4496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C456
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:372>
 		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F));
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_2 = V_0;
 		return L_2;
@@ -4338,6 +4504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C456
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:375>
 		String_t* L_3 = ___0_kind;
 		NullCheck(L_3);
 		String_t* L_4;
@@ -4393,6 +4560,7 @@ IL_0012:
 
 IL_005c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:378>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_15;
 		memset((&L_15), 0, sizeof(L_15));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_15), 0, NULL);
@@ -4401,6 +4569,7 @@ IL_005c:
 
 IL_0063:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:380>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_16;
 		memset((&L_16), 0, sizeof(L_16));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_16), 1, NULL);
@@ -4409,6 +4578,7 @@ IL_0063:
 
 IL_006a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:382>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_17;
 		memset((&L_17), 0, sizeof(L_17));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_17), 2, NULL);
@@ -4417,6 +4587,7 @@ IL_006a:
 
 IL_0071:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:384>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_18;
 		memset((&L_18), 0, sizeof(L_18));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_18), 3, NULL);
@@ -4425,6 +4596,7 @@ IL_0071:
 
 IL_0078:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:386>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_19;
 		memset((&L_19), 0, sizeof(L_19));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_19), 4, NULL);
@@ -4433,12 +4605,13 @@ IL_0078:
 
 IL_007f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:388>
 		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F));
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_20 = V_0;
 		return L_20;
 	}
 }
-// Method Definition Index: 75932
+// Method Definition Index: 76024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfig_SerializeColor_mDD08CE94DA83A503492655A399BCC458BEE7BEDE (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* ___0_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4453,8 +4626,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA33A5CAE02B786C2060461DF8C6764B4C05E9423);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:394>
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_0 = ___0_color;
 		if (L_0)
 		{
@@ -4462,11 +4635,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:396>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:399>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:400>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:401>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:402>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:403>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:404>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:405>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:406>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:407>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:408>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:409>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:410>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:411>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:412>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:413>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:414>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:415>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:416>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:417>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_1, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_2 = L_1;
@@ -4504,7 +4697,7 @@ IL_0005:
 		return L_17;
 	}
 }
-// Method Definition Index: 75933
+// Method Definition Index: 76025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* UniWebViewEmbeddedToolbarConfig_ReadColor_mF33E160C17CE2355799789BDDEC0021E3E68524E (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4519,7 +4712,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA33A5CAE02B786C2060461DF8C6764B4C05E9423);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_1 = NULL;
 	float V_2 = 0.0f;
@@ -4527,6 +4719,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB7
 	float V_4 = 0.0f;
 	float V_5 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:422>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -4547,11 +4740,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB7
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:424>
 		return (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6*)NULL;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:427>
 		RuntimeObject* L_4 = V_0;
 		V_1 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_4, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_5 = V_1;
@@ -4561,11 +4756,13 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:429>
 		return (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6*)NULL;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:432>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_6 = V_1;
 		bool L_7;
 		L_7 = UniWebViewEmbeddedToolbarConfig_TryReadFloat_m106916AC393033381B00A0C674B052696209D14A(L_6, _stringLiteralA33A5CAE02B786C2060461DF8C6764B4C05E9423, (&V_2), NULL);
@@ -4604,11 +4801,19 @@ IL_001c:
 
 IL_0058:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:434>
 		return (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6*)NULL;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:437>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:438>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:439>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:440>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:441>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:442>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:443>
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_14 = (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6*)il2cpp_codegen_object_new(ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6_il2cpp_TypeInfo_var);
 		ColorValue__ctor_mB12638867761D2A89A9A9B219E82E10758434130(L_14, NULL);
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_15 = L_14;
@@ -4630,7 +4835,7 @@ IL_005a:
 		return L_21;
 	}
 }
-// Method Definition Index: 75934
+// Method Definition Index: 76026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfig_SerializeStyle_mA199DE72035B9ADE0D7EAA52ACBD7802CF91F30A (ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* ___0_style, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4642,8 +4847,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0439F8F0A4E05DDAA3D2D98D7A9219DA5FA51D1F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:448>
 		ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* L_0 = ___0_style;
 		if (L_0)
 		{
@@ -4651,11 +4856,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:450>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:453>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:454>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:455>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:456>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:457>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:458>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:459>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_1, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_2 = L_1;
@@ -4669,7 +4882,7 @@ IL_0005:
 		return L_2;
 	}
 }
-// Method Definition Index: 75935
+// Method Definition Index: 76027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* UniWebViewEmbeddedToolbarConfig_ReadStyle_m41F848CDAE6EEF19FB6E3BD94AD8CB3E61A1B7B6 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4681,10 +4894,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0439F8F0A4E05DDAA3D2D98D7A9219DA5FA51D1F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:464>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -4705,11 +4918,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:466>
 		return (ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346*)NULL;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:469>
 		RuntimeObject* L_4 = V_0;
 		V_1 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_4, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_5 = V_1;
@@ -4719,11 +4934,16 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:471>
 		return (ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346*)NULL;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:474>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:475>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:476>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:477>
 		ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* L_6 = (ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346*)il2cpp_codegen_object_new(ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346_il2cpp_TypeInfo_var);
 		ItemStyle__ctor_mD10AF97DA93DBD06E1FA382413E85B32931CADF2(L_6, NULL);
 		ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* L_7 = L_6;
@@ -4736,7 +4956,7 @@ IL_001c:
 		return L_7;
 	}
 }
-// Method Definition Index: 75936
+// Method Definition Index: 76028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfig_SerializeTitleInteraction_mB4E4842B068A4FC1E5B5B100C030D2029F482D77 (TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* ___0_interaction, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4750,8 +4970,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral96A62694FB744F92659F1ABDB71CFE0D5F43CDF6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:482>
 		TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* L_0 = ___0_interaction;
 		if (L_0)
 		{
@@ -4759,11 +4979,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:484>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:487>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:488>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:489>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:490>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:491>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:492>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:493>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:494>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:495>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:496>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:497>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:498>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:499>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:500>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:501>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_1, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_2 = L_1;
@@ -4791,7 +5027,7 @@ IL_0005:
 		return L_10;
 	}
 }
-// Method Definition Index: 75937
+// Method Definition Index: 76029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* UniWebViewEmbeddedToolbarConfig_ReadTitleInteraction_mD5E29CBF03112FEABDABD8B853CD4BDEEF5B46E7 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4805,10 +5041,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TitleInteraction_t21F87EF2F603A6314EFE8BB171B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral96A62694FB744F92659F1ABDB71CFE0D5F43CDF6);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:506>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -4829,11 +5065,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TitleInteraction_t21F87EF2F603A6314EFE8BB171B
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:508>
 		return (TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1*)NULL;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:511>
 		RuntimeObject* L_4 = V_0;
 		V_1 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_4, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_5 = V_1;
@@ -4843,11 +5081,18 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:513>
 		return (TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1*)NULL;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:516>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:517>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:518>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:519>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:520>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:521>
 		TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* L_6 = (TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1*)il2cpp_codegen_object_new(TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1_il2cpp_TypeInfo_var);
 		TitleInteraction__ctor_mF15979292EB2C51BF0D2B60A48B7CD82994CC3CD(L_6, NULL);
 		TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* L_7 = L_6;
@@ -4876,7 +5121,7 @@ IL_001c:
 		return L_15;
 	}
 }
-// Method Definition Index: 75938
+// Method Definition Index: 76030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_SerializeTitleTapAction_mC204F853235E46DDBC5F3B70A3A796CC9DE156C1 (int32_t ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4886,7 +5131,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral145B11607E9B5A7C41CD2182A82ADA49C2764B51);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_action;
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
@@ -4895,15 +5139,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:529>
 		return _stringLiteral145B11607E9B5A7C41CD2182A82ADA49C2764B51;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:531>
 		return _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9;
 	}
 }
-// Method Definition Index: 75939
+// Method Definition Index: 76031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ParseTitleTapAction_mEF136C6059753B48B75ACC94DB5056E6189C534B (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4912,8 +5158,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_Parse
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral145B11607E9B5A7C41CD2182A82ADA49C2764B51);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:537>
 		String_t* L_0 = ___0_value;
 		bool L_1;
 		L_1 = String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B(L_0, _stringLiteral145B11607E9B5A7C41CD2182A82ADA49C2764B51, 5, NULL);
@@ -4931,7 +5177,7 @@ IL_0010:
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 75940
+// Method Definition Index: 76032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_SerializeTitleLongPressAction_mA9C5FBD252864407F4FA5E8E69AF152EFAEDB5D3 (int32_t ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4941,7 +5187,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_action;
 		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
@@ -4950,15 +5195,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Ser
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:545>
 		return _stringLiteral01F05649307BBCC54D9BCC283FE38F4E0463C8E4;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:547>
 		return _stringLiteral0AEA2C46AAEB233C6D2DF0275EF92FB2E56BAFE9;
 	}
 }
-// Method Definition Index: 75941
+// Method Definition Index: 76033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ParseTitleLongPressAction_m638614B3CAEC0029C81830CF4FCF788FC6141783 (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4967,8 +5214,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_Parse
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral01F05649307BBCC54D9BCC283FE38F4E0463C8E4);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:553>
 		String_t* L_0 = ___0_value;
 		bool L_1;
 		L_1 = String_Equals_mCC34895D0DB2AD440C9D8767032215BC86B5C48B(L_0, _stringLiteral01F05649307BBCC54D9BCC283FE38F4E0463C8E4, 5, NULL);
@@ -4986,7 +5233,7 @@ IL_0010:
 		return (int32_t)(1);
 	}
 }
-// Method Definition Index: 75942
+// Method Definition Index: 76034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* UniWebViewEmbeddedToolbarConfig_SerializeItems_m5E53BF26C33B5AD8C0F3FD576490181354A1A3ED (List_1_t009710944310909B637EA037C3F4BFF5E1784364* ___0_items, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4997,15 +5244,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* V_0 = NULL;
 	Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:558>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_0, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:559>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_1 = ___0_items;
 		if (L_1)
 		{
@@ -5013,12 +5261,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:561>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_2 = V_0;
 		return L_2;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:564>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_3 = ___0_items;
 		NullCheck(L_3);
 		Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA L_4;
@@ -5043,9 +5293,11 @@ FINALLY_0036:
 
 IL_0014_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:564>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_5;
 				L_5 = Enumerator_get_Current_m7197E9DEE055E3EE7B58E42ECACDF8AF850B25D2_inline((&V_1), NULL);
 				V_2 = L_5;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:566>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_6 = V_2;
 				if (!L_6)
 				{
@@ -5053,6 +5305,7 @@ IL_0014_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:571>
 				List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_7 = V_0;
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_8 = V_2;
 				RuntimeObject* L_9;
@@ -5063,6 +5316,7 @@ IL_0014_1:
 
 IL_002b_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:564>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_m5D30080549E90D0B1760C4A71EDCD8500CFAEC7E((&V_1), NULL);
 				if (L_10)
@@ -5086,11 +5340,12 @@ IL_002b_1:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:574>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_11 = V_0;
 		return L_11;
 	}
 }
-// Method Definition Index: 75943
+// Method Definition Index: 76035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfig_SerializeItem_m7B183AFE5EBE1092DC82FCB9A00C8C823C84C091 (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* ___0_item, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5109,7 +5364,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B3_1 = NULL;
@@ -5119,6 +5373,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 	String_t* G_B4_1 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* G_B4_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:579>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:580>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:581>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:582>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:583>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:584>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:585>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:586>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:587>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:588>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:589>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:590>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:591>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:592>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:593>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_0, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = L_0;
@@ -5144,6 +5413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		NullCheck(L_8);
 		Dictionary_2_Add_m5875DF2ACE933D734119C088B2E7C9C63F49B443(L_8, _stringLiteralF29DF9C4CDC06C543A886799FF9B797DDB41FA67, L_11, Dictionary_2_Add_m5875DF2ACE933D734119C088B2E7C9C63F49B443_RuntimeMethod_var);
 		V_0 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:594>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_12 = ___0_item;
 		NullCheck(L_12);
 		int32_t L_13 = L_12->___Type;
@@ -5153,6 +5423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:596>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_14 = V_0;
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_15 = ___0_item;
 		NullCheck(L_15);
@@ -5161,12 +5432,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UniWebViewEmbeddedToolbarConfi
 		L_17 = UniWebViewEmbeddedToolbarConfig_SerializeBuiltInKind_m0CF320B66DA44142E561513617F06F5F34396F80(L_16, NULL);
 		NullCheck(L_14);
 		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(L_14, _stringLiteral414EEEFF5F961B9740DE01D5EC1AC2F0F745095E, L_17, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:597>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_18 = V_0;
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_19 = ___0_item;
 		NullCheck(L_19);
 		String_t* L_20 = L_19->___Title;
 		NullCheck(L_18);
 		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(L_18, _stringLiteralC7B4D926EF9532A71B25AEC040A33D52C926425F, L_20, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:598>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_21 = V_0;
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_22 = ___0_item;
 		NullCheck(L_22);
@@ -5207,6 +5480,7 @@ IL_0098:
 	{
 		NullCheck(G_B4_2);
 		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(G_B4_2, G_B4_1, G_B4_0, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:599>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_30 = ___0_item;
 		NullCheck(L_30);
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F* L_31 = (Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F*)(&L_30->___Kind);
@@ -5218,6 +5492,7 @@ IL_0098:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:601>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_33 = V_0;
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_34 = ___0_item;
 		NullCheck(L_34);
@@ -5231,6 +5506,7 @@ IL_0098:
 
 IL_00c3:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:606>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_37 = V_0;
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_38 = ___0_item;
 		NullCheck(L_38);
@@ -5241,11 +5517,12 @@ IL_00c3:
 
 IL_00d4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:609>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_40 = V_0;
 		return L_40;
 	}
 }
-// Method Definition Index: 75944
+// Method Definition Index: 76036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t009710944310909B637EA037C3F4BFF5E1784364* UniWebViewEmbeddedToolbarConfig_ReadItems_mC567D6089700F6685B4326BAF41002CE87B40364 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5259,7 +5536,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t009710944310909B637EA037C3F4BFF5E1784
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	List_1_t009710944310909B637EA037C3F4BFF5E1784364* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* V_2 = NULL;
@@ -5268,9 +5544,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t009710944310909B637EA037C3F4BFF5E1784
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_4 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* V_5 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:614>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_0 = (List_1_t009710944310909B637EA037C3F4BFF5E1784364*)il2cpp_codegen_object_new(List_1_t009710944310909B637EA037C3F4BFF5E1784364_il2cpp_TypeInfo_var);
 		List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8(L_0, List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:615>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = ___0_dict;
 		String_t* L_2 = ___1_key;
 		NullCheck(L_1);
@@ -5291,12 +5569,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t009710944310909B637EA037C3F4BFF5E1784
 
 IL_0014:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:617>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_5 = V_0;
 		return L_5;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:620>
 		RuntimeObject* L_6 = V_1;
 		V_2 = ((List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)IsInstClass((RuntimeObject*)L_6, List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var));
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_7 = V_2;
@@ -5306,12 +5586,14 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:622>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_8 = V_0;
 		return L_8;
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:625>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_9 = V_2;
 		NullCheck(L_9);
 		Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A L_10;
@@ -5336,8 +5618,10 @@ FINALLY_005d:
 
 IL_002b_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:625>
 				RuntimeObject* L_11;
 				L_11 = Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_inline((&V_3), NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:627>
 				V_4 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_11, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
 				Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_12 = V_4;
 				if (!L_12)
@@ -5346,10 +5630,12 @@ IL_002b_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:632>
 				Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_13 = V_4;
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_14;
 				L_14 = UniWebViewEmbeddedToolbarConfig_ReadItem_mD23DA6EACD071FB37438D90211F40E3B3ACDEF38(L_13, NULL);
 				V_5 = L_14;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:633>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_15 = V_5;
 				if (!L_15)
 				{
@@ -5357,6 +5643,7 @@ IL_002b_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:635>
 				List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_16 = V_0;
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_17 = V_5;
 				NullCheck(L_16);
@@ -5365,6 +5652,7 @@ IL_002b_1:
 
 IL_0052_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:625>
 				bool L_18;
 				L_18 = Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB((&V_3), NULL);
 				if (L_18)
@@ -5388,11 +5676,12 @@ IL_0052_1:
 
 IL_006b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:639>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_19 = V_0;
 		return L_19;
 	}
 }
-// Method Definition Index: 75945
+// Method Definition Index: 76037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* UniWebViewEmbeddedToolbarConfig_ReadItem_mD23DA6EACD071FB37438D90211F40E3B3ACDEF38 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5408,7 +5697,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5435,22 +5723,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B16_1 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B16_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:644>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1;
 		L_1 = UniWebViewEmbeddedToolbarConfig_ReadString_m31BC817035ED4EAA1180781EB644E53DC92C5066(L_0, _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7, NULL);
 		int32_t L_2;
 		L_2 = UniWebViewEmbeddedToolbarConfig_ParseItemType_m34EC3C34F40C370851CA02B7E60F4BFDD371D1FC(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:645>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_3 = ___0_dict;
 		String_t* L_4;
 		L_4 = UniWebViewEmbeddedToolbarConfig_ReadString_m31BC817035ED4EAA1180781EB644E53DC92C5066(L_3, _stringLiteral414EEEFF5F961B9740DE01D5EC1AC2F0F745095E, NULL);
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_5;
 		L_5 = UniWebViewEmbeddedToolbarConfig_ParseBuiltInKind_m22475B0D4A31F8B19C79F8BCADDDB25F1914F5A0(L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:646>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_6 = ___0_dict;
 		String_t* L_7;
 		L_7 = UniWebViewEmbeddedToolbarConfig_ReadString_m31BC817035ED4EAA1180781EB644E53DC92C5066(L_6, _stringLiteral00B8A49A0353D350D3914D9B4B8223F51C1CB133, NULL);
 		V_2 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:647>
 		String_t* L_8 = V_2;
 		bool L_9;
 		L_9 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_8, NULL);
@@ -5475,6 +5767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:649>
 		int32_t L_12;
 		L_12 = Nullable_1_get_Value_m57CA3AA15A3FE27A0ECDB81D9B084AF9E9747B37((&V_1), NULL);
 		String_t* L_13;
@@ -5484,6 +5777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 
 IL_004f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:652>
 		int32_t L_14 = V_0;
 		if (L_14)
 		{
@@ -5508,6 +5802,7 @@ IL_004f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:654>
 		String_t* L_18 = V_2;
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_19;
 		L_19 = UniWebViewEmbeddedToolbarConfig_ParseBuiltInKindFromIdentifier_mCACB1984AE8BC71FFCDAFC5CA65BBF57EECB5E8C(L_18, NULL);
@@ -5516,6 +5811,7 @@ IL_004f:
 
 IL_006a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:657>
 		String_t* L_20 = V_2;
 		bool L_21;
 		L_21 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_20, NULL);
@@ -5525,11 +5821,21 @@ IL_006a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:659>
 		return (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8*)NULL;
 	}
 
 IL_0074:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:662>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:663>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:664>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:665>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:666>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:667>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:668>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:669>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:670>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_22 = (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8*)il2cpp_codegen_object_new(Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8_il2cpp_TypeInfo_var);
 		Item__ctor_m70E0418DA07A3CD1025971CB59EFA7E7D5A25628(L_22, NULL);
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_23 = L_22;
@@ -5622,6 +5928,7 @@ IL_00c9:
 		L_39->___Style = L_41;
 		Il2CppCodeGenWriteBarrier((void**)(&L_39->___Style), (void*)L_41);
 		V_3 = L_39;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:671>
 		int32_t L_42 = V_0;
 		if (L_42)
 		{
@@ -5640,6 +5947,7 @@ IL_00c9:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:673>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_46 = V_3;
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_47 = ___0_dict;
 		TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* L_48;
@@ -5651,11 +5959,12 @@ IL_00c9:
 
 IL_0102:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:676>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_49 = V_3;
 		return L_49;
 	}
 }
-// Method Definition Index: 75946
+// Method Definition Index: 76038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F UniWebViewEmbeddedToolbarConfig_ParseBuiltInKindFromIdentifier_mCACB1984AE8BC71FFCDAFC5CA65BBF57EECB5E8C (String_t* ___0_identifier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5668,7 +5977,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C456
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral94251A951063A53DFAB2FD160541F0094BC7D309);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -5722,6 +6030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5AD2EB39899F272275C38F06B40B8C456
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:684>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_10;
 		memset((&L_10), 0, sizeof(L_10));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_10), 0, NULL);
@@ -5730,6 +6039,7 @@ IL_0043:
 
 IL_004a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:686>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_11;
 		memset((&L_11), 0, sizeof(L_11));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_11), 1, NULL);
@@ -5738,6 +6048,7 @@ IL_004a:
 
 IL_0051:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:688>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_12;
 		memset((&L_12), 0, sizeof(L_12));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_12), 2, NULL);
@@ -5746,6 +6057,7 @@ IL_0051:
 
 IL_0058:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:690>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_13;
 		memset((&L_13), 0, sizeof(L_13));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_13), 3, NULL);
@@ -5754,6 +6066,7 @@ IL_0058:
 
 IL_005f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:692>
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_14;
 		memset((&L_14), 0, sizeof(L_14));
 		Nullable_1__ctor_mF7A8D47CF2685F7C418A53AC538651DBE4575A0D((&L_14), 4, NULL);
@@ -5762,12 +6075,13 @@ IL_005f:
 
 IL_0066:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:694>
 		il2cpp_codegen_initobj((&V_0), sizeof(Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F));
 		Nullable_1_t5AD2EB39899F272275C38F06B40B8C4568834C1F L_15 = V_0;
 		return L_15;
 	}
 }
-// Method Definition Index: 75947
+// Method Definition Index: 76039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_ReadString_m31BC817035ED4EAA1180781EB644E53DC92C5066 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5776,11 +6090,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Rea
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mC14A0401676B34A68B06FC858BA801E7DF99B7D8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	String_t* G_B5_0 = NULL;
 	String_t* G_B4_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:700>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -5801,11 +6115,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewEmbeddedToolbarConfig_Rea
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:702>
 		return (String_t*)NULL;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:705>
 		RuntimeObject* L_4 = V_0;
 		String_t* L_5 = ((String_t*)IsInstSealed((RuntimeObject*)L_4, String_t_il2cpp_TypeInfo_var));
 		if (L_5)
@@ -5828,7 +6144,7 @@ IL_0020:
 		return G_B5_0;
 	}
 }
-// Method Definition Index: 75948
+// Method Definition Index: 76040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ReadInt_m2A033EEB6109DC33282ABABB03FDCEE0D9F10B64 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, int32_t ___2_defaultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5838,12 +6154,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ReadI
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	int64_t V_1 = 0;
 	double V_2 = 0.0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:710>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -5864,12 +6180,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewEmbeddedToolbarConfig_ReadI
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:712>
 		int32_t L_4 = ___2_defaultValue;
 		return L_4;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:715>
 		RuntimeObject* L_5 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_5, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -5879,6 +6197,7 @@ IL_0010:
 	{
 		RuntimeObject* L_6 = V_0;
 		V_1 = ((*(int64_t*)UnBox(L_6, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:717>
 		int64_t L_7 = V_1;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(L_7,NULL));
 		return L_8;
@@ -5886,6 +6205,7 @@ IL_0010:
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:720>
 		RuntimeObject* L_9 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_9, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -5895,6 +6215,7 @@ IL_0022:
 	{
 		RuntimeObject* L_10 = V_0;
 		V_2 = ((*(double*)UnBox(L_10, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:722>
 		double L_11 = V_2;
 		int32_t L_12 = (il2cpp_codegen_conv<int32_t,double,double,false,false>(L_11,NULL));
 		return L_12;
@@ -5902,6 +6223,7 @@ IL_0022:
 
 IL_0034:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:725>
 		RuntimeObject* L_13 = V_0;
 		NullCheck(L_13);
 		String_t* L_14;
@@ -5927,18 +6249,19 @@ IL_004b:
 		return L_18;
 	}
 }
-// Method Definition Index: 75949
+// Method Definition Index: 76041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_ReadBool_m700EEB37F13A95489DA4BB17953E7030C0683340 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, bool ___2_defaultValue, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:730>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_2;
 		L_2 = UniWebViewEmbeddedToolbarConfig_ReadNullableBool_m4480F10CB5AFB89D393E4DD4AFDA6FE100B7AF44(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:731>
 		bool L_3;
 		L_3 = Nullable_1_get_HasValue_m6B76D139692C43B2AF7C695FAB044B16ACFAF355_inline((&V_0), NULL);
 		if (L_3)
@@ -5958,7 +6281,7 @@ IL_0013:
 		return L_5;
 	}
 }
-// Method Definition Index: 75950
+// Method Definition Index: 76042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 UniWebViewEmbeddedToolbarConfig_ReadNullableBool_m4480F10CB5AFB89D393E4DD4AFDA6FE100B7AF44 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5970,7 +6293,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t78F453FADB4A9F50F267A4E349019C344
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	CHECKED_LOCAL(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	int64_t V_2 = 0;
@@ -5979,6 +6301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t78F453FADB4A9F50F267A4E349019C344
 	Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:736>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -5999,6 +6322,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t78F453FADB4A9F50F267A4E349019C344
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:738>
 		il2cpp_codegen_initobj((&V_5), sizeof(Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01));
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_4 = V_5;
 		return L_4;
@@ -6006,6 +6330,7 @@ IL_000e:
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:741>
 		RuntimeObject* L_5 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_5, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -6015,6 +6340,7 @@ IL_0019:
 	{
 		RuntimeObject* L_6 = V_0;
 		V_1 = ((*(bool*)UnBox(L_6, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:743>
 		bool L_7 = V_1;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_8;
 		memset((&L_8), 0, sizeof(L_8));
@@ -6024,6 +6350,7 @@ IL_0019:
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:746>
 		RuntimeObject* L_9 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_9, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -6033,6 +6360,7 @@ IL_002f:
 	{
 		RuntimeObject* L_10 = V_0;
 		V_2 = ((*(int64_t*)UnBox(L_10, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:748>
 		int64_t L_11 = V_2;
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_13;
@@ -6043,6 +6371,7 @@ IL_002f:
 
 IL_0049:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:751>
 		RuntimeObject* L_14 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_14, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -6052,6 +6381,7 @@ IL_0049:
 	{
 		RuntimeObject* L_15 = V_0;
 		V_3 = ((*(double*)UnBox(L_15, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:753>
 		double L_16 = V_3;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_17;
@@ -6064,6 +6394,7 @@ IL_0049:
 
 IL_006f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:756>
 		RuntimeObject* L_19 = V_0;
 		NullCheck(L_19);
 		String_t* L_20;
@@ -6077,6 +6408,7 @@ IL_006f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:758>
 		bool L_22 = V_4;
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_23;
 		memset((&L_23), 0, sizeof(L_23));
@@ -6086,12 +6418,13 @@ IL_006f:
 
 IL_0086:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:761>
 		il2cpp_codegen_initobj((&V_5), sizeof(Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01));
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 L_24 = V_5;
 		return L_24;
 	}
 }
-// Method Definition Index: 75951
+// Method Definition Index: 76043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_TryReadFloat_m106916AC393033381B00A0C674B052696209D14A (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, float* ___2_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6100,11 +6433,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_TryReadF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mC14A0401676B34A68B06FC858BA801E7DF99B7D8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:766>
 		float* L_0 = ___2_value;
 		*(L_0) = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:767>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_1 = ___0_dict;
 		String_t* L_2 = ___1_key;
 		NullCheck(L_1);
@@ -6125,11 +6459,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_TryReadF
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:769>
 		return (bool)0;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:772>
 		RuntimeObject* L_5 = V_0;
 		float* L_6 = ___2_value;
 		bool L_7;
@@ -6137,7 +6473,7 @@ IL_0017:
 		return L_7;
 	}
 }
-// Method Definition Index: 75952
+// Method Definition Index: 76044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 UniWebViewEmbeddedToolbarConfig_ReadNullableFloat_m9D137F2531D8181372F63BE2BE6F148C80D1D46E (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6146,12 +6482,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mC14A0401676B34A68B06FC858BA801E7DF99B7D8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	float V_1 = 0.0f;
 	Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:777>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -6172,6 +6508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F3
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:779>
 		il2cpp_codegen_initobj((&V_2), sizeof(Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75));
 		Nullable_1_t3D746CBB6123D4569FF4DEA60BC4240F32C6FE75 L_4 = V_2;
 		return L_4;
@@ -6179,6 +6516,7 @@ IL_000e:
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:782>
 		RuntimeObject* L_5 = V_0;
 		bool L_6;
 		L_6 = UniWebViewEmbeddedToolbarConfig_TryConvertToFloat_m107F433497AA51AEF101C64655899796A836274A(L_5, (&V_1), NULL);
@@ -6202,18 +6540,19 @@ IL_002c:
 		return L_9;
 	}
 }
-// Method Definition Index: 75953
+// Method Definition Index: 76045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_TryConvertToFloat_m107F433497AA51AEF101C64655899796A836274A (RuntimeObject* ___0_raw, float* ___1_value, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	double V_1 = 0.0;
 	int64_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:787>
 		float* L_0 = ___1_value;
 		*(L_0) = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:788>
 		RuntimeObject* L_1 = ___0_raw;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_1, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -6223,14 +6562,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfig_TryConve
 	{
 		RuntimeObject* L_2 = ___0_raw;
 		V_0 = ((*(float*)UnBox(L_2, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:790>
 		float* L_3 = ___1_value;
 		float L_4 = V_0;
 		*(L_3) = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:791>
 		return (bool)1;
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:794>
 		RuntimeObject* L_5 = ___0_raw;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_5, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -6240,15 +6582,18 @@ IL_001b:
 	{
 		RuntimeObject* L_6 = ___0_raw;
 		V_1 = ((*(double*)UnBox(L_6, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:796>
 		float* L_7 = ___1_value;
 		double L_8 = V_1;
 		float L_9 = (il2cpp_codegen_conv<float,double,double,false,false>(L_8,NULL));
 		*(L_7) = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:797>
 		return (bool)1;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:800>
 		RuntimeObject* L_10 = ___0_raw;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_10, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -6258,15 +6603,18 @@ IL_0030:
 	{
 		RuntimeObject* L_11 = ___0_raw;
 		V_2 = ((*(int64_t*)UnBox(L_11, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:802>
 		float* L_12 = ___1_value;
 		int64_t L_13 = V_2;
 		float L_14 = (il2cpp_codegen_conv<float,int64_t,int64_t,false,false>(L_13,NULL));
 		*(L_12) = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:803>
 		return (bool)1;
 	}
 
 IL_0045:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:806>
 		RuntimeObject* L_15 = ___0_raw;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_15, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -6276,15 +6624,18 @@ IL_0045:
 	{
 		RuntimeObject* L_16 = ___0_raw;
 		V_3 = ((*(int32_t*)UnBox(L_16, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:808>
 		float* L_17 = ___1_value;
 		int32_t L_18 = V_3;
 		float L_19 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_18,NULL));
 		*(L_17) = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:809>
 		return (bool)1;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:812>
 		RuntimeObject* L_20 = ___0_raw;
 		NullCheck(L_20);
 		String_t* L_21;
@@ -6298,7 +6649,7 @@ IL_005a:
 		return L_24;
 	}
 }
-// Method Definition Index: 75954
+// Method Definition Index: 76046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfig__ctor_m2C2D84A171B7B38B213A67F83BEDBC7119729B38 (UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6308,18 +6659,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfig__ctor_m2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t009710944310909B637EA037C3F4BFF5E1784364_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:132>
 		__this->___Version = 1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:133>
 		__this->___Visible = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:140>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_0 = (List_1_t009710944310909B637EA037C3F4BFF5E1784364*)il2cpp_codegen_object_new(List_1_t009710944310909B637EA037C3F4BFF5E1784364_il2cpp_TypeInfo_var);
 		List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8(L_0, List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8_RuntimeMethod_var);
 		__this->___Left = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Left), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:141>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_1 = (List_1_t009710944310909B637EA037C3F4BFF5E1784364*)il2cpp_codegen_object_new(List_1_t009710944310909B637EA037C3F4BFF5E1784364_il2cpp_TypeInfo_var);
 		List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8(L_1, List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8_RuntimeMethod_var);
 		__this->___Center = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Center), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:142>
 		List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_2 = (List_1_t009710944310909B637EA037C3F4BFF5E1784364*)il2cpp_codegen_object_new(List_1_t009710944310909B637EA037C3F4BFF5E1784364_il2cpp_TypeInfo_var);
 		List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8(L_2, List_1__ctor_mE33FC0328F8C1C01C6B25E7D1D28B912163D83B8_RuntimeMethod_var);
 		__this->___Right = L_2;
@@ -6360,7 +6715,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfig__ctor_m2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75955
+// Method Definition Index: 76047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* ColorValue_FromColor_mD84E72A258D455C1BD82FEFDDE66203052216074 (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6369,8 +6724,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:45>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:46>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:47>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:48>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:49>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:50>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:51>
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_0 = (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6*)il2cpp_codegen_object_new(ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6_il2cpp_TypeInfo_var);
 		ColorValue__ctor_mB12638867761D2A89A9A9B219E82E10758434130(L_0, NULL);
 		ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* L_1 = L_0;
@@ -6396,11 +6757,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ColorValue_t0655471422FE8B726347F3660EA700EB7
 		return L_10;
 	}
 }
-// Method Definition Index: 75956
+// Method Definition Index: 76048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorValue_ToColor_mB097B799A7ABE4643BBDEEBCE78C4622A0695002 (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:56>
 		float L_0 = __this->___r;
 		float L_1 = __this->___g;
 		float L_2 = __this->___b;
@@ -6411,7 +6772,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 		return L_4;
 	}
 }
-// Method Definition Index: 75957
+// Method Definition Index: 76049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorValue__ctor_mB12638867761D2A89A9A9B219E82E10758434130 (ColorValue_t0655471422FE8B726347F3660EA700EB725B67E6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6428,7 +6789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorValue__ctor_mB12638867761D2A89A9A9B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75958
+// Method Definition Index: 76050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ItemStyle__ctor_mD10AF97DA93DBD06E1FA382413E85B32931CADF2 (ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6445,7 +6806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ItemStyle__ctor_mD10AF97DA93DBD06E1FA382
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75959
+// Method Definition Index: 76051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TitleInteraction__ctor_mF15979292EB2C51BF0D2B60A48B7CD82994CC3CD (TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6478,7 +6839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TitleInteraction__ctor_mF15979292EB2C51B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75960
+// Method Definition Index: 76052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* Item_BuiltIn_m16C69784A93EDC4FD07AEA971BDF38C1F09C03DB (int32_t ___0_kind, String_t* ___1_title, Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 ___2_visible, ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* ___3_style, TitleInteraction_t21F87EF2F603A6314EFE8BB171BC9D38D64467B1* ___4_titleInteraction, String_t* ___5_identifier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6487,7 +6848,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B2_0 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B2_1 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B1_0 = NULL;
@@ -6496,6 +6856,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B3_1 = NULL;
 	Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* G_B3_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:100>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:101>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:102>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:103>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:104>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:105>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:106>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:107>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:108>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:109>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_0 = (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8*)il2cpp_codegen_object_new(Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8_il2cpp_TypeInfo_var);
 		Item__ctor_m70E0418DA07A3CD1025971CB59EFA7E7D5A25628(L_0, NULL);
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_1 = L_0;
@@ -6566,7 +6936,7 @@ IL_002c:
 		return L_17;
 	}
 }
-// Method Definition Index: 75961
+// Method Definition Index: 76053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* Item_Custom_m2E46E27D982427F2474E765D1BB414961B5F6F4A (String_t* ___0_identifier, String_t* ___1_title, ItemStyle_tB2A22BEC0D350ED3361EFA294431821A2C499346* ___2_style, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6575,8 +6945,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:114>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:115>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:116>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:117>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:118>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:119>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:120>
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_0 = (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8*)il2cpp_codegen_object_new(Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8_il2cpp_TypeInfo_var);
 		Item__ctor_m70E0418DA07A3CD1025971CB59EFA7E7D5A25628(L_0, NULL);
 		Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_1 = L_0;
@@ -6600,11 +6976,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		return L_6;
 	}
 }
-// Method Definition Index: 75962
+// Method Definition Index: 76054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Item_IsVisible_m363B0034F1210329E2B6A0752B4533938F067A64 (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:125>
 		Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01* L_0 = (Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01*)(&__this->___Visible);
 		bool L_1;
 		L_1 = Nullable_1_get_HasValue_m6B76D139692C43B2AF7C695FAB044B16ACFAF355_inline(L_0, NULL);
@@ -6625,7 +7001,7 @@ IL_0019:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 75963
+// Method Definition Index: 76055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Item__ctor_m70E0418DA07A3CD1025971CB59EFA7E7D5A25628 (Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6642,7 +7018,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Item__ctor_m70E0418DA07A3CD1025971CB59EF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75964
+// Method Definition Index: 76056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27__ctor_mD86103146151CFB4695F7A2586734F81FDC19260 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6656,7 +7032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27__ctor_mD861031
 		return;
 	}
 }
-// Method Definition Index: 75965
+// Method Definition Index: 76057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_System_IDisposable_Dispose_m74D47D42759B456B6BCE9D7C84AE0A32A076F6DF (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6795,10 +7171,9 @@ IL_0053:
 		return;
 	}
 }
-// Method Definition Index: 75966
+// Method Definition Index: 76058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CEnumerateItemsU3Ed__27_MoveNext_mCE6FDE22ECBD0BC3058DD8D828A8AD9E59FE0838 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* V_2 = NULL;
@@ -6851,6 +7226,7 @@ FAULT_0160:
 IL_002b_1:
 			{
 				__this->___U3CU3E1__state = (-1);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:244>
 				UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_3 = V_2;
 				NullCheck(L_3);
 				List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_4 = L_3->___Left;
@@ -6868,10 +7244,12 @@ IL_002b_1:
 
 IL_004d_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:244>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_6 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_7;
 				L_7 = Enumerator_get_Current_m7197E9DEE055E3EE7B58E42ECACDF8AF850B25D2_inline(L_6, NULL);
 				V_3 = L_7;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:246>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_8 = V_3;
 				__this->___U3CU3E2__current = L_8;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_8);
@@ -6887,6 +7265,7 @@ IL_006e_1:
 
 IL_0076_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:244>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_9 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				bool L_10;
 				L_10 = Enumerator_MoveNext_m5D30080549E90D0B1760C4A71EDCD8500CFAEC7E(L_9, NULL);
@@ -6899,6 +7278,7 @@ IL_0076_1:
 				U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally1_mE70558736EB0B7FE7E1A9EF5A7BD549F41748188(__this, NULL);
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_11 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				il2cpp_codegen_initobj(L_11, sizeof(Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA));
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:249>
 				UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_12 = V_2;
 				NullCheck(L_12);
 				List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_13 = L_12->___Center;
@@ -6916,10 +7296,12 @@ IL_0076_1:
 
 IL_00b0_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:249>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_15 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_16;
 				L_16 = Enumerator_get_Current_m7197E9DEE055E3EE7B58E42ECACDF8AF850B25D2_inline(L_15, NULL);
 				V_4 = L_16;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:251>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_17 = V_4;
 				__this->___U3CU3E2__current = L_17;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_17);
@@ -6935,6 +7317,7 @@ IL_00d3_1:
 
 IL_00db_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:249>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_18 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				bool L_19;
 				L_19 = Enumerator_MoveNext_m5D30080549E90D0B1760C4A71EDCD8500CFAEC7E(L_18, NULL);
@@ -6947,6 +7330,7 @@ IL_00db_1:
 				U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally2_m2ED1C75E74733ECFA66FF28D110DAEA8E587EF58(__this, NULL);
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_20 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				il2cpp_codegen_initobj(L_20, sizeof(Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA));
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:254>
 				UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_21 = V_2;
 				NullCheck(L_21);
 				List_1_t009710944310909B637EA037C3F4BFF5E1784364* L_22 = L_21->___Right;
@@ -6964,10 +7348,12 @@ IL_00db_1:
 
 IL_0115_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:254>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_24 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_25;
 				L_25 = Enumerator_get_Current_m7197E9DEE055E3EE7B58E42ECACDF8AF850B25D2_inline(L_24, NULL);
 				V_5 = L_25;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:256>
 				Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* L_26 = V_5;
 				__this->___U3CU3E2__current = L_26;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_26);
@@ -6983,6 +7369,7 @@ IL_0135_1:
 
 IL_013d_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:254>
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_27 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				bool L_28;
 				L_28 = Enumerator_MoveNext_m5D30080549E90D0B1760C4A71EDCD8500CFAEC7E(L_27, NULL);
@@ -6995,6 +7382,7 @@ IL_013d_1:
 				U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally3_mA2696A676A76CE531DF35A43C4B0F119B5FE8179(__this, NULL);
 				Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA* L_29 = (Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA*)(&__this->___U3CU3E7__wrap1);
 				il2cpp_codegen_initobj(L_29, sizeof(Enumerator_t049C259C6C418EF7C97167D91BAB08422D7D6CFA));
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:258>
 				V_0 = (bool)0;
 				goto IL_0167;
 			}
@@ -7011,7 +7399,7 @@ IL_0167:
 		return L_30;
 	}
 }
-// Method Definition Index: 75967
+// Method Definition Index: 76059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally1_mE70558736EB0B7FE7E1A9EF5A7BD549F41748188 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7022,7 +7410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Final
 		return;
 	}
 }
-// Method Definition Index: 75968
+// Method Definition Index: 76060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally2_m2ED1C75E74733ECFA66FF28D110DAEA8E587EF58 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7033,7 +7421,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Final
 		return;
 	}
 }
-// Method Definition Index: 75969
+// Method Definition Index: 76061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Finally3_mA2696A676A76CE531DF35A43C4B0F119B5FE8179 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7044,7 +7432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_U3CU3Em__Final
 		return;
 	}
 }
-// Method Definition Index: 75970
+// Method Definition Index: 76062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A8* U3CEnumerateItemsU3Ed__27_System_Collections_Generic_IEnumeratorU3CUniWebViewEmbeddedToolbarConfig_ItemU3E_get_Current_m7643A38B75F495F17CD6F9615CD689EBAF687D45 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7053,7 +7441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_tC78C25B9948E238CFCDF7F33728D50CD641596A
 		return L_0;
 	}
 }
-// Method Definition Index: 75971
+// Method Definition Index: 76063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_System_Collections_IEnumerator_Reset_mF7E2F1EA3062A7EE6442A651E17FF9EFB751260C (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7063,7 +7451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CEnumerateItemsU3Ed__27_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CEnumerateItemsU3Ed__27_System_Collections_IEnumerator_Reset_mF7E2F1EA3062A7EE6442A651E17FF9EFB751260C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 75972
+// Method Definition Index: 76064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CEnumerateItemsU3Ed__27_System_Collections_IEnumerator_get_Current_m7A06D28827C91515C5D60C8E39B5C4576932332F (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7072,7 +7460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CEnumerateItemsU3Ed__27_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 75973
+// Method Definition Index: 76065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CEnumerateItemsU3Ed__27_System_Collections_Generic_IEnumerableU3CUniWebViewEmbeddedToolbarConfig_ItemU3E_GetEnumerator_m0AF4E8E6A7D3C6007BEEB540A08F20BFC882FDC7 (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7123,7 +7511,7 @@ IL_0035:
 		return L_6;
 	}
 }
-// Method Definition Index: 75974
+// Method Definition Index: 76066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CEnumerateItemsU3Ed__27_System_Collections_IEnumerable_GetEnumerator_mBB05B5CC523492D6E5674E40550120EF70C1CA4F (U3CEnumerateItemsU3Ed__27_t284EF88BCC9C2A429AE77140B7A79391465A0B05* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7141,7 +7529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CEnumerateItemsU3Ed__27_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75975
+// Method Definition Index: 76067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_Apply_m792B3E6E09CE3397609E1C0184F3875051D25523 (String_t* ___0_name, UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* ___1_config, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7151,8 +7539,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:834>
 		String_t* L_0 = ___0_name;
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_1 = ___1_config;
 		CHECKED_LOCAL_INIT(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit,(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7162,7 +7550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		return L_3;
 	}
 }
-// Method Definition Index: 75976
+// Method Definition Index: 76068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_ApplyJson_mBE647C42378AFDFA4C0A3F9CD70BAFBFC0C5307B (String_t* ___0_name, String_t* ___1_json, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7172,8 +7560,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:839>
 		String_t* L_0 = ___0_name;
 		String_t* L_1 = ___1_json;
 		CHECKED_LOCAL_INIT(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit,(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7183,7 +7571,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		return L_3;
 	}
 }
-// Method Definition Index: 75977
+// Method Definition Index: 76069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_Apply_m55DB8DDD08F4B6B13E73A7DEA87835BFA1A3FC07 (String_t* ___0_name, UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* ___1_config, RuntimeObject* ___2_bridge, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7193,8 +7581,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:844>
 		String_t* L_0 = ___0_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -7204,11 +7592,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:846>
 		return (bool)0;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:849>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_2 = ___1_config;
 		if (L_2)
 		{
@@ -7216,6 +7606,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:851>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_3;
 		L_3 = UniWebViewEmbeddedToolbarConfig_get_Default_m859775FBD057698EE4F2F928F1111FF8B6F60F3F(NULL);
 		___1_config = L_3;
@@ -7223,6 +7614,7 @@ IL_000a:
 
 IL_0014:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:854>
 		RuntimeObject* L_4 = ___2_bridge;
 		if (L_4)
 		{
@@ -7230,6 +7622,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:856>
 		CHECKED_LOCAL_INIT(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit,(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_5 = ((UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var))->___DefaultBridge;
 		___2_bridge = L_5;
@@ -7237,6 +7630,7 @@ IL_0014:
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:859>
 		String_t* L_6 = ___0_name;
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_7 = ___1_config;
 		NullCheck(L_7);
@@ -7249,7 +7643,7 @@ IL_001e:
 		return L_10;
 	}
 }
-// Method Definition Index: 75978
+// Method Definition Index: 76070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_ApplyJson_m845274DE1CA1E53C7D0ED2B160BB51B5C63C8964 (String_t* ___0_name, String_t* ___1_json, RuntimeObject* ___2_bridge, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7260,8 +7654,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:864>
 		String_t* L_0 = ___0_name;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -7271,11 +7665,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewEmbeddedToolbarConfigApplier_A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:866>
 		return (bool)0;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:869>
 		String_t* L_2 = ___1_json;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -7285,6 +7681,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:871>
 		String_t* L_4;
 		L_4 = UniWebViewEmbeddedToolbarConfig_get_DefaultJson_m16848118C120C2B3BA9FB45EA1AE35C2847BC708(NULL);
 		___1_json = L_4;
@@ -7292,6 +7689,7 @@ IL_000a:
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:874>
 		RuntimeObject* L_5 = ___2_bridge;
 		if (L_5)
 		{
@@ -7299,6 +7697,7 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:876>
 		CHECKED_LOCAL_INIT(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticInit,(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_6 = ((UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var))->___DefaultBridge;
 		___2_bridge = L_6;
@@ -7306,6 +7705,7 @@ IL_0019:
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:879>
 		RuntimeObject* L_7 = ___2_bridge;
 		String_t* L_8 = ___0_name;
 		String_t* L_9 = ___1_json;
@@ -7315,7 +7715,7 @@ IL_0023:
 		return L_10;
 	}
 }
-// Method Definition Index: 75979
+// Method Definition Index: 76071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfigApplier__cctor_m0B4E7ADA0E9637C4217C908E482EE4B0EB81BEF1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7325,8 +7725,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfigApplier__
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:831>
 		NativeBridge_t1AC7BE295208E2006EDBFF52EEB6B3F7AC04F3E0* L_0 = (NativeBridge_t1AC7BE295208E2006EDBFF52EEB6B3F7AC04F3E0*)il2cpp_codegen_object_new(NativeBridge_t1AC7BE295208E2006EDBFF52EEB6B3F7AC04F3E0_il2cpp_TypeInfo_var);
 		NativeBridge__ctor_mC043CFF59BDCED89F034F7AEF3C9C9D8F9A7A390(L_0, NULL);
 		((UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewEmbeddedToolbarConfigApplier_t1BA21906533389B2E1EB6C073127878AF89108C0_il2cpp_TypeInfo_var))->___DefaultBridge = L_0;
@@ -7342,7 +7742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewEmbeddedToolbarConfigApplier__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75981
+// Method Definition Index: 76073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeBridge_TrySetEmbeddedToolbarConfig_mCB00A536ECD37D2CA161FDBB09F6260FA2EEE686 (NativeBridge_t1AC7BE295208E2006EDBFF52EEB6B3F7AC04F3E0* __this, String_t* ___0_name, String_t* ___1_json, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7352,8 +7752,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeBridge_TrySetEmbeddedToolbarConfig
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewEmbeddedToolbarConfig.cs:827>
 		String_t* L_0 = ___0_name;
 		String_t* L_1 = ___1_json;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7362,7 +7762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeBridge_TrySetEmbeddedToolbarConfig
 		return L_2;
 	}
 }
-// Method Definition Index: 75982
+// Method Definition Index: 76074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeBridge__ctor_mC043CFF59BDCED89F034F7AEF3C9C9D8F9A7A390 (NativeBridge_t1AC7BE295208E2006EDBFF52EEB6B3F7AC04F3E0* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7387,98 +7787,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeBridge__ctor_mC043CFF59BDCED89F034
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75983
+// Method Definition Index: 76075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewExternalActivityResult_get_Url_m800F7DA04CBB95F70F91AEFBFF95BD0D020D4ECA (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:24>
 		String_t* L_0 = __this->___U3CUrlU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75984
+// Method Definition Index: 76076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Url_mE0D1C1B9E66109151D1BC9509AC70866340DAF05 (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:24>
 		String_t* L_0 = ___0_value;
 		__this->___U3CUrlU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUrlU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 75985
+// Method Definition Index: 76077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewExternalActivityResult_get_Status_m23F5EC00115A42E67A093D51C59C3A83FFEDBD9E (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:25>
 		int32_t L_0 = __this->___U3CStatusU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75986
+// Method Definition Index: 76078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Status_mE5A2AA24424401FACF3662F17FC1DF4FFCDC4974 (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:25>
 		int32_t L_0 = ___0_value;
 		__this->___U3CStatusU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 75987
+// Method Definition Index: 76079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewExternalActivityResult_get_ResultCode_m65D0297B7B8F32DCD7959C2CCFED37C327EFA7D6 (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:26>
 		int32_t L_0 = __this->___U3CResultCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75988
+// Method Definition Index: 76080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_ResultCode_m14116CD440BDC50CF16FDF6F4F28FE377E5F1594 (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:26>
 		int32_t L_0 = ___0_value;
 		__this->___U3CResultCodeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 75989
+// Method Definition Index: 76081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewExternalActivityResult_get_Data_m463E946317955278363A3E82FAB3AC592E772C5A (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:27>
 		String_t* L_0 = __this->___U3CDataU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75990
+// Method Definition Index: 76082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Data_mE05AE2887405B5525C8D4BD437116F4B1F663D57 (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:27>
 		String_t* L_0 = ___0_value;
 		__this->___U3CDataU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDataU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 75991
+// Method Definition Index: 76083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult__ctor_m711183D1363A849CA61666AD9FC2BC674FFEF45E (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, String_t* ___0_url, int32_t ___1_resultCode, String_t* ___2_data, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* G_B2_0 = NULL;
 	UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* G_B1_0 = NULL;
 	int32_t G_B3_0 = 0;
 	UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:31>
 		String_t* L_0 = ___0_url;
 		UniWebViewExternalActivityResult_set_Url_mE0D1C1B9E66109151D1BC9509AC70866340DAF05_inline(__this, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:32>
 		int32_t L_1 = ___1_resultCode;
 		UniWebViewExternalActivityResult_set_ResultCode_m14116CD440BDC50CF16FDF6F4F28FE377E5F1594_inline(__this, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:33>
 		int32_t L_2 = ___1_resultCode;
 		if ((((int32_t)L_2) == ((int32_t)(-1))))
 		{
@@ -7503,8 +7906,10 @@ IL_001d:
 	{
 		NullCheck(G_B3_1);
 		UniWebViewExternalActivityResult_set_Status_mE5A2AA24424401FACF3662F17FC1DF4FFCDC4974_inline(G_B3_1, G_B3_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:34>
 		String_t* L_3 = ___2_data;
 		UniWebViewExternalActivityResult_set_Data_mE05AE2887405B5525C8D4BD437116F4B1F663D57_inline(__this, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:35>
 		return;
 	}
 }
@@ -7516,7 +7921,7 @@ IL_001d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75992
+// Method Definition Index: 76084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_StreamingAssetURLForPath_m229ED82D5FE5E89B0DA610821BFAE5CFF1CDB67B (String_t* ___0_path, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7529,8 +7934,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_StreamingAssetURLF
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewHelper.cs:24>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0;
 		L_0 = Application_get_streamingAssetsPath_mB904BCD9A7A4F18A52C175DE4A81F5DC3010CDB5(NULL);
@@ -7543,7 +7948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_StreamingAssetURLF
 		return L_3;
 	}
 }
-// Method Definition Index: 75993
+// Method Definition Index: 76085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_PersistentDataURLForPath_m1FEBFED174D8CB73E4820B70D2832BFBD87F96B5 (String_t* ___0_path, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7556,8 +7961,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_PersistentDataURLF
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewHelper.cs:34>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0;
 		L_0 = Application_get_persistentDataPath_mC58BD3E1A20732E0A536491DBCAE6505B1624399(NULL);
@@ -7570,15 +7975,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewHelper_PersistentDataURLF
 		return L_3;
 	}
 }
-// Method Definition Index: 75994
+// Method Definition Index: 76086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewHelper_get_IsEditor_m19E05C1E8D4CEE5A7C1B123F313D0079F0B142C7 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewHelper.cs:44>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 75995
+// Method Definition Index: 76087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewHelper__ctor_mE92A9263846DF36C8C0D8F77433CF9E6FC911012 (UniWebViewHelper_t166BB0D31B84038617C0DE07E9B52815998DD115* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7595,7 +8000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewHelper__ctor_mE92A9263846DF36C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75996
+// Method Definition Index: 76088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewLogger_DescribeUrl_m0EB1155524A5DCB3F34A3532D1960650964B2CAB (String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7611,12 +8016,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewLogger_DescribeUrl_m0EB11
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_StaticInit);
-	//<source_info:<no-source>:1>
 	Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* V_0 = NULL;
 	String_t* V_1 = NULL;
 	int32_t V_2 = 0;
 	String_t* G_B9_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:20>
 		String_t* L_0 = ___0_url;
 		bool L_1;
 		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
@@ -7626,11 +8031,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewLogger_DescribeUrl_m0EB11
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:22>
 		return _stringLiteral25A6C8E3033AB7B31F1A36176973EBF46D6AA102;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:25>
 		String_t* L_2 = ___0_url;
 		CHECKED_LOCAL_INIT(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_StaticInit,(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -7641,11 +8048,13 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:27>
 		return _stringLiteral04B2FF490BCFE2CF7F089DD69A60BD49A641148E;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:30>
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_4 = V_0;
 		NullCheck(L_4);
 		String_t* L_5;
@@ -7658,6 +8067,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:32>
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_7 = V_0;
 		NullCheck(L_7);
 		String_t* L_8;
@@ -7669,6 +8079,7 @@ IL_001f:
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:35>
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_10 = V_0;
 		NullCheck(L_10);
 		bool L_11;
@@ -7700,6 +8111,7 @@ IL_005f:
 IL_0064:
 	{
 		V_1 = G_B9_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:36>
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_16 = V_0;
 		NullCheck(L_16);
 		String_t* L_17;
@@ -7714,7 +8126,7 @@ IL_0064:
 		return L_21;
 	}
 }
-// Method Definition Index: 75997
+// Method Definition Index: 76089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewLogger_DescribePayload_m294524D7E625F74377640B45B9245D01F202E3F1 (String_t* ___0_payload, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7724,9 +8136,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewLogger_DescribePayload_m2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9ABB78B60B7118F3022255B21561CFE653BB24D8);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:41>
 		String_t* L_0 = ___0_payload;
 		if (!L_0)
 		{
@@ -7751,16 +8163,16 @@ IL_001c:
 		return _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174;
 	}
 }
-// Method Definition Index: 75998
+// Method Definition Index: 76090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewLogger_get_LogLevel_mDD6D8292FDF564448574978C418BD4A1D042A761 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:58>
 		int32_t L_0 = __this->___level;
 		return L_0;
 	}
 }
-// Method Definition Index: 75999
+// Method Definition Index: 76091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_set_LogLevel_m263685CB89CE311475E708B4FF5B551ECE529BDE (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7770,28 +8182,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_set_LogLevel_m263685CB8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:61>
 		int32_t L_0 = ___0_value;
 		__this->___level = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:62>
 		int32_t L_1 = ___0_value;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewInterface_SetLogLevel_m9FAEEBF3B0D6D4137561DC7534102FF942FD9503(L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 76000
+// Method Definition Index: 76092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger__ctor_m34471A32804D2FA24C75F47FE2928C4D502592D8 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:66>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:68>
 		int32_t L_0 = ___0_level;
 		__this->___level = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:69>
 		return;
 	}
 }
-// Method Definition Index: 76001
+// Method Definition Index: 76093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* UniWebViewLogger_get_Instance_m82389D732BA7476F9BFD7B495B2A8D900B685827 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7800,8 +8216,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:75>
 		UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* L_0 = ((UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_il2cpp_TypeInfo_var))->___instance;
 		if (L_0)
 		{
@@ -7809,6 +8225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:77>
 		UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* L_1 = (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B*)il2cpp_codegen_object_new(UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_il2cpp_TypeInfo_var);
 		UniWebViewLogger__ctor_m34471A32804D2FA24C75F47FE2928C4D502592D8(L_1, ((int32_t)99), NULL);
 		((UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_il2cpp_TypeInfo_var))->___instance = L_1;
@@ -7817,87 +8234,88 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0
 
 IL_0013:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:80>
 		UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* L_2 = ((UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B_il2cpp_TypeInfo_var))->___instance;
 		return L_2;
 	}
 }
-// Method Definition Index: 76002
+// Method Definition Index: 76094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Verbose_m7477D7643820B23D6659CDE47B49B70A167BF376 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 76003
+// Method Definition Index: 76095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Verbose_m7185A9B8CE08D8D4DDE514F7592F741CE92CF4DC (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___0_messageProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 76004
+// Method Definition Index: 76096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Debug_m0ACF6E31D335F25643AE2813F4447C0E18DE87FB (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 76005
+// Method Definition Index: 76097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Debug_mA793525C19F96D7AAD4748B6492985710FB3E899 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___0_messageProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 76006
+// Method Definition Index: 76098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Info_m91251A5E43B30BFDAA37C8708E840AFD5DC85003 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 76007
+// Method Definition Index: 76099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Info_mFAD8D15A69D777FD19C26E997F15273CA579C636 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___0_messageProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 76008
+// Method Definition Index: 76100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Warning_mB81AF1923D24923A8F54D724255152AAC212D731 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:110>
 		return;
 	}
 }
-// Method Definition Index: 76009
+// Method Definition Index: 76101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Warning_mEEF80E08BB3B5C378B957571C6A2F425541D0E6D (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___0_messageProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:114>
 		return;
 	}
 }
-// Method Definition Index: 76010
+// Method Definition Index: 76102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Critical_mE9942E008038F7D3D1B147D2686B51A5862C4949 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 76011
+// Method Definition Index: 76103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Critical_mAD0C837A1D95B987E32579AD7F716F662DC104A3 (UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* __this, Func_1_t367387BB2C476D3F32DB12161B5FDC128DC3231C* ___0_messageProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewLogger.cs:122>
 		return;
 	}
 }
@@ -7917,7 +8335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewLogger_Critical_mAD0C837A1D95B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76012
+// Method Definition Index: 76104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* UniWebViewMainThreadDispatcher_get_Instance_mBA1FE04E612DB16F01446828A0BADB9C7CF984A3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7932,8 +8350,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewMainThreadDispatcher_t1A20E849F1373
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:29>
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_0 = ((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -7944,11 +8362,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewMainThreadDispatcher_t1A20E849F1373
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:31>
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_2;
 		L_2 = Object_FindAnyObjectByType_TisUniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_m31E0969F44EF78EA3C51F8943EAAC144E3B16D9B(Object_FindAnyObjectByType_TisUniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_m31E0969F44EF78EA3C51F8943EAAC144E3B16D9B_RuntimeMethod_var);
 		((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:32>
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_3 = ((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance;
 		bool L_4;
 		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
@@ -7958,25 +8378,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewMainThreadDispatcher_t1A20E849F1373
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:34>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_5, _stringLiteral98BEC0E235065009BE287EDB5887A62D496B5C4A, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:35>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = L_5;
 		NullCheck(L_6);
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_7;
 		L_7 = GameObject_AddComponent_TisUniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_m162CB7DFA9A6193D4B17C143223B9D9E71D84CD3(L_6, GameObject_AddComponent_TisUniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_m162CB7DFA9A6193D4B17C143223B9D9E71D84CD3_RuntimeMethod_var);
 		((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance), (void*)L_7);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:36>
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_6, NULL);
 	}
 
 IL_003e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:40>
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_8 = ((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance;
 		return L_8;
 	}
 }
-// Method Definition Index: 76013
+// Method Definition Index: 76105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Awake_mAB7EAF48C5882E07DB559CC987F9B04A5E6B44BD (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7987,8 +8411,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Awake_mAB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:46>
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_0 = ((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8009,25 +8433,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Awake_mAB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:48>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
 		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:49>
 		return;
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:52>
 		((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance), (void*)__this);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:53>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 76014
+// Method Definition Index: 76106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Update_mC49B58772BC8BBAE149E8FB1D93B41BCB6EC0647 (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8036,12 +8465,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Update_mC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Dequeue_m67206C56B5CF9749EFAEF48FAA0D82E2AD8D960E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:58>
 		RuntimeObject* L_0 = __this->____queueLock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -8080,6 +8509,7 @@ IL_0046:
 
 IL_0013_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:62>
 				Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA* L_4 = __this->____executionQueue;
 				NullCheck(L_4);
 				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5;
@@ -8089,6 +8519,7 @@ IL_0013_1:
 			try
 			{
 				{
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:65>
 					Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
 					if (!L_6)
 					{
@@ -8103,6 +8534,7 @@ IL_0013_1:
 
 IL_0028_2:
 				{
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:66>
 					goto IL_002d_1;
 				}
 			}
@@ -8119,12 +8551,15 @@ IL_0028_2:
 CATCH_002a_1:
 			{
 				Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:67>
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:69>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_002d_1;
 			}
 
 IL_002d_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:60>
 				Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA* L_9 = __this->____executionQueue;
 				NullCheck(L_9);
 				int32_t L_10;
@@ -8135,6 +8570,7 @@ IL_002d_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:71>
 				goto IL_0047;
 			}
 		}
@@ -8150,10 +8586,11 @@ IL_002d_1:
 
 IL_0047:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:72>
 		return;
 	}
 }
-// Method Definition Index: 76015
+// Method Definition Index: 76107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Enqueue_mBF7A2B11529CB3B1A5F3CF6890CA950E83268534 (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8162,10 +8599,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Enqueue_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Enqueue_m9B59C0455EACB768D8D74CA1F57E003C91F6E3D4_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:76>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ___0_action;
 		if (L_0)
 		{
@@ -8173,11 +8610,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_Enqueue_m
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:78>
 		return;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:81>
 		RuntimeObject* L_1 = __this->____queueLock;
 		V_0 = L_1;
 		V_1 = (bool)0;
@@ -8210,10 +8649,12 @@ IL_002c:
 		{
 			RuntimeObject* L_4 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_4, (&V_1), NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:83>
 			Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA* L_5 = __this->____executionQueue;
 			Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = ___0_action;
 			NullCheck(L_5);
 			Queue_1_Enqueue_m9B59C0455EACB768D8D74CA1F57E003C91F6E3D4(L_5, L_6, Queue_1_Enqueue_m9B59C0455EACB768D8D74CA1F57E003C91F6E3D4_RuntimeMethod_var);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:84>
 			goto IL_002d;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -8228,14 +8669,15 @@ IL_002c:
 
 IL_002d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 76017
+// Method Definition Index: 76109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewMainThreadDispatcher_IsMainThread_m5BA6372352D8D7CA676B4CE551FACB55A7FAA78A (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:138>
 		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_0;
 		L_0 = Thread_get_CurrentThread_m6D4719F4993DB9200490531FF02D4076FF9CA9BD(NULL);
 		NullCheck(L_0);
@@ -8244,7 +8686,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewMainThreadDispatcher_IsMainThr
 		return (bool)((((int32_t)L_1) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 76018
+// Method Definition Index: 76110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_OnDestroy_mA1D8E7A939BBF8500FD8BAFFF3760CB189DBA6ED (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8255,8 +8697,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_OnDestroy
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:143>
 		UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* L_0 = ((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8267,16 +8709,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher_OnDestroy
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:145>
 		((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance = (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062_il2cpp_TypeInfo_var))->____instance), (void*)(UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062*)NULL);
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:147>
 		return;
 	}
 }
-// Method Definition Index: 76019
+// Method Definition Index: 76111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher__ctor_m51BB4A51D886A0DE12A6CD84A2D36081AE6D6CE5 (UniWebViewMainThreadDispatcher_t1A20E849F1373406B01B476E0417F071F1EB7062* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8286,12 +8730,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMainThreadDispatcher__ctor_m51
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:23>
 		Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA* L_0 = (Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA*)il2cpp_codegen_object_new(Queue_1_tDCDB1CEF747EF8D38C6708645EC5FD3799C168BA_il2cpp_TypeInfo_var);
 		Queue_1__ctor_mCB1D86FC102A8C3B82A02702CAEDAE815FE04272(L_0, Queue_1__ctor_mCB1D86FC102A8C3B82A02702CAEDAE815FE04272_RuntimeMethod_var);
 		__this->____executionQueue = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____executionQueue), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMainThreadDispatcher.cs:24>
 		RuntimeObject* L_1 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_1, NULL);
 		__this->____queueLock = L_1;
@@ -8358,87 +8803,87 @@ IL2CPP_EXTERN_C void UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3
 IL2CPP_EXTERN_C void UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3_marshal_com_cleanup(UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 76022
+// Method Definition Index: 76114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewMessage_get_RawMessage_mA50E0A27C5843A01C66D5E21860E9A2ACB8BC73F (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:21>
 		String_t* L_0 = __this->___U3CRawMessageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76023
+// Method Definition Index: 76115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage_set_RawMessage_m4AFBC62D619123F8FF4703D1010830A22BA19FA4 (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:21>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRawMessageU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRawMessageU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76024
+// Method Definition Index: 76116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewMessage_get_Scheme_m8AFEC9948C781D984787F1AA405B0238B3B6A88D (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:22>
 		String_t* L_0 = __this->___U3CSchemeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76025
+// Method Definition Index: 76117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Scheme_m0A06F412CA63BC5B5FDB63C52030E40D8517D991 (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:22>
 		String_t* L_0 = ___0_value;
 		__this->___U3CSchemeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSchemeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76026
+// Method Definition Index: 76118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewMessage_get_Path_m35505E576E5D9CFC542FA04B063A3D90EE2ADEB9 (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:23>
 		String_t* L_0 = __this->___U3CPathU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76027
+// Method Definition Index: 76119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Path_mA26EABB9F47156B69CE03D73E499856242553BE6 (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:23>
 		String_t* L_0 = ___0_value;
 		__this->___U3CPathU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPathU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76028
+// Method Definition Index: 76120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:24>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = __this->___U3CArgsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76029
+// Method Definition Index: 76121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Args_mD3710215CEA4DD5102A2674A3A356756F70DF62A (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:24>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = ___0_value;
 		__this->___U3CArgsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CArgsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76030
+// Method Definition Index: 76122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage__ctor_mB7BC54EAE6F2C87CAD0C7E4C06B3B322039E4F31 (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_rawMessage, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8460,7 +8905,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage__ctor_mB7BC54EAE6F2C87
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -8470,10 +8914,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage__ctor_mB7BC54EAE6F2C87
 	String_t* V_6 = NULL;
 	String_t* V_7 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:26>
 		il2cpp_codegen_initobj(__this, sizeof(UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:28>
 		String_t* L_0 = ___0_rawMessage;
 		UniWebViewMessage_set_RawMessage_m4AFBC62D619123F8FF4703D1010830A22BA19FA4_inline(__this, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:29>
 		V_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)NULL;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:30>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:31>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:32>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:33>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:34>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:35>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = L_1;
 		NullCheck(L_2);
@@ -8491,12 +8944,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewMessage__ctor_mB7BC54EAE6F2C87
 
 IL_0033:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:30>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = V_1;
 		int32_t L_6 = V_2;
 		NullCheck(L_5);
 		int32_t L_7 = L_6;
 		String_t* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_3 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:39>
 		String_t* L_9 = ___0_rawMessage;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)1);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
@@ -8507,6 +8962,7 @@ IL_0033:
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13;
 		L_13 = String_Split_m03F46561E2DF46D1E3AE749A77706EFC2F6488F4(L_9, L_11, 0, NULL);
 		V_0 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:40>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = V_0;
 		NullCheck(L_14);
 		int32_t L_15 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_14)->max_length),NULL));
@@ -8522,6 +8978,7 @@ IL_0033:
 
 IL_0053:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:30>
 		int32_t L_17 = V_2;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = V_1;
 		NullCheck(L_18);
@@ -8534,6 +8991,7 @@ IL_0053:
 
 IL_0059:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:46>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = V_0;
 		NullCheck(L_20);
 		int32_t L_21 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_20)->max_length),NULL));
@@ -8543,17 +9001,20 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:48>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = V_0;
 		NullCheck(L_22);
 		int32_t L_23 = 0;
 		String_t* L_24 = (L_22)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
 		UniWebViewMessage_set_Scheme_m0A06F412CA63BC5B5FDB63C52030E40D8517D991_inline(__this, L_24, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:49>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_25 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_26 = V_0;
 		NullCheck(L_26);
 		int32_t L_27 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_26)->max_length),NULL));
 		String_t* L_28;
 		L_28 = String_Join_mF400595F57ED22F733823C1007043EA1D546F3AC(_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, L_25, 1, ((int32_t)il2cpp_codegen_subtract(L_27, 1)), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:50>
 		NullCheck(_stringLiteral738F291E53E97C08DAE378C71EF70A60E31AE900);
 		Il2CppChar L_29;
 		L_29 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(_stringLiteral738F291E53E97C08DAE378C71EF70A60E31AE900, 0, NULL);
@@ -8561,6 +9022,7 @@ IL_0059:
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_30;
 		L_30 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_28, L_29, 0, NULL);
 		V_4 = L_30;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:51>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_31 = V_4;
 		NullCheck(L_31);
 		int32_t L_32 = 0;
@@ -8571,9 +9033,11 @@ IL_0059:
 		String_t* L_35;
 		L_35 = UnityWebRequest_UnEscapeURL_mF32D6DA1A428A932B9A57A48FE5FA86D4B1446BB(L_34, NULL);
 		UniWebViewMessage_set_Path_mA26EABB9F47156B69CE03D73E499856242553BE6_inline(__this, L_35, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:52>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_36 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_36, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
 		UniWebViewMessage_set_Args_mD3710215CEA4DD5102A2674A3A356756F70DF62A_inline(__this, L_36, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:53>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_37 = V_4;
 		NullCheck(L_37);
 		int32_t L_38 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_37)->max_length),NULL));
@@ -8583,6 +9047,7 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:55>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_39 = V_4;
 		NullCheck(L_39);
 		int32_t L_40 = 1;
@@ -8600,11 +9065,13 @@ IL_0059:
 
 IL_00d7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:55>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_44 = V_1;
 		int32_t L_45 = V_2;
 		NullCheck(L_44);
 		int32_t L_46 = L_45;
 		String_t* L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:57>
 		NullCheck(_stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E);
 		Il2CppChar L_48;
 		L_48 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(_stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E, 0, NULL);
@@ -8612,6 +9079,7 @@ IL_00d7:
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_49;
 		L_49 = String_Split_m9530B73D02054692283BF35C3A27C8F2230946F4(L_47, L_48, 0, NULL);
 		V_5 = L_49;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:58>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_50 = V_5;
 		NullCheck(L_50);
 		int32_t L_51 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_50)->max_length),NULL));
@@ -8621,6 +9089,7 @@ IL_00d7:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:60>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_52 = V_5;
 		NullCheck(L_52);
 		int32_t L_53 = 0;
@@ -8628,6 +9097,7 @@ IL_00d7:
 		String_t* L_55;
 		L_55 = UnityWebRequest_UnEscapeURL_mF32D6DA1A428A932B9A57A48FE5FA86D4B1446BB(L_54, NULL);
 		V_6 = L_55;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:61>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_56;
 		L_56 = UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline(__this, NULL);
 		String_t* L_57 = V_6;
@@ -8640,6 +9110,7 @@ IL_00d7:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:63>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_59;
 		L_59 = UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline(__this, NULL);
 		String_t* L_60 = V_6;
@@ -8647,6 +9118,7 @@ IL_00d7:
 		String_t* L_61;
 		L_61 = Dictionary_2_get_Item_mB13DFB3E7499031847CF544977D4EFB1AC0157AB(L_59, L_60, Dictionary_2_get_Item_mB13DFB3E7499031847CF544977D4EFB1AC0157AB_RuntimeMethod_var);
 		V_7 = L_61;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:64>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_62;
 		L_62 = UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline(__this, NULL);
 		String_t* L_63 = V_6;
@@ -8666,6 +9138,7 @@ IL_00d7:
 
 IL_0141:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:68>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_70;
 		L_70 = UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline(__this, NULL);
 		String_t* L_71 = V_6;
@@ -8681,6 +9154,7 @@ IL_0141:
 
 IL_0157:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:71>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_76;
 		L_76 = UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline(__this, NULL);
 		String_t* L_77 = V_6;
@@ -8697,6 +9171,7 @@ IL_0165:
 
 IL_0169:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:55>
 		int32_t L_80 = V_2;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_81 = V_1;
 		NullCheck(L_81);
@@ -8709,6 +9184,7 @@ IL_0169:
 
 IL_0172:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:79>
 		return;
 	}
 }
@@ -8720,7 +9196,7 @@ IL_0172:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76031
+// Method Definition Index: 76123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AddListener_mDA0D252CE6ADD3BD00D4279503333839A32C4646 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* ___0_target, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8731,8 +9207,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AddListener_mDA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:31>
 		CHECKED_LOCAL_INIT(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit,(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE* L_0 = ((UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var))->___listeners;
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_1 = ___0_target;
@@ -8742,10 +9218,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AddListener_mDA
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_3 = ___0_target;
 		NullCheck(L_0);
 		Dictionary_2_Add_m35248FA6DA553D6A8082C9318F63F98D23FB89AF(L_0, L_2, L_3, Dictionary_2_Add_m35248FA6DA553D6A8082C9318F63F98D23FB89AF_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 76032
+// Method Definition Index: 76124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_RemoveListener_m6349FABAC78F87FD6AE5DAEDD1945F03F7221713 (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8756,18 +9233,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_RemoveListener_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:36>
 		CHECKED_LOCAL_INIT(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit,(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE* L_0 = ((UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var))->___listeners;
 		String_t* L_1 = ___0_name;
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = Dictionary_2_Remove_m39B09CBAD5D2D9156D29277D0788191D6C2AF198(L_0, L_1, Dictionary_2_Remove_m39B09CBAD5D2D9156D29277D0788191D6C2AF198_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 76033
+// Method Definition Index: 76125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* UniWebViewNativeListener_GetListener_m39275F3A5DE6212AE442AA579034C7F4169674D5 (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8778,10 +9256,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewNativeListener_t01E5D3A50E9EFDDA668
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit);
-	//<source_info:<no-source>:1>
 	UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:41>
 		V_0 = (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423*)NULL;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:42>
 		CHECKED_LOCAL_INIT(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit,(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE* L_0 = ((UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var))->___listeners;
 		String_t* L_1 = ___0_name;
@@ -8794,20 +9273,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewNativeListener_t01E5D3A50E9EFDDA668
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:44>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_3 = V_0;
 		return L_3;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:48>
 		return (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423*)NULL;
 	}
 }
-// Method Definition Index: 76034
+// Method Definition Index: 76126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewNativeListener_get_Name_m118DE113ACADC4D0E8DD3230ADDE1F4146F1792C (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:60>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -8816,31 +9297,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewNativeListener_get_Name_m
 		return L_1;
 	}
 }
-// Method Definition Index: 76035
+// Method Definition Index: 76127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageStarted_m11F7F5E75CBDAC8538AB1090C0890D2640080240 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:64>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_url;
 		NullCheck(L_0);
 		UniWebView_InternalOnPageStarted_mCC7F59BDFB3D6DCE5BB86478DA91B1C47765D9AE(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 76036
+// Method Definition Index: 76128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageCommitted_m6A35CE7E174C80E622505B4BF371014A71E0B5B8 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:69>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_url;
 		NullCheck(L_0);
 		UniWebView_InternalOnPageCommitted_m9810F1932DE03F390B6B8D7D54349622A1A3B30C(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:70>
 		return;
 	}
 }
-// Method Definition Index: 76037
+// Method Definition Index: 76129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageFinished_m8329BE83B6D2D45A61785DB1E04D5DA7A51367E7 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8849,21 +9332,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageFinished_m8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:74>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:75>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPageFinished_mC5C2526387EBD9A3C91AA5A7FBEA43578ECC616A(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 76038
+// Method Definition Index: 76130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageErrorReceived_m4C6931CEA51048A72892DC6A471B7E1D83921999 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8872,26 +9357,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageErrorReceiv
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:80>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:81>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPageErrorReceived_mF2FD6E5D4B839AC9CDB00497C9C07BC5672DAACF(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:82>
 		return;
 	}
 }
-// Method Definition Index: 76039
+// Method Definition Index: 76131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageProgressChanged_m4D70E0077FA782F0BFA6DD3B566DEA8F6853CA03 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:87>
 		String_t* L_0 = ___0_result;
 		bool L_1;
 		L_1 = Single_TryParse_mC39FC2D8F1F33DE64685F3A8CE6BDD2164FB9423(L_0, (&V_0), NULL);
@@ -8901,6 +9388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageProgressCha
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:89>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		float L_3 = V_0;
 		NullCheck(L_2);
@@ -8909,10 +9397,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PageProgressCha
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 76040
+// Method Definition Index: 76132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageStarted_m7BA6EF5222F90695BE31594D1FED5B60ED0DB936 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8921,21 +9410,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageStarte
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:95>
 		String_t* L_0 = ___0_result;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715(L_0, JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:96>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPopupPageStarted_m8CCA463F562E350D26DCC33E76C8C1C8361E1BAB(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 76041
+// Method Definition Index: 76133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageCommitted_m14F32780EDF2452D5F1902CE4D1A2388BD3E4175 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8944,21 +9435,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageCommit
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:101>
 		String_t* L_0 = ___0_result;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715(L_0, JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:102>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPopupPageCommitted_mC5E7D811F980CB5BB25FA35B716BFB6C69EBAB76(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 76042
+// Method Definition Index: 76134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageFinished_mAAF717D5F818231B2310F46DC5701E13D926A6F0 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8967,21 +9460,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageFinish
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:107>
 		String_t* L_0 = ___0_result;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715(L_0, JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:108>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPopupPageFinished_m3A073E51019477F5FDF0FB83C7572D266E433790(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 76043
+// Method Definition Index: 76135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageErrorReceived_m2381603001475EBF5E545F9C34100AB104344185 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8990,21 +9485,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageErrorR
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:113>
 		String_t* L_0 = ___0_result;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715(L_0, JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:114>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPopupPageErrorReceived_m48F0BCE1A18BCAA6911AE4C90DC7BCFEF470F964(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 76044
+// Method Definition Index: 76136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageProgressChanged_mED4872566A8ABDDBFA4E07155B9A0C1B7F5D8D59 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9013,57 +9510,62 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_PopupPageProgre
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:119>
 		String_t* L_0 = ___0_result;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715(L_0, JsonUtility_FromJson_TisUniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82_m04EDC732E811F4591EBCD189015DAE2F11CB0715_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:120>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnPopupPageProgressChanged_m442D744B262C4588D13EDE22F59D620C5ABB8A73(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:121>
 		return;
 	}
 }
-// Method Definition Index: 76045
+// Method Definition Index: 76137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_ShowTransitionFinished_m68539822FEC02CC0EA73483E19BBDD764A370292 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_identifer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:125>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_identifer;
 		NullCheck(L_0);
 		UniWebView_InternalOnShowTransitionFinished_m43B0D8548BC33F30B809AAE5ACCC6451658B740B(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 76046
+// Method Definition Index: 76138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_HideTransitionFinished_m3C02B673176C9442278346DD3A6F098EED2EEFD6 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_identifer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:130>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_identifer;
 		NullCheck(L_0);
 		UniWebView_InternalOnHideTransitionFinished_m0384C70ED27CF10A11297B4D8D3A71A7076E92D8(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:131>
 		return;
 	}
 }
-// Method Definition Index: 76047
+// Method Definition Index: 76139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AnimateToFinished_mBC750BF1D399DA39EF07AAF3DAD23087CB3052E5 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_identifer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:135>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_identifer;
 		NullCheck(L_0);
 		UniWebView_InternalOnAnimateToFinished_m5FCE7F89EDEAAE8673ECBF8BC0E5BF7CCE2B9632(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:136>
 		return;
 	}
 }
-// Method Definition Index: 76048
+// Method Definition Index: 76140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AddJavaScriptFinished_m5EDB2431BEB92563394D1CC0890601670C53C17E (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9072,21 +9574,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AddJavaScriptFi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:140>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:141>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnAddJavaScriptFinished_m1D42374A36244250F2F6124A0C819B33C5684378(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 76049
+// Method Definition Index: 76141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_EvalJavaScriptFinished_m4B1F127A23161172F087CAB993AC024F2DA55EBE (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9095,91 +9599,99 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_EvalJavaScriptF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:146>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:147>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnEvalJavaScriptFinished_mF80A34BC2BD3F5063BE79C98245CF7D397C7A3E7(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 76050
+// Method Definition Index: 76142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_MessageReceived_m831A2CDEDFA23CDC76A417F6C284D4CADAF851A2 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:152>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_result;
 		NullCheck(L_0);
 		UniWebView_InternalOnMessageReceived_m6BA779B133E0858266E4C25E5935FE4D78918356(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:153>
 		return;
 	}
 }
-// Method Definition Index: 76051
+// Method Definition Index: 76143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_WebViewDone_mCF725C4049CD090E6CE506C3E318FED4354FEF3E (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:157>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		NullCheck(L_0);
 		UniWebView_InternalOnShouldClose_m288E6C12B6CBB95922E6F700061E148F2658FBC9(L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:158>
 		return;
 	}
 }
-// Method Definition Index: 76052
+// Method Definition Index: 76144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_WebContentProcessDidTerminate_mEC3AFBE42BD02ED57C3F3D0E68473DE462A6B6F3 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:162>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		NullCheck(L_0);
 		UniWebView_InternalOnWebContentProcessDidTerminate_mDDD3AEF0EC6AD327ACA6B8E9BCD71B6EB73DADDE(L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:163>
 		return;
 	}
 }
-// Method Definition Index: 76053
+// Method Definition Index: 76145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_SafeBrowsingEvent_mA1EA3C6BC7DA53F52E448949D69404A3BBBF9ACE (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:167>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_0 = __this->___safeBrowsing;
 		String_t* L_1 = ___0_param;
 		NullCheck(L_0);
 		UniWebViewSafeBrowsing_InternalSafeBrowsingEvent_mF38955FF802A5A9658170CED84F7DBBC2D91353D(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:168>
 		return;
 	}
 }
-// Method Definition Index: 76054
+// Method Definition Index: 76146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_MultipleWindowOpened_mD4AD7633A634D6E99AF2C037A6897D0EA7A5E881 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:172>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_param;
 		NullCheck(L_0);
 		UniWebView_InternalOnMultipleWindowOpened_m511D2F03883B77233CDF1975E80DA01531E52C05(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 76055
+// Method Definition Index: 76147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_MultipleWindowClosed_m1DECF2DA7A06B4B0367AE4CA4361F78A9E354046 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:177>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_param;
 		NullCheck(L_0);
 		UniWebView_InternalOnMultipleWindowClosed_m1B0A5F7048AC06C683C48C1232B840454F39C028(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:178>
 		return;
 	}
 }
-// Method Definition Index: 76056
+// Method Definition Index: 76148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_FileDownloadStarted_m2BC237CB837819B5EEE2E0A6F26738B8726B3D3D (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9188,21 +9700,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_FileDownloadSta
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:182>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:183>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnFileDownloadStarted_mF8149818A85DB5C0448A0DF32B3626F0D00A8378(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:184>
 		return;
 	}
 }
-// Method Definition Index: 76057
+// Method Definition Index: 76149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_FileDownloadFinished_m03BE5E0D39927DF5D153420FEC8386560020BF38 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9211,21 +9725,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_FileDownloadFin
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:188>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:189>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnFileDownloadFinished_mBFE7FC899642D5F12106559319E0E35DC944EB8A(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:190>
 		return;
 	}
 }
-// Method Definition Index: 76058
+// Method Definition Index: 76150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_CaptureSnapshotFinished_m427172C38BD3132FD44BC324D9B4C0618DB96E08 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9234,33 +9750,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_CaptureSnapshot
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:194>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:195>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnCaptureSnapshotFinished_mE3338681266888F771F1A9C89F43F831C325690E(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:196>
 		return;
 	}
 }
-// Method Definition Index: 76059
+// Method Definition Index: 76151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AuthFinished_m3E0ADC8B3486BA295EC461808A627561B9312F3D (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:200>
 		UniWebViewAuthenticationSession_tA7C13F318B7E7EDB475E19D3A4701B415565DE09* L_0 = __this->___session;
 		String_t* L_1 = ___0_result;
 		NullCheck(L_0);
 		UniWebViewAuthenticationSession_InternalAuthenticationFinished_mAAC70B5B67A217A20126560F4DDB90C026A3350A(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:201>
 		return;
 	}
 }
-// Method Definition Index: 76060
+// Method Definition Index: 76152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AuthErrorReceived_m00B1E0A528583BD1ACA18A1D33652CDC72AEDF0E (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9269,45 +9788,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_AuthErrorReceiv
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:205>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:206>
 		UniWebViewAuthenticationSession_tA7C13F318B7E7EDB475E19D3A4701B415565DE09* L_2 = __this->___session;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebViewAuthenticationSession_InternalAuthenticationErrorReceived_m53A6548CAE79097CF162C1D2884FFE958D6ED066(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:207>
 		return;
 	}
 }
-// Method Definition Index: 76061
+// Method Definition Index: 76153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_SnapshotRenderingStarted_m9C784D78A58C17334EB85331D96CD63280F8DF06 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_identifier, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:211>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_identifier;
 		NullCheck(L_0);
 		UniWebView_InternalOnSnapshotRenderingStarted_m809B0EEFDEC72ADD8630533362F6B3E859BF0C26(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:212>
 		return;
 	}
 }
-// Method Definition Index: 76062
+// Method Definition Index: 76154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_GeneralCallback_m589F3AE32D419C962C7BC09011490A7C099417AF (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_identifier, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:216>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		String_t* L_1 = ___0_identifier;
 		NullCheck(L_0);
 		UniWebView_InternalOnGeneralCallback_mDEDAF944D81D76A159EA4FE5F530004EC516C70C(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:217>
 		return;
 	}
 }
-// Method Definition Index: 76063
+// Method Definition Index: 76155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_IntentResultReceived_mC050996F301787BA7872ECF4DCAA75074E2D8F67 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, String_t* ___0_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9316,35 +9839,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_IntentResultRec
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:221>
 		String_t* L_0 = ___0_result;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:222>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = V_0;
 		NullCheck(L_2);
 		UniWebView_InternalOnIntentResultReceived_m99961EA202AF4B976360901CDDCA2F509058DA33(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:223>
 		return;
 	}
 }
-// Method Definition Index: 76064
+// Method Definition Index: 76156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener_OnDestroy_mADF015CD033D8C0371646954447DE55C85E882EA (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:227>
 		__this->___webView = (UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___webView), (void*)(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:228>
 		__this->___safeBrowsing = (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___safeBrowsing), (void*)(UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:229>
 		__this->___session = (UniWebViewAuthenticationSession_tA7C13F318B7E7EDB475E19D3A4701B415565DE09*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___session), (void*)(UniWebViewAuthenticationSession_tA7C13F318B7E7EDB475E19D3A4701B415565DE09*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 76065
+// Method Definition Index: 76157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener__ctor_m3262259BA11873A336B0A575008DD24952005468 (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9353,7 +9881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener__ctor_m3262259B
 		return;
 	}
 }
-// Method Definition Index: 76066
+// Method Definition Index: 76158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener__cctor_mF7BA2C9D0ABFE719B894C97BF67CD5F78E4DB67A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9364,8 +9892,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener__cctor_mF7BA2C9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:23>
 		Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE* L_0 = (Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE*)il2cpp_codegen_object_new(Dictionary_2_tDC210348B6F450F31A24ECF0C13B044D2DF1CCAE_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m5882C0F77F264EC25EF9EBBFD8360E84A079C50E(L_0, Dictionary_2__ctor_m5882C0F77F264EC25EF9EBBFD8360E84A079C50E_RuntimeMethod_var);
 		((UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var))->___listeners = L_0;
@@ -9381,7 +9909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeListener__cctor_mF7BA2C9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76067
+// Method Definition Index: 76159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* UniWebViewNativeResultPayload_get_Extra_mD5510C90062E7ACA28E55303941A0A9C41850AF8 (UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9390,8 +9918,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:245>
 		String_t* L_0 = __this->___extra;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -9401,18 +9929,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:247>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewNativeListener.cs:250>
 		String_t* L_2 = __this->___extra;
 		RuntimeObject* L_3;
 		L_3 = Json_Deserialize_m9ADEF1CD374102A6CD4A0F4527137EFC135F7AE8(L_2, NULL);
 		return ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_3, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 76068
+// Method Definition Index: 76160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeResultPayload__ctor_m376159F6A83E6F4D512C683F23FE3963CCE28A07 (UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9429,7 +9959,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewNativeResultPayload__ctor_m376
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76069
+// Method Definition Index: 76161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopupPageEventPayload__ctor_mBFF4A5FCFBE9A36C2ED177FED6D6553C8DB31AE7 (UniWebViewPopupPageEventPayload_t770997BE5077DBFD468EFFFE433BC66F950A8B82* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9446,32 +9976,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopupPageEventPayload__ctor_mB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76070
+// Method Definition Index: 76162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup__ctor_m096EBEDE83FF4E774DF650EE7F570237C7919268 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_owner, String_t* ___1_id, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:22>
 		__this->___isAlive = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:23>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:25>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = ___0_owner;
 		__this->___owner = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___owner), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:26>
 		String_t* L_1 = ___1_id;
 		__this->___id = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___id), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 76071
+// Method Definition Index: 76163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewPopup_get_Id_m95272171168C7F2AA4A891B1DE3B7C051D1F2C45 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:29>
 		String_t* L_0 = __this->___id;
 		return L_0;
 	}
 }
-// Method Definition Index: 76072
+// Method Definition Index: 76164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewPopup_get_IsAlive_mF9481E7F3DF3EC4CF8E4308C0A555B88C88621FE (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9481,8 +10015,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewPopup_get_IsAlive_mF9481E7F3DF
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:30>
 		bool L_0 = __this->___isAlive;
 		if (!L_0)
 		{
@@ -9502,16 +10036,16 @@ IL_0015:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 76073
+// Method Definition Index: 76165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* UniWebViewPopup_get_Owner_m4D50C27358FB2640B230DD54147C6D804D58C2FA (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:31>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___owner;
 		return L_0;
 	}
 }
-// Method Definition Index: 76074
+// Method Definition Index: 76166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_add_OnPageStarted_m59EAECB212ECD99D903CD63473A5491AE657CDA0 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9555,7 +10089,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76075
+// Method Definition Index: 76167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_remove_OnPageStarted_m4BB6BEE441CC0B0FD0105893958C58F4D98D8BA2 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9599,7 +10133,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76076
+// Method Definition Index: 76168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_add_OnPageCommitted_m8C6C8AC47C2D50A65B399108F03F81250F1B2704 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9643,7 +10177,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76077
+// Method Definition Index: 76169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_remove_OnPageCommitted_m82AD5A2C99AA62585DD475F138E26CD615A1A2D8 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9687,7 +10221,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76078
+// Method Definition Index: 76170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_add_OnPageFinished_m3F349072FE9B2F026E6B0E215EA1F5EC24D22D28 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9731,7 +10265,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76079
+// Method Definition Index: 76171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_remove_OnPageFinished_m270101F32DF531C9651BC3A574A889AEB8961246 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9775,7 +10309,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76080
+// Method Definition Index: 76172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_add_OnPageErrorReceived_mC49329FCD21CF39FBB2FE4161AC976CE68750E04 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9819,7 +10353,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76081
+// Method Definition Index: 76173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_remove_OnPageErrorReceived_m84C8CE654FC91E12C0D8A0FEF280AD72A355E8FA (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9863,7 +10397,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76082
+// Method Definition Index: 76174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_add_OnPageProgressChanged_mAC07668F264FE72D387688898E025637D2BBA4B6 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9907,7 +10441,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76083
+// Method Definition Index: 76175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_remove_OnPageProgressChanged_m682D2717CF40923239EE40AC0671E616A19BDE11 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9951,11 +10485,11 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76084
+// Method Definition Index: 76176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_Close_mE79399927D3285334AB96ED722A2C9D704D134F3 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:45>
 		bool L_0;
 		L_0 = UniWebViewPopup_EnsureAlive_mE7523A6F9406EBC86BEFFA4CE2185119172C67AE(__this, (Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C*)NULL, NULL);
 		if (L_0)
@@ -9964,23 +10498,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_Close_mE79399927D3285334
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:47>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:50>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_1 = __this->___owner;
 		String_t* L_2 = __this->___id;
 		NullCheck(L_1);
 		UniWebView_InternalClosePopupWindow_mC4AE4C2CD9D5988A6379431F1F9B49DEA315BFA5(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 76085
+// Method Definition Index: 76177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_GoBack_mE4756B0BF1DC0360359BD60D583E1DC8F59364FD (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:55>
 		bool L_0;
 		L_0 = UniWebViewPopup_EnsureAlive_mE7523A6F9406EBC86BEFFA4CE2185119172C67AE(__this, (Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C*)NULL, NULL);
 		if (L_0)
@@ -9989,23 +10526,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_GoBack_mE4756B0BF1DC0360
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:57>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:60>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_1 = __this->___owner;
 		String_t* L_2 = __this->___id;
 		NullCheck(L_1);
 		UniWebView_InternalGoBackPopupWindow_mCB1BA9BF444BC581A7929B6564791A39BD54B1C5(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 76086
+// Method Definition Index: 76178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_GoForward_m1FE43CCEE0C13930B04BBA577FD1FD7ED8427719 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:65>
 		bool L_0;
 		L_0 = UniWebViewPopup_EnsureAlive_mE7523A6F9406EBC86BEFFA4CE2185119172C67AE(__this, (Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C*)NULL, NULL);
 		if (L_0)
@@ -10014,23 +10554,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_GoForward_m1FE43CCEE0C13
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:67>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:70>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_1 = __this->___owner;
 		String_t* L_2 = __this->___id;
 		NullCheck(L_1);
 		UniWebView_InternalGoForwardPopupWindow_m868CDE5795E9E8CF17E92D045BB482D7DA3BD7A2(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 76087
+// Method Definition Index: 76179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_EvaluateJavaScript_mC9902B713B19F7BC0F357EFCF8E717DC1D3DC15D (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, String_t* ___0_jsString, Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* ___1_completionHandler, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:75>
 		Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* L_0 = ___1_completionHandler;
 		bool L_1;
 		L_1 = UniWebViewPopup_EnsureAlive_mE7523A6F9406EBC86BEFFA4CE2185119172C67AE(__this, L_0, NULL);
@@ -10040,34 +10583,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_EvaluateJavaScript_mC990
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:77>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:80>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___owner;
 		String_t* L_3 = __this->___id;
 		String_t* L_4 = ___0_jsString;
 		Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* L_5 = ___1_completionHandler;
 		NullCheck(L_2);
 		UniWebView_InternalEvaluateJavaScriptInPopupWindow_m13C9BAC5977A700E9BF14E9AA3EDE9911479F12D(L_2, L_3, L_4, L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:81>
 		return;
 	}
 }
-// Method Definition Index: 76088
+// Method Definition Index: 76180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_MarkClosed_mD10FF2116F623898E6ACB13F91485D2BED9BEC73 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:85>
 		__this->___isAlive = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 76089
+// Method Definition Index: 76181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageStarted_mD8F3DCBA2D8D1488E3AF6273D658AED591054560 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:90>
 		PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* L_0 = __this->___OnPageStarted;
 		if (!L_0)
 		{
@@ -10083,6 +10630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageStarted_mD
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:92>
 		PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* L_2 = __this->___OnPageStarted;
 		String_t* L_3 = ___0_url;
 		NullCheck(L_2);
@@ -10091,14 +10639,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageStarted_mD
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 76090
+// Method Definition Index: 76182
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageCommitted_m7221ABD6BCD560075F3F3A66A384C32E66579C2D (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:98>
 		PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* L_0 = __this->___OnPageCommitted;
 		if (!L_0)
 		{
@@ -10114,6 +10663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageCommitted_
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:100>
 		PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* L_2 = __this->___OnPageCommitted;
 		String_t* L_3 = ___0_url;
 		NullCheck(L_2);
@@ -10122,14 +10672,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageCommitted_
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 76091
+// Method Definition Index: 76183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageFinished_m51454542096CB960D870ADD99E6317102CB369E4 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___0_payload, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:106>
 		PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* L_0 = __this->___OnPageFinished;
 		if (!L_0)
 		{
@@ -10145,6 +10696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageFinished_m
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:108>
 		PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* L_2 = __this->___OnPageFinished;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = ___0_payload;
 		NullCheck(L_2);
@@ -10153,14 +10705,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageFinished_m
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:110>
 		return;
 	}
 }
-// Method Definition Index: 76092
+// Method Definition Index: 76184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageErrorReceived_mB554B715761803E28D37FAF2241444031CA22E30 (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___0_payload, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:114>
 		PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* L_0 = __this->___OnPageErrorReceived;
 		if (!L_0)
 		{
@@ -10176,6 +10729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageErrorRecei
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:116>
 		PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* L_2 = __this->___OnPageErrorReceived;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3 = ___0_payload;
 		NullCheck(L_2);
@@ -10184,14 +10738,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageErrorRecei
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 76093
+// Method Definition Index: 76185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageProgressChanged_m000532CCEC2075241BA7A32FA54E88329DBC0F5D (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, float ___0_progress, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:122>
 		PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* L_0 = __this->___OnPageProgressChanged;
 		if (!L_0)
 		{
@@ -10207,6 +10762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageProgressCh
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:124>
 		PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* L_2 = __this->___OnPageProgressChanged;
 		float L_3 = ___0_progress;
 		NullCheck(L_2);
@@ -10215,10 +10771,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewPopup_InternalOnPageProgressCh
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 76094
+// Method Definition Index: 76186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewPopup_EnsureAlive_mE7523A6F9406EBC86BEFFA4CE2185119172C67AE (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* ___0_completionHandler, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10227,8 +10784,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewPopup_EnsureAlive_mE7523A6F940
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6514A04DB1393AB13A64332ECF35E22C3A5C3087);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:130>
 		bool L_0;
 		L_0 = UniWebViewPopup_get_IsAlive_mF9481E7F3DF3EC4CF8E4308C0A555B88C88621FE(__this, NULL);
 		if (!L_0)
@@ -10237,11 +10794,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewPopup_EnsureAlive_mE7523A6F940
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:132>
 		return (bool)1;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:135>
 		Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* L_1 = ___0_completionHandler;
 		if (!L_1)
 		{
@@ -10249,6 +10808,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:137>
 		Action_1_t4DA2B9DE754BC41C33B52085407C5593413EB93C* L_2 = ___0_completionHandler;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_3;
 		L_3 = UniWebViewPopup_CreateInvalidPayload_mB284A5761C52FF53C216E917C33FD3ACBFAED96B(__this, _stringLiteral6514A04DB1393AB13A64332ECF35E22C3A5C3087, NULL);
@@ -10258,10 +10818,11 @@ IL_000a:
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:140>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 76095
+// Method Definition Index: 76187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* UniWebViewPopup_CreateInvalidPayload_mB284A5761C52FF53C216E917C33FD3ACBFAED96B (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10271,8 +10832,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewNativeResultPayload_tCD1244DB06AF9B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2687B859C52DBDD7EA54FE527B1981F4F4B67B0E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:145>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:146>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:147>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:148>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:149>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:150>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewPopup.cs:151>
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_0 = (UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*)il2cpp_codegen_object_new(UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_il2cpp_TypeInfo_var);
 		UniWebViewNativeResultPayload__ctor_m376159F6A83E6F4D512C683F23FE3963CCE28A07(L_0, NULL);
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1 = L_0;
@@ -10327,7 +10894,7 @@ void PopupPageStartedDelegate_Invoke_mC8B4D1226457D39FB4EC565E547CB3D3AFA6552F_O
 	typedef void (*FunctionPointerType) (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_popup, ___1_url, method);
 }
-// Method Definition Index: 76096
+// Method Definition Index: 76188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageStartedDelegate__ctor_mC4A1508F86F1076866870D6C6AB733A34C1726BD (PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10370,14 +10937,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageStartedDelegate__ctor_mC4A1508F
 	}
 	__this->___extra_arg = (intptr_t)PopupPageStartedDelegate_Invoke_mC8B4D1226457D39FB4EC565E547CB3D3AFA6552F_Multicast;
 }
-// Method Definition Index: 76097
+// Method Definition Index: 76189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageStartedDelegate_Invoke_mC8B4D1226457D39FB4EC565E547CB3D3AFA6552F (PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_url, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76098
+// Method Definition Index: 76190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageStartedDelegate_BeginInvoke_m328DD9B74AEE3307609A8ABFF1E6043A9EF2A78A (PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10386,7 +10953,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageStartedDelegate_Begin
 	__d_args[1] = ___1_url;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76099
+// Method Definition Index: 76191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageStartedDelegate_EndInvoke_mD2EE36ADC9BF41C01996540126340348FB8E0483 (PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10422,7 +10989,7 @@ void PopupPageCommittedDelegate_Invoke_m12B5F2FC392A9C5E38D89F83A970B5C897D24413
 	typedef void (*FunctionPointerType) (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_popup, ___1_url, method);
 }
-// Method Definition Index: 76100
+// Method Definition Index: 76192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageCommittedDelegate__ctor_m8CD93D5269291812153A8EF55A457EB8E4E1A449 (PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10465,14 +11032,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageCommittedDelegate__ctor_m8CD93D
 	}
 	__this->___extra_arg = (intptr_t)PopupPageCommittedDelegate_Invoke_m12B5F2FC392A9C5E38D89F83A970B5C897D24413_Multicast;
 }
-// Method Definition Index: 76101
+// Method Definition Index: 76193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageCommittedDelegate_Invoke_m12B5F2FC392A9C5E38D89F83A970B5C897D24413 (PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_url, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76102
+// Method Definition Index: 76194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageCommittedDelegate_BeginInvoke_m028D6D14DBD12B3CCBDFD60913EAB808AB4211B2 (PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10481,7 +11048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageCommittedDelegate_Beg
 	__d_args[1] = ___1_url;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76103
+// Method Definition Index: 76195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageCommittedDelegate_EndInvoke_mF5990407CC8FE182BEE4521BA297E805DBBE171E (PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10517,7 +11084,7 @@ void PopupPageFinishedDelegate_Invoke_m2D6513C91401069C79ACE23F42CCE64A332412C0_
 	typedef void (*FunctionPointerType) (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_popup, ___1_payload, method);
 }
-// Method Definition Index: 76104
+// Method Definition Index: 76196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageFinishedDelegate__ctor_m79D1D0BD887AD197BA2BD2854C3F89F29CF6C539 (PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10560,14 +11127,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageFinishedDelegate__ctor_m79D1D0B
 	}
 	__this->___extra_arg = (intptr_t)PopupPageFinishedDelegate_Invoke_m2D6513C91401069C79ACE23F42CCE64A332412C0_Multicast;
 }
-// Method Definition Index: 76105
+// Method Definition Index: 76197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageFinishedDelegate_Invoke_m2D6513C91401069C79ACE23F42CCE64A332412C0 (PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_payload, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76106
+// Method Definition Index: 76198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageFinishedDelegate_BeginInvoke_mD7344E49F024BB190C559BEB45ECA4B583608476 (PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10576,7 +11143,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageFinishedDelegate_Begi
 	__d_args[1] = ___1_payload;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76107
+// Method Definition Index: 76199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageFinishedDelegate_EndInvoke_mFFD62DE67D41E537EF9B41619F46E199CDC7C7D5 (PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10612,7 +11179,7 @@ void PopupPageErrorReceivedDelegate_Invoke_mB9A073F3AFBD4D385A923AB1A60E7A906E16
 	typedef void (*FunctionPointerType) (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_popup, ___1_payload, method);
 }
-// Method Definition Index: 76108
+// Method Definition Index: 76200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageErrorReceivedDelegate__ctor_m0C9BD114D73989CE76C77EB5990CC3D843DA8D91 (PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10655,14 +11222,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageErrorReceivedDelegate__ctor_m0C
 	}
 	__this->___extra_arg = (intptr_t)PopupPageErrorReceivedDelegate_Invoke_mB9A073F3AFBD4D385A923AB1A60E7A906E168FA7_Multicast;
 }
-// Method Definition Index: 76109
+// Method Definition Index: 76201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageErrorReceivedDelegate_Invoke_mB9A073F3AFBD4D385A923AB1A60E7A906E168FA7 (PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_payload, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76110
+// Method Definition Index: 76202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageErrorReceivedDelegate_BeginInvoke_mC29675E844C9AFC5268E44DBE7C2DCACF4F555C2 (PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10671,7 +11238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageErrorReceivedDelegate
 	__d_args[1] = ___1_payload;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76111
+// Method Definition Index: 76203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageErrorReceivedDelegate_EndInvoke_m2CD22B1CD8445508FE66C9E7D1CA92121E1276D3 (PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10707,7 +11274,7 @@ void PopupPageProgressChangedDelegate_Invoke_mBC1AF41C297A5F5DC48A3D24ED9DBB4CEF
 	typedef void (*FunctionPointerType) (UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___method_ptr)(___0_popup, ___1_progress, method);
 }
-// Method Definition Index: 76112
+// Method Definition Index: 76204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate__ctor_mBBECE3F54985EAC64AF2FA1CCED1A977038F1642 (PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10750,14 +11317,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate__ctor_m
 	}
 	__this->___extra_arg = (intptr_t)PopupPageProgressChangedDelegate_Invoke_mBC1AF41C297A5F5DC48A3D24ED9DBB4CEFF501A5_Multicast;
 }
-// Method Definition Index: 76113
+// Method Definition Index: 76205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate_Invoke_mBC1AF41C297A5F5DC48A3D24ED9DBB4CEFF501A5 (PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, float ___1_progress, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_progress, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76114
+// Method Definition Index: 76206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageProgressChangedDelegate_BeginInvoke_mACC0A794A10C9B8B0BB21803FC9F4148142C4278 (PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, float ___1_progress, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10766,7 +11333,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PopupPageProgressChangedDelega
 	__d_args[1] = Box(Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var, &___1_progress);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76115
+// Method Definition Index: 76207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate_EndInvoke_m5E32BCF4DB92CED91C8FBD8A27985473560B9A7B (PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10780,11 +11347,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate_EndInvo
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76116
+// Method Definition Index: 76208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowingComponent_Start_m645CAED48CF368D847947021DA96E8721E277FA7 (UniWebViewSafeBrowingComponent_t167EE3B984ADED602FD561B25B927F13C743FDC4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowingComponent.cs:12>
 		String_t* L_0 = __this->___url;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -10794,20 +11361,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowingComponent_Start_m64
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowingComponent.cs:14>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowingComponent.cs:17>
 		String_t* L_2 = __this->___url;
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_3;
 		L_3 = UniWebViewSafeBrowsing_Create_mC444524EA64AC27D905C841A0BBE81BF55B25794(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowingComponent.cs:18>
 		NullCheck(L_3);
 		UniWebViewSafeBrowsing_Show_m7FC6AEC9841DC9F4F425ECFAF34472CF75FA337D(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowingComponent.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 76117
+// Method Definition Index: 76209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowingComponent__ctor_m66A091D86F01159C8B1663937BA9E258BCD5DCF7 (UniWebViewSafeBrowingComponent_t167EE3B984ADED602FD561B25B927F13C743FDC4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10824,7 +11395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowingComponent__ctor_m66
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76118
+// Method Definition Index: 76210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingFinished_m2B1523726E5DAB12FEBEB70BE15FB1C84FD38009 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10868,7 +11439,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76119
+// Method Definition Index: 76211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingFinished_mA42ADDB0A90572B96F72A41D9AD11C22D9D4C0C7 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10912,7 +11483,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76120
+// Method Definition Index: 76212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingClosed_m3BA713710FDDFF619E7752ABB3547ABCDE355B2C (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10956,7 +11527,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76121
+// Method Definition Index: 76213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingClosed_mEE264EF0C0ED87EADD49A07C9CB3A203185EB4B1 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11000,7 +11571,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76122
+// Method Definition Index: 76214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingNavigationStarted_mFEF2AD2BE4A38A3B981B7681CB2FA6379E316A19 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11044,7 +11615,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76123
+// Method Definition Index: 76215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingNavigationStarted_mF5E910C4C8AD610FE7FE308445AA0AE1774C7114 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11088,7 +11659,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76124
+// Method Definition Index: 76216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingNavigationFinished_m5AC0DAC359C70169126E80C5F4EE7495687A6A53 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11132,7 +11703,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76125
+// Method Definition Index: 76217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingNavigationFinished_m9472D53057B01C75EF8F148CD70185BEB95B7AE9 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11176,7 +11747,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76126
+// Method Definition Index: 76218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingNavigationFailed_m07FD85783F13022D91ED0321EF4690A078748BF2 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11220,7 +11791,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76127
+// Method Definition Index: 76219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingNavigationFailed_m6C0C653A82DDBBF704D0FC2AFB816FCFB264B4D2 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11264,7 +11835,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76128
+// Method Definition Index: 76220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingWarmupComplete_m89D9403DF6E2385CA35580CE0D638B9140C7F3CE (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11308,7 +11879,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76129
+// Method Definition Index: 76221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingWarmupComplete_m06E8FD4ABA951EBA5CE8582381EB8DCBE2823A84 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11352,7 +11923,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76130
+// Method Definition Index: 76222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingMinimized_mDD02353A1854CEAD1974ECF6205D4AA6EAB9795C (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11396,7 +11967,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76131
+// Method Definition Index: 76223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingMinimized_mA07DA0D356B8368878DB29DB08CA0360435138D8 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11440,7 +12011,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76132
+// Method Definition Index: 76224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_add_OnSafeBrowsingUnminimized_m3CDD8AD92883104EFFCFFB4D5120492C48BB83A8 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11484,7 +12055,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76133
+// Method Definition Index: 76225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_remove_OnSafeBrowsingUnminimized_m1C1906985CB710404D59875B0BA2A879053256A9 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11528,31 +12099,31 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 76134
+// Method Definition Index: 76226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSafeBrowsing_get_IsSafeBrowsingSupported_mDA309DDBE04C13BF0F2F6B063D97F0E22D59D340 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:73>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 76135
+// Method Definition Index: 76227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsing_GetSafeBrowsingCustomTabsProviderPackageName_m397AE76C7BDD18BE8E8F94B587A54FAC9266186A (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:87>
 		return (String_t*)NULL;
 	}
 }
-// Method Definition Index: 76136
+// Method Definition Index: 76228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetPreferredCustomTabsBrowsers_mB753C79C7C463E64CEF5907B55E9B1D652D9A9A3 (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_packages, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:96>
 		return;
 	}
 }
-// Method Definition Index: 76137
+// Method Definition Index: 76229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* UniWebViewSafeBrowsing_Create_mC444524EA64AC27D905C841A0BBE81BF55B25794 (String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11561,12 +12132,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:100>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_0 = (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*)il2cpp_codegen_object_new(UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4_il2cpp_TypeInfo_var);
 		UniWebViewSafeBrowsing__ctor_m11815A3213110A74C5F32C3F740E6547DAD8BD9F(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:101>
 		bool L_1;
 		L_1 = UniWebViewHelper_get_IsEditor_m19E05C1E8D4CEE5A7C1B123F313D0079F0B142C7(NULL);
 		if (L_1)
@@ -11575,6 +12147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:103>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_2 = V_0;
 		NullCheck(L_2);
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_3 = L_2->___listener;
@@ -11582,6 +12155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9
 		NullCheck(L_3);
 		L_3->___safeBrowsing = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&L_3->___safeBrowsing), (void*)L_4);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:104>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_5 = V_0;
 		String_t* L_6 = ___0_url;
 		NullCheck(L_5);
@@ -11590,16 +12164,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9
 
 IL_0020:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:107>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_7 = V_0;
 		String_t* L_8 = ___0_url;
 		NullCheck(L_7);
 		L_7->___url = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&L_7->___url), (void*)L_8);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:108>
 		UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* L_9 = V_0;
 		return L_9;
 	}
 }
-// Method Definition Index: 76138
+// Method Definition Index: 76230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Show_m7FC6AEC9841DC9F4F425ECFAF34472CF75FA337D (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11612,8 +12188,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Show_m7FC6AEC9841
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:113>
 		bool L_0;
 		L_0 = UniWebViewSafeBrowsing_get_IsSafeBrowsingSupported_mDA309DDBE04C13BF0F2F6B063D97F0E22D59D340(NULL);
 		if (!L_0)
@@ -11622,6 +12198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Show_m7FC6AEC9841
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:115>
 		bool L_1;
 		L_1 = UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E(__this, _stringLiteralBEF1F71BD3C21C53860EC6863B3105336E4D873B, NULL);
 		if (L_1)
@@ -11630,12 +12207,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Show_m7FC6AEC9841
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:117>
 		return;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:121>
 		__this->___hasShown = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:123>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_2 = __this->___listener;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -11647,15 +12227,18 @@ IL_0015:
 
 IL_002d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:127>
 		bool L_4;
 		L_4 = UniWebViewHelper_get_IsEditor_m19E05C1E8D4CEE5A7C1B123F313D0079F0B142C7(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:131>
 		String_t* L_5 = __this->___url;
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Application_OpenURL_mE748FA4D503715DEE12BCA4BDD8A5305AE41DB89(L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:133>
 		return;
 	}
 }
-// Method Definition Index: 76139
+// Method Definition Index: 76231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Dismiss_m3D1E6F0AB2F11BAA30EB5BE4209CA43353CAD018 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11666,8 +12249,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Dismiss_m3D1E6F0A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:138>
 		bool L_0;
 		L_0 = UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E(__this, _stringLiteral38A7901F00F9432533E93567882F6E4EA65F63C0, NULL);
 		if (L_0)
@@ -11676,21 +12259,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Dismiss_m3D1E6F0A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:139>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:141>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_1 = __this->___listener;
 		NullCheck(L_1);
 		String_t* L_2;
 		L_2 = UniWebViewNativeListener_get_Name_m118DE113ACADC4D0E8DD3230ADDE1F4146F1792C(L_1, NULL);
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewInterface_SafeBrowsingDismiss_m50C39E9C76874EBDA8CBEF9F90D7115C052EE3DA(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:143>
 		return;
 	}
 }
-// Method Definition Index: 76140
+// Method Definition Index: 76232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Invalidate_m435AC53E143A1F80B73A7B166BA5220F36864EEC (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11701,8 +12287,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Invalidate_m435AC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:147>
 		bool L_0 = __this->___isDisposed;
 		if (!L_0)
 		{
@@ -11710,11 +12296,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Invalidate_m435AC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:149>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:153>
 		bool L_1;
 		L_1 = UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E(__this, _stringLiteralE319E495225FED80875EAC34397BFEA2C708CC5E, NULL);
 		if (L_1)
@@ -11723,17 +12311,20 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:154>
 		return;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:156>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_2 = __this->___listener;
 		NullCheck(L_2);
 		String_t* L_3;
 		L_3 = UniWebViewNativeListener_get_Name_m118DE113ACADC4D0E8DD3230ADDE1F4146F1792C(L_2, NULL);
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewInterface_SafeBrowsingInvalidate_mE6CEB2283E0E8A1562559431232A725E773C72AE(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:157>
 		bool L_4 = __this->___hasShown;
 		if (L_4)
 		{
@@ -11741,15 +12332,17 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:158>
 		UniWebViewSafeBrowsing_CleanupSafeBrowsing_m11087D536875F47F506D54E1F42712E4FA1EFBD2(__this, NULL);
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 76141
+// Method Definition Index: 76233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarColor_m315F17283C9B61F7A8B48F838758596C40BF8F79 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11760,8 +12353,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarColor_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:177>
 		bool L_0;
 		L_0 = UniWebViewHelper_get_IsEditor_m19E05C1E8D4CEE5A7C1B123F313D0079F0B142C7(NULL);
 		if (L_0)
@@ -11770,6 +12363,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarColor_m
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:179>
 		bool L_1;
 		L_1 = UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E(__this, _stringLiteral8EBFC87B09D2AFFD030AB25568B4FFDBC4878FFC, NULL);
 		if (L_1)
@@ -11778,11 +12372,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarColor_m
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:181>
 		return;
 	}
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:184>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_2 = __this->___listener;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -11799,162 +12395,163 @@ IL_0015:
 
 IL_0037:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:186>
 		return;
 	}
 }
-// Method Definition Index: 76142
+// Method Definition Index: 76234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetColorScheme_m1B8BD90657CBFDAF34A0BD19E97EE8050AE3905A (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_colorScheme, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:197>
 		return;
 	}
 }
-// Method Definition Index: 76143
+// Method Definition Index: 76235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_ChangeUrl_m2CF53D3E2BBD2E683FCE590D9312AD5FF126DD8B (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:208>
 		return;
 	}
 }
-// Method Definition Index: 76144
+// Method Definition Index: 76236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetSecondaryToolbarColor_m8DDBC5DA527A76AA8BC3B10F861FEEACFA56E770 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:219>
 		return;
 	}
 }
-// Method Definition Index: 76145
+// Method Definition Index: 76237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetNavigationBarColor_m1BAE3B82FC633C27F6D07274957D9BE78277BED3 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 76146
+// Method Definition Index: 76238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetNavigationBarDividerColor_mD6A6B8002A6BBE728A67288D1827D3CE5CC50ACE (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:241>
 		return;
 	}
 }
-// Method Definition Index: 76147
+// Method Definition Index: 76239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarCornerRadiusDp_mCF12329743C16B50464ED8AA355BA94107F65CA2 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_cornerRadiusDp, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:252>
 		return;
 	}
 }
-// Method Definition Index: 76148
+// Method Definition Index: 76240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetInitialHeightPx_m8B1BB7F41399F86F735AF572222C04FB2BD3D5C6 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_initialHeightPx, int32_t ___1_resizeBehavior, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:263>
 		return;
 	}
 }
-// Method Definition Index: 76149
+// Method Definition Index: 76241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetInitialWidthPx_mD6ACAF9D34F2D16490F8E668E275B1E3C79466BD (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_initialWidthPx, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:274>
 		return;
 	}
 }
-// Method Definition Index: 76150
+// Method Definition Index: 76242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetActivitySideSheetBreakpointDp_m7028F8BF042CB033550A2311723511AA77A1194D (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_breakpointDp, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:285>
 		return;
 	}
 }
-// Method Definition Index: 76151
+// Method Definition Index: 76243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetActivitySideSheetPosition_mA1DA3F67A34D854B8351C0E8D7602F77575F7E30 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, int32_t ___0_position, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:296>
 		return;
 	}
 }
-// Method Definition Index: 76152
+// Method Definition Index: 76244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetShareMenuItemEnabled_m5703AD01A8AB1C3E9463D727F7F09888BF99B731 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:307>
 		return;
 	}
 }
-// Method Definition Index: 76153
+// Method Definition Index: 76245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetUrlBarHidingEnabled_mE962340997AE1F43B8FC727DB4D2E59B3258D59C (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:318>
 		return;
 	}
 }
-// Method Definition Index: 76154
+// Method Definition Index: 76246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetSendToExternalDefaultHandlerEnabled_m2FCA052004B873D3DA01FC17A3ABE6F771F6292E (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:329>
 		return;
 	}
 }
-// Method Definition Index: 76155
+// Method Definition Index: 76247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetMaximizationEnabled_mD8EB6660851BC4B6B109CF98D7C0EDF03CFA630F (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:340>
 		return;
 	}
 }
-// Method Definition Index: 76156
+// Method Definition Index: 76248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetDownloadButtonEnabled_m3C9F03CCAF1F6490F6258DEA680AA912350AE5A0 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:351>
 		return;
 	}
 }
-// Method Definition Index: 76157
+// Method Definition Index: 76249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetBookmarksButtonEnabled_m4CBA3B1D9CB39B25E0DFB8EBC6BBCCE48A9753E6 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:362>
 		return;
 	}
 }
-// Method Definition Index: 76158
+// Method Definition Index: 76250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetBackgroundInteractionEnabled_m4EBEFB62AC2E4913C1450A3A240C1265F800B08A (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:373>
 		return;
 	}
 }
-// Method Definition Index: 76159
+// Method Definition Index: 76251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetWarmup_m82B06F98008F60DE9EEF48354F6AE06C04986764 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:384>
 		return;
 	}
 }
-// Method Definition Index: 76160
+// Method Definition Index: 76252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetPrefetch_m33C6FA9DB58AEDFE54DC80B7E7F7D4CF43C713C4 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, bool ___0_enable, String_t* ___1_alternativeUrl, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:395>
 		return;
 	}
 }
-// Method Definition Index: 76161
+// Method Definition Index: 76253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarItemColor_m95A80A9E40C39ACEB7554644E5BEF5055840FAEF (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11965,8 +12562,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarItemCol
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:400>
 		bool L_0;
 		L_0 = UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E(__this, _stringLiteral7FA4CD82E1C3F8505C510BDAC954C4E7E6692D1A, NULL);
 		if (L_0)
@@ -11975,11 +12572,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_SetToolbarItemCol
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:402>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:404>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_1 = __this->___listener;
 		NullCheck(L_1);
 		String_t* L_2;
@@ -11992,10 +12591,11 @@ IL_000e:
 		float L_8 = L_7.___b;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewInterface_SafeBrowsingSetToolbarItemColor_mC91313F910935D21A144F9561163F2B8411991A5(L_2, L_4, L_6, L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 76162
+// Method Definition Index: 76254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing__ctor_m11815A3213110A74C5F32C3F740E6547DAD8BD9F (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12007,11 +12607,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing__ctor_m11815A3213
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit);
-	//<source_info:<no-source>:1>
 	Guid_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:59>
 		Guid_t L_0;
 		L_0 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
 		V_0 = L_0;
@@ -12019,7 +12619,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing__ctor_m11815A3213
 		L_1 = Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C((&V_0), NULL);
 		__this->___id = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___id), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:408>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:410>
 		bool L_2;
 		L_2 = UniWebViewHelper_get_IsEditor_m19E05C1E8D4CEE5A7C1B123F313D0079F0B142C7(NULL);
 		if (L_2)
@@ -12028,16 +12630,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing__ctor_m11815A3213
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:412>
 		String_t* L_3 = __this->___id;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_4, L_3, NULL);
 		V_1 = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:413>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = V_1;
 		NullCheck(L_5);
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_6;
 		L_6 = GameObject_AddComponent_TisUniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_m581DD65242CB14B14DC5D49378E978B06349D00D(L_5, GameObject_AddComponent_TisUniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_m581DD65242CB14B14DC5D49378E978B06349D00D_RuntimeMethod_var);
 		__this->___listener = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___listener), (void*)L_6);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:414>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_7 = __this->___listener;
 		CHECKED_LOCAL_INIT(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit,(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewNativeListener_AddListener_mDA0D252CE6ADD3BD00D4279503333839A32C4646(L_7, NULL);
@@ -12045,10 +12650,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing__ctor_m11815A3213
 
 IL_0049:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:416>
 		return;
 	}
 }
-// Method Definition Index: 76163
+// Method Definition Index: 76255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Init_mE99E67B592AF74177A542B69CC2D9A9934D46B9A (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12058,8 +12664,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Init_mE99E67B592A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:420>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_0 = __this->___listener;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -12067,26 +12673,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_Init_mE99E67B592A
 		String_t* L_2 = ___0_url;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewInterface_SafeBrowsingInit_mC6A1F7DE80C89CF98041AC77AD9F9692EB9789B6(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:421>
 		return;
 	}
 }
-// Method Definition Index: 76164
+// Method Definition Index: 76256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_InternalSafeBrowsingEvent_mF38955FF802A5A9658170CED84F7DBBC2D91353D (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, String_t* ___0_metadata, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:425>
 		String_t* L_0 = ___0_metadata;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_1;
 		L_1 = UniWebViewSafeBrowsingEventMetadata_FromRaw_mC2C85CD9697124FC0843D64649121C61EB97C6C5(L_0, 0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:426>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_2 = V_0;
 		NullCheck(L_2);
 		String_t* L_3;
 		L_3 = UniWebViewSafeBrowsingEventMetadata_get_Raw_m346BD46CC08FF332D100BE3A00654F1FAF978C4E_inline(L_2, NULL);
 		bool L_4;
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:430>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_5 = V_0;
 		NullCheck(L_5);
 		int32_t L_6;
@@ -12131,6 +12740,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_InternalSafeBrows
 
 IL_0040:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:433>
 		OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* L_8 = __this->___OnSafeBrowsingNavigationStarted;
 		if (!L_8)
 		{
@@ -12138,15 +12748,18 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:435>
 		OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* L_9 = __this->___OnSafeBrowsingNavigationStarted;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_10 = V_0;
 		NullCheck(L_9);
 		OnSafeBrowsingNavigationStartedDelegate_Invoke_mFDC1EC080A0503A0C9D33BF477096EA70300E5EB_inline(L_9, __this, L_10, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:438>
 		return;
 	}
 
 IL_0059:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:440>
 		OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* L_11 = __this->___OnSafeBrowsingNavigationFinished;
 		if (!L_11)
 		{
@@ -12154,15 +12767,18 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:442>
 		OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* L_12 = __this->___OnSafeBrowsingNavigationFinished;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_13 = V_0;
 		NullCheck(L_12);
 		OnSafeBrowsingNavigationFinishedDelegate_Invoke_m977408A2012B5F38F217D293FD6034BB8531FA62_inline(L_12, __this, L_13, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:445>
 		return;
 	}
 
 IL_0072:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:447>
 		OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* L_14 = __this->___OnSafeBrowsingNavigationFailed;
 		if (!L_14)
 		{
@@ -12170,15 +12786,18 @@ IL_0072:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:449>
 		OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* L_15 = __this->___OnSafeBrowsingNavigationFailed;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_16 = V_0;
 		NullCheck(L_15);
 		OnSafeBrowsingNavigationFailedDelegate_Invoke_mDE3A3EE58BAEA86CFCB1D4E2D7BEA4EC0B04E4E3_inline(L_15, __this, L_16, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:452>
 		return;
 	}
 
 IL_0088:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:454>
 		OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* L_17 = __this->___OnSafeBrowsingMinimized;
 		if (!L_17)
 		{
@@ -12186,15 +12805,18 @@ IL_0088:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:456>
 		OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* L_18 = __this->___OnSafeBrowsingMinimized;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_19 = V_0;
 		NullCheck(L_18);
 		OnSafeBrowsingMinimizedDelegate_Invoke_mCBCC1DC6E1A8AFAA08CDF0EBF2402AE570DAE74C_inline(L_18, __this, L_19, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:459>
 		return;
 	}
 
 IL_009e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:461>
 		OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* L_20 = __this->___OnSafeBrowsingUnminimized;
 		if (!L_20)
 		{
@@ -12202,15 +12824,18 @@ IL_009e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:463>
 		OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* L_21 = __this->___OnSafeBrowsingUnminimized;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_22 = V_0;
 		NullCheck(L_21);
 		OnSafeBrowsingUnminimizedDelegate_Invoke_m7AF2949CE6D2D20042E0EFE4E5FAB2BFE64D1EF6_inline(L_21, __this, L_22, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:466>
 		return;
 	}
 
 IL_00b4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:468>
 		OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* L_23 = __this->___OnSafeBrowsingWarmupComplete;
 		if (!L_23)
 		{
@@ -12218,15 +12843,18 @@ IL_00b4:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:470>
 		OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* L_24 = __this->___OnSafeBrowsingWarmupComplete;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_25 = V_0;
 		NullCheck(L_24);
 		OnSafeBrowsingWarmupCompleteDelegate_Invoke_m92AC0EBE070651867F21F210ED4B4B4460F808A8_inline(L_24, __this, L_25, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:473>
 		return;
 	}
 
 IL_00ca:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:475>
 		OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* L_26 = __this->___OnSafeBrowsingClosed;
 		if (!L_26)
 		{
@@ -12234,6 +12862,7 @@ IL_00ca:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:477>
 		OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* L_27 = __this->___OnSafeBrowsingClosed;
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_28 = V_0;
 		NullCheck(L_27);
@@ -12242,6 +12871,7 @@ IL_00ca:
 
 IL_00df:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:480>
 		OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* L_29 = __this->___OnSafeBrowsingFinished;
 		if (!L_29)
 		{
@@ -12249,6 +12879,7 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:482>
 		OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* L_30 = __this->___OnSafeBrowsingFinished;
 		NullCheck(L_30);
 		OnSafeBrowsingFinishedDelegate_Invoke_mAA6F989043BD6E3C0B8A6EFD21EDD745ED903AF5_inline(L_30, __this, NULL);
@@ -12256,15 +12887,17 @@ IL_00df:
 
 IL_00f3:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:485>
 		UniWebViewSafeBrowsing_CleanupSafeBrowsing_m11087D536875F47F506D54E1F42712E4FA1EFBD2(__this, NULL);
 	}
 
 IL_00f9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:493>
 		return;
 	}
 }
-// Method Definition Index: 76165
+// Method Definition Index: 76257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSafeBrowsing_EnsureNativeInvocationAvailable_m0B7A3DBFDA6F13B7E16F1D2DDF4D9D8CD3B5AA9E (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, String_t* ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12274,8 +12907,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSafeBrowsing_EnsureNativeInvoc
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:497>
 		bool L_0 = __this->___isDisposed;
 		if (L_0)
 		{
@@ -12295,15 +12928,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSafeBrowsing_EnsureNativeInvoc
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:499>
 		return (bool)0;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:502>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 76166
+// Method Definition Index: 76258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_CleanupSafeBrowsing_m11087D536875F47F506D54E1F42712E4FA1EFBD2 (UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12315,8 +12950,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_CleanupSafeBrowsi
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:507>
 		bool L_0 = __this->___isDisposed;
 		if (!L_0)
 		{
@@ -12324,12 +12959,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsing_CleanupSafeBrowsi
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:509>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:512>
 		__this->___isDisposed = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:513>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_1 = __this->___listener;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -12340,25 +12978,30 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:515>
 		return;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:518>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_3 = __this->___listener;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = UniWebViewNativeListener_get_Name_m118DE113ACADC4D0E8DD3230ADDE1F4146F1792C(L_3, NULL);
 		CHECKED_LOCAL_INIT(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_StaticInit,(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebViewNativeListener_RemoveListener_m6349FABAC78F87FD6AE5DAEDD1945F03F7221713(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:519>
 		UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423* L_5 = __this->___listener;
 		NullCheck(L_5);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
 		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_6, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:520>
 		__this->___listener = (UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___listener), (void*)(UniWebViewNativeListener_t01E5D3A50E9EFDDA6686FB3D429FC92A9ABD8423*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsing.cs:521>
 		return;
 	}
 }
@@ -12436,7 +13079,7 @@ void OnSafeBrowsingFinishedDelegate_Invoke_mAA6F989043BD6E3C0B8A6EFD21EDD745ED90
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_browsing);
 }
-// Method Definition Index: 76167
+// Method Definition Index: 76259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingFinishedDelegate__ctor_m5004997A03E045519011AE41B6F6B2A771A7D532 (OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12495,14 +13138,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingFinishedDelegate__ctor_m50
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingFinishedDelegate_Invoke_mAA6F989043BD6E3C0B8A6EFD21EDD745ED903AF5_Multicast;
 }
-// Method Definition Index: 76168
+// Method Definition Index: 76260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingFinishedDelegate_Invoke_mAA6F989043BD6E3C0B8A6EFD21EDD745ED903AF5 (OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76169
+// Method Definition Index: 76261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingFinishedDelegate_BeginInvoke_m100A97ACF7A17AB75B2B3B31FD51C48047370204 (OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12510,7 +13153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingFinishedDelegate
 	__d_args[0] = ___0_browsing;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 76170
+// Method Definition Index: 76262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingFinishedDelegate_EndInvoke_m9D574CCABAB5DFF795F7203C0EBF3897B573A861 (OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12566,7 +13209,7 @@ void OnSafeBrowsingClosedDelegate_Invoke_m27C94364C1A52DEAAE65B731CE8913E37392FB
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76171
+// Method Definition Index: 76263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingClosedDelegate__ctor_mFBF1DFA4734477DCFE35E62E3C0FA6BBA5CCA157 (OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12625,14 +13268,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingClosedDelegate__ctor_mFBF1
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingClosedDelegate_Invoke_m27C94364C1A52DEAAE65B731CE8913E37392FB03_Multicast;
 }
-// Method Definition Index: 76172
+// Method Definition Index: 76264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingClosedDelegate_Invoke_m27C94364C1A52DEAAE65B731CE8913E37392FB03 (OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76173
+// Method Definition Index: 76265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingClosedDelegate_BeginInvoke_mC29C99B2D455D618BD54E1C3ED7C94B1AF4D6C76 (OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12641,7 +13284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingClosedDelegate_B
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76174
+// Method Definition Index: 76266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingClosedDelegate_EndInvoke_m53CD01019EDAC16A48B65A60311BF08D0DABC41D (OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12697,7 +13340,7 @@ void OnSafeBrowsingNavigationStartedDelegate_Invoke_mFDC1EC080A0503A0C9D33BF4770
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76175
+// Method Definition Index: 76267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationStartedDelegate__ctor_m53CAD7FA1CF6BC171F6895EE02E808A0831A960A (OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12756,14 +13399,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationStartedDelegate_
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingNavigationStartedDelegate_Invoke_mFDC1EC080A0503A0C9D33BF477096EA70300E5EB_Multicast;
 }
-// Method Definition Index: 76176
+// Method Definition Index: 76268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationStartedDelegate_Invoke_mFDC1EC080A0503A0C9D33BF477096EA70300E5EB (OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76177
+// Method Definition Index: 76269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationStartedDelegate_BeginInvoke_mF0D94BD040134B8E20B40EA1CBF1C732105B551B (OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12772,7 +13415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationStarte
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76178
+// Method Definition Index: 76270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationStartedDelegate_EndInvoke_mFBBBB41F70E90AE1648384D30D568DFC6FA3F35D (OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12828,7 +13471,7 @@ void OnSafeBrowsingNavigationFinishedDelegate_Invoke_m977408A2012B5F38F217D293FD
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76179
+// Method Definition Index: 76271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFinishedDelegate__ctor_m391FC5D720AAA7790A6F4EED297336B085E039D8 (OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12887,14 +13530,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFinishedDelegate
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingNavigationFinishedDelegate_Invoke_m977408A2012B5F38F217D293FD6034BB8531FA62_Multicast;
 }
-// Method Definition Index: 76180
+// Method Definition Index: 76272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFinishedDelegate_Invoke_m977408A2012B5F38F217D293FD6034BB8531FA62 (OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76181
+// Method Definition Index: 76273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationFinishedDelegate_BeginInvoke_m42B997307C7A712E20DFF24979BB48A98C207A97 (OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12903,7 +13546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationFinish
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76182
+// Method Definition Index: 76274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFinishedDelegate_EndInvoke_m71655724A5D96716CD1EBB3D5867D74BCCEDF504 (OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12959,7 +13602,7 @@ void OnSafeBrowsingNavigationFailedDelegate_Invoke_mDE3A3EE58BAEA86CFCB1D4E2D7BE
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76183
+// Method Definition Index: 76275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFailedDelegate__ctor_mC0E03DD84053039E8605424DD44826980167F71B (OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13018,14 +13661,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFailedDelegate__
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingNavigationFailedDelegate_Invoke_mDE3A3EE58BAEA86CFCB1D4E2D7BEA4EC0B04E4E3_Multicast;
 }
-// Method Definition Index: 76184
+// Method Definition Index: 76276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFailedDelegate_Invoke_mDE3A3EE58BAEA86CFCB1D4E2D7BEA4EC0B04E4E3 (OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76185
+// Method Definition Index: 76277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationFailedDelegate_BeginInvoke_mE7436C09FF8A5C99A2198307447416CFC0E0CB51 (OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13034,7 +13677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingNavigationFailed
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76186
+// Method Definition Index: 76278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFailedDelegate_EndInvoke_m07D67634B3633DD7DF9A24AD89905123060765C5 (OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13090,7 +13733,7 @@ void OnSafeBrowsingWarmupCompleteDelegate_Invoke_m92AC0EBE070651867F21F210ED4B4B
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76187
+// Method Definition Index: 76279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingWarmupCompleteDelegate__ctor_m419D10DB5E0B1E1A412B02A542FB3B77F2DA7359 (OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13149,14 +13792,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingWarmupCompleteDelegate__ct
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingWarmupCompleteDelegate_Invoke_m92AC0EBE070651867F21F210ED4B4B4460F808A8_Multicast;
 }
-// Method Definition Index: 76188
+// Method Definition Index: 76280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingWarmupCompleteDelegate_Invoke_m92AC0EBE070651867F21F210ED4B4B4460F808A8 (OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76189
+// Method Definition Index: 76281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingWarmupCompleteDelegate_BeginInvoke_m6FA91D3F7072FD17FEA88D72A13614CA400918F0 (OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13165,7 +13808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingWarmupCompleteDe
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76190
+// Method Definition Index: 76282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingWarmupCompleteDelegate_EndInvoke_m87C6310666E620229BDA873A61A36BAF148E73BC (OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13221,7 +13864,7 @@ void OnSafeBrowsingMinimizedDelegate_Invoke_mCBCC1DC6E1A8AFAA08CDF0EBF2402AE570D
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76191
+// Method Definition Index: 76283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingMinimizedDelegate__ctor_m1A0358D42B49FB518F7C37EADE7C01E273E6E798 (OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13280,14 +13923,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingMinimizedDelegate__ctor_m1
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingMinimizedDelegate_Invoke_mCBCC1DC6E1A8AFAA08CDF0EBF2402AE570DAE74C_Multicast;
 }
-// Method Definition Index: 76192
+// Method Definition Index: 76284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingMinimizedDelegate_Invoke_mCBCC1DC6E1A8AFAA08CDF0EBF2402AE570DAE74C (OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76193
+// Method Definition Index: 76285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingMinimizedDelegate_BeginInvoke_m66D672028AEEA60B6EF74AB0B34D859FD15C3AC4 (OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13296,7 +13939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingMinimizedDelegat
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76194
+// Method Definition Index: 76286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingMinimizedDelegate_EndInvoke_m23D3C05A06149B6549F9FBD47D853720BD2B0E77 (OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13352,7 +13995,7 @@ void OnSafeBrowsingUnminimizedDelegate_Invoke_m7AF2949CE6D2D20042E0EFE4E5FAB2BFE
 	NullCheck(___0_browsing);
 	GenericInterfaceActionInvoker1< UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* >::Invoke(method, ___0_browsing, ___1_metadata);
 }
-// Method Definition Index: 76195
+// Method Definition Index: 76287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate__ctor_m31CAA377839C9CF904E335469B17C4CE1DFB6FF5 (OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13411,14 +14054,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate__ctor_
 	}
 	__this->___extra_arg = (intptr_t)OnSafeBrowsingUnminimizedDelegate_Invoke_m7AF2949CE6D2D20042E0EFE4E5FAB2BFE64D1EF6_Multicast;
 }
-// Method Definition Index: 76196
+// Method Definition Index: 76288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate_Invoke_m7AF2949CE6D2D20042E0EFE4E5FAB2BFE64D1EF6 (OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76197
+// Method Definition Index: 76289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingUnminimizedDelegate_BeginInvoke_mE7F90A0322D18F83D2F9807AE1896F445ABE36D5 (OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13427,7 +14070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnSafeBrowsingUnminimizedDeleg
 	__d_args[1] = ___1_metadata;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 76198
+// Method Definition Index: 76290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate_EndInvoke_m0E7AA46E4D56B31CE4C30A7894DE9D29A77F391A (OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13441,65 +14084,65 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate_EndInv
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76199
+// Method Definition Index: 76291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSafeBrowsingEventMetadata_get_Kind_m8E667A7E69709D67D19C8AAD2D4066CE33775EB3 (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:20>
 		int32_t L_0 = __this->___U3CKindU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76200
+// Method Definition Index: 76292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Kind_m097A8E1CFBC38FCF0CAAEF62942F61BA3FE1BB0D (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:20>
 		int32_t L_0 = ___0_value;
 		__this->___U3CKindU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76201
+// Method Definition Index: 76293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata_get_Source_mC9EF88BCA7CB12D689BDB6D47817EB4FE4EE2ACB (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:21>
 		String_t* L_0 = __this->___U3CSourceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76202
+// Method Definition Index: 76294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Source_m8B1CC163B5DD21798ABF8F9BEA7EAFF02C1B5180 (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:21>
 		String_t* L_0 = ___0_value;
 		__this->___U3CSourceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSourceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76203
+// Method Definition Index: 76295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 UniWebViewSafeBrowsingEventMetadata_get_Timestamp_m029F32FFB6EDB33BF24DC5182AC3E865DCF3E851 (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:22>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_0 = __this->___U3CTimestampU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76204
+// Method Definition Index: 76296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Timestamp_m8EDE52C3798C2E1FC8BFB74CF512720F1248C3E9 (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:22>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_0 = ___0_value;
 		__this->___U3CTimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76205
+// Method Definition Index: 76297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B UniWebViewSafeBrowsingEventMetadata_get_TimestampUtc_m060FAF9F37898D64D6F281BEDCD04BBF8ECC091C (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13509,7 +14152,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_StaticInit);
-	//<source_info:<no-source>:1>
 	Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B V_1;
@@ -13518,6 +14160,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D6
 	memset((&V_2), 0, sizeof(V_2));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:28>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_0;
 		L_0 = UniWebViewSafeBrowsingEventMetadata_get_Timestamp_m029F32FFB6EDB33BF24DC5182AC3E865DCF3E851_inline(__this, NULL);
 		V_0 = L_0;
@@ -13529,6 +14172,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t5127ABE6809BA32727C69CB2E076B28D6
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:30>
 		il2cpp_codegen_initobj((&V_1), sizeof(Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B));
 		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_2 = V_1;
 		return L_2;
@@ -13539,6 +14183,7 @@ IL_001a:
 	}
 	try
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:35>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_3;
 		L_3 = UniWebViewSafeBrowsingEventMetadata_get_Timestamp_m029F32FFB6EDB33BF24DC5182AC3E865DCF3E851_inline(__this, NULL);
 		V_0 = L_3;
@@ -13566,6 +14211,8 @@ IL_001a:
 CATCH_0036:
 	{
 		RuntimeObject* L_7 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:37>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:39>
 		il2cpp_codegen_initobj((&V_2), sizeof(Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B));
 		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_8 = V_2;
 		V_1 = L_8;
@@ -13575,11 +14222,12 @@ CATCH_0036:
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:41>
 		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_9 = V_1;
 		return L_9;
 	}
 }
-// Method Definition Index: 76206
+// Method Definition Index: 76298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1B63F9AC UniWebViewSafeBrowsingEventMetadata_get_TimestampLocal_m8AD5CC6ADAC64578A33730C3F6AB598D00A1EDBD (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13589,7 +14237,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_StaticInit);
-	//<source_info:<no-source>:1>
 	Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1B63F9AC V_1;
@@ -13597,9 +14244,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1
 	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:48>
 		Nullable_1_t5127ABE6809BA32727C69CB2E076B28D676EB15B L_0;
 		L_0 = UniWebViewSafeBrowsingEventMetadata_get_TimestampUtc_m060FAF9F37898D64D6F281BEDCD04BBF8ECC091C(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:49>
 		bool L_1;
 		L_1 = Nullable_1_get_HasValue_m79C15523E7CAA22E353C665B870D2E9470CB4D19_inline((&V_0), NULL);
 		if (L_1)
@@ -13608,6 +14257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:51>
 		il2cpp_codegen_initobj((&V_1), sizeof(Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1B63F9AC));
 		Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1B63F9AC L_2 = V_1;
 		return L_2;
@@ -13615,6 +14265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_tEADC262F7F8B8BC4CC0A003DBDD3CA7C1
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:54>
 		DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 L_3;
 		L_3 = Nullable_1_get_Value_m1944AF710176ED4CBDDDAC654EF24C2CD3FFC82D((&V_0), NULL);
 		V_2 = L_3;
@@ -13627,60 +14278,64 @@ IL_001a:
 		return L_5;
 	}
 }
-// Method Definition Index: 76207
+// Method Definition Index: 76299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSafeBrowsingEventMetadata_get_IsValid_m0C90560580D50C75B9169BBF76C091945324FD9F (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:58>
 		bool L_0 = __this->___U3CIsValidU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76208
+// Method Definition Index: 76300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_IsValid_m965AA65A73690DD087ECB3B1CE5F6D4B6E50C789 (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:58>
 		bool L_0 = ___0_value;
 		__this->___U3CIsValidU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76209
+// Method Definition Index: 76301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata_get_Raw_m346BD46CC08FF332D100BE3A00654F1FAF978C4E (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:59>
 		String_t* L_0 = __this->___U3CRawU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76210
+// Method Definition Index: 76302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Raw_m428CD7E38F80B1330AF6F082EF824040EFF007DA (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:59>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRawU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRawU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76211
+// Method Definition Index: 76303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata__ctor_m183183DF1E680F7BC8E4AD5A00C15DC449D1C19B (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:61>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:63>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		UniWebViewSafeBrowsingEventMetadata_set_Source_m8B1CC163B5DD21798ABF8F9BEA7EAFF02C1B5180_inline(__this, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:64>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		UniWebViewSafeBrowsingEventMetadata_set_Raw_m428CD7E38F80B1330AF6F082EF824040EFF007DA_inline(__this, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:65>
 		UniWebViewSafeBrowsingEventMetadata_set_Kind_m097A8E1CFBC38FCF0CAAEF62942F61BA3FE1BB0D_inline(__this, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 76212
+// Method Definition Index: 76304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* UniWebViewSafeBrowsingEventMetadata_FromRaw_mC2C85CD9697124FC0843D64649121C61EB97C6C5 (String_t* ___0_raw, int32_t ___1_fallbackKind, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13693,7 +14348,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsingEventMetadata_tFA83842C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEAA8D9C3445FEBFE3701DDB0406A86D63B80BB2F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* V_0 = NULL;
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -13704,13 +14358,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewSafeBrowsingEventMetadata_tFA83842C
 	String_t* G_B1_0 = NULL;
 	UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:70>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_0 = (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*)il2cpp_codegen_object_new(UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0_il2cpp_TypeInfo_var);
 		UniWebViewSafeBrowsingEventMetadata__ctor_m183183DF1E680F7BC8E4AD5A00C15DC449D1C19B(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:71>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_1 = V_0;
 		int32_t L_2 = ___1_fallbackKind;
 		NullCheck(L_1);
 		UniWebViewSafeBrowsingEventMetadata_set_Kind_m097A8E1CFBC38FCF0CAAEF62942F61BA3FE1BB0D_inline(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:72>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_3 = V_0;
 		String_t* L_4 = ___0_raw;
 		String_t* L_5 = L_4;
@@ -13733,9 +14390,11 @@ IL_0018:
 	{
 		NullCheck(G_B2_1);
 		UniWebViewSafeBrowsingEventMetadata_set_Raw_m428CD7E38F80B1330AF6F082EF824040EFF007DA_inline(G_B2_1, G_B2_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:73>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_7 = V_0;
 		NullCheck(L_7);
 		UniWebViewSafeBrowsingEventMetadata_set_IsValid_m965AA65A73690DD087ECB3B1CE5F6D4B6E50C789_inline(L_7, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:74>
 		String_t* L_8 = ___0_raw;
 		bool L_9;
 		L_9 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_8, NULL);
@@ -13745,6 +14404,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:76>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_10 = V_0;
 		return L_10;
 	}
@@ -13755,10 +14415,12 @@ IL_002e:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:81>
 			String_t* L_11 = ___0_raw;
 			RuntimeObject* L_12;
 			L_12 = Json_Deserialize_m9ADEF1CD374102A6CD4A0F4527137EFC135F7AE8(L_11, NULL);
 			V_1 = ((Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)IsInstClass((RuntimeObject*)L_12, Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var));
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:82>
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_13 = V_1;
 			if (L_13)
 			{
@@ -13766,6 +14428,7 @@ IL_002e:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:84>
 			UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_14 = V_0;
 			V_3 = L_14;
 			goto IL_008b;
@@ -13773,22 +14436,26 @@ IL_002e:
 
 IL_0042_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:87>
 			UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_15 = V_0;
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_16 = V_1;
 			String_t* L_17;
 			L_17 = UniWebViewSafeBrowsingEventMetadata_ReadString_m8BAFEFAB5FDB337CF8A637FDAF5474A66BCDF31C(L_16, _stringLiteral66F9618FDA792CAB23AF2D7FFB50AB2D3E393DC5, NULL);
 			NullCheck(L_15);
 			UniWebViewSafeBrowsingEventMetadata_set_Source_m8B1CC163B5DD21798ABF8F9BEA7EAFF02C1B5180_inline(L_15, L_17, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:88>
 			UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_18 = V_0;
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_19 = V_1;
 			Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_20;
 			L_20 = UniWebViewSafeBrowsingEventMetadata_ReadLong_m479E0F30013176F8B0884CB3F73A6FB2606D8A51(L_19, _stringLiteralCCE359C6B0ABE9D58CB588667F9A93BA52A1C294, NULL);
 			NullCheck(L_18);
 			UniWebViewSafeBrowsingEventMetadata_set_Timestamp_m8EDE52C3798C2E1FC8BFB74CF512720F1248C3E9_inline(L_18, L_20, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:89>
 			Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_21 = V_1;
 			String_t* L_22;
 			L_22 = UniWebViewSafeBrowsingEventMetadata_ReadString_m8BAFEFAB5FDB337CF8A637FDAF5474A66BCDF31C(L_21, _stringLiteralEAA8D9C3445FEBFE3701DDB0406A86D63B80BB2F, NULL);
 			V_2 = L_22;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:90>
 			UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_23 = V_0;
 			String_t* L_24 = V_2;
 			int32_t L_25 = ___1_fallbackKind;
@@ -13796,9 +14463,11 @@ IL_0042_1:
 			L_26 = UniWebViewSafeBrowsingEventMetadata_ParseKind_m0FCF8BAE149EA19480D533C50FAE30706726AD5D(L_24, L_25, NULL);
 			NullCheck(L_23);
 			UniWebViewSafeBrowsingEventMetadata_set_Kind_m097A8E1CFBC38FCF0CAAEF62942F61BA3FE1BB0D_inline(L_23, L_26, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:91>
 			UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_27 = V_0;
 			NullCheck(L_27);
 			UniWebViewSafeBrowsingEventMetadata_set_IsValid_m965AA65A73690DD087ECB3B1CE5F6D4B6E50C789_inline(L_27, (bool)1, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:92>
 			goto IL_0089;
 		}
 	}
@@ -13815,23 +14484,27 @@ IL_0042_1:
 CATCH_0086:
 	{
 		Exception_t* L_28 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:93>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:95>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0089;
 	}
 
 IL_0089:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:97>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_29 = V_0;
 		return L_29;
 	}
 
 IL_008b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:98>
 		UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* L_30 = V_3;
 		return L_30;
 	}
 }
-// Method Definition Index: 76213
+// Method Definition Index: 76305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSafeBrowsingEventMetadata_ParseKind_m0FCF8BAE149EA19480D533C50FAE30706726AD5D (String_t* ___0_value, int32_t ___1_fallback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13846,10 +14519,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSafeBrowsingEventMetadata_P
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBCF026DEEB3DC41DD3F7922FFEE8B554D5A68EA2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Il2CppChar V_1 = 0x0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:102>
 		String_t* L_0 = ___0_value;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -13859,6 +14532,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSafeBrowsingEventMetadata_P
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:104>
 		int32_t L_2 = ___1_fallback;
 		return L_2;
 	}
@@ -14044,46 +14718,54 @@ IL_00b0:
 
 IL_00bf:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:110>
 		return (int32_t)(6);
 	}
 
 IL_00c1:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:112>
 		return (int32_t)(4);
 	}
 
 IL_00c3:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:114>
 		return (int32_t)(5);
 	}
 
 IL_00c5:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:116>
 		return (int32_t)(1);
 	}
 
 IL_00c7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:118>
 		return (int32_t)(2);
 	}
 
 IL_00c9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:120>
 		return (int32_t)(3);
 	}
 
 IL_00cb:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:122>
 		return (int32_t)(7);
 	}
 
 IL_00cd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:124>
 		int32_t L_27 = ___1_fallback;
 		return L_27;
 	}
 }
-// Method Definition Index: 76214
+// Method Definition Index: 76306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata_ReadString_m8BAFEFAB5FDB337CF8A637FDAF5474A66BCDF31C (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14093,8 +14775,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m371FC5B3D39406E297F2626B159BA1A3E32917B5_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:130>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -14119,12 +14801,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:132>
 		String_t* L_6 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		return L_6;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:135>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_7 = ___0_dict;
 		String_t* L_8 = ___1_key;
 		NullCheck(L_7);
@@ -14136,7 +14820,7 @@ IL_0018:
 		return L_10;
 	}
 }
-// Method Definition Index: 76215
+// Method Definition Index: 76307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 UniWebViewSafeBrowsingEventMetadata_ReadLong_m479E0F30013176F8B0884CB3F73A6FB2606D8A51 (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* ___0_dict, String_t* ___1_key, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14148,7 +14832,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FD
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	int64_t V_1 = 0;
 	double V_2 = 0.0;
@@ -14156,6 +14839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FD
 	Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:140>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = ___0_dict;
 		String_t* L_1 = ___1_key;
 		NullCheck(L_0);
@@ -14180,6 +14864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FD
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:142>
 		il2cpp_codegen_initobj((&V_4), sizeof(Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17));
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_6 = V_4;
 		return L_6;
@@ -14187,12 +14872,14 @@ IL_0012:
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:145>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_7 = ___0_dict;
 		String_t* L_8 = ___1_key;
 		NullCheck(L_7);
 		RuntimeObject* L_9;
 		L_9 = Dictionary_2_get_Item_m371FC5B3D39406E297F2626B159BA1A3E32917B5(L_7, L_8, Dictionary_2_get_Item_m371FC5B3D39406E297F2626B159BA1A3E32917B5_RuntimeMethod_var);
 		V_0 = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:146>
 		RuntimeObject* L_10 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_10, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -14202,6 +14889,7 @@ IL_001d:
 	{
 		RuntimeObject* L_11 = V_0;
 		V_1 = ((*(int64_t*)UnBox(L_11, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:148>
 		int64_t L_12 = V_1;
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_13;
 		memset((&L_13), 0, sizeof(L_13));
@@ -14211,6 +14899,7 @@ IL_001d:
 
 IL_003b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:151>
 		RuntimeObject* L_14 = V_0;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_14, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -14220,6 +14909,7 @@ IL_003b:
 	{
 		RuntimeObject* L_15 = V_0;
 		V_2 = ((*(double*)UnBox(L_15, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:153>
 		double L_16 = V_2;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int64_t L_17;
@@ -14232,6 +14922,7 @@ IL_003b:
 
 IL_0056:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:156>
 		RuntimeObject* L_19 = V_0;
 		NullCheck(L_19);
 		String_t* L_20;
@@ -14244,6 +14935,7 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:158>
 		int64_t L_22 = V_3;
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_23;
 		memset((&L_23), 0, sizeof(L_23));
@@ -14253,6 +14945,7 @@ IL_0056:
 
 IL_006c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:161>
 		il2cpp_codegen_initobj((&V_4), sizeof(Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17));
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_24 = V_4;
 		return L_24;
@@ -14274,91 +14967,97 @@ IL_006c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76216
+// Method Definition Index: 76308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Radius_mC1F9F97F18B74BB0B1F48B42866B67F9D3A24107 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:20>
 		float L_0 = __this->___U3CRadiusU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76217
+// Method Definition Index: 76309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Opacity_mABECABD638B58811AC0A8BE8D804FDA88AF63AB6 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:21>
 		float L_0 = __this->___U3COpacityU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76218
+// Method Definition Index: 76310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewShadow_get_OffsetX_mC8BF9D8797B2525D8B5F1BC5E39C008782A74915 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:22>
 		float L_0 = __this->___U3COffsetXU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76219
+// Method Definition Index: 76311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewShadow_get_OffsetY_mF6AB69CBD58713F18DCC70DC0F798CE7095D9B21 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:23>
 		float L_0 = __this->___U3COffsetYU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76220
+// Method Definition Index: 76312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Spread_mC8F11413634E0A216E4972330AD95FEB7E47A557 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:24>
 		float L_0 = __this->___U3CSpreadU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76221
+// Method Definition Index: 76313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F UniWebViewShadow_get_Color_m18AB3620DAAA927D83876EAA1FAEB4C52E85F9AD (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:25>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___U3CColorU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76222
+// Method Definition Index: 76314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewShadow__ctor_mA82AE804D5C5A35B521A18FCF67D9C37CFFC5C81 (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, float ___0_radius, float ___1_opacity, float ___2_offsetX, float ___3_offsetY, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, float ___5_spread, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:29>
 		float L_0 = ___0_radius;
 		float L_1;
 		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_0, NULL);
 		__this->___U3CRadiusU3Ek__BackingField = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:30>
 		float L_2 = ___1_opacity;
 		float L_3;
 		L_3 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_2, NULL);
 		__this->___U3COpacityU3Ek__BackingField = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:31>
 		float L_4 = ___2_offsetX;
 		__this->___U3COffsetXU3Ek__BackingField = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:32>
 		float L_5 = ___3_offsetY;
 		__this->___U3COffsetYU3Ek__BackingField = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:33>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = ___4_color;
 		__this->___U3CColorU3Ek__BackingField = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:34>
 		float L_7 = ___5_spread;
 		float L_8;
 		L_8 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_7, NULL);
 		__this->___U3CSpreadU3Ek__BackingField = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 76223
+// Method Definition Index: 76315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1 UniWebViewShadow_get_None_m91EF9ED02BDB04A7A58BE491FD77132234111859 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:37>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		L_0 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
 		UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1 L_1;
@@ -14367,11 +15066,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UniWebViewShadow_t700C99B4D507E585B4B416D15F1
 		return L_1;
 	}
 }
-// Method Definition Index: 76224
+// Method Definition Index: 76316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewShadow_get_IsVisible_m7717A4F1660959FE384E2B62457F3444E549C17A (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:38>
 		float L_0;
 		L_0 = UniWebViewShadow_get_Opacity_mABECABD638B58811AC0A8BE8D804FDA88AF63AB6_inline(__this, NULL);
 		if ((!(((float)L_0) > ((float)(0.0f)))))
@@ -14411,177 +15110,185 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76225
+// Method Definition Index: 76317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream__ctor_mEDBE28D1B2BB0BA05071F883052EEBF2D54FC876 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_owner, String_t* ___1_webViewName, int64_t ___2_streamId, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___3_rect, float ___4_refreshInterval, Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33* ___5_onReady, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:27>
 		__this->___cpuFrameBuffer = 0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:31>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = ___0_owner;
 		__this->___owner = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___owner), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:32>
 		String_t* L_1 = ___1_webViewName;
 		__this->___U3CWebViewNameU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CWebViewNameU3Ek__BackingField), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:33>
 		int64_t L_2 = ___2_streamId;
 		__this->___U3CStreamIdU3Ek__BackingField = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:34>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_3 = ___3_rect;
 		__this->___U3CRectU3Ek__BackingField = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:35>
 		float L_4 = ___4_refreshInterval;
 		__this->___U3CRefreshIntervalU3Ek__BackingField = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:36>
 		Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33* L_5 = ___5_onReady;
 		__this->___onReady = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___onReady), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 76226
+// Method Definition Index: 76318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:39>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___U3CTextureU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76227
+// Method Definition Index: 76319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Texture_mD676F0D7A48633AD0C647075E729C8BDBC8BEF3E (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:39>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_value;
 		__this->___U3CTextureU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTextureU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76228
+// Method Definition Index: 76320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSnapshotTextureStream_get_IsReady_m6D149D7388DC84A25EAEBB74AD062DB809AC3235 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:40>
 		bool L_0 = __this->___U3CIsReadyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76229
+// Method Definition Index: 76321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_IsReady_m3A528C8F63E7CF2C5788651546C5115F6EB69061 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:40>
 		bool L_0 = ___0_value;
 		__this->___U3CIsReadyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76230
+// Method Definition Index: 76322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSnapshotTextureStream_get_Width_m4CAE745E13747333DB0CFA169DE52315E3CBD872 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:41>
 		int32_t L_0 = __this->___U3CWidthU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76231
+// Method Definition Index: 76323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Width_mA60CA271AACA703904250E3338B12E6A4153697A (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:41>
 		int32_t L_0 = ___0_value;
 		__this->___U3CWidthU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76232
+// Method Definition Index: 76324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UniWebViewSnapshotTextureStream_get_Height_m2E8C1E81D0F55F55B89532B66DDCEC0252EA5260 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:42>
 		int32_t L_0 = __this->___U3CHeightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76233
+// Method Definition Index: 76325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Height_m71EF5726A8A116206AA8A6CA7E4EF6D305A12726 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:42>
 		int32_t L_0 = ___0_value;
 		__this->___U3CHeightU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76234
+// Method Definition Index: 76326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D UniWebViewSnapshotTextureStream_get_Rect_m64ECE35ABB6A0A42CBFAFE53CED74A92F359F24B (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:43>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = __this->___U3CRectU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76235
+// Method Definition Index: 76327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t UniWebViewSnapshotTextureStream_get_FrameIndex_mCE01F9284A4C1F0114511DECDF29F08D09FF6C20 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:44>
 		int64_t L_0 = __this->___U3CFrameIndexU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76236
+// Method Definition Index: 76328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_FrameIndex_mE6C48989ED62B5EBC4F8CBE1C2927A9516B450A8 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:44>
 		int64_t L_0 = ___0_value;
 		__this->___U3CFrameIndexU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76237
+// Method Definition Index: 76329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewSnapshotTextureStream_get_WebViewName_mDAADA15569E12299DAC8F88717B3F0CC7D805546 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:45>
 		String_t* L_0 = __this->___U3CWebViewNameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76238
+// Method Definition Index: 76330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t UniWebViewSnapshotTextureStream_get_StreamId_m9AD4F346B65CD3BF296C5E56D494BC7B5904E3BF (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:46>
 		int64_t L_0 = __this->___U3CStreamIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76239
+// Method Definition Index: 76331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewSnapshotTextureStream_get_RefreshInterval_mF90153EDB6D885BDCCBB8A80F5C45980F673BA9B (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:47>
 		float L_0 = __this->___U3CRefreshIntervalU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76240
+// Method Definition Index: 76332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewSnapshotTextureStream_get_IsStopped_m630CB9267BAB91A4643AE61FEDC08B5FEE26F07F (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:48>
 		bool L_0 = __this->___stopped;
 		return L_0;
 	}
 }
-// Method Definition Index: 76241
+// Method Definition Index: 76333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_Stop_m5FDD060ACF32ABE256B420DDC9FF1EFDC0D5E890 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:52>
 		bool L_0 = __this->___stopped;
 		if (!L_0)
 		{
@@ -14589,27 +15296,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_Stop_m5F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:54>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:57>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_1 = __this->___owner;
 		NullCheck(L_1);
 		UniWebView_StopSnapshotTextureStream_m5F685EE8285D227C2006244D71E6700C8A803142(L_1, __this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 76242
+// Method Definition Index: 76334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_Dispose_m37AFCF0BF2048CD2A8B42C9B795C9C019AC0DB50 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:62>
 		UniWebViewSnapshotTextureStream_Stop_m5FDD060ACF32ABE256B420DDC9FF1EFDC0D5E890(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 76243
+// Method Definition Index: 76335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_MarkStoppedByOwner_mD3CDCE67846678D1E6E3F388EA4B5424C40C5DB5 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14620,8 +15331,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_MarkStop
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:67>
 		bool L_0 = __this->___stopped;
 		if (!L_0)
 		{
@@ -14629,19 +15340,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_MarkStop
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:69>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:72>
 		__this->___stopped = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:73>
 		UniWebViewSnapshotTextureStream_set_IsReady_m3A528C8F63E7CF2C5788651546C5115F6EB69061_inline(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:74>
 		UniWebViewSnapshotTextureStream_set_Width_mA60CA271AACA703904250E3338B12E6A4153697A_inline(__this, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:75>
 		UniWebViewSnapshotTextureStream_set_Height_m71EF5726A8A116206AA8A6CA7E4EF6D305A12726_inline(__this, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:76>
 		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		UniWebViewSnapshotTextureStream_set_FrameIndex_mE6C48989ED62B5EBC4F8CBE1C2927A9516B450A8_inline(__this, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:77>
 		__this->___onReady = (Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___onReady), (void*)(Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:78>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_2;
 		L_2 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -14653,14 +15372,17 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:80>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_4;
 		L_4 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		UniWebViewSnapshotTextureStream_DestroyTexture_m09A44AE0726F35B3DB3E1E108C14B29C74F1BF1B(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:81>
 		UniWebViewSnapshotTextureStream_set_Texture_mD676F0D7A48633AD0C647075E729C8BDBC8BEF3E_inline(__this, (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL, NULL);
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:84>
 		intptr_t L_5 = __this->___cpuFrameBuffer;
 		bool L_6;
 		L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_5, 0, NULL);
@@ -14670,19 +15392,23 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:86>
 		intptr_t L_7 = __this->___cpuFrameBuffer;
 		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Marshal_FreeHGlobal_m298EF0650E82E326EDA8048488DC384BB9171EB9(L_7, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:87>
 		__this->___cpuFrameBuffer = 0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:88>
 		__this->___cpuFrameBufferSize = 0;
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 76244
+// Method Definition Index: 76336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTexture_mB9645BC8EDC98E0225B4DFD3C78399557429BDC4 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, intptr_t ___0_nativeTexturePtr, int32_t ___1_width, int32_t ___2_height, int64_t ___3_frameIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14694,8 +15420,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTe
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:94>
 		bool L_0 = __this->___stopped;
 		if (L_0)
 		{
@@ -14728,11 +15454,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTe
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:96>
 		return;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:99>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_5;
 		L_5 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -14764,6 +15492,7 @@ IL_001e:
 
 IL_003e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:101>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_11;
 		L_11 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -14775,6 +15504,7 @@ IL_003e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:103>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_13;
 		L_13 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		UniWebViewSnapshotTextureStream_DestroyTexture_m09A44AE0726F35B3DB3E1E108C14B29C74F1BF1B(L_13, NULL);
@@ -14782,6 +15512,7 @@ IL_003e:
 
 IL_0057:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:106>
 		int32_t L_14 = ___1_width;
 		int32_t L_15 = ___2_height;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -14796,6 +15527,7 @@ IL_0057:
 
 IL_006e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:110>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_19;
 		L_19 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		intptr_t L_20 = ___0_nativeTexturePtr;
@@ -14805,24 +15537,30 @@ IL_006e:
 
 IL_007a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:113>
 		int32_t L_21 = ___1_width;
 		UniWebViewSnapshotTextureStream_set_Width_mA60CA271AACA703904250E3338B12E6A4153697A_inline(__this, L_21, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:114>
 		int32_t L_22 = ___2_height;
 		UniWebViewSnapshotTextureStream_set_Height_m71EF5726A8A116206AA8A6CA7E4EF6D305A12726_inline(__this, L_22, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:115>
 		int64_t L_23 = ___3_frameIndex;
 		UniWebViewSnapshotTextureStream_set_FrameIndex_mE6C48989ED62B5EBC4F8CBE1C2927A9516B450A8_inline(__this, L_23, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:116>
 		UniWebViewSnapshotTextureStream_set_IsReady_m3A528C8F63E7CF2C5788651546C5115F6EB69061_inline(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:117>
 		UniWebViewSnapshotTextureStream_InvokeOnReadyIfNeeded_m543EC976B9507E7AA5B4F9589D96DEEF0BDD91C2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 76245
+// Method Definition Index: 76337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t UniWebViewSnapshotTextureStream_PrepareCpuFrameBuffer_m6D0409BDD903B42FE2EED9C5CEF232F82C0E6B84 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_width, int32_t ___1_height, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:122>
 		bool L_0 = __this->___stopped;
 		if (L_0)
 		{
@@ -14846,14 +15584,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t UniWebViewSnapshotTextureStream_Prep
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:124>
 		return 0;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:127>
 		int32_t L_3 = ___0_width;
 		int32_t L_4 = ___1_height;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(L_3, L_4)), 4));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:128>
 		intptr_t L_5 = __this->___cpuFrameBuffer;
 		bool L_6;
 		L_6 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_5, 0, NULL);
@@ -14863,11 +15604,13 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:130>
 		int32_t L_7 = V_0;
 		CHECKED_LOCAL_INIT(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_StaticInit,(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_8;
 		L_8 = Marshal_AllocHGlobal_mE1D700DF967E28BE8AB3E0D67C81A96B4FCC8F4F(L_7, NULL);
 		__this->___cpuFrameBuffer = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:131>
 		int32_t L_9 = V_0;
 		__this->___cpuFrameBufferSize = L_9;
 		goto IL_006a;
@@ -14875,6 +15618,7 @@ IL_0016:
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:133>
 		int32_t L_10 = __this->___cpuFrameBufferSize;
 		int32_t L_11 = V_0;
 		if ((((int32_t)L_10) == ((int32_t)L_11)))
@@ -14883,6 +15627,7 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:135>
 		intptr_t L_12 = __this->___cpuFrameBuffer;
 		int32_t L_13 = V_0;
 		intptr_t L_14;
@@ -14891,17 +15636,19 @@ IL_0043:
 		intptr_t L_15;
 		L_15 = Marshal_ReAllocHGlobal_mA5C1E0A9FE631E69DA8EE674B31709F0F14AA9BD(L_12, L_14, NULL);
 		__this->___cpuFrameBuffer = L_15;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:136>
 		int32_t L_16 = V_0;
 		__this->___cpuFrameBufferSize = L_16;
 	}
 
 IL_006a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:139>
 		intptr_t L_17 = __this->___cpuFrameBuffer;
 		return L_17;
 	}
 }
-// Method Definition Index: 76246
+// Method Definition Index: 76338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTextureWithCpuFrame_m9CE5E74370EFA19F8E7586E55E60218F4D1EB340 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_width, int32_t ___1_height, int64_t ___2_frameIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14914,9 +15661,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTe
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:144>
 		bool L_0 = __this->___stopped;
 		if (L_0)
 		{
@@ -14949,14 +15696,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_UpdateTe
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:146>
 		return;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:149>
 		int32_t L_5 = ___0_width;
 		int32_t L_6 = ___1_height;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_multiply(L_5, L_6)), 4));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:150>
 		int32_t L_7 = __this->___cpuFrameBufferSize;
 		int32_t L_8 = V_0;
 		if ((((int32_t)L_7) == ((int32_t)L_8)))
@@ -14965,11 +15715,13 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:152>
 		return;
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:155>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_9;
 		L_9 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15001,6 +15753,7 @@ IL_0033:
 
 IL_0053:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:157>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_15;
 		L_15 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15012,6 +15765,7 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:159>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_17;
 		L_17 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		UniWebViewSnapshotTextureStream_DestroyTexture_m09A44AE0726F35B3DB3E1E108C14B29C74F1BF1B(L_17, NULL);
@@ -15019,6 +15773,7 @@ IL_0053:
 
 IL_006c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:162>
 		int32_t L_18 = ___0_width;
 		int32_t L_19 = ___1_height;
 		CHECKED_LOCAL_INIT(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_StaticInit,(UniWebViewInterface_tBF16762AE02FD523D8C403DB52C3E0EA1ADDAEF4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15031,32 +15786,40 @@ IL_006c:
 
 IL_0080:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:165>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_22;
 		L_22 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		intptr_t L_23 = __this->___cpuFrameBuffer;
 		int32_t L_24 = V_0;
 		NullCheck(L_22);
 		Texture2D_LoadRawTextureData_mE8809AE0F8E49387B14615B47A6C4BEAAAA59403(L_22, L_23, L_24, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:166>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_25;
 		L_25 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		NullCheck(L_25);
 		Texture2D_Apply_m36EE27E6F1BF7FB8C70A1D749DC4EE249810AA3A(L_25, (bool)0, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:167>
 		int32_t L_26 = ___0_width;
 		UniWebViewSnapshotTextureStream_set_Width_mA60CA271AACA703904250E3338B12E6A4153697A_inline(__this, L_26, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:168>
 		int32_t L_27 = ___1_height;
 		UniWebViewSnapshotTextureStream_set_Height_m71EF5726A8A116206AA8A6CA7E4EF6D305A12726_inline(__this, L_27, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:169>
 		int64_t L_28 = ___2_frameIndex;
 		UniWebViewSnapshotTextureStream_set_FrameIndex_mE6C48989ED62B5EBC4F8CBE1C2927A9516B450A8_inline(__this, L_28, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:170>
 		UniWebViewSnapshotTextureStream_set_IsReady_m3A528C8F63E7CF2C5788651546C5115F6EB69061_inline(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:171>
 		UniWebViewSnapshotTextureStream_InvokeOnReadyIfNeeded_m543EC976B9507E7AA5B4F9589D96DEEF0BDD91C2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:172>
 		return;
 	}
 }
-// Method Definition Index: 76247
+// Method Definition Index: 76339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_InvokeOnReadyIfNeeded_m543EC976B9507E7AA5B4F9589D96DEEF0BDD91C2 (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:176>
 		bool L_0 = __this->___readyActionInvoked;
 		if (L_0)
 		{
@@ -15073,23 +15836,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_InvokeOn
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:178>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:181>
 		__this->___readyActionInvoked = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:182>
 		Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33* L_2 = __this->___onReady;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:183>
 		__this->___onReady = (Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___onReady), (void*)(Action_1_tD7F74291FAA5A362F4A5F48D4E1CF3ED51FA6A33*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:184>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_3;
 		L_3 = UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline(__this, NULL);
 		NullCheck(L_2);
 		Action_1_Invoke_mCBAA13E9863B2958F53D13FBB8B1B51CA0011B53_inline(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:185>
 		return;
 	}
 }
-// Method Definition Index: 76248
+// Method Definition Index: 76340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_DestroyTexture_m09A44AE0726F35B3DB3E1E108C14B29C74F1BF1B (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15101,8 +15870,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_DestroyT
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:189>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
@@ -15112,6 +15881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_DestroyT
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:191>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_1 = ___0_texture;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_1, NULL);
@@ -15120,9 +15890,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_DestroyT
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:195>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_2 = ___0_texture;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:197>
 		return;
 	}
 }
@@ -15134,7 +15906,7 @@ IL_000e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76249
+// Method Definition Index: 76341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewStaticListener_InvokeStaticMethod_m45E99E9E1416C7F225B059603F1CBEC297DA41EB (String_t* ___0_method, String_t* ___1_parameters, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15144,9 +15916,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewStaticListener_InvokeStat
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	MethodInfo_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:8>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (UniWebViewStaticListener_t647B5BF9C539599F8A4398667EA35AA87D0AEF82_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_1;
@@ -15156,6 +15928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewStaticListener_InvokeStat
 		MethodInfo_t* L_3;
 		L_3 = Type_GetMethod_m9E66B5053F150537A74C490C1DA5174A7875189D(L_1, L_2, ((int32_t)24), NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:9>
 		MethodInfo_t* L_4 = V_0;
 		bool L_5;
 		L_5 = MethodInfo_op_Equality_m1466AB76300C9F07856E706E7E914062175189D1(L_4, (MethodInfo_t*)NULL, NULL);
@@ -15165,11 +15938,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewStaticListener_InvokeStat
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:11>
 		return (String_t*)NULL;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:14>
 		MethodInfo_t* L_6 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_7 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_7;
@@ -15180,10 +15955,11 @@ IL_001e:
 		NullCheck(L_6);
 		RuntimeObject* L_10;
 		L_10 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_6, NULL, L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:15>
 		return ((String_t*)IsInstSealed((RuntimeObject*)L_10, String_t_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 76250
+// Method Definition Index: 76342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener_DebugLog_mA3DC4D2D307E6E1CFECC6570A0C3A7EB7DEE9EAF (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15197,17 +15973,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener_DebugLog_mA3DC4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:20>
 		String_t* L_0 = ___0_value;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:21>
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_2 = L_1;
 		NullCheck(L_2);
 		String_t* L_3 = L_2->___data;
 		String_t* L_4;
 		L_4 = UniWebViewLogger_DescribePayload_m294524D7E625F74377640B45B9245D01F202E3F1(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:22>
 		NullCheck(L_2);
 		String_t* L_5 = L_2->___resultCode;
 		V_0 = L_5;
@@ -15254,10 +16032,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener_DebugLog_mA3DC4
 
 IL_0058:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 76251
+// Method Definition Index: 76343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener_CookieOperation_m020EA77BE4CBC8D461122F8E7669D7FE26650BEE (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15268,17 +16047,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener_CookieOperation
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:59>
 		String_t* L_0 = ___0_value;
 		UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* L_1;
 		L_1 = JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF(L_0, JsonUtility_FromJson_TisUniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28_mF0C783797D2E15A389642DA35A01D8C3D464F7AF_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:60>
 		CHECKED_LOCAL_INIT(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit,(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebView_InternalCookieOperation_m2C02848ED35682E969919C82C8894D962185EE08(L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewStaticListener.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 76252
+// Method Definition Index: 76344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener__ctor_mC45820AE36F1022D5C95C660F6EC3398EC18D296 (UniWebViewStaticListener_t647B5BF9C539599F8A4398667EA35AA87D0AEF82* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15303,89 +16084,97 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewStaticListener__ctor_mC45820AE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76253
+// Method Definition Index: 76345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewTransform_get_Rotation_mF4C19944E2613049F56580225D0E56364B7B4194 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:18>
 		float L_0 = __this->___U3CRotationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76254
+// Method Definition Index: 76346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform_set_Rotation_m2C0C83ABD0E5578B55E534E92857D9608403D013 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:18>
 		float L_0 = ___0_value;
 		__this->___U3CRotationU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76255
+// Method Definition Index: 76347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewTransform_get_ScaleX_mCF03575C4853179BDFB4A5B1F2D19C714879A51A (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:19>
 		float L_0 = __this->___U3CScaleXU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76256
+// Method Definition Index: 76348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform_set_ScaleX_m14A7FE6FDAAA8BE87C8540E9A8FEA4B9BC25A956 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:19>
 		float L_0 = ___0_value;
 		__this->___U3CScaleXU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76257
+// Method Definition Index: 76349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UniWebViewTransform_get_ScaleY_m4CB31870A81923ABED7D3409C644B8839A2B4F87 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:20>
 		float L_0 = __this->___U3CScaleYU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76258
+// Method Definition Index: 76350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform_set_ScaleY_mDE0AE2AF054B562C4EB94952D0E4A6E5013F05DE (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:20>
 		float L_0 = ___0_value;
 		__this->___U3CScaleYU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76259
+// Method Definition Index: 76351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform__ctor_m9F44932C5BCFD3CABCC4BE26F115D566B0556337 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_rotation, float ___1_scaleX, float ___2_scaleY, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:22>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:24>
 		float L_0 = ___0_rotation;
 		UniWebViewTransform_set_Rotation_m2C0C83ABD0E5578B55E534E92857D9608403D013_inline(__this, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:25>
 		float L_1 = ___1_scaleX;
 		UniWebViewTransform_set_ScaleX_m14A7FE6FDAAA8BE87C8540E9A8FEA4B9BC25A956_inline(__this, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:26>
 		float L_2 = ___2_scaleY;
 		UniWebViewTransform_set_ScaleY_mDE0AE2AF054B562C4EB94952D0E4A6E5013F05DE_inline(__this, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 76260
+// Method Definition Index: 76352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform__ctor_m7B954A009BAB48E6146DAF6A8CF2AF16F7117E16 (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_scaleX, float ___1_scaleY, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:31>
 		UniWebViewTransform_set_Rotation_m2C0C83ABD0E5578B55E534E92857D9608403D013_inline(__this, (0.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:32>
 		float L_0 = ___0_scaleX;
 		UniWebViewTransform_set_ScaleX_m14A7FE6FDAAA8BE87C8540E9A8FEA4B9BC25A956_inline(__this, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:33>
 		float L_1 = ___1_scaleY;
 		UniWebViewTransform_set_ScaleY_mDE0AE2AF054B562C4EB94952D0E4A6E5013F05DE_inline(__this, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:34>
 		return;
 	}
 }
@@ -15405,7 +16194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewTransform__ctor_m7B954A009BAB4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76262
+// Method Definition Index: 76354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJson_mF7CEB47BD6CB5919DD7E32C42757074293FD73E2 (RuntimeObject* ___0_obj, bool ___1_prettyPrint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15416,9 +16205,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJson_mF7CEB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:46>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -15426,16 +16215,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJson_mF7CEB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:48>
 		return _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:51>
 		RuntimeObject* L_1 = ___0_obj;
 		NullCheck(L_1);
 		Type_t* L_2;
 		L_2 = il2cpp_codegen_object_get_type(L_1);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:52>
 		Type_t* L_3 = V_0;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -15446,6 +16238,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:54>
 		RuntimeObject* L_5 = ___0_obj;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_6;
@@ -15455,6 +16248,7 @@ IL_0009:
 
 IL_001f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:57>
 		Type_t* L_7 = V_0;
 		NullCheck(L_7);
 		bool L_8;
@@ -15465,6 +16259,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:59>
 		RuntimeObject* L_9 = ___0_obj;
 		bool L_10 = ___1_prettyPrint;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15475,6 +16270,7 @@ IL_001f:
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:62>
 		Type_t* L_12 = V_0;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_13;
@@ -15485,6 +16281,7 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:64>
 		RuntimeObject* L_14 = ___0_obj;
 		bool L_15 = ___1_prettyPrint;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15495,6 +16292,7 @@ IL_002f:
 
 IL_003f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:67>
 		RuntimeObject* L_17 = ___0_obj;
 		bool L_18 = ___1_prettyPrint;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15503,12 +16301,12 @@ IL_003f:
 		return L_19;
 	}
 }
-// Method Definition Index: 76263
+// Method Definition Index: 76355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_IsSimpleType_mFF69D93987E3AC3C58656112CE6DDFE8A5529957 (Type_t* ___0_type, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:72>
 		Type_t* L_0 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15628,12 +16426,12 @@ IL_00a4:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 76264
+// Method Definition Index: 76356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_IsGenericList_m3B78E469E1585939C3F8D7F3F3ABF480216E42C5 (Type_t* ___0_type, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:77>
 		Type_t* L_0 = ___0_type;
 		NullCheck(L_0);
 		bool L_1;
@@ -15662,7 +16460,7 @@ IL_001e:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 76265
+// Method Definition Index: 76357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJsonOptimized_mF11F48E19BADB577F3FA576AF045B70A78BB7250 (RuntimeObject* ___0_obj, bool ___1_prettyPrint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15675,16 +16473,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJsonOptimiz
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	bool V_1 = false;
 	String_t* V_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:83>
 		RuntimeObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		Type_t* L_1;
 		L_1 = il2cpp_codegen_object_get_type(L_0);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:85>
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE* L_2 = ((UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var))->____typeSerializabilityCache;
 		Type_t* L_3 = V_0;
@@ -15697,6 +16496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJsonOptimiz
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:87>
 		bool L_5 = V_1;
 		if (!L_5)
 		{
@@ -15704,6 +16504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJsonOptimiz
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:89>
 		RuntimeObject* L_6 = ___0_obj;
 		bool L_7 = ___1_prettyPrint;
 		String_t* L_8;
@@ -15713,6 +16514,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ToJsonOptimiz
 
 IL_0021:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:93>
 		RuntimeObject* L_9 = ___0_obj;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_10;
@@ -15722,21 +16524,25 @@ IL_0021:
 
 IL_0028:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:97>
 		Type_t* L_11 = V_0;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_12;
 		L_12 = UniWebViewJsonUtility_CanUseUnityJsonUtilityFast_m93234BE2268BD8A675C9098C71D16950BC9CB920(L_11, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:98>
 		if (!L_12)
 		{
 			goto IL_0044;
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:100>
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE* L_13 = ((UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var))->____typeSerializabilityCache;
 		Type_t* L_14 = V_0;
 		NullCheck(L_13);
 		Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822(L_13, L_14, (bool)1, Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:101>
 		RuntimeObject* L_15 = ___0_obj;
 		bool L_16 = ___1_prettyPrint;
 		String_t* L_17;
@@ -15746,11 +16552,13 @@ IL_0028:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:104>
 		RuntimeObject* L_18 = ___0_obj;
 		bool L_19 = ___1_prettyPrint;
 		String_t* L_20;
 		L_20 = JsonUtility_ToJson_m53A1FEE0D388CF3A629E093C04B5E1A6D5463B53(L_18, L_19, NULL);
 		V_2 = L_20;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:105>
 		String_t* L_21 = V_2;
 		bool L_22;
 		L_22 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_21, _stringLiteral9ED931619E39F59A8520C1E3B03FEA2E9A56FB60, NULL);
@@ -15772,34 +16580,38 @@ IL_0044:
 
 IL_0061:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:107>
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE* L_25 = ((UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var))->____typeSerializabilityCache;
 		Type_t* L_26 = V_0;
 		NullCheck(L_25);
 		Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822(L_25, L_26, (bool)1, Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:108>
 		String_t* L_27 = V_2;
 		return L_27;
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:111>
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE* L_28 = ((UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var))->____typeSerializabilityCache;
 		Type_t* L_29 = V_0;
 		NullCheck(L_28);
 		Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822(L_28, L_29, (bool)0, Dictionary_2_set_Item_mAEF76D36CC4FAB18E6B0E59307F42228224C7822_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:112>
 		RuntimeObject* L_30 = ___0_obj;
 		String_t* L_31;
 		L_31 = UniWebViewJsonUtility_ConvertObjectWithReflection_m49219CE298836F3E16ADE9A0B169DE82979C93F7(L_30, NULL);
 		return L_31;
 	}
 }
-// Method Definition Index: 76266
+// Method Definition Index: 76358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_CanUseUnityJsonUtilityFast_m93234BE2268BD8A675C9098C71D16950BC9CB920 (Type_t* ___0_type, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:117>
 		Type_t* L_0 = ___0_type;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (SerializableAttribute_tFC886AD5E219D27EF8D36FC7335CF8676FBFF254_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -15813,11 +16625,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_CanUseUnityJsonUti
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:119>
 		return (bool)1;
 	}
 
 IL_0014:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:122>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_4 = { reinterpret_cast<intptr_t> (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_5;
@@ -15848,11 +16662,13 @@ IL_0014:
 
 IL_0038:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:124>
 		return (bool)1;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:127>
 		Type_t* L_12 = ___0_type;
 		NullCheck(L_12);
 		bool L_13;
@@ -15883,18 +16699,19 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:129>
 		return (bool)1;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:132>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 76267
+// Method Definition Index: 76359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_HasSerializableContent_m5AD526AA7243B1D9FC1DEF2E61337ABDD30398F7 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* V_0 = NULL;
 	FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* V_1 = NULL;
 	PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* V_2 = NULL;
@@ -15905,6 +16722,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_HasSerializableCon
 	FieldInfo_t* V_7 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:137>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -15912,24 +16730,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UniWebViewJsonUtility_HasSerializableCon
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:138>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:139>
 		RuntimeObject* L_1 = ___0_obj;
 		NullCheck(L_1);
 		Type_t* L_2;
 		L_2 = il2cpp_codegen_object_get_type(L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:140>
 		Type_t* L_3 = L_2;
 		NullCheck(L_3);
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_4;
 		L_4 = VirtualFuncInvoker1< PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7*, int32_t >::Invoke(112, L_3, ((int32_t)20));
 		V_0 = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:141>
 		NullCheck(L_3);
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_5;
 		L_5 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(90, L_3, ((int32_t)20));
 		V_1 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:142>
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_6 = V_0;
 		V_2 = L_6;
 		V_3 = 0;
@@ -15938,12 +16761,14 @@ IL_0005:
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:142>
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_7 = V_2;
 		int32_t L_8 = V_3;
 		NullCheck(L_7);
 		int32_t L_9 = L_8;
 		PropertyInfo_t* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
 		V_4 = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:144>
 		PropertyInfo_t* L_11 = V_4;
 		NullCheck(L_11);
 		bool L_12;
@@ -15967,23 +16792,27 @@ IL_0022:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:148>
 			PropertyInfo_t* L_15 = V_4;
 			RuntimeObject* L_16 = ___0_obj;
 			NullCheck(L_15);
 			RuntimeObject* L_17;
 			L_17 = PropertyInfo_GetValue_m89576462107E2A4DF5B7775216AEC29D74FF6088(L_15, L_16, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:149>
 			if (!L_17)
 			{
 				goto IL_0049_1;
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:150>
 			V_5 = (bool)1;
 			goto IL_0086;
 		}
 
 IL_0049_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:151>
 			goto IL_004e;
 		}
 	}
@@ -16000,6 +16829,8 @@ IL_0049_1:
 CATCH_004b:
 	{
 		RuntimeObject* L_18 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:152>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:154>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_004e;
 	}
@@ -16012,6 +16843,7 @@ IL_004e:
 
 IL_0052:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:142>
 		int32_t L_20 = V_3;
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_21 = V_2;
 		NullCheck(L_21);
@@ -16022,6 +16854,7 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:158>
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_23 = V_1;
 		V_6 = L_23;
 		V_3 = 0;
@@ -16030,6 +16863,7 @@ IL_0052:
 
 IL_005f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:158>
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_24 = V_6;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
@@ -16040,23 +16874,27 @@ IL_005f:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:162>
 			FieldInfo_t* L_28 = V_7;
 			RuntimeObject* L_29 = ___0_obj;
 			NullCheck(L_28);
 			RuntimeObject* L_30;
 			L_30 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(26, L_28, L_29);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:163>
 			if (!L_30)
 			{
 				goto IL_0074_1;
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:164>
 			V_5 = (bool)1;
 			goto IL_0086;
 		}
 
 IL_0074_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:165>
 			goto IL_0079;
 		}
 	}
@@ -16073,6 +16911,8 @@ IL_0074_1:
 CATCH_0076:
 	{
 		RuntimeObject* L_31 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:166>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:168>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0079;
 	}
@@ -16085,6 +16925,7 @@ IL_0079:
 
 IL_007d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:158>
 		int32_t L_33 = V_3;
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_34 = V_6;
 		NullCheck(L_34);
@@ -16095,24 +16936,26 @@ IL_007d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:171>
 		return (bool)0;
 	}
 
 IL_0086:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:172>
 		bool L_36 = V_5;
 		return L_36;
 	}
 }
-// Method Definition Index: 76272
+// Method Definition Index: 76364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_UnescapeJsonString_m52EDF161122354A3B509F33CC4E9C53FCB848E6F (String_t* ___0_s, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	Il2CppChar V_2 = 0x0;
 	Il2CppChar V_3 = 0x0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:280>
 		String_t* L_0 = ___0_s;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -16120,18 +16963,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_UnescapeJsonS
 		StringBuilder_t* L_2 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_2, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:281>
 		V_1 = 0;
 		goto IL_00be;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:283>
 		String_t* L_3 = ___0_s;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		Il2CppChar L_5;
 		L_5 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_3, L_4, NULL);
 		V_2 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:284>
 		Il2CppChar L_6 = V_2;
 		if ((!(((uint32_t)L_6) == ((uint32_t)((int32_t)92)))))
 		{
@@ -16150,6 +16996,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:286>
 		String_t* L_10 = ___0_s;
 		int32_t L_11 = V_1;
 		NullCheck(L_10);
@@ -16208,71 +17055,89 @@ IL_004c:
 
 IL_005d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:290>
 		StringBuilder_t* L_19 = V_0;
 		NullCheck(L_19);
 		StringBuilder_t* L_20;
 		L_20 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_19, ((int32_t)34), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:291>
 		int32_t L_21 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:292>
 		goto IL_00ba;
 	}
 
 IL_006c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:294>
 		StringBuilder_t* L_22 = V_0;
 		NullCheck(L_22);
 		StringBuilder_t* L_23;
 		L_23 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_22, ((int32_t)92), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:295>
 		int32_t L_24 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:296>
 		goto IL_00ba;
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:298>
 		StringBuilder_t* L_25 = V_0;
 		NullCheck(L_25);
 		StringBuilder_t* L_26;
 		L_26 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_25, ((int32_t)10), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:299>
 		int32_t L_27 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:300>
 		goto IL_00ba;
 	}
 
 IL_008a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:302>
 		StringBuilder_t* L_28 = V_0;
 		NullCheck(L_28);
 		StringBuilder_t* L_29;
 		L_29 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_28, ((int32_t)13), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:303>
 		int32_t L_30 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:304>
 		goto IL_00ba;
 	}
 
 IL_0099:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:306>
 		StringBuilder_t* L_31 = V_0;
 		NullCheck(L_31);
 		StringBuilder_t* L_32;
 		L_32 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_31, ((int32_t)9), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:307>
 		int32_t L_33 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_33, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:308>
 		goto IL_00ba;
 	}
 
 IL_00a8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:310>
 		StringBuilder_t* L_34 = V_0;
 		Il2CppChar L_35 = V_2;
 		NullCheck(L_34);
 		StringBuilder_t* L_36;
 		L_36 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_34, L_35, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:311>
 		goto IL_00ba;
 	}
 
 IL_00b2:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:316>
 		StringBuilder_t* L_37 = V_0;
 		Il2CppChar L_38 = V_2;
 		NullCheck(L_37);
@@ -16282,12 +17147,14 @@ IL_00b2:
 
 IL_00ba:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:281>
 		int32_t L_40 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00be:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:281>
 		int32_t L_41 = V_1;
 		String_t* L_42 = ___0_s;
 		NullCheck(L_42);
@@ -16299,6 +17166,7 @@ IL_00be:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:320>
 		StringBuilder_t* L_44 = V_0;
 		NullCheck(L_44);
 		String_t* L_45;
@@ -16306,7 +17174,7 @@ IL_00be:
 		return L_45;
 	}
 }
-// Method Definition Index: 76273
+// Method Definition Index: 76365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertSimpleTypeToJson_m6A94DB40BF44F873A69503E4655DEA26CA59161A (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16328,15 +17196,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertSimple
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:325>
 		RuntimeObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		Type_t* L_1;
 		L_1 = il2cpp_codegen_object_get_type(L_0);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:326>
 		Type_t* L_2 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16350,8 +17219,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertSimple
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:328>
 		RuntimeObject* L_6 = ___0_obj;
 		V_1 = ((String_t*)CastclassSealed((RuntimeObject*)L_6, String_t_il2cpp_TypeInfo_var));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:329>
 		String_t* L_7 = V_1;
 		NullCheck(L_7);
 		String_t* L_8;
@@ -16369,6 +17240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertSimple
 		String_t* L_12;
 		L_12 = String_Replace_mABDB7003A1D0AEDCAE9FF85E3DFFFBA752D2A166(L_11, _stringLiteral24313380B89749FA23D81C8CFE7ECADF5F282DF3, _stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462, NULL);
 		V_1 = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:330>
 		String_t* L_13 = V_1;
 		String_t* L_14;
 		L_14 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralC62C64F00567C5368CAE37F4E64E1E82FF785677, L_13, _stringLiteralC62C64F00567C5368CAE37F4E64E1E82FF785677, NULL);
@@ -16377,6 +17249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertSimple
 
 IL_007e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:332>
 		Type_t* L_15 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_16 = { reinterpret_cast<intptr_t> (Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16390,6 +17263,7 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:334>
 		RuntimeObject* L_19 = ___0_obj;
 		NullCheck(L_19);
 		String_t* L_20;
@@ -16402,6 +17276,7 @@ IL_007e:
 
 IL_009c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:336>
 		Type_t* L_22 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_23 = { reinterpret_cast<intptr_t> (Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16430,6 +17305,7 @@ IL_009c:
 
 IL_00c0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:338>
 		RuntimeObject* L_30 = ___0_obj;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_31;
@@ -16442,6 +17318,7 @@ IL_00c0:
 
 IL_00d2:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:340>
 		Type_t* L_33 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_34 = { reinterpret_cast<intptr_t> (Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16455,6 +17332,7 @@ IL_00d2:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:342>
 		RuntimeObject* L_37 = ___0_obj;
 		String_t* L_38;
 		L_38 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral49A5AAB83859C60FC692064F7CA72853E8B6B189, L_37, NULL);
@@ -16463,6 +17341,7 @@ IL_00d2:
 
 IL_00f0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:346>
 		RuntimeObject* L_39 = ___0_obj;
 		NullCheck(L_39);
 		String_t* L_40;
@@ -16470,7 +17349,7 @@ IL_00f0:
 		return L_40;
 	}
 }
-// Method Definition Index: 76274
+// Method Definition Index: 76366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertArrayToJson_m860DBDB5A70957D4C1EDBA9AAD455A3C6546DD81 (RuntimeObject* ___0_obj, bool ___1_prettyPrint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16486,7 +17365,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertArrayT
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeArray* V_0 = NULL;
 	Type_t* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
@@ -16495,8 +17373,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertArrayT
 	StringBuilder_t* V_5 = NULL;
 	int32_t V_6 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:352>
 		RuntimeObject* L_0 = ___0_obj;
 		V_0 = ((RuntimeArray*)CastclassClass((RuntimeObject*)L_0, RuntimeArray_il2cpp_TypeInfo_var));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:353>
 		RuntimeObject* L_1 = ___0_obj;
 		NullCheck(L_1);
 		Type_t* L_2;
@@ -16505,6 +17385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertArrayT
 		Type_t* L_3;
 		L_3 = VirtualFuncInvoker0< Type_t* >::Invoke(47, L_2);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:354>
 		Type_t* L_4 = V_1;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (RuntimeObject_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16530,15 +17411,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertArrayT
 
 IL_002d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:356>
 		StringBuilder_t* L_10 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60(L_10, _stringLiteralD9691C4FD8A1F6B09DB1147CA32B442772FB46A1, NULL);
 		V_5 = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:357>
 		V_6 = 0;
 		goto IL_006b;
 	}
 
 IL_003e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:359>
 		int32_t L_11 = V_6;
 		if ((((int32_t)L_11) <= ((int32_t)0)))
 		{
@@ -16546,6 +17430,7 @@ IL_003e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:360>
 		StringBuilder_t* L_12 = V_5;
 		NullCheck(L_12);
 		StringBuilder_t* L_13;
@@ -16554,6 +17439,7 @@ IL_003e:
 
 IL_0050:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:361>
 		StringBuilder_t* L_14 = V_5;
 		RuntimeArray* L_15 = V_0;
 		int32_t L_16 = V_6;
@@ -16566,12 +17452,14 @@ IL_0050:
 		NullCheck(L_14);
 		StringBuilder_t* L_19;
 		L_19 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_14, L_18, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:357>
 		int32_t L_20 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_006b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:357>
 		int32_t L_21 = V_6;
 		RuntimeArray* L_22 = V_0;
 		NullCheck(L_22);
@@ -16583,10 +17471,12 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:364>
 		StringBuilder_t* L_24 = V_5;
 		NullCheck(L_24);
 		StringBuilder_t* L_25;
 		L_25 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_24, _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:365>
 		StringBuilder_t* L_26 = V_5;
 		NullCheck(L_26);
 		String_t* L_27;
@@ -16596,6 +17486,7 @@ IL_006b:
 
 IL_008a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:368>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_28 = { reinterpret_cast<intptr_t> (ArrayWrapper_1_t55E636713EC6BBDA3E712FED38B5C4DABE24ADA1_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_29;
@@ -16609,31 +17500,38 @@ IL_008a:
 		NullCheck(L_29);
 		Type_t* L_33;
 		L_33 = VirtualFuncInvoker1< Type_t*, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* >::Invoke(125, L_29, L_31);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:369>
 		Type_t* L_34 = L_33;
 		RuntimeObject* L_35;
 		L_35 = Activator_CreateInstance_mFF030428C64FDDFACC74DFAC97388A1C628BFBCF(L_34, NULL);
 		V_2 = L_35;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:370>
 		NullCheck(L_34);
 		FieldInfo_t* L_36;
 		L_36 = Type_GetField_m0BF55B1A27A1B6AB6D3477E7F9E1CF2A3451E1E0(L_34, _stringLiteralF300D2310959AF105732D339376803869D9B2B91, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:371>
 		RuntimeObject* L_37 = V_2;
 		RuntimeArray* L_38 = V_0;
 		NullCheck(L_36);
 		FieldInfo_SetValue_mD8C0DA3A1A0CFF073F971622BBDBAAB6688B4B6C(L_36, L_37, L_38, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:372>
 		RuntimeObject* L_39 = V_2;
 		bool L_40 = ___1_prettyPrint;
 		String_t* L_41;
 		L_41 = JsonUtility_ToJson_m53A1FEE0D388CF3A629E093C04B5E1A6D5463B53(L_39, L_40, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:373>
 		String_t* L_42 = L_41;
 		NullCheck(L_42);
 		int32_t L_43;
 		L_43 = String_IndexOf_m69E9BDAFD93767C85A7FF861B453415D3B4A200F(L_42, _stringLiteralD9691C4FD8A1F6B09DB1147CA32B442772FB46A1, NULL);
 		V_3 = L_43;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:374>
 		String_t* L_44 = L_42;
 		NullCheck(L_44);
 		int32_t L_45;
 		L_45 = String_LastIndexOf_m8923DBD89F2B3E5A34190B038B48F402E0C17E40(L_44, _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC, NULL);
 		V_4 = ((int32_t)il2cpp_codegen_add(L_45, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:375>
 		int32_t L_46 = V_3;
 		int32_t L_47 = V_4;
 		int32_t L_48 = V_3;
@@ -16643,7 +17541,7 @@ IL_008a:
 		return L_49;
 	}
 }
-// Method Definition Index: 76275
+// Method Definition Index: 76367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertListToJson_m45BE016FF9717A8BB54B01002976917534F798F1 (RuntimeObject* ___0_obj, bool ___1_prettyPrint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16654,8 +17552,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertListTo
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:380>
 		RuntimeObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		Type_t* L_1;
@@ -16666,6 +17564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertListTo
 		NullCheck(L_2);
 		int32_t L_3 = 0;
 		Type_t* L_4 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:381>
 		RuntimeObject* L_5 = ___0_obj;
 		NullCheck(L_5);
 		Type_t* L_6;
@@ -16673,10 +17572,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertListTo
 		NullCheck(L_6);
 		MethodInfo_t* L_7;
 		L_7 = Type_GetMethod_m66AD062187F19497DBCA900823B0C268322DC231(L_6, _stringLiteralEE5E3C9E0397516F9C8C027B8EE70118CE8A04EB, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:382>
 		RuntimeObject* L_8 = ___0_obj;
 		NullCheck(L_7);
 		RuntimeObject* L_9;
 		L_9 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_7, L_8, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:383>
 		bool L_10 = ___1_prettyPrint;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_11;
@@ -16684,7 +17585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertListTo
 		return L_11;
 	}
 }
-// Method Definition Index: 76276
+// Method Definition Index: 76368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertObjectWithReflection_m49219CE298836F3E16ADE9A0B169DE82979C93F7 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16706,7 +17607,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertObject
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	StringBuilder_t* V_2 = NULL;
@@ -16726,6 +17626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertObject
 	RuntimeObject* V_16 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:388>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -16733,16 +17634,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UniWebViewJsonUtility_ConvertObject
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:389>
 		return _stringLiteral5BEFD8CC60A79699B5BB00E37BAC5B62D371E174;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:390>
 		RuntimeObject* L_1 = ___0_obj;
 		NullCheck(L_1);
 		Type_t* L_2;
 		L_2 = il2cpp_codegen_object_get_type(L_1);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:391>
 		Type_t* L_3 = V_0;
 		NullCheck(L_3);
 		bool L_4;
@@ -16781,6 +17685,7 @@ IL_0009:
 
 IL_003c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:393>
 		RuntimeObject* L_13 = ___0_obj;
 		CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_14;
@@ -16790,6 +17695,7 @@ IL_003c:
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:396>
 		RuntimeObject* L_15 = ___0_obj;
 		V_1 = ((RuntimeObject*)IsInst((RuntimeObject*)L_15, IEnumerable_t6331596D5DD37C462B1B8D49CF6B319B00AB7131_il2cpp_TypeInfo_var));
 		RuntimeObject* L_16 = V_1;
@@ -16806,10 +17712,13 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:398>
 		StringBuilder_t* L_18 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60(L_18, _stringLiteralD9691C4FD8A1F6B09DB1147CA32B442772FB46A1, NULL);
 		V_5 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:399>
 		V_6 = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:400>
 		RuntimeObject* L_19 = V_1;
 		NullCheck(L_19);
 		RuntimeObject* L_20;
@@ -16851,11 +17760,13 @@ IL_00bc:
 
 IL_0071_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:400>
 				RuntimeObject* L_24 = V_7;
 				NullCheck(L_24);
 				RuntimeObject* L_25;
 				L_25 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_24);
 				V_8 = L_25;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:402>
 				bool L_26 = V_6;
 				if (L_26)
 				{
@@ -16863,6 +17774,7 @@ IL_0071_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:403>
 				StringBuilder_t* L_27 = V_5;
 				NullCheck(L_27);
 				StringBuilder_t* L_28;
@@ -16871,6 +17783,7 @@ IL_0071_1:
 
 IL_008b_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:404>
 				StringBuilder_t* L_29 = V_5;
 				RuntimeObject* L_30 = V_8;
 				CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16879,11 +17792,13 @@ IL_008b_1:
 				NullCheck(L_29);
 				StringBuilder_t* L_32;
 				L_32 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_29, L_31, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:405>
 				V_6 = (bool)0;
 			}
 
 IL_009d_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:400>
 				RuntimeObject* L_33 = V_7;
 				NullCheck(L_33);
 				bool L_34;
@@ -16909,10 +17824,12 @@ IL_009d_1:
 
 IL_00bd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:408>
 		StringBuilder_t* L_35 = V_5;
 		NullCheck(L_35);
 		StringBuilder_t* L_36;
 		L_36 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_35, _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:409>
 		StringBuilder_t* L_37 = V_5;
 		NullCheck(L_37);
 		String_t* L_38;
@@ -16922,19 +17839,24 @@ IL_00bd:
 
 IL_00d2:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:412>
 		StringBuilder_t* L_39 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60(L_39, _stringLiteral0C3C6829C3CCF8020C6AC45B87963ADC095CD44A, NULL);
 		V_2 = L_39;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:413>
 		Type_t* L_40 = V_0;
 		NullCheck(L_40);
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_41;
 		L_41 = VirtualFuncInvoker1< PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7*, int32_t >::Invoke(112, L_40, ((int32_t)20));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:414>
 		Type_t* L_42 = V_0;
 		NullCheck(L_42);
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_43;
 		L_43 = VirtualFuncInvoker1< FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8*, int32_t >::Invoke(90, L_42, ((int32_t)20));
 		V_3 = L_43;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:415>
 		V_4 = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:416>
 		V_10 = L_41;
 		V_11 = 0;
 		goto IL_016a;
@@ -16942,12 +17864,14 @@ IL_00d2:
 
 IL_00f8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:416>
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_44 = V_10;
 		int32_t L_45 = V_11;
 		NullCheck(L_44);
 		int32_t L_46 = L_45;
 		PropertyInfo_t* L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
 		V_12 = L_47;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:418>
 		PropertyInfo_t* L_48 = V_12;
 		NullCheck(L_48);
 		bool L_49;
@@ -16971,12 +17895,14 @@ IL_00f8:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:422>
 			PropertyInfo_t* L_52 = V_12;
 			RuntimeObject* L_53 = ___0_obj;
 			NullCheck(L_52);
 			RuntimeObject* L_54;
 			L_54 = PropertyInfo_GetValue_m89576462107E2A4DF5B7775216AEC29D74FF6088(L_52, L_53, NULL);
 			V_13 = L_54;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:423>
 			bool L_55 = V_4;
 			if (L_55)
 			{
@@ -16984,6 +17910,7 @@ IL_00f8:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:424>
 			StringBuilder_t* L_56 = V_2;
 			NullCheck(L_56);
 			StringBuilder_t* L_57;
@@ -16992,6 +17919,7 @@ IL_00f8:
 
 IL_012c_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:425>
 			StringBuilder_t* L_58 = V_2;
 			NullCheck(L_58);
 			StringBuilder_t* L_59;
@@ -17006,6 +17934,7 @@ IL_012c_1:
 			NullCheck(L_62);
 			StringBuilder_t* L_63;
 			L_63 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_62, _stringLiteralA333953DEB7B3F631AE4FEB93E9C3AD7F349F8C0, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:426>
 			StringBuilder_t* L_64 = V_2;
 			RuntimeObject* L_65 = V_13;
 			CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -17014,7 +17943,9 @@ IL_012c_1:
 			NullCheck(L_64);
 			StringBuilder_t* L_67;
 			L_67 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_64, L_66, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:427>
 			V_4 = (bool)0;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:428>
 			goto IL_0164;
 		}
 	}
@@ -17031,6 +17962,8 @@ IL_012c_1:
 CATCH_0161:
 	{
 		RuntimeObject* L_68 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:429>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:431>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0164;
 	}
@@ -17043,6 +17976,7 @@ IL_0164:
 
 IL_016a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:416>
 		int32_t L_70 = V_11;
 		PropertyInfoU5BU5D_tD81C248B41D0C76207C42DB9C332DC79F490B1D7* L_71 = V_10;
 		NullCheck(L_71);
@@ -17053,6 +17987,7 @@ IL_016a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:435>
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_73 = V_3;
 		V_14 = L_73;
 		V_11 = 0;
@@ -17061,6 +17996,7 @@ IL_016a:
 
 IL_017a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:435>
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_74 = V_14;
 		int32_t L_75 = V_11;
 		NullCheck(L_74);
@@ -17071,12 +18007,14 @@ IL_017a:
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:439>
 			FieldInfo_t* L_78 = V_15;
 			RuntimeObject* L_79 = ___0_obj;
 			NullCheck(L_78);
 			RuntimeObject* L_80;
 			L_80 = VirtualFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(26, L_78, L_79);
 			V_16 = L_80;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:440>
 			bool L_81 = V_4;
 			if (L_81)
 			{
@@ -17084,6 +18022,7 @@ IL_017a:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:441>
 			StringBuilder_t* L_82 = V_2;
 			NullCheck(L_82);
 			StringBuilder_t* L_83;
@@ -17092,6 +18031,7 @@ IL_017a:
 
 IL_019b_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:442>
 			StringBuilder_t* L_84 = V_2;
 			NullCheck(L_84);
 			StringBuilder_t* L_85;
@@ -17106,6 +18046,7 @@ IL_019b_1:
 			NullCheck(L_88);
 			StringBuilder_t* L_89;
 			L_89 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_88, _stringLiteralA333953DEB7B3F631AE4FEB93E9C3AD7F349F8C0, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:443>
 			StringBuilder_t* L_90 = V_2;
 			RuntimeObject* L_91 = V_16;
 			CHECKED_LOCAL_INIT(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticInit,(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -17114,7 +18055,9 @@ IL_019b_1:
 			NullCheck(L_90);
 			StringBuilder_t* L_93;
 			L_93 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_90, L_92, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:444>
 			V_4 = (bool)0;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:445>
 			goto IL_01d3;
 		}
 	}
@@ -17131,6 +18074,8 @@ IL_019b_1:
 CATCH_01d0:
 	{
 		RuntimeObject* L_94 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:446>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:448>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_01d3;
 	}
@@ -17143,6 +18088,7 @@ IL_01d3:
 
 IL_01d9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:435>
 		int32_t L_96 = V_11;
 		FieldInfoU5BU5D_t50D47CBECF1AEB152F555803E3329D9E34DBF8D8* L_97 = V_14;
 		NullCheck(L_97);
@@ -17153,10 +18099,12 @@ IL_01d9:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:451>
 		StringBuilder_t* L_99 = V_2;
 		NullCheck(L_99);
 		StringBuilder_t* L_100;
 		L_100 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_99, _stringLiteral4D8D9C94AC5DA5FCED2EC8A64E10E714A2515C30, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:452>
 		StringBuilder_t* L_101 = V_2;
 		NullCheck(L_101);
 		String_t* L_102;
@@ -17164,7 +18112,7 @@ IL_01d9:
 		return L_102;
 	}
 }
-// Method Definition Index: 76277
+// Method Definition Index: 76369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewJsonUtility__cctor_m143057186473EFDFE67A0FAE52D252F0B1EB1804 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17175,8 +18123,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewJsonUtility__cctor_m1430571864
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/JsonUtilityExtension.cs:80>
 		Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE* L_0 = (Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE*)il2cpp_codegen_object_new(Dictionary_2_t3037EFA08A290C6E53EA7FE921F5067CB97C9BAE_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mBBB84D9B4088C2D986487AAEC74378B1458074C9(L_0, Dictionary_2__ctor_mBBB84D9B4088C2D986487AAEC74378B1458074C9_RuntimeMethod_var);
 		((UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_StaticFields*)il2cpp_codegen_static_fields_for(UniWebViewJsonUtility_tAF6F14BD4520813C70B611E644E70823E4F2B7AD_il2cpp_TypeInfo_var))->____typeSerializabilityCache = L_0;
@@ -17192,11 +18140,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UniWebViewJsonUtility__cctor_m1430571864
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76280
+// Method Definition Index: 76372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Json_Deserialize_m9ADEF1CD374102A6CD4A0F4527137EFC135F7AE8 (String_t* ___0_json, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:42>
 		String_t* L_0 = ___0_json;
 		if (L_0)
 		{
@@ -17204,22 +18152,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Json_Deserialize_m9ADEF1CD3741
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:44>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:47>
 		String_t* L_1 = ___0_json;
 		RuntimeObject* L_2;
 		L_2 = Parser_Parse_m81C0BA8705E25F939E2D753F474D2DB1B8ACA9D7(L_1, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 76281
+// Method Definition Index: 76373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Json_Serialize_m6CCDF3AF02A2C459FE788AA2C21CBE4F7027916C (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:362>
 		RuntimeObject* L_0 = ___0_obj;
 		String_t* L_1;
 		L_1 = Serializer_Serialize_m835B2BAAC4D9CCB5268EEE3F3456996DE9C6B0AA(L_0, NULL);
@@ -17234,7 +18184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Json_Serialize_m6CCDF3AF02A2C459FE7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76282
+// Method Definition Index: 76374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Parser_IsWordBreak_mFFE3242A16750651C7BFC3A6AEBF6ED49249DC40 (Il2CppChar ___0_c, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17244,8 +18194,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Parser_IsWordBreak_mFFE3242A16750651C7BF
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:55>
 		Il2CppChar L_0 = ___0_c;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -17268,7 +18218,7 @@ IL_001a:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 76283
+// Method Definition Index: 76375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_mA2637DC5191FB4AE26B00B7C21D005224E59A573 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, String_t* ___0_jsonString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17277,18 +18227,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser__ctor_mA2637DC5191FB4AE26B00B7C21
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:74>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:76>
 		String_t* L_0 = ___0_jsonString;
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)il2cpp_codegen_object_new(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8_il2cpp_TypeInfo_var);
 		StringReader__ctor_m72556EC1062F49E05CF41B0825AC7FA2DB2A81C0(L_1, L_0, NULL);
 		__this->___json = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___json), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 76284
+// Method Definition Index: 76376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m81C0BA8705E25F939E2D753F474D2DB1B8ACA9D7 (String_t* ___0_jsonString, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17298,10 +18250,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_Parse_m81C0BA8705E25F93
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:81>
 		String_t* L_0 = ___0_jsonString;
 		Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* L_1 = (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D*)il2cpp_codegen_object_new(Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D_il2cpp_TypeInfo_var);
 		Parser__ctor_mA2637DC5191FB4AE26B00B7C21D005224E59A573(L_1, L_0, NULL);
@@ -17334,6 +18286,7 @@ IL_0019:
 		});
 		try
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:83>
 			Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* L_4 = V_0;
 			NullCheck(L_4);
 			RuntimeObject* L_5;
@@ -17353,24 +18306,27 @@ IL_0019:
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:85>
 		RuntimeObject* L_6 = V_1;
 		return L_6;
 	}
 }
-// Method Definition Index: 76285
+// Method Definition Index: 76377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_Dispose_mD422709231E4F4AA17E73E164EA53C92922AF64F (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:89>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
 		NullCheck(L_0);
 		TextReader_Dispose_mDCB332EFA06970A9CC7EC4596FCC5220B9512616(L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:90>
 		__this->___json = (StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___json), (void*)(StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 76286
+// Method Definition Index: 76378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* Parser_ParseObject_mAC280CE6E40826967B5CEEC8CEA91AF645F355CF (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17381,14 +18337,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* V_0 = NULL;
 	String_t* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:95>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_0 = (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)il2cpp_codegen_object_new(Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9(L_0, Dictionary_2__ctor_mC4F3DF292BAD88F4BF193C49CD689FAEBC4570A9_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:96>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -17397,6 +18354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1A
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:99>
 		int32_t L_3;
 		L_3 = Parser_get_NextToken_m01B75660E1CF5148224A9120D0EA794F18F581E6(__this, NULL);
 		V_2 = L_3;
@@ -17426,20 +18384,24 @@ IL_0012:
 
 IL_0026:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:102>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0028:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:106>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_7 = V_0;
 		return L_7;
 	}
 
 IL_002a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:108>
 		String_t* L_8;
 		L_8 = Parser_ParseString_mC98A33B458B7972BEE39235CD1D4544C887B1F45(__this, NULL);
 		V_1 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:109>
 		String_t* L_9 = V_1;
 		if (L_9)
 		{
@@ -17447,11 +18409,13 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:111>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:114>
 		int32_t L_10;
 		L_10 = Parser_get_NextToken_m01B75660E1CF5148224A9120D0EA794F18F581E6(__this, NULL);
 		if ((((int32_t)L_10) == ((int32_t)5)))
@@ -17460,25 +18424,29 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:116>
 		return (Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710*)NULL;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:119>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json;
 		NullCheck(L_11);
 		int32_t L_12;
 		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_11);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:120>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_13 = V_0;
 		String_t* L_14 = V_1;
 		RuntimeObject* L_15;
 		L_15 = Parser_ParseValue_mF0D582D8B41C39254F0C7C569AE0655F8FBF9D55(__this, NULL);
 		NullCheck(L_13);
 		Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341(L_13, L_14, L_15, Dictionary_2_set_Item_m7CCA97075B48AFB2B97E5A072B94BC7679374341_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:121>
 		goto IL_0012;
 	}
 }
-// Method Definition Index: 76287
+// Method Definition Index: 76379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* Parser_ParseArray_mEFEC1FA4601451FDDF1B6E36AF5EF1B99BE87DAA (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17489,25 +18457,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* V_0 = NULL;
 	bool V_1 = false;
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:128>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_0 = (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)il2cpp_codegen_object_new(List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_il2cpp_TypeInfo_var);
 		List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690(L_0, List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_RuntimeMethod_var);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:129>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:130>
 		V_1 = (bool)1;
 		goto IL_003f;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:133>
 		int32_t L_3;
 		L_3 = Parser_get_NextToken_m01B75660E1CF5148224A9120D0EA794F18F581E6(__this, NULL);
 		V_2 = L_3;
@@ -17537,21 +18508,26 @@ IL_0016:
 
 IL_002a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:137>
 		return (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*)NULL;
 	}
 
 IL_002c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:141>
 		V_1 = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:142>
 		goto IL_003f;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:144>
 		int32_t L_7 = V_2;
 		RuntimeObject* L_8;
 		L_8 = Parser_ParseByToken_mB7FBFA2FB185D62BFC1A38A4EF04399BA9B72880(__this, L_7, NULL);
 		V_3 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:145>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_9 = V_0;
 		RuntimeObject* L_10 = V_3;
 		NullCheck(L_9);
@@ -17560,6 +18536,7 @@ IL_0030:
 
 IL_003f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:131>
 		bool L_11 = V_1;
 		if (L_11)
 		{
@@ -17567,29 +18544,30 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:150>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_12 = V_0;
 		return L_12;
 	}
 }
-// Method Definition Index: 76288
+// Method Definition Index: 76380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseValue_mF0D582D8B41C39254F0C7C569AE0655F8FBF9D55 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:155>
 		int32_t L_0;
 		L_0 = Parser_get_NextToken_m01B75660E1CF5148224A9120D0EA794F18F581E6(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:156>
 		int32_t L_1 = V_0;
 		RuntimeObject* L_2;
 		L_2 = Parser_ParseByToken_mB7FBFA2FB185D62BFC1A38A4EF04399BA9B72880(__this, L_1, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 76289
+// Method Definition Index: 76381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mB7FBFA2FB185D62BFC1A38A4EF04399BA9B72880 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, int32_t ___0_token, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_token;
 		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_0, 1)))
@@ -17646,6 +18624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseByToken_mB7FBFA2FB
 
 IL_0036:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:164>
 		String_t* L_1;
 		L_1 = Parser_ParseString_mC98A33B458B7972BEE39235CD1D4544C887B1F45(__this, NULL);
 		return L_1;
@@ -17653,6 +18632,7 @@ IL_0036:
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:166>
 		RuntimeObject* L_2;
 		L_2 = Parser_ParseNumber_mF100B9B3FE5D3CC0296F23BD02FE3F97937EB539(__this, NULL);
 		return L_2;
@@ -17660,6 +18640,7 @@ IL_003d:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:168>
 		Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710* L_3;
 		L_3 = Parser_ParseObject_mAC280CE6E40826967B5CEEC8CEA91AF645F355CF(__this, NULL);
 		return L_3;
@@ -17667,6 +18648,7 @@ IL_0044:
 
 IL_004b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:170>
 		List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* L_4;
 		L_4 = Parser_ParseArray_mEFEC1FA4601451FDDF1B6E36AF5EF1B99BE87DAA(__this, NULL);
 		return L_4;
@@ -17674,6 +18656,7 @@ IL_004b:
 
 IL_0052:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:172>
 		bool L_5 = ((bool)1);
 		RuntimeObject* L_6 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_5);
 		return L_6;
@@ -17681,6 +18664,7 @@ IL_0052:
 
 IL_0059:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:174>
 		bool L_7 = ((bool)0);
 		RuntimeObject* L_8 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_7);
 		return L_8;
@@ -17688,15 +18672,17 @@ IL_0059:
 
 IL_0060:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:176>
 		return NULL;
 	}
 
 IL_0062:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:178>
 		return NULL;
 	}
 }
-// Method Definition Index: 76290
+// Method Definition Index: 76382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_mC98A33B458B7972BEE39235CD1D4544C887B1F45 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17707,26 +18693,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_ParseString_mC98A33B458B7972
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	Il2CppChar V_1 = 0x0;
 	bool V_2 = false;
 	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_3 = NULL;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:184>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:186>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_1 = __this->___json;
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:187>
 		V_2 = (bool)1;
 		goto IL_0137;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:190>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_3 = __this->___json;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -17737,12 +18726,15 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:192>
 		V_2 = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:193>
 		goto IL_013d;
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:196>
 		Il2CppChar L_5;
 		L_5 = Parser_get_NextChar_mE8FE1A7B65CECA5A5067D0BBCBBD52644EACC8B8(__this, NULL);
 		V_1 = L_5;
@@ -17765,12 +18757,15 @@ IL_002e:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:200>
 		V_2 = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:201>
 		goto IL_0137;
 	}
 
 IL_004b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:203>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_8 = __this->___json;
 		NullCheck(L_8);
 		int32_t L_9;
@@ -17781,12 +18776,15 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:205>
 		V_2 = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:206>
 		goto IL_0137;
 	}
 
 IL_0060:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:209>
 		Il2CppChar L_10;
 		L_10 = Parser_get_NextChar_mE8FE1A7B65CECA5A5067D0BBCBBD52644EACC8B8(__this, NULL);
 		V_1 = L_10;
@@ -17883,81 +18881,98 @@ IL_0094:
 
 IL_00b7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:215>
 		StringBuilder_t* L_20 = V_0;
 		Il2CppChar L_21 = V_1;
 		NullCheck(L_20);
 		StringBuilder_t* L_22;
 		L_22 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_20, L_21, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:216>
 		goto IL_0137;
 	}
 
 IL_00c1:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:218>
 		StringBuilder_t* L_23 = V_0;
 		NullCheck(L_23);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_23, 8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:219>
 		goto IL_0137;
 	}
 
 IL_00cb:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:221>
 		StringBuilder_t* L_25 = V_0;
 		NullCheck(L_25);
 		StringBuilder_t* L_26;
 		L_26 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_25, ((int32_t)12), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:222>
 		goto IL_0137;
 	}
 
 IL_00d6:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:224>
 		StringBuilder_t* L_27 = V_0;
 		NullCheck(L_27);
 		StringBuilder_t* L_28;
 		L_28 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_27, ((int32_t)10), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:225>
 		goto IL_0137;
 	}
 
 IL_00e1:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:227>
 		StringBuilder_t* L_29 = V_0;
 		NullCheck(L_29);
 		StringBuilder_t* L_30;
 		L_30 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_29, ((int32_t)13), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:228>
 		goto IL_0137;
 	}
 
 IL_00ec:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:230>
 		StringBuilder_t* L_31 = V_0;
 		NullCheck(L_31);
 		StringBuilder_t* L_32;
 		L_32 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_31, ((int32_t)9), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:231>
 		goto IL_0137;
 	}
 
 IL_00f7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:233>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_33 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)4);
 		V_3 = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:234>
 		V_4 = 0;
 		goto IL_0113;
 	}
 
 IL_0103:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:236>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_34 = V_3;
 		int32_t L_35 = V_4;
 		Il2CppChar L_36;
 		L_36 = Parser_get_NextChar_mE8FE1A7B65CECA5A5067D0BBCBBD52644EACC8B8(__this, NULL);
 		NullCheck(L_34);
 		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(L_35), (Il2CppChar)L_36);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:234>
 		int32_t L_37 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_0113:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:234>
 		int32_t L_38 = V_4;
 		if ((((int32_t)L_38) < ((int32_t)4)))
 		{
@@ -17965,6 +18980,7 @@ IL_0113:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:239>
 		StringBuilder_t* L_39 = V_0;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_40 = V_3;
 		String_t* L_41;
@@ -17976,11 +18992,13 @@ IL_0113:
 		NullCheck(L_39);
 		StringBuilder_t* L_44;
 		L_44 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_39, L_43, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:240>
 		goto IL_0137;
 	}
 
 IL_012f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:245>
 		StringBuilder_t* L_45 = V_0;
 		Il2CppChar L_46 = V_1;
 		NullCheck(L_45);
@@ -17990,6 +19008,7 @@ IL_012f:
 
 IL_0137:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:188>
 		bool L_48 = V_2;
 		if (L_48)
 		{
@@ -17999,6 +19018,7 @@ IL_0137:
 
 IL_013d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:250>
 		StringBuilder_t* L_49 = V_0;
 		NullCheck(L_49);
 		String_t* L_50;
@@ -18006,18 +19026,19 @@ IL_013d:
 		return L_50;
 	}
 }
-// Method Definition Index: 76291
+// Method Definition Index: 76383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_mF100B9B3FE5D3CC0296F23BD02FE3F97937EB539 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	double V_1 = 0.0;
 	int64_t V_2 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:255>
 		String_t* L_0;
 		L_0 = Parser_get_NextWord_m1866BAF7405D96811B57C73A8283BB7C8071CA2B(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:256>
 		String_t* L_1 = V_0;
 		NullCheck(L_1);
 		int32_t L_2;
@@ -18028,12 +19049,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_mF100B9B3FE
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:259>
 		String_t* L_3 = V_0;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_4;
 		L_4 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
 		bool L_5;
 		L_5 = Int64_TryParse_m64CEDECE4C3F16B715CA1057801018B2957AE0E3(L_3, 7, L_4, (&V_2), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:260>
 		int64_t L_6 = V_2;
 		int64_t L_7 = L_6;
 		RuntimeObject* L_8 = Box(Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var, &L_7);
@@ -18042,33 +19065,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Parser_ParseNumber_mF100B9B3FE
 
 IL_0028:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:264>
 		String_t* L_9 = V_0;
 		CHECKED_LOCAL_INIT(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit,(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_10;
 		L_10 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
 		bool L_11;
 		L_11 = Double_TryParse_m1D39DC22A45BC9A576B9D9130600BFD3CB6DA382(L_9, ((int32_t)167), L_10, (&V_1), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:265>
 		double L_12 = V_1;
 		double L_13 = L_12;
 		RuntimeObject* L_14 = Box(Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var, &L_13);
 		return L_14;
 	}
 }
-// Method Definition Index: 76292
+// Method Definition Index: 76384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Parser_EatWhitespace_m09F8CBD8FC8E5FE12B91400FF8F37C31508A307C (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit);
-	//<source_info:<no-source>:1>
 	{
 		goto IL_001c;
 	}
 
 IL_0002:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:272>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:273>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_2 = __this->___json;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -18081,6 +19107,7 @@ IL_0002:
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:270>
 		Il2CppChar L_4;
 		L_4 = Parser_get_PeekChar_m45AB92C6234D36928B93AC9DE54E951976DEC816(__this, NULL);
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -18094,10 +19121,11 @@ IL_001c:
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:278>
 		return;
 	}
 }
-// Method Definition Index: 76293
+// Method Definition Index: 76385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_m45AB92C6234D36928B93AC9DE54E951976DEC816 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18107,8 +19135,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_m45AB92C6234D3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:280>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -18119,7 +19147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_PeekChar_m45AB92C6234D3
 		return L_2;
 	}
 }
-// Method Definition Index: 76294
+// Method Definition Index: 76386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mE8FE1A7B65CECA5A5067D0BBCBBD52644EACC8B8 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18129,8 +19157,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mE8FE1A7B65CEC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:282>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -18141,12 +19169,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar Parser_get_NextChar_mE8FE1A7B65CEC
 		return L_2;
 	}
 }
-// Method Definition Index: 76295
+// Method Definition Index: 76387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_m1866BAF7405D96811B57C73A8283BB7C8071CA2B (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:288>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
@@ -18155,12 +19183,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Parser_get_NextWord_m1866BAF7405D96
 
 IL_0008:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:291>
 		StringBuilder_t* L_1 = V_0;
 		Il2CppChar L_2;
 		L_2 = Parser_get_NextChar_mE8FE1A7B65CECA5A5067D0BBCBBD52644EACC8B8(__this, NULL);
 		NullCheck(L_1);
 		StringBuilder_t* L_3;
 		L_3 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:292>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_4 = __this->___json;
 		NullCheck(L_4);
 		int32_t L_5;
@@ -18173,6 +19203,7 @@ IL_0008:
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:289>
 		Il2CppChar L_6;
 		L_6 = Parser_get_PeekChar_m45AB92C6234D36928B93AC9DE54E951976DEC816(__this, NULL);
 		bool L_7;
@@ -18185,6 +19216,7 @@ IL_0023:
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:298>
 		StringBuilder_t* L_8 = V_0;
 		NullCheck(L_8);
 		String_t* L_9;
@@ -18192,7 +19224,7 @@ IL_0030:
 		return L_9;
 	}
 }
-// Method Definition Index: 76296
+// Method Definition Index: 76388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m01B75660E1CF5148224A9120D0EA794F18F581E6 (Parser_t342B5A84015A9E9DBAF0E44E4B0286E75B98817D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18203,11 +19235,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m01B75660E1CF514
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:306>
 		Parser_EatWhitespace_m09F8CBD8FC8E5FE12B91400FF8F37C31508A307C(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:307>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_0 = __this->___json;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -18218,11 +19251,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Parser_get_NextToken_m01B75660E1CF514
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:309>
 		return (int32_t)(0);
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:312>
 		Il2CppChar L_2;
 		L_2 = Parser_get_PeekChar_m45AB92C6234D36928B93AC9DE54E951976DEC816(__this, NULL);
 		V_0 = L_2;
@@ -18377,58 +19412,70 @@ IL_0096:
 
 IL_00a7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:315>
 		return (int32_t)(1);
 	}
 
 IL_00a9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:317>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_9 = __this->___json;
 		NullCheck(L_9);
 		int32_t L_10;
 		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:318>
 		return (int32_t)(2);
 	}
 
 IL_00b7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:320>
 		return (int32_t)(3);
 	}
 
 IL_00b9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:322>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_11 = __this->___json;
 		NullCheck(L_11);
 		int32_t L_12;
 		L_12 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_11);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:323>
 		return (int32_t)(4);
 	}
 
 IL_00c7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:325>
 		StringReader_t1A336148FF22A9584E759A9D720CC96C23E35DD8* L_13 = __this->___json;
 		NullCheck(L_13);
 		int32_t L_14;
 		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(10, L_13);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:326>
 		return (int32_t)(6);
 	}
 
 IL_00d5:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:328>
 		return (int32_t)(7);
 	}
 
 IL_00d7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:330>
 		return (int32_t)(5);
 	}
 
 IL_00d9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:342>
 		return (int32_t)(8);
 	}
 
 IL_00db:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:345>
 		String_t* L_15;
 		L_15 = Parser_get_NextWord_m1866BAF7405D96811B57C73A8283BB7C8071CA2B(__this, NULL);
 		V_1 = L_15;
@@ -18464,21 +19511,25 @@ IL_00db:
 
 IL_010b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:348>
 		return (int32_t)(((int32_t)10));
 	}
 
 IL_010e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:350>
 		return (int32_t)(((int32_t)9));
 	}
 
 IL_0111:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:352>
 		return (int32_t)(((int32_t)11));
 	}
 
 IL_0114:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:355>
 		return (int32_t)(0);
 	}
 }
@@ -18498,20 +19549,22 @@ IL_0114:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 76297
+// Method Definition Index: 76389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer__ctor_m8A7EAE85567AF63A36E6C960C7F1225E8EF8D6E1 (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:368>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:370>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		__this->___builder = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___builder), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:371>
 		return;
 	}
 }
-// Method Definition Index: 76298
+// Method Definition Index: 76390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m835B2BAAC4D9CCB5268EEE3F3456996DE9C6B0AA (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18520,14 +19573,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m835B2BAAC4D9C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:375>
 		Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* L_0 = (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF*)il2cpp_codegen_object_new(Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF_il2cpp_TypeInfo_var);
 		Serializer__ctor_m8A7EAE85567AF63A36E6C960C7F1225E8EF8D6E1(L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:376>
 		Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* L_1 = L_0;
 		RuntimeObject* L_2 = ___0_obj;
 		NullCheck(L_1);
 		Serializer_SerializeValue_m5264A86833201877E4686CD2CEC06C0DC8AC607E(L_1, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:377>
 		NullCheck(L_1);
 		StringBuilder_t* L_3 = L_1->___builder;
 		NullCheck(L_3);
@@ -18536,7 +19591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Serializer_Serialize_m835B2BAAC4D9C
 		return L_4;
 	}
 }
-// Method Definition Index: 76299
+// Method Definition Index: 76391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m5264A86833201877E4686CD2CEC06C0DC8AC607E (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18549,7 +19604,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m5264A86833201
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -18558,6 +19612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m5264A86833201
 	String_t* G_B8_0 = NULL;
 	StringBuilder_t* G_B8_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:385>
 		RuntimeObject* L_0 = ___0_value;
 		if (L_0)
 		{
@@ -18565,6 +19620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m5264A86833201
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:387>
 		StringBuilder_t* L_1 = __this->___builder;
 		NullCheck(L_1);
 		StringBuilder_t* L_2;
@@ -18574,6 +19630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeValue_m5264A86833201
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:389>
 		RuntimeObject* L_3 = ___0_value;
 		String_t* L_4 = ((String_t*)IsInstSealed((RuntimeObject*)L_3, String_t_il2cpp_TypeInfo_var));
 		V_2 = L_4;
@@ -18583,6 +19640,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:391>
 		String_t* L_5 = V_2;
 		Serializer_SerializeString_m50C6D769954A525F9802FC49328F7C6183E4FD16(__this, L_5, NULL);
 		return;
@@ -18590,6 +19648,7 @@ IL_0015:
 
 IL_0027:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:393>
 		RuntimeObject* L_6 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -18597,6 +19656,7 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:395>
 		StringBuilder_t* L_7 = __this->___builder;
 		RuntimeObject* L_8 = ___0_value;
 		if (((*(bool*)UnBox(L_8, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var))))
@@ -18628,6 +19688,7 @@ IL_0049:
 
 IL_0050:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:397>
 		RuntimeObject* L_10 = ___0_value;
 		RuntimeObject* L_11 = ((RuntimeObject*)IsInst((RuntimeObject*)L_10, IList_t1C522956D79B7DC92B5B01053DF1AC058C8B598D_il2cpp_TypeInfo_var));
 		V_0 = L_11;
@@ -18637,6 +19698,7 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:399>
 		RuntimeObject* L_12 = V_0;
 		Serializer_SerializeArray_m1EC70082FFF0C17357242DB31BE31D126372FEAE(__this, L_12, NULL);
 		return;
@@ -18644,6 +19706,7 @@ IL_0050:
 
 IL_0062:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:401>
 		RuntimeObject* L_13 = ___0_value;
 		RuntimeObject* L_14 = ((RuntimeObject*)IsInst((RuntimeObject*)L_13, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var));
 		V_1 = L_14;
@@ -18653,6 +19716,7 @@ IL_0062:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:403>
 		RuntimeObject* L_15 = V_1;
 		Serializer_SerializeObject_mB978AC757B69DB385724A07CB9583A57AA27A9AB(__this, L_15, NULL);
 		return;
@@ -18660,6 +19724,7 @@ IL_0062:
 
 IL_0074:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:405>
 		RuntimeObject* L_16 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_16, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
 		{
@@ -18667,6 +19732,7 @@ IL_0074:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:407>
 		RuntimeObject* L_17 = ___0_value;
 		String_t* L_18;
 		L_18 = String_CreateString_mAA0705B41B390BDB42F67894B9B67C956814C71B(NULL, ((*(Il2CppChar*)UnBox(L_17, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var))), 1, NULL);
@@ -18676,12 +19742,14 @@ IL_0074:
 
 IL_008f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:411>
 		RuntimeObject* L_19 = ___0_value;
 		Serializer_SerializeOther_m1916B39A197141324BAF7F1BB555AE4463797F6C(__this, L_19, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:413>
 		return;
 	}
 }
-// Method Definition Index: 76300
+// Method Definition Index: 76392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_mB978AC757B69DB385724A07CB9583A57AA27A9AB (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18693,17 +19761,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeObject_mB978AC757B69
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	RuntimeObject* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:417>
 		V_0 = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:418>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)123), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:419>
 		RuntimeObject* L_2 = ___0_obj;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -18748,11 +19818,13 @@ IL_0079:
 
 IL_001e_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:419>
 				RuntimeObject* L_8 = V_1;
 				NullCheck(L_8);
 				RuntimeObject* L_9;
 				L_9 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_8);
 				V_2 = L_9;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:421>
 				bool L_10 = V_0;
 				if (L_10)
 				{
@@ -18760,6 +19832,7 @@ IL_001e_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:423>
 				StringBuilder_t* L_11 = __this->___builder;
 				NullCheck(L_11);
 				StringBuilder_t* L_12;
@@ -18768,26 +19841,31 @@ IL_001e_1:
 
 IL_0036_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:426>
 				RuntimeObject* L_13 = V_2;
 				NullCheck(L_13);
 				String_t* L_14;
 				L_14 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_13);
 				Serializer_SerializeString_m50C6D769954A525F9802FC49328F7C6183E4FD16(__this, L_14, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:427>
 				StringBuilder_t* L_15 = __this->___builder;
 				NullCheck(L_15);
 				StringBuilder_t* L_16;
 				L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)58), NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:428>
 				RuntimeObject* L_17 = ___0_obj;
 				RuntimeObject* L_18 = V_2;
 				NullCheck(L_17);
 				RuntimeObject* L_19;
 				L_19 = InterfaceFuncInvoker1< RuntimeObject*, RuntimeObject* >::Invoke(0, IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220_il2cpp_TypeInfo_var, L_17, L_18);
 				Serializer_SerializeValue_m5264A86833201877E4686CD2CEC06C0DC8AC607E(__this, L_19, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:429>
 				V_0 = (bool)0;
 			}
 
 IL_005f_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:419>
 				RuntimeObject* L_20 = V_1;
 				NullCheck(L_20);
 				bool L_21;
@@ -18813,14 +19891,16 @@ IL_005f_1:
 
 IL_007a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:432>
 		StringBuilder_t* L_22 = __this->___builder;
 		NullCheck(L_22);
 		StringBuilder_t* L_23;
 		L_23 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_22, ((int32_t)125), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:433>
 		return;
 	}
 }
-// Method Definition Index: 76301
+// Method Definition Index: 76393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m1EC70082FFF0C17357242DB31BE31D126372FEAE (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, RuntimeObject* ___0_anArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18831,17 +19911,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeArray_m1EC70082FFF0C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	RuntimeObject* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:437>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)91), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:438>
 		V_0 = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:439>
 		RuntimeObject* L_2 = ___0_anArray;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -18883,11 +19965,13 @@ IL_0054:
 
 IL_0019_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:439>
 				RuntimeObject* L_7 = V_1;
 				NullCheck(L_7);
 				RuntimeObject* L_8;
 				L_8 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_7);
 				V_2 = L_8;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:441>
 				bool L_9 = V_0;
 				if (L_9)
 				{
@@ -18895,6 +19979,7 @@ IL_0019_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:443>
 				StringBuilder_t* L_10 = __this->___builder;
 				NullCheck(L_10);
 				StringBuilder_t* L_11;
@@ -18903,13 +19988,16 @@ IL_0019_1:
 
 IL_0031_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:446>
 				RuntimeObject* L_12 = V_2;
 				Serializer_SerializeValue_m5264A86833201877E4686CD2CEC06C0DC8AC607E(__this, L_12, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:447>
 				V_0 = (bool)0;
 			}
 
 IL_003a_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:439>
 				RuntimeObject* L_13 = V_1;
 				NullCheck(L_13);
 				bool L_14;
@@ -18935,14 +20023,16 @@ IL_003a_1:
 
 IL_0055:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:450>
 		StringBuilder_t* L_15 = __this->___builder;
 		NullCheck(L_15);
 		StringBuilder_t* L_16;
 		L_16 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_15, ((int32_t)93), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:451>
 		return;
 	}
 }
-// Method Definition Index: 76302
+// Method Definition Index: 76394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m50C6D769954A525F9802FC49328F7C6183E4FD16 (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, String_t* ___0_str, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18961,20 +20051,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m50C6D769954A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_0 = NULL;
 	int32_t V_1 = 0;
 	Il2CppChar V_2 = 0x0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:455>
 		StringBuilder_t* L_0 = __this->___builder;
 		NullCheck(L_0);
 		StringBuilder_t* L_1;
 		L_1 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_0, ((int32_t)34), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:456>
 		String_t* L_2 = ___0_str;
 		NullCheck(L_2);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_3;
 		L_3 = String_ToCharArray_m0699A92AA3E744229EF29CB9D943C47DF4FE5B46(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:457>
 		V_0 = L_3;
 		V_1 = 0;
 		goto IL_012d;
@@ -18982,6 +20074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeString_m50C6D769954A
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:457>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_4 = V_0;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
@@ -19037,74 +20130,90 @@ IL_001c:
 
 IL_004f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:462>
 		StringBuilder_t* L_11 = __this->___builder;
 		NullCheck(L_11);
 		StringBuilder_t* L_12;
 		L_12 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_11, _stringLiteral848E5ED630B3142F565DD995C6E8D30187ED33CD, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:463>
 		goto IL_0129;
 	}
 
 IL_0065:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:465>
 		StringBuilder_t* L_13 = __this->___builder;
 		NullCheck(L_13);
 		StringBuilder_t* L_14;
 		L_14 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_13, _stringLiteralF18840F490E42D3CE48CDCBF47229C1C240F8ABE, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:466>
 		goto IL_0129;
 	}
 
 IL_007b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:468>
 		StringBuilder_t* L_15 = __this->___builder;
 		NullCheck(L_15);
 		StringBuilder_t* L_16;
 		L_16 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_15, _stringLiteral5962E944D7340CE47999BF097B4AFD70C1501FB9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:469>
 		goto IL_0129;
 	}
 
 IL_0091:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:471>
 		StringBuilder_t* L_17 = __this->___builder;
 		NullCheck(L_17);
 		StringBuilder_t* L_18;
 		L_18 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_17, _stringLiteralA7C3FCA8C63E127B542B38A5CA5E3FEEDDD1B122, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:472>
 		goto IL_0129;
 	}
 
 IL_00a7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:474>
 		StringBuilder_t* L_19 = __this->___builder;
 		NullCheck(L_19);
 		StringBuilder_t* L_20;
 		L_20 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_19, _stringLiteral785F17F45C331C415D0A7458E6AAC36966399C51, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:475>
 		goto IL_0129;
 	}
 
 IL_00ba:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:477>
 		StringBuilder_t* L_21 = __this->___builder;
 		NullCheck(L_21);
 		StringBuilder_t* L_22;
 		L_22 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_21, _stringLiteralB78F235D4291950A7D101307609C259F3E1F033F, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:478>
 		goto IL_0129;
 	}
 
 IL_00cd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:480>
 		StringBuilder_t* L_23 = __this->___builder;
 		NullCheck(L_23);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_23, _stringLiteral7F3238CD8C342B06FB9AB185C610175C84625462, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:481>
 		goto IL_0129;
 	}
 
 IL_00e0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:483>
 		Il2CppChar L_25 = V_2;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_26;
 		L_26 = Convert_ToInt32_mDBBE9318A7CCE1560974CE93F5BFED9931CF0052(L_25, NULL);
 		V_3 = L_26;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:484>
 		int32_t L_27 = V_3;
 		if ((((int32_t)L_27) < ((int32_t)((int32_t)32))))
 		{
@@ -19119,6 +20228,7 @@ IL_00e0:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:486>
 		StringBuilder_t* L_29 = __this->___builder;
 		Il2CppChar L_30 = V_2;
 		NullCheck(L_29);
@@ -19129,10 +20239,12 @@ IL_00e0:
 
 IL_0100:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:490>
 		StringBuilder_t* L_32 = __this->___builder;
 		NullCheck(L_32);
 		StringBuilder_t* L_33;
 		L_33 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_32, _stringLiteralDA666908BB15F4E1D2649752EC5DCBD0D5C64699, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:491>
 		StringBuilder_t* L_34 = __this->___builder;
 		String_t* L_35;
 		L_35 = Int32_ToString_m967AECC237535C552A97A80C7875E31B98496CA9((&V_3), _stringLiteralE727BF366E3CC855B808D806440542BF7152AF19, NULL);
@@ -19149,6 +20261,7 @@ IL_0129:
 
 IL_012d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:457>
 		int32_t L_38 = V_1;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_39 = V_0;
 		NullCheck(L_39);
@@ -19159,14 +20272,16 @@ IL_012d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:498>
 		StringBuilder_t* L_41 = __this->___builder;
 		NullCheck(L_41);
 		StringBuilder_t* L_42;
 		L_42 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_41, ((int32_t)34), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:499>
 		return;
 	}
 }
-// Method Definition Index: 76303
+// Method Definition Index: 76395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m1916B39A197141324BAF7F1BB555AE4463797F6C (Serializer_t42FBB0ABE2559322A65D2058B22BAC3D4FA73BEF* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19179,10 +20294,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m1916B39A19714
 	}
 	CHECKED_LOCAL(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticInit);
 	CHECKED_LOCAL(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	double V_1 = 0.0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:503>
 		RuntimeObject* L_0 = ___0_value;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -19190,6 +20305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m1916B39A19714
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:505>
 		StringBuilder_t* L_1 = __this->___builder;
 		RuntimeObject* L_2 = ___0_value;
 		V_0 = ((*(float*)UnBox(L_2, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)));
@@ -19206,6 +20322,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer_SerializeOther_m1916B39A19714
 
 IL_002d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:507>
 		RuntimeObject* L_6 = ___0_value;
 		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_6, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -19264,6 +20381,7 @@ IL_002d:
 
 IL_006d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:509>
 		StringBuilder_t* L_14 = __this->___builder;
 		RuntimeObject* L_15 = ___0_value;
 		NullCheck(L_14);
@@ -19274,6 +20392,7 @@ IL_006d:
 
 IL_007b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:511>
 		RuntimeObject* L_17 = ___0_value;
 		if (((RuntimeObject*)IsInstSealed((RuntimeObject*)L_17, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -19290,6 +20409,7 @@ IL_007b:
 
 IL_008b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:513>
 		StringBuilder_t* L_19 = __this->___builder;
 		RuntimeObject* L_20 = ___0_value;
 		CHECKED_LOCAL_INIT(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_StaticInit,(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19309,22 +20429,24 @@ IL_008b:
 
 IL_00b0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:517>
 		RuntimeObject* L_25 = ___0_value;
 		NullCheck(L_25);
 		String_t* L_26;
 		L_26 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_25);
 		Serializer_SerializeString_m50C6D769954A525F9802FC49328F7C6183E4FD16(__this, L_26, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/External/MiniJSON.cs:519>
 		return;
 	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 48561
+// Method Definition Index: 48604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -19343,20 +20465,20 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 75887
+// Method Definition Index: 75979
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_TopLeft_mE572222C4A3F85FD5D324B41BA08E81707E8B406_inline (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:20>
 		float L_0 = __this->___U3CTopLeftU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 48580
+// Method Definition Index: 48623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:392>
 		float L_0 = ___1_b;
 		float L_1 = ___0_a;
 		float L_2;
@@ -19375,85 +20497,89 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD01
 		return (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
 	}
 }
-// Method Definition Index: 75888
+// Method Definition Index: 75980
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_TopRight_m5224096AF9B8560694274C794D6FA98176E9B860_inline (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:21>
 		float L_0 = __this->___U3CTopRightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75889
+// Method Definition Index: 75981
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_BottomLeft_m8078DBE415677E73BDB1DED939363C577ECD347F_inline (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:22>
 		float L_0 = __this->___U3CBottomLeftU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 75890
+// Method Definition Index: 75982
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewCornerRadius_get_BottomRight_m222F8355C7D593BD604007CCDCA710632AC79594_inline (UniWebViewCornerRadius_t8AB11AFD8B11EA56D3FAC66D1A70501ADEA963A7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewCornerRadius.cs:23>
 		float L_0 = __this->___U3CBottomRightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 48317
+// Method Definition Index: 48360
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 75984
+// Method Definition Index: 76076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Url_mE0D1C1B9E66109151D1BC9509AC70866340DAF05_inline (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:24>
 		String_t* L_0 = ___0_value;
 		__this->___U3CUrlU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUrlU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 75988
+// Method Definition Index: 76080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_ResultCode_m14116CD440BDC50CF16FDF6F4F28FE377E5F1594_inline (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:26>
 		int32_t L_0 = ___0_value;
 		__this->___U3CResultCodeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 75986
+// Method Definition Index: 76078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Status_mE5A2AA24424401FACF3662F17FC1DF4FFCDC4974_inline (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:25>
 		int32_t L_0 = ___0_value;
 		__this->___U3CStatusU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 75990
+// Method Definition Index: 76082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewExternalActivityResult_set_Data_mE05AE2887405B5525C8D4BD437116F4B1F663D57_inline (UniWebViewExternalActivityResult_tED15BF92034EDB8AA804D14915C5C75827CFA3F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewExternalActivityResult.cs:27>
 		String_t* L_0 = ___0_value;
 		__this->___U3CDataU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDataU3Ek__BackingField), (void*)L_0);
@@ -19476,234 +20602,234 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76023
+// Method Definition Index: 76115
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewMessage_set_RawMessage_m4AFBC62D619123F8FF4703D1010830A22BA19FA4_inline (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:21>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRawMessageU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRawMessageU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76025
+// Method Definition Index: 76117
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Scheme_m0A06F412CA63BC5B5FDB63C52030E40D8517D991_inline (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:22>
 		String_t* L_0 = ___0_value;
 		__this->___U3CSchemeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSchemeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76027
+// Method Definition Index: 76119
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Path_mA26EABB9F47156B69CE03D73E499856242553BE6_inline (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:23>
 		String_t* L_0 = ___0_value;
 		__this->___U3CPathU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPathU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76029
+// Method Definition Index: 76121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewMessage_set_Args_mD3710215CEA4DD5102A2674A3A356756F70DF62A_inline (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:24>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = ___0_value;
 		__this->___U3CArgsU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CArgsU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76028
+// Method Definition Index: 76120
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* UniWebViewMessage_get_Args_m7E99246BC6118B4EE1DBB4792BC30A1280B8761B_inline (UniWebViewMessage_tE9603C59D658AC28F2024A91DADFDD84F09F98C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewMessage.cs:24>
 		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_0 = __this->___U3CArgsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76097
+// Method Definition Index: 76189
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PopupPageStartedDelegate_Invoke_mC8B4D1226457D39FB4EC565E547CB3D3AFA6552F_inline (PopupPageStartedDelegate_tAD071D25836199C825C9051B8EBE8114EEC5CF01* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_url, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76101
+// Method Definition Index: 76193
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PopupPageCommittedDelegate_Invoke_m12B5F2FC392A9C5E38D89F83A970B5C897D24413_inline (PopupPageCommittedDelegate_t8BA785896EF9AE7449E8271E738B20A16CBF8DA0* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, String_t* ___1_url, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_url, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76105
+// Method Definition Index: 76197
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PopupPageFinishedDelegate_Invoke_m2D6513C91401069C79ACE23F42CCE64A332412C0_inline (PopupPageFinishedDelegate_t5840B5EDB1D748E0F4CCDC62B4E4E59ACAF78124* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_payload, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76109
+// Method Definition Index: 76201
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PopupPageErrorReceivedDelegate_Invoke_mB9A073F3AFBD4D385A923AB1A60E7A906E168FA7_inline (PopupPageErrorReceivedDelegate_tD5927D4CA8E413441E3BE985E7ADDA7242111847* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___1_payload, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_payload, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76113
+// Method Definition Index: 76205
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PopupPageProgressChangedDelegate_Invoke_mBC1AF41C297A5F5DC48A3D24ED9DBB4CEFF501A5_inline (PopupPageProgressChangedDelegate_tE32E8302E5A865EFD6EFD5373641EEF4C104AB0F* __this, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B* ___0_popup, float ___1_progress, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewPopup_t04577EFCB45233B0C81B62EA9DDD2C8FF86AFC9B*, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_popup, ___1_progress, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76209
+// Method Definition Index: 76301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UniWebViewSafeBrowsingEventMetadata_get_Raw_m346BD46CC08FF332D100BE3A00654F1FAF978C4E_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:59>
 		String_t* L_0 = __this->___U3CRawU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76199
+// Method Definition Index: 76291
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UniWebViewSafeBrowsingEventMetadata_get_Kind_m8E667A7E69709D67D19C8AAD2D4066CE33775EB3_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:20>
 		int32_t L_0 = __this->___U3CKindU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76176
+// Method Definition Index: 76268
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationStartedDelegate_Invoke_mFDC1EC080A0503A0C9D33BF477096EA70300E5EB_inline (OnSafeBrowsingNavigationStartedDelegate_t19DB6206B772A9F7317A0D0CBB16EC08787E1926* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76180
+// Method Definition Index: 76272
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFinishedDelegate_Invoke_m977408A2012B5F38F217D293FD6034BB8531FA62_inline (OnSafeBrowsingNavigationFinishedDelegate_t779105C7AC19A64C8E2363BB70EF2AA4CED91F42* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76184
+// Method Definition Index: 76276
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingNavigationFailedDelegate_Invoke_mDE3A3EE58BAEA86CFCB1D4E2D7BEA4EC0B04E4E3_inline (OnSafeBrowsingNavigationFailedDelegate_tA62C783A973571B64BCC2877C2C9D142D8E98517* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76192
+// Method Definition Index: 76284
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingMinimizedDelegate_Invoke_mCBCC1DC6E1A8AFAA08CDF0EBF2402AE570DAE74C_inline (OnSafeBrowsingMinimizedDelegate_t82C56D2448950421D4CBB295F32EE76117EA089E* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76196
+// Method Definition Index: 76288
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingUnminimizedDelegate_Invoke_m7AF2949CE6D2D20042E0EFE4E5FAB2BFE64D1EF6_inline (OnSafeBrowsingUnminimizedDelegate_t709B5D44AE0DC97D7B11EDCC4D310ED049BD552D* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76188
+// Method Definition Index: 76280
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingWarmupCompleteDelegate_Invoke_m92AC0EBE070651867F21F210ED4B4B4460F808A8_inline (OnSafeBrowsingWarmupCompleteDelegate_t93CDA9AEB71C96B989A8DDDEE205A7DD059D4A51* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76172
+// Method Definition Index: 76264
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingClosedDelegate_Invoke_m27C94364C1A52DEAAE65B731CE8913E37392FB03_inline (OnSafeBrowsingClosedDelegate_tE35B59D0A5A00AD0A6971FB1959EEC0F3C3429D9* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* ___1_metadata, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, ___1_metadata, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76168
+// Method Definition Index: 76260
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnSafeBrowsingFinishedDelegate_Invoke_mAA6F989043BD6E3C0B8A6EFD21EDD745ED903AF5_inline (OnSafeBrowsingFinishedDelegate_tFFD739B3CD5975D92CF514AD44CCE41F8473E296* __this, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4* ___0_browsing, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, UniWebViewSafeBrowsing_tEF14657DF2144FA77FDA9C6C16F4E9075CB54BC4*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_browsing, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 76203
+// Method Definition Index: 76295
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 UniWebViewSafeBrowsingEventMetadata_get_Timestamp_m029F32FFB6EDB33BF24DC5182AC3E865DCF3E851_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:22>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_0 = __this->___U3CTimestampU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76202
+// Method Definition Index: 76294
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Source_m8B1CC163B5DD21798ABF8F9BEA7EAFF02C1B5180_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:21>
 		String_t* L_0 = ___0_value;
 		__this->___U3CSourceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSourceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76210
+// Method Definition Index: 76302
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Raw_m428CD7E38F80B1330AF6F082EF824040EFF007DA_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:59>
 		String_t* L_0 = ___0_value;
 		__this->___U3CRawU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRawU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 76200
+// Method Definition Index: 76292
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Kind_m097A8E1CFBC38FCF0CAAEF62942F61BA3FE1BB0D_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:20>
 		int32_t L_0 = ___0_value;
 		__this->___U3CKindU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76208
+// Method Definition Index: 76300
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_IsValid_m965AA65A73690DD087ECB3B1CE5F6D4B6E50C789_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:58>
 		bool L_0 = ___0_value;
 		__this->___U3CIsValidU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76204
+// Method Definition Index: 76296
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSafeBrowsingEventMetadata_set_Timestamp_m8EDE52C3798C2E1FC8BFB74CF512720F1248C3E9_inline (UniWebViewSafeBrowsingEventMetadata_tFA83842C820782D5F8288A5D8610F2DD468178F0* __this, Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSafeBrowsingMetadata.cs:22>
 		Nullable_1_t365991B3904FDA7642A788423B28692FDC7CDB17 L_0 = ___0_value;
 		__this->___U3CTimestampU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 48577
+// Method Definition Index: 48620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
 		float L_0 = ___0_value;
 		if ((((float)L_0) < ((float)(0.0f))))
 		{
@@ -19732,98 +20858,98 @@ IL_0018:
 		return (0.0f);
 	}
 }
-// Method Definition Index: 48339
+// Method Definition Index: 48382
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:591>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 76217
+// Method Definition Index: 76309
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Opacity_mABECABD638B58811AC0A8BE8D804FDA88AF63AB6_inline (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:21>
 		float L_0 = __this->___U3COpacityU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76216
+// Method Definition Index: 76308
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Radius_mC1F9F97F18B74BB0B1F48B42866B67F9D3A24107_inline (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:20>
 		float L_0 = __this->___U3CRadiusU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76220
+// Method Definition Index: 76312
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float UniWebViewShadow_get_Spread_mC8F11413634E0A216E4972330AD95FEB7E47A557_inline (UniWebViewShadow_t700C99B4D507E585B4B416D15F175AA0156410A1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewShadow.cs:24>
 		float L_0 = __this->___U3CSpreadU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76229
+// Method Definition Index: 76321
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_IsReady_m3A528C8F63E7CF2C5788651546C5115F6EB69061_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:40>
 		bool L_0 = ___0_value;
 		__this->___U3CIsReadyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76231
+// Method Definition Index: 76323
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Width_mA60CA271AACA703904250E3338B12E6A4153697A_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:41>
 		int32_t L_0 = ___0_value;
 		__this->___U3CWidthU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76233
+// Method Definition Index: 76325
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Height_m71EF5726A8A116206AA8A6CA7E4EF6D305A12726_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:42>
 		int32_t L_0 = ___0_value;
 		__this->___U3CHeightU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76236
+// Method Definition Index: 76328
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_FrameIndex_mE6C48989ED62B5EBC4F8CBE1C2927A9516B450A8_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, int64_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:44>
 		int64_t L_0 = ___0_value;
 		__this->___U3CFrameIndexU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76226
+// Method Definition Index: 76318
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* UniWebViewSnapshotTextureStream_get_Texture_m9507784B228E41FAA45583AD5CC4C5DF9EED0135_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:39>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___U3CTextureU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76227
+// Method Definition Index: 76319
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewSnapshotTextureStream_set_Texture_mD676F0D7A48633AD0C647075E729C8BDBC8BEF3E_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:39>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_value;
 		__this->___U3CTextureU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTextureU3Ek__BackingField), (void*)L_0);
@@ -19850,49 +20976,49 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 76230
+// Method Definition Index: 76322
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UniWebViewSnapshotTextureStream_get_Width_m4CAE745E13747333DB0CFA169DE52315E3CBD872_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:41>
 		int32_t L_0 = __this->___U3CWidthU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76232
+// Method Definition Index: 76324
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UniWebViewSnapshotTextureStream_get_Height_m2E8C1E81D0F55F55B89532B66DDCEC0252EA5260_inline (UniWebViewSnapshotTextureStream_t10CF2889FAF6666F2F40E0FC974BBBF0FEF5C06D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewSnapshotTextureStream.cs:42>
 		int32_t L_0 = __this->___U3CHeightU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 76254
+// Method Definition Index: 76346
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewTransform_set_Rotation_m2C0C83ABD0E5578B55E534E92857D9608403D013_inline (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:18>
 		float L_0 = ___0_value;
 		__this->___U3CRotationU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76256
+// Method Definition Index: 76348
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewTransform_set_ScaleX_m14A7FE6FDAAA8BE87C8540E9A8FEA4B9BC25A956_inline (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:19>
 		float L_0 = ___0_value;
 		__this->___U3CScaleXU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 76258
+// Method Definition Index: 76350
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebViewTransform_set_ScaleY_mDE0AE2AF054B562C4EB94952D0E4A6E5013F05DE_inline (UniWebViewTransform_tD4379BF5923CBAA40041BED8772A42BF59C3DB4A* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebViewTransform.cs:20>
 		float L_0 = ___0_value;
 		__this->___U3CScaleYU3Ek__BackingField = L_0;
 		return;
@@ -19916,7 +21042,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mF24
 		return L_0;
 	}
 }
-// Method Definition Index: 11276
+// Method Definition Index: 11277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19956,7 +21082,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11326
+// Method Definition Index: 11327
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_mA50CED82C4671CC4E1D82333FAC2587F700565D0_gshared_inline (Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19983,7 +21109,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Nullable_1_GetValueOrDefa
 		return L_0;
 	}
 }
-// Method Definition Index: 11368
+// Method Definition Index: 11369
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_mE6103188ACDEC07F90F2D2986554730D18029750_fshared_inline (Queue_1_t00794C5F46E3254E713B03F949E6AB3A1AB1FD41* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

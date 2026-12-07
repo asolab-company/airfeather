@@ -141,6 +141,10 @@ static BOOL _shouldUseDefaultViewControllerForFixedOrientations = NO;
 
     _rootController = [self createRootViewController];
 
+#if PLATFORM_IOS
+    [[DisplayManager Instance] registerExternalDisplaySceneAccessoryForViewController: _rootController];
+#endif
+
     [self willStartWithViewController: _rootController];
 
     NSAssert(_rootView != nil, @"_rootView  should be inited at this point");
@@ -255,6 +259,11 @@ static BOOL _shouldUseDefaultViewControllerForFixedOrientations = NO;
     //   and unity implementation expects _rootController to be already set
     _window.rootViewController = _rootController = vc;
     _rootController.view = _rootView;
+
+#if PLATFORM_IOS
+    // the external display accessory is tied to the view controller it was registered against
+    [[DisplayManager Instance] registerExternalDisplaySceneAccessoryForViewController: _rootController];
+#endif
 
     // CODE ARCHEOLOGY: in here we were tweaking window bounds to agree with screen bounds (and did some iOS8 specific workaround)
     // This is no longer needed it seems, and is actually harmful for the "split view" supporting apps

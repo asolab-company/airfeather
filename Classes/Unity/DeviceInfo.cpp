@@ -88,6 +88,10 @@ const DeviceTableEntry DeviceTable[] =
     DEVICE_TABLE_ENTRY(iPhone, 18, 1, 1, deviceiPhone17Pro),
     DEVICE_TABLE_ENTRY(iPhone, 18, 2, 2, deviceiPhone17ProMax),
     DEVICE_TABLE_ENTRY(iPhone, 18, 5, 5, deviceiPhone17e),
+    DEVICE_TABLE_ENTRY(iPhone, 19, 2, 2, deviceiPhone18Pro),
+    DEVICE_TABLE_ENTRY(iPhone, 19, 3, 3, deviceiPhone18ProMax),
+    DEVICE_TABLE_ENTRY(iPhone, 19, 4, 4, deviceiPhoneDuo),
+    DEVICE_TABLE_ENTRY(iPhone, 19, 7, 7, deviceiPhone18ProMax),
 
     DEVICE_TABLE_ENTRY(iPod, 4, 1, 1, deviceiPodTouch4Gen),
     DEVICE_TABLE_ENTRY(iPod, 5, 1, 1, deviceiPodTouch5Gen),
@@ -234,6 +238,8 @@ std::optional<CGSize> CutoutRatioForDeviceGeneration(DeviceGeneration generation
         case deviceiPhone17:
         case deviceiPhone17Pro:
             return CGSizeMake(0.318, 0.057);
+        case deviceiPhone18Pro:
+            return CGSizeMake(0.240, 0.059);
         case deviceiPhone14ProMax:
         case deviceiPhone15ProMax:
         case deviceiPhone15Plus:
@@ -241,6 +247,8 @@ std::optional<CGSize> CutoutRatioForDeviceGeneration(DeviceGeneration generation
         case deviceiPhone16ProMax:
         case deviceiPhone17ProMax:
             return CGSizeMake(0.292, 0.052);
+        case deviceiPhone18ProMax:
+            return CGSizeMake(0.220, 0.055);
         case deviceiPhoneAir:
             return CGSizeMake(0.299, 0.062);
         case deviceiPhone13ProMax:
@@ -427,6 +435,9 @@ float UnityDeviceDPI()
             case deviceiPhone17Pro:
             case deviceiPhone17ProMax:
             case deviceiPhone17e:
+            case deviceiPhone18Pro:
+            case deviceiPhone18ProMax:
+            case deviceiPhoneDuo:
                 _DeviceDPI = 460.0f; break;
             case deviceiPhone12Mini:
             case deviceiPhone13Mini:

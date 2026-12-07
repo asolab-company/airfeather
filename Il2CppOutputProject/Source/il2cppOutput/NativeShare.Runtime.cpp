@@ -655,7 +655,7 @@ IL2CPP_EXTERN_C void STDCALL _NativeShare_Share(char**, int32_t, char*, char*, c
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 85921
+// Method Definition Index: 86023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare__NativeShare_Share_m338576D82E461725B4E2CE7262FA34C005B886DC (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_files, int32_t ___1_filesCount, String_t* ___2_subject, String_t* ___3_text, String_t* ___4_link, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -710,12 +710,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare__NativeShare_Share_m338576D8
 	____4_link_marshaled = NULL;
 
 }
-// Method Definition Index: 85922
+// Method Definition Index: 86024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_Clear_m7FA7747ACF3D102F7CF37AF8FF8711E22789628E (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:66>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		String_t* L_1 = L_0;
 		V_0 = L_1;
@@ -734,26 +734,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 		String_t* L_6 = V_0;
 		__this->___subject = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subject), (void*)L_6);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:72>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_7 = __this->___files;
 		NullCheck(L_7);
 		List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_inline(L_7, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:73>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8 = __this->___mimes;
 		NullCheck(L_8);
 		List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_inline(L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:74>
 		__this->___callback = (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___callback), (void*)(ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:75>
 		return __this;
 	}
 }
-// Method Definition Index: 85923
+// Method Definition Index: 86025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_SetSubject_mB0E01F5228D5C868274067653497BFD0F1EF1D8A (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_subject, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B2_1 = NULL;
 	String_t* G_B1_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:80>
 		String_t* L_0 = ___0_subject;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -776,18 +780,19 @@ IL_000b:
 		NullCheck(G_B2_1);
 		G_B2_1->___subject = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___subject), (void*)G_B2_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:81>
 		return __this;
 	}
 }
-// Method Definition Index: 85924
+// Method Definition Index: 86026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_SetText_mEB89C82F62181F7754C20F3516754B81559DBA13 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_text, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B2_1 = NULL;
 	String_t* G_B1_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:86>
 		String_t* L_0 = ___0_text;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -810,18 +815,19 @@ IL_000b:
 		NullCheck(G_B2_1);
 		G_B2_1->___text = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___text), (void*)G_B2_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:87>
 		return __this;
 	}
 }
-// Method Definition Index: 85925
+// Method Definition Index: 86027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_SetUrl_m5A85D24E53BA393226DD13089A85DC9044B294A6 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B2_1 = NULL;
 	String_t* G_B1_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:92>
 		String_t* L_0 = ___0_url;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -844,18 +850,19 @@ IL_000b:
 		NullCheck(G_B2_1);
 		G_B2_1->___url = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___url), (void*)G_B2_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:93>
 		return __this;
 	}
 }
-// Method Definition Index: 85926
+// Method Definition Index: 86028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_SetTitle_m966A9EA67F0730EB62F54591335911957DF80EE6 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_title, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B2_1 = NULL;
 	String_t* G_B1_0 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B1_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:98>
 		String_t* L_0 = ___0_title;
 		String_t* L_1 = L_0;
 		if (L_1)
@@ -878,29 +885,31 @@ IL_000b:
 		NullCheck(G_B2_1);
 		G_B2_1->___title = G_B2_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___title), (void*)G_B2_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:99>
 		return __this;
 	}
 }
-// Method Definition Index: 85927
+// Method Definition Index: 86029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_SetCallback_m546C0EEF61664E6B0B4A0318044A16BBBA0B5179 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* ___0_callback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:104>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_0 = ___0_callback;
 		__this->___callback = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___callback), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:105>
 		return __this;
 	}
 }
-// Method Definition Index: 85928
+// Method Definition Index: 86030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_AddTarget_m115A3444918C4130A6BE25218E8966C131784FE5 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_androidPackageName, String_t* ___1_androidClassName, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:133>
 		return __this;
 	}
 }
-// Method Definition Index: 85929
+// Method Definition Index: 86031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_AddFile_m2B6FF1B19C51E3229002A8430D253C1EFC0DD240 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_filePath, String_t* ___1_mime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -909,12 +918,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* G_B4_0 = NULL;
 	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* G_B4_1 = NULL;
 	String_t* G_B3_0 = NULL;
 	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* G_B3_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:138>
 		String_t* L_0 = ___0_filePath;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -933,10 +942,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:140>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = __this->___files;
 		String_t* L_5 = ___0_filePath;
 		NullCheck(L_4);
 		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_4, L_5, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:141>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6 = __this->___mimes;
 		String_t* L_7 = ___1_mime;
 		String_t* L_8 = L_7;
@@ -963,10 +974,11 @@ IL_002c:
 
 IL_0031:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:147>
 		return __this;
 	}
 }
-// Method Definition Index: 85930
+// Method Definition Index: 86032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_AddFile_mC5ACFA1C5FF14D4662ED40BC85658C004D303CC5 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, String_t* ___1_createdFileName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -986,7 +998,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	String_t* V_1 = NULL;
 	String_t* G_B11_0 = NULL;
@@ -997,6 +1008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 	String_t* G_B12_1 = NULL;
 	NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* G_B12_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:152>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -1007,6 +1019,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:157>
 		String_t* L_2 = ___1_createdFileName;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -1016,11 +1029,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B97
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:158>
 		___1_createdFileName = _stringLiteralF37E86612B08131A4171D70D9CCCAF41191D0B4F;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:160>
 		String_t* L_4 = ___1_createdFileName;
 		NullCheck(L_4);
 		bool L_5;
@@ -1043,12 +1058,14 @@ IL_0017:
 
 IL_0033:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:161>
 		V_0 = (bool)1;
 		goto IL_0054;
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:164>
 		String_t* L_8 = ___1_createdFileName;
 		NullCheck(L_8);
 		bool L_9;
@@ -1059,6 +1076,7 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:165>
 		String_t* L_10 = ___1_createdFileName;
 		String_t* L_11;
 		L_11 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_10, _stringLiteralA15C898F015A9B0BC3268E8883CD03008A56DE26, NULL);
@@ -1067,11 +1085,13 @@ IL_0037:
 
 IL_0052:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:166>
 		V_0 = (bool)0;
 	}
 
 IL_0054:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:169>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_12;
 		L_12 = Application_get_temporaryCachePath_mE4483A939988E69570C19F8B31AB9FB17B0FD97D(NULL);
@@ -1080,12 +1100,14 @@ IL_0054:
 		String_t* L_14;
 		L_14 = Path_Combine_m1ADAC05CDA2D1D61B172DF65A81E86592696BEAE(L_12, L_13, NULL);
 		V_1 = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:170>
 		String_t* L_15 = V_1;
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_16 = ___0_texture;
 		bool L_17 = V_0;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18;
 		L_18 = NativeShare_GetTextureBytes_m5E2AE3535B50014A6BC5C326F6202FC7E2BEFB9C(__this, L_16, L_17, NULL);
 		File_WriteAllBytes_mC491031DA14AA9B591F62D6AD0181D090E081077(L_15, L_18, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:171>
 		String_t* L_19 = V_1;
 		bool L_20 = V_0;
 		if (L_20)
@@ -1120,18 +1142,19 @@ IL_007f:
 
 IL_0085:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:174>
 		return __this;
 	}
 }
-// Method Definition Index: 85931
+// Method Definition Index: 86033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* NativeShare_AddEmailRecipient_m4BAC97D4BD7EDF171B1C3BED1DD4E690E74EB205 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, String_t* ___0_emailAddress, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:183>
 		return __this;
 	}
 }
-// Method Definition Index: 85932
+// Method Definition Index: 86034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare_Share_m3DB5879D819C16FC4325D124E296F6C6CD9C13DD (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1142,8 +1165,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare_Share_m3DB5879D819C16FC4325D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:188>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___files;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -1184,13 +1207,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare_Share_m3DB5879D819C16FC4325D
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:190>
 		return;
 	}
 
 IL_0035:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:200>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_8 = __this->___callback;
 		NSShareResultCallbackiOS_Initialize_m3FA021ED002961E3B26B716515B5A77CF9B8BA06(L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:201>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_9 = __this->___files;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -1201,6 +1227,7 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:202>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)0);
 		String_t* L_12 = __this->___subject;
 		String_t* L_13 = __this->___text;
@@ -1212,6 +1239,7 @@ IL_0035:
 
 IL_006c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:205>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = __this->___files;
 		NullCheck(L_15);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16;
@@ -1224,32 +1252,35 @@ IL_006c:
 		String_t* L_20;
 		L_20 = NativeShare_CombineURLWithText_mBD3218FD4796ACD1E82A56023ACFD1D50E0B3E6D(__this, NULL);
 		NativeShare__NativeShare_Share_m338576D82E461725B4E2CE7262FA34C005B886DC(L_16, L_18, L_19, L_20, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 85933
+// Method Definition Index: 86035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeShare_TargetExists_mD182ABC83C00CF5FBCC07E80ED2AC9128C84B285 (String_t* ___0_androidPackageName, String_t* ___1_androidClassName, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:223>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 85934
+// Method Definition Index: 86036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeShare_FindTarget_m848E039C88ACA928EE1440B0F788D011426402ED (String_t** ___0_androidPackageName, String_t** ___1_androidClassName, String_t* ___2_packageNameRegex, String_t* ___3_classNameRegex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:229>
 		String_t** L_0 = ___0_androidPackageName;
 		*(((RuntimeObject**)L_0)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_0), (void*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:230>
 		String_t** L_1 = ___1_androidClassName;
 		*(((RuntimeObject**)L_1)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_1), (void*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:251>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 85935
+// Method Definition Index: 86037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeShare_GetURLWithScheme_mFB311627815D47656BEB6DBC2C131D8E64668CD4 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1259,8 +1290,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeShare_GetURLWithScheme_mFB311
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA493FF06F94D0907E2F1797D03C4EB68CE5751F2);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:259>
 		String_t* L_0 = __this->___url;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -1293,7 +1324,7 @@ IL_0030:
 		return L_6;
 	}
 }
-// Method Definition Index: 85936
+// Method Definition Index: 86038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeShare_CombineURLWithText_mBD3218FD4796ACD1E82A56023ACFD1D50E0B3E6D (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1302,8 +1333,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeShare_CombineURLWithText_mBD3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:264>
 		String_t* L_0 = __this->___url;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -1327,12 +1358,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* NativeShare_CombineURLWithText_mBD3
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:265>
 		String_t* L_5 = __this->___text;
 		return L_5;
 	}
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:266>
 		String_t* L_6 = __this->___text;
 		NullCheck(L_6);
 		int32_t L_7;
@@ -1343,6 +1376,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:267>
 		String_t* L_8;
 		L_8 = NativeShare_GetURLWithScheme_mFB311627815D47656BEB6DBC2C131D8E64668CD4(__this, NULL);
 		return L_8;
@@ -1350,6 +1384,7 @@ IL_0029:
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:269>
 		String_t* L_9 = __this->___text;
 		String_t* L_10;
 		L_10 = NativeShare_GetURLWithScheme_mFB311627815D47656BEB6DBC2C131D8E64668CD4(__this, NULL);
@@ -1358,16 +1393,16 @@ IL_003d:
 		return L_11;
 	}
 }
-// Method Definition Index: 85937
+// Method Definition Index: 86039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* NativeShare_GetTextureBytes_m5E2AE3535B50014A6BC5C326F6202FC7E2BEFB9C (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, bool ___1_isJpeg, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* G_B3_0 = NULL;
 	try
 	{
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:276>
 			bool L_0 = ___1_isJpeg;
 			if (L_0)
 			{
@@ -1414,6 +1449,8 @@ IL_0013_1:
 CATCH_0016:
 	{
 		UnityException_tA1EC1E95ADE689CF6EB7FAFF77C160AE1F559067* L_5 = ((UnityException_tA1EC1E95ADE689CF6EB7FAFF77C160AE1F559067*)IL2CPP_GET_ACTIVE_EXCEPTION(UnityException_tA1EC1E95ADE689CF6EB7FAFF77C160AE1F559067*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:278>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:280>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_6 = ___0_texture;
 		bool L_7 = ___1_isJpeg;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8;
@@ -1426,6 +1463,8 @@ CATCH_0016:
 CATCH_0022:
 	{
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_9 = ((ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)IL2CPP_GET_ACTIVE_EXCEPTION(ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:282>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:284>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_10 = ___0_texture;
 		bool L_11 = ___1_isJpeg;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12;
@@ -1437,11 +1476,12 @@ CATCH_0022:
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:290>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_0;
 		return L_13;
 	}
 }
-// Method Definition Index: 85938
+// Method Definition Index: 86040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* NativeShare_GetTextureBytesFromCopy_m20CFC5B48E34BBC8518FD78B6D69216E7D494DA5 (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, bool ___1_isJpeg, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1454,7 +1494,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 	}
 	CHECKED_LOCAL(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_StaticInit);
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_0 = NULL;
 	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* V_1 = NULL;
 	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* V_2 = NULL;
@@ -1469,7 +1508,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 	int32_t G_B4_2 = 0;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* G_B11_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:294>
 		V_0 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:295>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_texture;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -1481,6 +1522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_4;
 		L_4 = RenderTexture_GetTemporary_m82379FD4C767A36F0677CAF4E68319EAE16ADF7F(L_1, L_3, NULL);
 		V_1 = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:296>
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_5;
 		L_5 = RenderTexture_get_active_mA4434B3E79DEF2C01CAE0A53061598B16443C9E7(NULL);
 		V_2 = L_5;
@@ -1491,10 +1533,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 
 FINALLY_007c:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:312>
 				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_6 = V_2;
 				RenderTexture_set_active_m5EE8E2327EF9B306C1425014CC34C41A8384E7AB(L_6, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:313>
 				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_7 = V_1;
 				RenderTexture_ReleaseTemporary_mEEF2C1990196FF06FDD0DC190928AD3A023EBDD2(L_7, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:314>
 				return;
 			}
 		});
@@ -1503,12 +1548,15 @@ FINALLY_007c:
 			try
 			{
 				{
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:299>
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_8 = ___0_texture;
 					RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_9 = V_1;
 					CHECKED_LOCAL_INIT(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_StaticInit,(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 					Graphics_Blit_m8D99E16B74C7D3C8F79F4F142C59DB6B38114504(L_8, L_9, NULL);
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:300>
 					RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_10 = V_1;
 					RenderTexture_set_active_m5EE8E2327EF9B306C1425014CC34C41A8384E7AB(L_10, NULL);
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:301>
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_11 = ___0_texture;
 					NullCheck(L_11);
 					int32_t L_12;
@@ -1546,6 +1594,7 @@ IL_003a_2:
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_16 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)il2cpp_codegen_object_new(Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4_il2cpp_TypeInfo_var);
 					Texture2D__ctor_mECF60A9EC0638EC353C02C8E99B6B465D23BE917(L_16, G_B4_2, G_B4_1, G_B4_0, (bool)0, NULL);
 					V_0 = L_16;
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:302>
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_17 = V_0;
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_18 = ___0_texture;
 					NullCheck(L_18);
@@ -1562,9 +1611,11 @@ IL_003a_2:
 					Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline((&L_24), (0.0f), (0.0f), L_20, L_23, NULL);
 					NullCheck(L_17);
 					Texture2D_ReadPixels_m7483DB211233F02E46418E9A6077487925F0024C(L_17, L_24, 0, 0, (bool)0, NULL);
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:303>
 					Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_25 = V_0;
 					NullCheck(L_25);
 					Texture2D_Apply_m36EE27E6F1BF7FB8C70A1D749DC4EE249810AA3A(L_25, (bool)0, (bool)0, NULL);
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:304>
 					goto IL_0089;
 				}
 			}
@@ -1581,9 +1632,12 @@ IL_003a_2:
 CATCH_0071_1:
 			{
 				Exception_t* L_26 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:305>
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:307>
 				Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_27 = V_0;
 				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 				Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705(L_27, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:308>
 				V_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00ac;
@@ -1608,9 +1662,11 @@ IL_0089:
 
 FINALLY_00a5:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:326>
 				Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_28 = V_0;
 				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				Object_DestroyImmediate_m6336EBC83591A5DB64EC70C92132824C6E258705(L_28, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:327>
 				return;
 			}
 		});
@@ -1619,6 +1675,7 @@ FINALLY_00a5:
 			try
 			{
 				{
+					//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:318>
 					bool L_29 = ___1_isJpeg;
 					if (L_29)
 					{
@@ -1660,6 +1717,8 @@ IL_009d_2:
 CATCH_00a0_1:
 			{
 				Exception_t* L_34 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:320>
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:322>
 				V_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00ac;
@@ -1677,11 +1736,12 @@ CATCH_00a0_1:
 
 IL_00ac:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:328>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = V_3;
 		return L_35;
 	}
 }
-// Method Definition Index: 85939
+// Method Definition Index: 86041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare__ctor_m7808C679AB06B9BE0BFF3FA5FF0F7FD06C51BE6E (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1691,24 +1751,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeShare__ctor_m7808C679AB06B9BE0BFF3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:51>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		__this->___subject = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___subject), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:52>
 		String_t* L_1 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		__this->___text = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___text), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:53>
 		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		__this->___title = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___title), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:54>
 		String_t* L_3 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		__this->___url = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___url), (void*)L_3);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:61>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		List_1__ctor_m1A062F45FE926079CE2D4FD38A3BF15F7AEB89AF(L_4, 0, List_1__ctor_m1A062F45FE926079CE2D4FD38A3BF15F7AEB89AF_RuntimeMethod_var);
 		__this->___files = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___files), (void*)L_4);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/NativeShare.cs:62>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		List_1__ctor_m1A062F45FE926079CE2D4FD38A3BF15F7AEB89AF(L_5, 0, List_1__ctor_m1A062F45FE926079CE2D4FD38A3BF15F7AEB89AF_RuntimeMethod_var);
 		__this->___mimes = L_5;
@@ -1762,7 +1827,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_ShareResultCallback_t9BEF49D9F4FF6C
 	____1_shareTarget_marshaled = NULL;
 
 }
-// Method Definition Index: 85940
+// Method Definition Index: 86042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShareResultCallback__ctor_m916C36D840FC04394DB3549444BFA1E4C79F8AD4 (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1797,14 +1862,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShareResultCallback__ctor_m916C36D840FC0
 	}
 	__this->___extra_arg = (intptr_t)ShareResultCallback_Invoke_mD1BF5CCE67D2D8A0C4930E3344896606BF4E9F6A_Multicast;
 }
-// Method Definition Index: 85941
+// Method Definition Index: 86043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShareResultCallback_Invoke_mD1BF5CCE67D2D8A0C4930E3344896606BF4E9F6A (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* __this, int32_t ___0_result, String_t* ___1_shareTarget, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_result, ___1_shareTarget, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 85942
+// Method Definition Index: 86044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ShareResultCallback_BeginInvoke_m0B2F88E15A556434DF44FE85B2FD5B41280C8809 (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* __this, int32_t ___0_result, String_t* ___1_shareTarget, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1819,7 +1884,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ShareResultCallback_BeginInvok
 	__d_args[1] = ___1_shareTarget;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 85943
+// Method Definition Index: 86045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShareResultCallback_EndInvoke_m71774DE46FB1BA955B2A07A024B787E90FEB02B4 (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1833,7 +1898,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShareResultCallback_EndInvoke_m71774DE46
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 85944
+// Method Definition Index: 86046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_Initialize_m3FA021ED002961E3B26B716515B5A77CF9B8BA06 (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1847,8 +1912,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_Initialize_m3FA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:13>
 		NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* L_0 = ((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -1859,6 +1924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_Initialize_m3FA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:15>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_2, _stringLiteral8302A0571E7DCC9204775D1D077FC0075A94BCAF, NULL);
 		NullCheck(L_2);
@@ -1866,6 +1932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_Initialize_m3FA
 		L_3 = GameObject_AddComponent_TisNSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_mBA3A6C295C2F09CF7215BFB664EA31C071266E99(L_2, GameObject_AddComponent_TisNSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_mBA3A6C295C2F09CF7215BFB664EA31C071266E99_RuntimeMethod_var);
 		((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance), (void*)L_3);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:16>
 		NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* L_4 = ((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_4);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
@@ -1877,6 +1944,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_Initialize_m3FA
 
 IL_0032:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:18>
 		NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* L_6 = ((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_6);
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_7 = L_6->___callback;
@@ -1886,6 +1954,7 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:19>
 		NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* L_8 = ((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_8);
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_9 = L_8->___callback;
@@ -1895,27 +1964,31 @@ IL_0032:
 
 IL_004f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:21>
 		NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* L_10 = ((NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_StaticFields*)il2cpp_codegen_static_fields_for(NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93_il2cpp_TypeInfo_var))->___instance;
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_11 = ___0_callback;
 		NullCheck(L_10);
 		L_10->___callback = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&L_10->___callback), (void*)L_11);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 85945
+// Method Definition Index: 86047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_OnShareCompleted_m2F94527C2800D06A8CF9D73E6FFD0150689481BD (NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* V_0 = NULL;
 	int32_t V_1 = 0;
 	String_t* V_2 = NULL;
 	String_t* G_B6_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:27>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_0 = __this->___callback;
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:28>
 		__this->___callback = (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___callback), (void*)(ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:30>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_1 = V_0;
 		if (!L_1)
 		{
@@ -1923,6 +1996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_OnShareComplete
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:32>
 		String_t* L_2 = ___0_message;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
@@ -1932,6 +2006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_OnShareComplete
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:33>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_4 = V_0;
 		NullCheck(L_4);
 		ShareResultCallback_Invoke_mD1BF5CCE67D2D8A0C4930E3344896606BF4E9F6A_inline(L_4, 0, (String_t*)NULL, NULL);
@@ -1940,11 +2015,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS_OnShareComplete
 
 IL_0022:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:36>
 		String_t* L_5 = ___0_message;
 		NullCheck(L_5);
 		Il2CppChar L_6;
 		L_6 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_5, 0, NULL);
 		V_1 = ((int32_t)il2cpp_codegen_subtract((int32_t)L_6, ((int32_t)48)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:37>
 		String_t* L_7 = ___0_message;
 		NullCheck(L_7);
 		int32_t L_8;
@@ -1971,6 +2048,7 @@ IL_0039:
 IL_0040:
 	{
 		V_2 = G_B6_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:39>
 		ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* L_11 = V_0;
 		int32_t L_12 = V_1;
 		String_t* L_13 = V_2;
@@ -1980,10 +2058,11 @@ IL_0040:
 
 IL_0049:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Plugins/NativeShare/iOS/NSShareResultCallbackiOS.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 85946
+// Method Definition Index: 86048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NSShareResultCallbackiOS__ctor_m5BA05DBF1AFDBB02C258043E254A723988B36250 (NSShareResultCallbackiOS_tFE57F585C7F749D90CB7847C17DF73C6463B6F93* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2004,30 +2083,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 47062
+// Method Definition Index: 47105
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:34>
 		float L_0 = ___0_x;
 		__this->___m_XMin = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:35>
 		float L_1 = ___1_y;
 		__this->___m_YMin = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:36>
 		float L_2 = ___2_width;
 		__this->___m_Width = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:37>
 		float L_3 = ___3_height;
 		__this->___m_Height = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 85941
+// Method Definition Index: 86043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ShareResultCallback_Invoke_mD1BF5CCE67D2D8A0C4930E3344896606BF4E9F6A_inline (ShareResultCallback_t9BEF49D9F4FF6C26758394EA70E84DD6339733C5* __this, int32_t ___0_result, String_t* ___1_shareTarget, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_result, ___1_shareTarget, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11284
+// Method Definition Index: 11285
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2058,7 +2141,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11276
+// Method Definition Index: 11277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2098,7 +2181,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11265
+// Method Definition Index: 11266
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

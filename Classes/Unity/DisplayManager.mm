@@ -256,10 +256,46 @@ static DisplayManager* _DisplayManager = nil;
 
 
 #if !PLATFORM_VISIONOS
+
+#if PLATFORM_IOS && UNITY_HAS_IOSSDK_27_0
+@interface DisplayManager (UnityExternalDisplayScene)
+- (void)externalDisplaySceneDidConnect:(UIWindowScene*)scene;
+- (void)externalDisplaySceneDidDisconnect:(UIWindowScene*)scene;
+@end
+
+// Scene delegate for accessory scenes. Deliberately not UnityScene as that one would init unity
+// against the external display scene.
+API_AVAILABLE(ios(27.0))
+@interface UnityExternalDisplaySceneDelegate : UIResponder<UIWindowSceneDelegate>
+@end
+
+@implementation UnityExternalDisplaySceneDelegate
+- (void)scene:(UIScene*)scene willConnectToSession:(UISceneSession*)session options:(UISceneConnectionOptions*)connectionOptions
+{
+    if ([scene isKindOfClass: [UIWindowScene class]])
+        [[DisplayManager Instance] externalDisplaySceneDidConnect: (UIWindowScene*)scene];
+}
+
+- (void)sceneDidDisconnect:(UIScene*)scene
+{
+    if ([scene isKindOfClass: [UIWindowScene class]])
+        [[DisplayManager Instance] externalDisplaySceneDidDisconnect: (UIWindowScene*)scene];
+}
+
+@end
+#endif
+
 @implementation DisplayManager
 {
     NSMapTable*         _displayConnection;
     DisplayConnection*  _mainDisplay;
+#if PLATFORM_IOS && UNITY_HAS_IOSSDK_27_0
+    // UISceneAccessoryRegistration. An ivar can't have an iOS 27 only type.
+    id                  _externalDisplayAccessoryRegistration;
+    __weak UIViewController* _externalDisplayAccessoryHost;
+    // scene -> screen, so disconnect need not trust scene.screen (may already be torn down)
+    NSMapTable*         _screenForExternalDisplayScene;
+#endif
 }
 
 @synthesize mainDisplay     = _mainDisplay;
@@ -272,6 +308,84 @@ static DisplayManager* _DisplayManager = nil;
     if([_displayConnection objectForKey:screen] == nil)
         [_displayConnection setObject: [[DisplayConnection alloc] init: screen] forKey: screen];
 }
+
+- (void)unregisterScreen:(UIScreen*)screen
+{
+    if (screen == nil)
+        return;
+
+    DisplayConnection* conn = (DisplayConnection*)self[screen];
+    // tearing down the main display here would kill rendering
+    if (conn == nil || conn == _mainDisplay)
+        return;
+
+    UnityDeactivateDisplaySwapchain((__bridge void*)screen);
+
+    [conn destroySurface];
+    conn = nil;
+
+    [_displayConnection removeObjectForKey: screen];
+    [self updateDisplayListCacheInUnity];
+}
+
+#if PLATFORM_IOS && UNITY_HAS_IOSSDK_27_0
+- (void)externalDisplaySceneDidConnect:(UIWindowScene*)scene
+{
+    UIScreen* screen = scene.screen;
+    // main screen comes from the application scene, registering it again would duplicate it
+    if (screen == nil || screen == [UIScreen mainScreen])
+        return;
+
+    if (_screenForExternalDisplayScene == nil)
+    {
+        _screenForExternalDisplayScene = [NSMapTable mapTableWithKeyOptions: NSPointerFunctionsWeakMemory | NSPointerFunctionsObjectPointerPersonality
+                                                             valueOptions: NSPointerFunctionsWeakMemory | NSPointerFunctionsObjectPointerPersonality];
+    }
+    [_screenForExternalDisplayScene setObject: screen forKey: scene];
+
+    [self registerScreen: screen];
+    [self updateDisplayListCacheInUnity];
+}
+
+- (void)externalDisplaySceneDidDisconnect:(UIWindowScene*)scene
+{
+    UIScreen* screen = [_screenForExternalDisplayScene objectForKey: scene];
+    [_screenForExternalDisplayScene removeObjectForKey: scene];
+
+    [self unregisterScreen: screen != nil ? screen : scene.screen];
+}
+
+- (void)registerExternalDisplaySceneAccessoryForViewController:(UIViewController*)viewController
+{
+    if (@available(iOS 27.0, *))
+    {
+        // bound to the view controller it was registered against, so a replaced one needs a fresh one
+        if (_externalDisplayAccessoryRegistration != nil)
+        {
+            [_externalDisplayAccessoryHost unregisterSceneAccessory: _externalDisplayAccessoryRegistration];
+            _externalDisplayAccessoryRegistration = nil;
+            _externalDisplayAccessoryHost = nil;
+        }
+
+        if (viewController == nil)
+            return;
+
+        UISceneConfiguration* config = [[UISceneConfiguration alloc] initWithName: @"UnityExternalDisplayConfiguration"];
+        config.delegateClass = [UnityExternalDisplaySceneDelegate class];
+
+        UISceneAccessoryRegistration* registration =
+            [viewController registerSceneAccessory: [UISceneAccessory externalNonInteractiveSceneAccessoryWithConfiguration: config]];
+        registration.enabled = YES;
+
+        _externalDisplayAccessoryRegistration = registration;
+        _externalDisplayAccessoryHost = viewController;
+    }
+}
+#elif PLATFORM_IOS
+- (void)registerExternalDisplaySceneAccessoryForViewController:(UIViewController*)viewController
+{
+}
+#endif
 
 - (id)init
 {
@@ -288,6 +402,16 @@ static DisplayManager* _DisplayManager = nil;
 
 - (void)prepareForFirstScene
 {
+#if PLATFORM_IOS && UNITY_HAS_IOSSDK_27_0
+    // On iOS 27+ displays come only from accessory scenes. Registering from the deprecated UIScreen
+    // path as well would hand unity a display before its scene exists, and its window never attaches.
+    if (@available(iOS 27.0, *))
+    {
+        [self updateDisplayListCacheInUnity];
+        return;
+    }
+#endif
+
     [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(screenDidConnect:) name: UIScreenDidConnectNotification object: nil];
     [[NSNotificationCenter defaultCenter] addObserver: self selector: @selector(screenDidDisconnect:) name: UIScreenDidDisconnectNotification object: nil];
 
@@ -373,16 +497,7 @@ static DisplayManager* _DisplayManager = nil;
 
 - (void)screenDidDisconnect:(NSNotification*)notification
 {
-    UIScreen*           screen  = (UIScreen*)[notification object];
-    DisplayConnection*  conn    = (DisplayConnection*)self[screen];
-
-    UnityDeactivateDisplaySwapchain((__bridge void*)screen);
-
-    [conn destroySurface];
-    conn = nil;
-
-    [_displayConnection removeObjectForKey: screen];
-    [self updateDisplayListCacheInUnity];
+    [self unregisterScreen: (UIScreen*)[notification object]];
 }
 
 + (void)Initialize

@@ -111,6 +111,9 @@ typedef enum DeviceGeneration
     deviceiPhone17Pro        = 90,
     deviceiPhone17ProMax     = 91,
     deviceiPhone17e          = 92,
+    deviceiPhone18Pro        = 93,
+    deviceiPhone18ProMax     = 94,
+    deviceiPhoneDuo          = 95,
 
     // tvOSDevice.cs
     deviceAppleTV1Gen       = 1001,
@@ -305,7 +308,7 @@ int UnityGetTargetFPS(void);
 void UnitySetTargetFPS(int targetFPS);
 bool UnityShouldUseMetalDisplayLink(void);
 
-#if defined(__OBJC__) && !PLATFORM_VISIONOS
+#if defined(__OBJC__) && (PLATFORM_IOS || PLATFORM_TVOS)
 float UnityCalculateScalingFactorFromTargetDPI(UIScreen* screen);
 bool  UnityResolutionScalingFixedDPIFactorChanged(void);
 #endif

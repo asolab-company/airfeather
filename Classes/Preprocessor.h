@@ -104,6 +104,11 @@
 #else
     #define UNITY_HAS_IOSSDK_26_0  0
 #endif
+#if defined(__IPHONE_27_0)
+    #define UNITY_HAS_IOSSDK_27_0  1
+#else
+    #define UNITY_HAS_IOSSDK_27_0  0
+#endif
 
 #define UNITY_HAS_TVOSSDK_10_0 1
 #define UNITY_HAS_TVOSSDK_10_2 1
@@ -122,11 +127,36 @@
 #else
     #define UNITY_HAS_TVOSSDK_17_0 0
 #endif
+#if defined(__TVOS_18_0)
+    #define UNITY_HAS_TVOSSDK_18_0 1
+#else
+    #define UNITY_HAS_TVOSSDK_18_0 0
+#endif
+#if defined(__TVOS_26_0)
+    #define UNITY_HAS_TVOSSDK_26_0 1
+#else
+    #define UNITY_HAS_TVOSSDK_26_0 0
+#endif
+#if defined(__TVOS_27_0)
+    #define UNITY_HAS_TVOSSDK_27_0 1
+#else
+    #define UNITY_HAS_TVOSSDK_27_0 0
+#endif
 
 #if defined(__VISIONOS_2_0)
     #define UNITY_HAS_VISIONOSSDK_2_0 1
 #else
     #define UNITY_HAS_VISIONOSSDK_2_0 0
+#endif
+#if defined(__VISIONOS_26_0)
+    #define UNITY_HAS_VISIONOSSDK_26_0 1
+#else
+    #define UNITY_HAS_VISIONOSSDK_26_0 0
+#endif
+#if defined(__VISIONOS_27_0)
+    #define UNITY_HAS_VISIONOSSDK_27_0 1
+#else
+    #define UNITY_HAS_VISIONOSSDK_27_0 0
 #endif
 
 //------------------------------------------------------------------------------

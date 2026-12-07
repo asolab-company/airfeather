@@ -2807,6 +2807,7 @@ struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic
 	int32_t ___m_FillOrigin;
 	float ___m_AlphaHitTestMinimumThreshold;
 	bool ___m_Tracked;
+	bool ___m_TooManyTilesErrorLogged;
 	bool ___m_UseSpriteMesh;
 	float ___m_PixelsPerUnitMultiplier;
 	float ___m_CachedReferencePixelsPerUnit;
@@ -3864,7 +3865,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA83
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81484
+// Method Definition Index: 81581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Awake_mE1A7C82E838982A42284A53FF26081243AAEC45F (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3877,7 +3878,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Awake_mE1A7C82E838982A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_0 = NULL;
 	int32_t V_1 = 0;
 	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_2;
@@ -3887,6 +3887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Awake_mE1A7C82E838982A
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_5 = NULL;
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_6 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:38>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -3902,11 +3903,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Awake_mE1A7C82E838982A
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:38>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:40>
 		NullCheck(L_6);
 		CameraU5BU5D_t1506EBA524A07AD1066D6DD4D7DFC6721F1AC26B* L_7;
 		L_7 = GameObject_GetComponentsInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mDB567070B532F76D55A250B4C436DC209041DED1(L_6, (bool)1, GameObject_GetComponentsInChildren_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_mDB567070B532F76D55A250B4C436DC209041DED1_RuntimeMethod_var);
@@ -3917,14 +3920,17 @@ IL_0018:
 
 IL_0027:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:40>
 		CameraU5BU5D_t1506EBA524A07AD1066D6DD4D7DFC6721F1AC26B* L_8 = V_3;
 		int32_t L_9 = V_4;
 		NullCheck(L_8);
 		int32_t L_10 = L_9;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:42>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_12 = L_11;
 		NullCheck(L_12);
 		Camera_set_clearFlags_m66541D9CC43CBAA5FE7364A50D43CA5569FD4D93(L_12, 2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:43>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13;
 		L_13 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
 		NullCheck(L_12);
@@ -3935,6 +3941,7 @@ IL_0027:
 
 IL_0042:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:40>
 		int32_t L_15 = V_4;
 		CameraU5BU5D_t1506EBA524A07AD1066D6DD4D7DFC6721F1AC26B* L_16 = V_3;
 		NullCheck(L_16);
@@ -3951,6 +3958,7 @@ IL_0042:
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:38>
 		int32_t L_19 = V_1;
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_20 = V_0;
 		NullCheck(L_20);
@@ -3961,6 +3969,7 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:47>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = __this->___loadingCanvas;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_23;
@@ -3971,6 +3980,7 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:49>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24 = __this->___loadingCanvas;
 		NullCheck(L_24);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25;
@@ -3979,6 +3989,7 @@ IL_004d:
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
 		L_26 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_25, _stringLiteral5230F5FD1E0998B73530AA850D3A5872D61228EC, NULL);
 		V_5 = L_26;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:50>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27 = V_5;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_28;
@@ -3999,9 +4010,11 @@ IL_004d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:52>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_31 = V_6;
 		NullCheck(L_31);
 		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_31, (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:53>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_32 = V_6;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_33;
 		L_33 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
@@ -4011,43 +4024,55 @@ IL_004d:
 
 IL_00a1:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:56>
 		return;
 	}
 }
-// Method Definition Index: 81485
+// Method Definition Index: 81582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_EnableWebOrientation_m0FFCAAE537B54AEBDC39063E25E672142F5A81DE (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:60>
 		int32_t L_0;
 		L_0 = Screen_get_orientation_mA6B22A441187D50831B2B18CA48A8F64BD1BD89E(NULL);
 		__this->___previousOrientation = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:61>
 		bool L_1;
 		L_1 = Screen_get_autorotateToPortrait_m2B06F698FE88818A94F10E4398E0F2A9E5A4E30D(NULL);
 		__this->___previousPortrait = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:62>
 		bool L_2;
 		L_2 = Screen_get_autorotateToPortraitUpsideDown_m2CCB06FD6E3E39BF46F966AAF8E3F1B79461C286(NULL);
 		__this->___previousPortraitUpsideDown = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:63>
 		bool L_3;
 		L_3 = Screen_get_autorotateToLandscapeLeft_m367356230548141540C472295A159C6DF49E4806(NULL);
 		__this->___previousLandscapeLeft = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:64>
 		bool L_4;
 		L_4 = Screen_get_autorotateToLandscapeRight_mE80288BCA1B823796E2142B005F98EC0EAB769F4(NULL);
 		__this->___previousLandscapeRight = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:65>
 		__this->___orientationOverridden = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:66>
 		Screen_set_autorotateToPortrait_m42E3A0FB93AB61609F9A1E774B028A90C5791634((bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:67>
 		Screen_set_autorotateToPortraitUpsideDown_m322363C3E0347AF6C62240BD814C8719CF54AF12((bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:68>
 		Screen_set_autorotateToLandscapeLeft_mEBF1EEDF3BCD85A85FEF5B59ECEE40D6A73983D0((bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:69>
 		Screen_set_autorotateToLandscapeRight_m259F67F2F38E5E28A7A5ABBEA5CFE9650DD7B184((bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:70>
 		Screen_set_orientation_mFCC880DDE7D3916DD8DA84E546F4743EEE773C4D(5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 81486
+// Method Definition Index: 81583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_RestoreGameOrientation_m57C0096DD5146D71704F27DF8ABC3BA1381A5DBB (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:75>
 		bool L_0 = __this->___orientationOverridden;
 		if (L_0)
 		{
@@ -4055,26 +4080,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_RestoreGameOrientation
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:76>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:77>
 		__this->___orientationOverridden = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:78>
 		bool L_1 = __this->___previousPortrait;
 		Screen_set_autorotateToPortrait_m42E3A0FB93AB61609F9A1E774B028A90C5791634(L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:79>
 		bool L_2 = __this->___previousPortraitUpsideDown;
 		Screen_set_autorotateToPortraitUpsideDown_m322363C3E0347AF6C62240BD814C8719CF54AF12(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:80>
 		bool L_3 = __this->___previousLandscapeLeft;
 		Screen_set_autorotateToLandscapeLeft_mEBF1EEDF3BCD85A85FEF5B59ECEE40D6A73983D0(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:81>
 		bool L_4 = __this->___previousLandscapeRight;
 		Screen_set_autorotateToLandscapeRight_m259F67F2F38E5E28A7A5ABBEA5CFE9650DD7B184(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:82>
 		int32_t L_5 = __this->___previousOrientation;
 		Screen_set_orientation_mFCC880DDE7D3916DD8DA84E546F4743EEE773C4D(L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 81487
+// Method Definition Index: 81584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Start_m31E05229461C28F326BC183CF9C360E2F044E17E (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4102,7 +4135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Start_m31E05229461C28F
 		return;
 	}
 }
-// Method Definition Index: 81488
+// Method Definition Index: 81585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ObserveLateFetch_m99AAAC9E6BBA14D500A31C42F3E2DB9D89B9C80E (Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* ___0_fetch, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4131,7 +4164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ObserveLateFetch_m99AA
 		return;
 	}
 }
-// Method Definition Index: 81489
+// Method Definition Index: 81586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* AirFeatherStartup_FetchUrlAsync_m3BDD48656451E72CDA5AED8C8CC53231F979A625 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4168,7 +4201,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A
 		return L_3;
 	}
 }
-// Method Definition Index: 81490
+// Method Definition Index: 81587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ShowWebView_m913DBF45C74E9934BBA1886C4A7FCB9065E05D20 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4189,18 +4222,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ShowWebView_m913DBF45C
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit);
-	//<source_info:<no-source>:1>
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
 	UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:192>
 		UniWebViewLogger_tCC52C6CFEB27096E20A64A468F0522A8946E0F9B* L_0;
 		L_0 = UniWebViewLogger_get_Instance_m82389D732BA7476F9BFD7B495B2A8D900B685827(NULL);
 		NullCheck(L_0);
 		UniWebViewLogger_set_LogLevel_m263685CB89CE311475E708B4FF5B551ECE529BDE(L_0, ((int32_t)99), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:193>
 		AirFeatherStartup_EnableWebOrientation_m0FFCAAE537B54AEBDC39063E25E672142F5A81DE(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:194>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_1, _stringLiteralC1991C667307C922F053E33A69D3215FDB1CD077, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:195>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = V_0;
 		NullCheck(L_2);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
@@ -4209,59 +4245,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ShowWebView_m913DBF45C
 		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_3);
 		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_3, L_4, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:196>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = V_0;
 		NullCheck(L_5);
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_6;
 		L_6 = GameObject_AddComponent_TisUniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_m460C96E992DFF98F51BA5A9C0D5C00065F5FB6B7(L_5, GameObject_AddComponent_TisUniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_m460C96E992DFF98F51BA5A9C0D5C00065F5FB6B7_RuntimeMethod_var);
 		__this->___webView = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___webView), (void*)L_6);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:197>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_7 = __this->___webView;
 		NullCheck(L_7);
 		UniWebView_SetBackButtonEnabled_m54B61F8106B54F85EA5D6AC80CE0E0F7FB6EED22_inline(L_7, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:198>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_8 = __this->___webView;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_9;
 		L_9 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
 		NullCheck(L_8);
 		UniWebView_set_BackgroundColor_mA2711BF40DDCCBD9E8B9E6101BC8560542FD1ACC(L_8, L_9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:199>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_10 = __this->___webView;
 		NullCheck(L_10);
 		UniWebView_SetOpenLinksInExternalBrowser_m139FD6347BF86FBEBEE62506B79F0819AA9CEAE5(L_10, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:200>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_11 = __this->___webView;
 		NullCheck(L_11);
 		UniWebView_SetSupportMultipleWindows_mC42F557779337AA0B03DC5D450DC39568A508E85(L_11, (bool)1, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:201>
 		CHECKED_LOCAL_INIT(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit,(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UniWebView_SetAllowJavaScriptOpenWindow_m95065BF4C458716C050EF43FF8BEC9C346FE7F6A((bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:202>
 		AirFeatherStartup_UpdateSafeArea_mDE9F2D3D2316A22A9FE28C5BD828EE7CE99DAA69(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:203>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_12 = __this->___webView;
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_13 = __this->___webViewArea;
 		NullCheck(L_12);
 		UniWebView_set_ReferenceRectTransform_m45F10A27F1BEC3CD38156B83AECD9609C539216C(L_12, L_13, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:204>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_14 = __this->___webView;
 		PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC* L_15 = (PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC*)il2cpp_codegen_object_new(PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC_il2cpp_TypeInfo_var);
 		PageFinishedDelegate__ctor_m601B981286793D02738129D1B444A2D415BE1DB4(L_15, __this, (intptr_t)((void*)AirFeatherStartup_OnPageFinished_m337966DEE1377EF6F39159B735DEFD7F97FC0F77_RuntimeMethod_var), NULL);
 		NullCheck(L_14);
 		UniWebView_add_OnPageFinished_m3C02848F31206CB701D15EEABFAB062D742A8B18(L_14, L_15, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:205>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_16 = __this->___webView;
 		LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3* L_17 = (LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3*)il2cpp_codegen_object_new(LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3_il2cpp_TypeInfo_var);
 		LoadingErrorReceivedDelegate__ctor_mC176AC17E01554FC5A615B2E0AC7F7A14DB00A0F(L_17, __this, (intptr_t)((void*)AirFeatherStartup_OnLoadingError_mABF677A0FB51FF7E9E1A71F6BE5DB0B54E88626F_RuntimeMethod_var), NULL);
 		NullCheck(L_16);
 		UniWebView_add_OnLoadingErrorReceived_m7680C6FD4AF468E8BE729683B2A1F7F21D469870(L_16, L_17, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:206>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_18 = __this->___webView;
 		ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667* L_19 = (ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667*)il2cpp_codegen_object_new(ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667_il2cpp_TypeInfo_var);
 		ShouldCloseDelegate__ctor_m3945881B49BA14E22CC2205660E6E603AF621384(L_19, __this, (intptr_t)((void*)AirFeatherStartup_OnShouldClose_mA6C5867D70A44EE6D47789D83D45741D30EDEBD3_RuntimeMethod_var), NULL);
 		NullCheck(L_18);
 		UniWebView_add_OnShouldClose_m969F574D5827CFF603F51F568A35F274D4CFC642(L_18, L_19, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:207>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_20 = __this->___webView;
 		OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0* L_21 = (OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0*)il2cpp_codegen_object_new(OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0_il2cpp_TypeInfo_var);
 		OnWebContentProcessTerminatedDelegate__ctor_mA27D173B831A28688F196ECA10F12D6E81B5B939(L_21, __this, (intptr_t)((void*)AirFeatherStartup_OnWebContentProcessTerminated_m36BB93A99BEE790C0E6409714DC1C7FE5A9A6F4B_RuntimeMethod_var), NULL);
 		NullCheck(L_20);
 		UniWebView_add_OnWebContentProcessTerminated_mECC73ACBD6D455B5E16A1E31C4B751197244AD07(L_20, L_21, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:208>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_22;
 		L_22 = UniWebViewEmbeddedToolbarConfig_get_Default_m859775FBD057698EE4F2F928F1111FF8B6F60F3F(NULL);
 		V_1 = L_22;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:209>
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_23 = V_1;
 		NullCheck(L_23);
 		L_23->___Visible = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:210>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_24 = __this->___webView;
 		NullCheck(L_24);
 		UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* L_25;
@@ -4269,6 +4320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ShowWebView_m913DBF45C
 		UniWebViewEmbeddedToolbarConfig_t0310431775AA23C1ADF53CB534F44DEF47EEA183* L_26 = V_1;
 		NullCheck(L_25);
 		UniWebViewEmbeddedToolbar_ApplyConfig_m71BA492252073AD995F1624F6CF4A01D8069F012(L_25, L_26, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:211>
 		float L_27;
 		L_27 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
 		AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_28 = __this->___settings;
@@ -4276,18 +4328,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_ShowWebView_m913DBF45C
 		float L_29;
 		L_29 = AirFeatherWebSettings_get_PageTimeoutSeconds_m5587787F38C3DF52FC549845D05949E1F09469BF(L_28, NULL);
 		__this->___pageDeadline = ((float)il2cpp_codegen_add(L_27, L_29));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:212>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_30 = __this->___webView;
 		String_t* L_31 = ___0_url;
 		NullCheck(L_30);
 		UniWebView_Load_m5BABC3C114E577690E766E892D1A9C1E3BB08E11(L_30, L_31, (bool)0, (String_t*)NULL, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:213>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_32 = __this->___webView;
 		NullCheck(L_32);
 		bool L_33;
 		L_33 = UniWebView_Show_m06F609BE438C518277660BF0D5F6D1DB98185CED(L_32, (bool)0, 0, (0.400000006f), (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:214>
 		return;
 	}
 }
-// Method Definition Index: 81491
+// Method Definition Index: 81588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Update_m98AF074ACBC730CFB12E2E57ECD674DA79FC82AE (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4299,8 +4354,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Update_m98AF074ACBC730
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:218>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -4320,11 +4375,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_Update_m98AF074ACBC730
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:219>
 		return;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:220>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_3 = __this->___lastSafeArea;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_4;
 		L_4 = Screen_get_safeArea_m2ADAD6C36CC5DB40CC2DAD300DD1DF7CA4DF2525(NULL);
@@ -4357,7 +4414,9 @@ IL_0017:
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:222>
 		AirFeatherStartup_UpdateSafeArea_mDE9F2D3D2316A22A9FE28C5BD828EE7CE99DAA69(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:223>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_10 = __this->___webView;
 		NullCheck(L_10);
 		UniWebView_UpdateFrame_mFDF51D4160F6BDC8321A584B95B624C91E1ECA7A(L_10, NULL);
@@ -4365,6 +4424,7 @@ IL_0043:
 
 IL_0054:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:226>
 		bool L_11 = __this->___pageLoaded;
 		if (L_11)
 		{
@@ -4388,15 +4448,17 @@ IL_0054:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:228>
 		__this->___pageWaitReported = (bool)1;
 	}
 
 IL_0078:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 81492
+// Method Definition Index: 81589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_UpdateSafeArea_mDE9F2D3D2316A22A9FE28C5BD828EE7CE99DAA69 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4408,17 +4470,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_UpdateSafeArea_mDE9F2D
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:234>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0;
 		L_0 = Screen_get_safeArea_m2ADAD6C36CC5DB40CC2DAD300DD1DF7CA4DF2525(NULL);
 		__this->___lastSafeArea = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:235>
 		int32_t L_1;
 		L_1 = Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9(NULL);
 		__this->___lastWidth = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:236>
 		int32_t L_2;
 		L_2 = Screen_get_height_m01A3102DE71EE1FBEA51D09D6B0261CF864FE8F9(NULL);
 		__this->___lastHeight = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:237>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_3 = __this->___webViewArea;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -4445,11 +4510,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_UpdateSafeArea_mDE9F2D
 
 IL_0041:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:238>
 		return;
 	}
 
 IL_0042:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:239>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->___webViewArea;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_8 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___lastSafeArea);
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4467,6 +4534,7 @@ IL_0042:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_16), ((float)(L_9/L_11)), ((float)(L_13/L_15)), NULL);
 		NullCheck(L_7);
 		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_7, L_16, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:240>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_17 = __this->___webViewArea;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* L_18 = (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D*)(&__this->___lastSafeArea);
 		float L_19;
@@ -4483,21 +4551,25 @@ IL_0042:
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_26), ((float)(L_19/L_21)), ((float)(L_23/L_25)), NULL);
 		NullCheck(L_17);
 		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_17, L_26, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:241>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27 = __this->___webViewArea;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28;
 		L_28 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_27);
 		RectTransform_set_offsetMin_m07F38B4105C7CA9CC9FBDC9ED0DB008602880AB9(L_27, L_28, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:242>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29 = __this->___webViewArea;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30;
 		L_30 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		NullCheck(L_29);
 		RectTransform_set_offsetMax_m5514D09D86516F2C0E25FA6D11A3A4274D3D002D(L_29, L_30, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:243>
 		Canvas_ForceUpdateCanvases_m6ECDBC5E85ADA3301BB20611753C45769F15EB51(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:244>
 		return;
 	}
 }
-// Method Definition Index: 81493
+// Method Definition Index: 81590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnPageFinished_m337966DEE1377EF6F39159B735DEFD7F97FC0F77 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_view, int32_t ___1_statusCode, String_t* ___2_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4508,9 +4580,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnPageFinished_m337966
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:248>
 		bool L_0 = __this->___openingGame;
 		if (!L_0)
 		{
@@ -4518,12 +4590,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnPageFinished_m337966
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:249>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:250>
 		__this->___pageLoaded = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:251>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___loadingCanvas;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -4534,11 +4609,13 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:253>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___loadingCanvas;
 		NullCheck(L_3);
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_4;
 		L_4 = GameObject_GetComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m47C7F4214DFAAC752E331A1073AD1B7EA78DB3DD(L_3, GameObject_GetComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m47C7F4214DFAAC752E331A1073AD1B7EA78DB3DD_RuntimeMethod_var);
 		V_0 = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:254>
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_5 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -4549,6 +4626,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:255>
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_7 = V_0;
 		NullCheck(L_7);
 		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_7, (0.0f), NULL);
@@ -4556,32 +4634,35 @@ IL_0009:
 
 IL_003e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:257>
 		return;
 	}
 }
-// Method Definition Index: 81494
+// Method Definition Index: 81591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnLoadingError_mABF677A0FB51FF7E9E1A71F6BE5DB0B54E88626F (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_view, int32_t ___1_code, String_t* ___2_message, UniWebViewNativeResultPayload_tCD1244DB06AF9BC62DA0360E3790110012E58B28* ___3_payload, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:261>
 		return;
 	}
 }
-// Method Definition Index: 81495
+// Method Definition Index: 81592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AirFeatherStartup_OnShouldClose_mA6C5867D70A44EE6D47789D83D45741D30EDEBD3 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_view, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:265>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 81496
+// Method Definition Index: 81593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnWebContentProcessTerminated_m36BB93A99BEE790C0E6409714DC1C7FE5A9A6F4B (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* ___0_view, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:270>
 		__this->___pageLoaded = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:271>
 		__this->___pageWaitReported = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:272>
 		float L_0;
 		L_0 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
 		AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_1 = __this->___settings;
@@ -4589,13 +4670,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnWebContentProcessTer
 		float L_2;
 		L_2 = AirFeatherWebSettings_get_PageTimeoutSeconds_m5587787F38C3DF52FC549845D05949E1F09469BF(L_1, NULL);
 		__this->___pageDeadline = ((float)il2cpp_codegen_add(L_0, L_2));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:273>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_3 = ___0_view;
 		NullCheck(L_3);
 		UniWebView_Reload_mDE62B4D83A25F5BD9DCDE5FF3A477B557D9294DF(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:274>
 		return;
 	}
 }
-// Method Definition Index: 81497
+// Method Definition Index: 81594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4610,9 +4693,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OpenGame_mDFA37DB02934
 	CHECKED_LOCAL(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit);
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* G_B8_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:278>
 		bool L_0 = __this->___openingGame;
 		if (L_0)
 		{
@@ -4632,11 +4715,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OpenGame_mDFA37DB02934
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:279>
 		return;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:280>
 		bool L_3 = __this->___webSelected;
 		if (!L_3)
 		{
@@ -4644,14 +4729,19 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:282>
 		return;
 	}
 
 IL_001f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:285>
 		__this->___openingGame = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:286>
 		AirFeatherStartup_CloseWebView_m745A8CCC24266919ED23BA438D1B76411980CE21(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:287>
 		AirFeatherStartup_RestoreGameOrientation_m57C0096DD5146D71704F27DF8ABC3BA1381A5DBB(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:288>
 		AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_4 = __this->___settings;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_5;
@@ -4680,10 +4770,11 @@ IL_0052:
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_8;
 		L_8 = SceneManager_LoadSceneAsync_m84D316B1993A4E69F9E8CDE30531687B701F9300(G_B8_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:289>
 		return;
 	}
 }
-// Method Definition Index: 81498
+// Method Definition Index: 81595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_CloseWebView_m745A8CCC24266919ED23BA438D1B76411980CE21 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4701,8 +4792,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_CloseWebView_m745A8CCC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:293>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_0 = __this->___webView;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -4713,57 +4804,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_CloseWebView_m745A8CCC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:294>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:295>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_2 = __this->___webView;
 		PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC* L_3 = (PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC*)il2cpp_codegen_object_new(PageFinishedDelegate_tA8E38188B50C47DD1D25FFBF593966D879398AAC_il2cpp_TypeInfo_var);
 		PageFinishedDelegate__ctor_m601B981286793D02738129D1B444A2D415BE1DB4(L_3, __this, (intptr_t)((void*)AirFeatherStartup_OnPageFinished_m337966DEE1377EF6F39159B735DEFD7F97FC0F77_RuntimeMethod_var), NULL);
 		NullCheck(L_2);
 		UniWebView_remove_OnPageFinished_m21FE9388FF9E49765E79CB509E16A040F2586B17(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:296>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_4 = __this->___webView;
 		LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3* L_5 = (LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3*)il2cpp_codegen_object_new(LoadingErrorReceivedDelegate_t5908F9203DFB0E065613FCA8ABCC5EF40631C8C3_il2cpp_TypeInfo_var);
 		LoadingErrorReceivedDelegate__ctor_mC176AC17E01554FC5A615B2E0AC7F7A14DB00A0F(L_5, __this, (intptr_t)((void*)AirFeatherStartup_OnLoadingError_mABF677A0FB51FF7E9E1A71F6BE5DB0B54E88626F_RuntimeMethod_var), NULL);
 		NullCheck(L_4);
 		UniWebView_remove_OnLoadingErrorReceived_m06E1EB4ECA6885B8B4027554610B8330D30D24FE(L_4, L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:297>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_6 = __this->___webView;
 		ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667* L_7 = (ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667*)il2cpp_codegen_object_new(ShouldCloseDelegate_tF600E7BEE4D17F788A10A0DF7A9CB7D60115D667_il2cpp_TypeInfo_var);
 		ShouldCloseDelegate__ctor_m3945881B49BA14E22CC2205660E6E603AF621384(L_7, __this, (intptr_t)((void*)AirFeatherStartup_OnShouldClose_mA6C5867D70A44EE6D47789D83D45741D30EDEBD3_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
 		UniWebView_remove_OnShouldClose_m0BC52070447097BCCFB9F6044B2A80C4AAD30EBA(L_6, L_7, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:298>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_8 = __this->___webView;
 		OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0* L_9 = (OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0*)il2cpp_codegen_object_new(OnWebContentProcessTerminatedDelegate_t9EEDB45761A9199576C88618AB9D4D7D930FF6E0_il2cpp_TypeInfo_var);
 		OnWebContentProcessTerminatedDelegate__ctor_mA27D173B831A28688F196ECA10F12D6E81B5B939(L_9, __this, (intptr_t)((void*)AirFeatherStartup_OnWebContentProcessTerminated_m36BB93A99BEE790C0E6409714DC1C7FE5A9A6F4B_RuntimeMethod_var), NULL);
 		NullCheck(L_8);
 		UniWebView_remove_OnWebContentProcessTerminated_mA124C2D5942FD974BC11036F1BA6CC83732FBD08(L_8, L_9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:299>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_10 = __this->___webView;
 		NullCheck(L_10);
 		bool L_11;
 		L_11 = UniWebView_Hide_m072E9348808732F001DD4D8C74D7215DD31D1346(L_10, (bool)0, 0, (0.400000006f), (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:300>
 		UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* L_12 = __this->___webView;
 		NullCheck(L_12);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
 		L_13 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_12, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_13, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:301>
 		__this->___webView = (UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___webView), (void*)(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:302>
 		return;
 	}
 }
-// Method Definition Index: 81499
+// Method Definition Index: 81596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup_OnDestroy_m52B1E604F670177655F40E0DF97EE2C76B908E69 (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:306>
 		AirFeatherStartup_CloseWebView_m745A8CCC24266919ED23BA438D1B76411980CE21(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:307>
 		AirFeatherStartup_RestoreGameOrientation_m57C0096DD5146D71704F27DF8ABC3BA1381A5DBB(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:308>
 		return;
 	}
 }
-// Method Definition Index: 81500
+// Method Definition Index: 81597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup__ctor_mC5B36F6BBFE0FB17613375A7934A8A069D2D50ED (AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4796,7 +4898,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherStartup__ctor_mC5B36F6BBFE0FB1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81501
+// Method Definition Index: 81598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738FC1E767ED49CD4A0EE4A29138CC58B35AFBC (U3CFetchUrlAsyncU3Ed__26_tC5EDFA5D06A352A14C974393078E5C858CC5877F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4818,7 +4920,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738F
 	CHECKED_LOCAL(AsyncTaskMethodBuilder_1_tA28B0962049DC249BEC0054E2394B1962E28E90E_StaticInit);
 	CHECKED_LOCAL(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit);
 	CHECKED_LOCAL(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -4860,9 +4961,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738F
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:173>
 			InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_3 = (InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A*)il2cpp_codegen_object_new(InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A_il2cpp_TypeInfo_var);
 			InitializationOptions__ctor_m2D43EFD29B0A3E387D43FA9395F7D960D667E8F0(L_3, NULL);
 			V_3 = L_3;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:174>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_4 = V_1;
 			NullCheck(L_4);
 			AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_5 = L_4->___settings;
@@ -4877,6 +4980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738F
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:175>
 			InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_8 = V_3;
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_9 = V_1;
 			NullCheck(L_9);
@@ -4890,6 +4994,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738F
 
 IL_004a_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:176>
 			InitializationOptions_t51AA79A729CADA6922543A7A47F1E87A09DBD17A* L_13 = V_3;
 			CHECKED_LOCAL_INIT(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_StaticInit,(UnityServices_t4749F0FB88F542DAC1E287ACFFAB146EF9759317_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_14;
@@ -4930,11 +5035,13 @@ IL_0084_1:
 IL_00a1_1:
 		{
 			TaskAwaiter_GetResult_mC1D712500AE49B4A89C85D6B79D87D1BA9A6B94D((&V_4), NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:177>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_21 = V_1;
 			NullCheck(L_21);
 			CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_22 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_21->___lifetime);
 			CHECKED_LOCAL_INIT(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit,(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			CancellationToken_ThrowIfCancellationRequested_mB9D952DC6E96FB6E0595FC8E88D3133CDA4382C3(L_22, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:178>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_23 = V_1;
 			NullCheck(L_23);
 			bool L_24 = L_23->___openingGame;
@@ -4944,12 +5051,14 @@ IL_00a1_1:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:179>
 			V_2 = (String_t*)NULL;
 			goto IL_01fa;
 		}
 
 IL_00c2_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:180>
 			RuntimeObject* L_25;
 			L_25 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 			NullCheck(L_25);
@@ -4961,6 +5070,7 @@ IL_00c2_1:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:181>
 			RuntimeObject* L_27;
 			L_27 = AuthenticationService_get_Instance_m84EBB538A503492BD441FFB825CF257EE1365BD1(NULL);
 			NullCheck(L_27);
@@ -5006,11 +5116,13 @@ IL_012a_1:
 
 IL_0131_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:182>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_35 = V_1;
 			NullCheck(L_35);
 			CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_36 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_35->___lifetime);
 			CHECKED_LOCAL_INIT(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit,(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			CancellationToken_ThrowIfCancellationRequested_mB9D952DC6E96FB6E0595FC8E88D3133CDA4382C3(L_36, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:183>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_37 = V_1;
 			NullCheck(L_37);
 			bool L_38 = L_37->___openingGame;
@@ -5020,12 +5132,14 @@ IL_0131_1:
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:184>
 			V_2 = (String_t*)NULL;
 			goto IL_01fa;
 		}
 
 IL_014b_1:
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:185>
 			CHECKED_LOCAL_INIT(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_StaticInit,(RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			RemoteConfigService_t73AF8A66A973AC058EAF2F1701B035CDFAEF33DD* L_39;
 			L_39 = RemoteConfigService_get_Instance_m7F25ACE40E2233C338510AB4D89869A87121529E(NULL);
@@ -5073,11 +5187,13 @@ IL_01b7_1:
 		{
 			RuntimeConfig_tD2CB403292C0A5C7A365C2943D4FFB045492DF83* L_49;
 			L_49 = TaskAwaiter_1_GetResult_m85F8C87BFD039CE50E3022635471C64897AC6740((&V_5), NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:186>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_50 = V_1;
 			NullCheck(L_50);
 			CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_51 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_50->___lifetime);
 			CHECKED_LOCAL_INIT(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit,(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			CancellationToken_ThrowIfCancellationRequested_mB9D952DC6E96FB6E0595FC8E88D3133CDA4382C3(L_51, NULL);
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:187>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_52 = V_1;
 			NullCheck(L_52);
 			AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_53 = L_52->___settings;
@@ -5117,6 +5233,7 @@ CATCH_01e1:
 
 IL_01fa:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:188>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncTaskMethodBuilder_1_tA28B0962049DC249BEC0054E2394B1962E28E90E* L_60 = (AsyncTaskMethodBuilder_1_tA28B0962049DC249BEC0054E2394B1962E28E90E*)(&__this->___U3CU3Et__builder);
 		String_t* L_61 = V_2;
@@ -5135,7 +5252,7 @@ IL2CPP_EXTERN_C  void U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738FC1E767ED49CD4A0EE4
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CFetchUrlAsyncU3Ed__26_tC5EDFA5D06A352A14C974393078E5C858CC5877F>(__this);
 	U3CFetchUrlAsyncU3Ed__26_MoveNext_m8738FC1E767ED49CD4A0EE4A29138CC58B35AFBC(_thisAdjusted, method);
 }
-// Method Definition Index: 81502
+// Method Definition Index: 81599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFetchUrlAsyncU3Ed__26_SetStateMachine_m168099340104C160A3D30D8BB3C99E9C2CF79857 (U3CFetchUrlAsyncU3Ed__26_tC5EDFA5D06A352A14C974393078E5C858CC5877F* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5168,7 +5285,7 @@ IL2CPP_EXTERN_C  void U3CFetchUrlAsyncU3Ed__26_SetStateMachine_m168099340104C160
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81503
+// Method Definition Index: 81600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CObserveLateFetchU3Ed__25_MoveNext_m256E5B20E6EDBF496DA8CD9DE713025B3784077F (U3CObserveLateFetchU3Ed__25_tFC564B2801DD97BE3507A4FC65ACDE21691D8FF5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5177,7 +5294,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CObserveLateFetchU3Ed__25_MoveNext_m25
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisTaskAwaiter_1_t254638BB1FAD695D9A9542E098A189D438A000F6_TisU3CObserveLateFetchU3Ed__25_tFC564B2801DD97BE3507A4FC65ACDE21691D8FF5_mF9DC72F6C205AF326A6F4263F8091202C110C1E9_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	TaskAwaiter_1_t254638BB1FAD695D9A9542E098A189D438A000F6 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5202,6 +5318,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CObserveLateFetchU3Ed__25_MoveNext_m25
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:164>
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_3 = __this->___fetch;
 				NullCheck(L_3);
 				TaskAwaiter_1_t254638BB1FAD695D9A9542E098A189D438A000F6 L_4;
@@ -5239,6 +5356,7 @@ IL_005e_2:
 			{
 				String_t* L_10;
 				L_10 = TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9((&V_1), NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:165>
 				goto IL_006b_1;
 			}
 		}
@@ -5255,6 +5373,8 @@ IL_005e_2:
 CATCH_0068_1:
 		{
 			Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:166>
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:168>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 			goto IL_006b_1;
 		}
@@ -5288,6 +5408,7 @@ CATCH_006d:
 
 IL_0084:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:169>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_15 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_15, NULL);
@@ -5304,7 +5425,7 @@ IL2CPP_EXTERN_C  void U3CObserveLateFetchU3Ed__25_MoveNext_m256E5B20E6EDBF496DA8
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CObserveLateFetchU3Ed__25_tFC564B2801DD97BE3507A4FC65ACDE21691D8FF5>(__this);
 	U3CObserveLateFetchU3Ed__25_MoveNext_m256E5B20E6EDBF496DA8CD9DE713025B3784077F(_thisAdjusted, method);
 }
-// Method Definition Index: 81504
+// Method Definition Index: 81601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CObserveLateFetchU3Ed__25_SetStateMachine_m0E51061EE6A738D7C9A6DEB8BD7D959A5ECDFBF6 (U3CObserveLateFetchU3Ed__25_tFC564B2801DD97BE3507A4FC65ACDE21691D8FF5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5329,7 +5450,7 @@ IL2CPP_EXTERN_C  void U3CObserveLateFetchU3Ed__25_SetStateMachine_m0E51061EE6A73
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81505
+// Method Definition Index: 81602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__24_MoveNext_m5EE1073366E763998CBC61BC066E98E113A934A8 (U3CStartU3Ed__24_tBC9C0B3FDF8D595EFF46952DDF67B711C83D3F0F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5356,7 +5477,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__24_MoveNext_m5EE1073366E76
 	CHECKED_LOCAL(Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_StaticInit);
 	CHECKED_LOCAL(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_StaticInit);
 	CHECKED_LOCAL(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -5384,6 +5504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__24_MoveNext_m5EE1073366E76
 			}
 		}
 		{
+			//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:95>
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_3 = V_1;
 			AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_4 = V_1;
 			NullCheck(L_4);
@@ -5414,6 +5535,7 @@ IL_001e_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:98>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_8 = V_1;
 				NullCheck(L_8);
 				AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_9 = L_8->___settings;
@@ -5426,6 +5548,7 @@ IL_001e_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:99>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_11 = V_1;
 				AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_12;
 				L_12 = Resources_Load_TisAirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0_m681275DF835F5156F28AFB09E93A7A02ABFBA8BD(_stringLiteral8E4DF0E85371256411D7D5A02951B6DE61168016, Resources_Load_TisAirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0_m681275DF835F5156F28AFB09E93A7A02ABFBA8BD_RuntimeMethod_var);
@@ -5436,6 +5559,7 @@ IL_001e_1:
 
 IL_004a_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:100>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_13 = V_1;
 				NullCheck(L_13);
 				AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_14 = L_13->___settings;
@@ -5448,14 +5572,17 @@ IL_004a_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:102>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_16 = V_1;
 				NullCheck(L_16);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_16, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:103>
 				goto IL_025b;
 			}
 
 IL_0063_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:107>
 				CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_17;
 				L_17 = Application_get_isEditor_mEAC51E3ACE6DCE438087FB14BD75A3C219D354D0(NULL);
@@ -5488,6 +5615,7 @@ IL_0071_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:108>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_22 = V_1;
 				NullCheck(L_22);
 				AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_23 = L_22->___settings;
@@ -5500,6 +5628,7 @@ IL_0071_2:
 
 IL_008f_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:115>
 				CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				String_t* L_25;
 				L_25 = Application_get_cloudProjectId_m84C5E847485178EEDA2E56E5EF72B0A740453EF9(NULL);
@@ -5511,20 +5640,24 @@ IL_008f_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:117>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_27 = V_1;
 				NullCheck(L_27);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_27, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:118>
 				goto IL_025b;
 			}
 
 IL_00a6_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:120>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_28 = V_1;
 				NullCheck(L_28);
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_29;
 				L_29 = AirFeatherStartup_FetchUrlAsync_m3BDD48656451E72CDA5AED8C8CC53231F979A625(L_28, NULL);
 				__this->___U3CfetchU3E5__2 = L_29;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfetchU3E5__2), (void*)L_29);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:121>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_30 = V_1;
 				NullCheck(L_30);
 				AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* L_31 = L_30->___settings;
@@ -5542,6 +5675,7 @@ IL_00a6_2:
 				Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_37;
 				L_37 = Task_Delay_m45BDEF20A70DDB28B6C600D58D9E1B7EE17FB24C(L_34, L_36, NULL);
 				V_4 = L_37;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:122>
 				TaskU5BU5D_t368E447BD9A179BA9A26BAAABF1BAE9CA79F60B3* L_38 = (TaskU5BU5D_t368E447BD9A179BA9A26BAAABF1BAE9CA79F60B3*)(TaskU5BU5D_t368E447BD9A179BA9A26BAAABF1BAE9CA79F60B3*)SZArrayNew(TaskU5BU5D_t368E447BD9A179BA9A26BAAABF1BAE9CA79F60B3_il2cpp_TypeInfo_var, (uint32_t)2);
 				TaskU5BU5D_t368E447BD9A179BA9A26BAAABF1BAE9CA79F60B3* L_39 = L_38;
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_40 = __this->___U3CfetchU3E5__2;
@@ -5598,8 +5732,10 @@ IL_013a_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:124>
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_52 = __this->___U3CfetchU3E5__2;
 				AirFeatherStartup_ObserveLateFetch_m99AAAC9E6BBA14D500A31C42F3E2DB9D89B9C80E(L_52, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:125>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_53 = V_1;
 				NullCheck(L_53);
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_54 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_53->___lifetime);
@@ -5612,6 +5748,7 @@ IL_013a_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:125>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_56 = V_1;
 				NullCheck(L_56);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_56, NULL);
@@ -5619,11 +5756,13 @@ IL_013a_2:
 
 IL_0167_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:126>
 				goto IL_025b;
 			}
 
 IL_016c_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:128>
 				Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0* L_57 = __this->___U3CfetchU3E5__2;
 				NullCheck(L_57);
 				TaskAwaiter_1_t254638BB1FAD695D9A9542E098A189D438A000F6 L_58;
@@ -5662,12 +5801,14 @@ IL_01c3_2:
 				String_t* L_64;
 				L_64 = TaskAwaiter_1_GetResult_m82A392802A854576DC9525B87B0053B56201ABB9((&V_6), NULL);
 				V_2 = L_64;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:130>
 				__this->___U3CfetchU3E5__2 = (Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0*)NULL;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CfetchU3E5__2), (void*)(Task_1_t3D7638C82ED289AF156EDBAE76842D8DF4C4A9E0*)NULL);
 			}
 
 IL_01d2_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:132>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_65 = V_1;
 				NullCheck(L_65);
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_66 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_65->___lifetime);
@@ -5691,11 +5832,13 @@ IL_01d2_2:
 
 IL_01e7_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:133>
 				goto IL_025b;
 			}
 
 IL_01e9_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:134>
 				String_t* L_70 = V_2;
 				bool L_71;
 				L_71 = AirFeatherWebSettings_TryGetHttpsUrl_m73E00091603FA6102DBE870114BC113706F844CA(L_70, (&V_3), NULL);
@@ -5705,17 +5848,21 @@ IL_01e9_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:136>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_72 = V_1;
 				NullCheck(L_72);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_72, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:137>
 				goto IL_025b;
 			}
 
 IL_01fb_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:140>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_73 = V_1;
 				NullCheck(L_73);
 				L_73->___webSelected = (bool)1;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:141>
 				CHECKED_LOCAL_INIT(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_StaticInit,(UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_74;
 				L_74 = UniWebView_get_IsWebViewSupported_mEDB5A51D722C7ECC2668A00E328DC5AA0BC0601C(NULL);
@@ -5725,15 +5872,18 @@ IL_01fb_2:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:143>
 				goto IL_025b;
 			}
 
 IL_020b_2:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:146>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_75 = V_1;
 				String_t* L_76 = V_3;
 				NullCheck(L_75);
 				AirFeatherStartup_ShowWebView_m913DBF45C74E9934BBA1886C4A7FCB9065E05D20(L_75, L_76, NULL);
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:147>
 				goto IL_0240_1;
 			}
 		}
@@ -5756,6 +5906,8 @@ CATCH_0214_1:
 		{
 			{
 				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_77 = ((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IL2CPP_GET_ACTIVE_EXCEPTION(OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*));;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:148>
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:150>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_78 = V_1;
 				NullCheck(L_78);
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_79 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_78->___lifetime);
@@ -5768,6 +5920,7 @@ CATCH_0214_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:151>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_81 = V_1;
 				NullCheck(L_81);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_81, NULL);
@@ -5775,6 +5928,7 @@ CATCH_0214_1:
 
 IL_0228_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:152>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0240_1;
 			}
@@ -5784,6 +5938,8 @@ CATCH_022a_1:
 		{
 			{
 				Exception_t* L_82 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:153>
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:155>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_83 = V_1;
 				NullCheck(L_83);
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_84 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&L_83->___lifetime);
@@ -5796,6 +5952,7 @@ CATCH_022a_1:
 				}
 			}
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:156>
 				AirFeatherStartup_t1A9D04D71A3D2B95B37A34EFCD6484923AA31809* L_86 = V_1;
 				NullCheck(L_86);
 				AirFeatherStartup_OpenGame_mDFA37DB029349B8693C371FFC5EF8E3C2D66BDDA(L_86, NULL);
@@ -5803,6 +5960,7 @@ CATCH_022a_1:
 
 IL_023e_1:
 			{
+				//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:157>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_0240_1;
 			}
@@ -5837,6 +5995,7 @@ CATCH_0242:
 
 IL_025b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherStartup.cs:158>
 		__this->___U3CU3E1__state = ((int32_t)-2);
 		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_90 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
 		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_90, NULL);
@@ -5853,7 +6012,7 @@ IL2CPP_EXTERN_C  void U3CStartU3Ed__24_MoveNext_m5EE1073366E763998CBC61BC066E98E
 	_thisAdjusted = il2cpp_codegen_get_raw_data<U3CStartU3Ed__24_tBC9C0B3FDF8D595EFF46952DDF67B711C83D3F0F>(__this);
 	U3CStartU3Ed__24_MoveNext_m5EE1073366E763998CBC61BC066E98E113A934A8(_thisAdjusted, method);
 }
-// Method Definition Index: 81506
+// Method Definition Index: 81603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__24_SetStateMachine_m23706AF179B99FC62F6C4D84F66245313EEDF3F4 (U3CStartU3Ed__24_tBC9C0B3FDF8D595EFF46952DDF67B711C83D3F0F* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5878,11 +6037,11 @@ IL2CPP_EXTERN_C  void U3CStartU3Ed__24_SetStateMachine_m23706AF179B99FC62F6C4D84
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81507
+// Method Definition Index: 81604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_ConfigKey_m3CA26DFB6DACCD7F3A8D86D8335ED1D56F32677C (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:22>
 		String_t* L_0 = __this->___configKey;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -5890,11 +6049,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_ConfigKey
 		return L_1;
 	}
 }
-// Method Definition Index: 81508
+// Method Definition Index: 81605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_EnvironmentName_m1813B3ADE70C7E1D17A36EB8A851A4B09F4A71CD (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:23>
 		String_t* L_0 = __this->___environmentName;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -5902,56 +6061,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_Environme
 		return L_1;
 	}
 }
-// Method Definition Index: 81509
+// Method Definition Index: 81606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AirFeatherWebSettings_get_ConfigTimeoutSeconds_mC0C1F0D34E31DE03028E9EDD468CC68C44D193C7 (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:24>
 		float L_0 = __this->___configTimeoutSeconds;
 		float L_1;
 		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 81510
+// Method Definition Index: 81607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AirFeatherWebSettings_get_PageTimeoutSeconds_m5587787F38C3DF52FC549845D05949E1F09469BF (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:25>
 		float L_0 = __this->___pageTimeoutSeconds;
 		float L_1;
 		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 81511
+// Method Definition Index: 81608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_GameScene_mFF212B3C25334962D73E2283A7990280F28018C7 (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:26>
 		String_t* L_0 = __this->___gameScene;
 		return L_0;
 	}
 }
-// Method Definition Index: 81512
+// Method Definition Index: 81609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AirFeatherWebSettings_get_PreviewInEditor_m4293688ED8B58307DBF7100FC03C7D5EADB6990F (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:27>
 		bool L_0 = __this->___previewInEditor;
 		return L_0;
 	}
 }
-// Method Definition Index: 81513
+// Method Definition Index: 81610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_EditorPreviewUrl_mFADB50FF1B38BFB563AA419FF5C69DA26844C73A (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:28>
 		String_t* L_0 = __this->___editorPreviewUrl;
 		return L_0;
 	}
 }
-// Method Definition Index: 81514
+// Method Definition Index: 81611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AirFeatherWebSettings_TryGetHttpsUrl_m73E00091603FA6102DBE870114BC113706F844CA (String_t* ___0_value, String_t** ___1_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5961,12 +6120,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AirFeatherWebSettings_TryGetHttpsUrl_m73
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_StaticInit);
-	//<source_info:<no-source>:1>
 	Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:32>
 		String_t** L_0 = ___1_url;
 		*(((RuntimeObject**)L_0)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_0), (void*)NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:33>
 		String_t* L_1 = ___0_value;
 		bool L_2;
 		L_2 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_1, NULL);
@@ -5976,15 +6136,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AirFeatherWebSettings_TryGetHttpsUrl_m73
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:34>
 		return (bool)0;
 	}
 
 IL_000d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:35>
 		String_t* L_3 = ___0_value;
 		NullCheck(L_3);
 		String_t* L_4;
 		L_4 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:36>
 		CHECKED_LOCAL_INIT(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_StaticInit,(Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_5;
 		L_5 = Uri_TryCreate_m183077985BD7B1BE8DBDBCC4604F775C44723EC9(L_4, 1, (&V_0), NULL);
@@ -6034,11 +6197,13 @@ IL_000d:
 
 IL_0049:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:37>
 		return (bool)0;
 	}
 
 IL_004b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:38>
 		String_t** L_16 = ___1_url;
 		Uri_t1500A52B5F71A04F5D05C0852D0F2A0941842A0E* L_17 = V_0;
 		NullCheck(L_17);
@@ -6046,10 +6211,11 @@ IL_004b:
 		L_18 = Uri_get_AbsoluteUri_m080934F4F2E2160EBEABDF00F8B6D59888EA63AE(L_17, NULL);
 		*(((RuntimeObject**)L_16)) = ((RuntimeObject*)L_18);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_16), (void*)((RuntimeObject*)L_18));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:39>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 81515
+// Method Definition Index: 81612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherWebSettings__ctor_m1A6A09193B465E23830FFA4FCA86EE1AD0F949BD (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6060,14 +6226,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherWebSettings__ctor_m1A6A09193B4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC0C62C519FF5E5C39D6D2A987466903E94A8F837);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:8>
 		__this->___configKey = _stringLiteralC0C62C519FF5E5C39D6D2A987466903E94A8F837;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___configKey), (void*)_stringLiteralC0C62C519FF5E5C39D6D2A987466903E94A8F837);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:10>
 		__this->___environmentName = _stringLiteral1B3211DBE32867758EEF2D80E75AAE41597EA87C;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___environmentName), (void*)_stringLiteral1B3211DBE32867758EEF2D80E75AAE41597EA87C);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:12>
 		__this->___configTimeoutSeconds = (12.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:14>
 		__this->___pageTimeoutSeconds = (60.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:16>
 		__this->___gameScene = _stringLiteral3F86111F44D66C543B732847E04E3C2A5B38BB3D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___gameScene), (void*)_stringLiteral3F86111F44D66C543B732847E04E3C2A5B38BB3D);
 		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
@@ -6082,7 +6252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AirFeatherWebSettings__ctor_m1A6A09193B4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81516
+// Method Definition Index: 81613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6091,13 +6261,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:9>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0 = ((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 81517
+// Method Definition Index: 81614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_set_Instance_m6F8BEEDBDA8BADCA733A3B1B697331DCCE5CE33D (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6106,15 +6276,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_set_Instance_m6F8BEEDBDA8BA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:9>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0 = ___0_value;
 		((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 81518
+// Method Definition Index: 81615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Awake_m8138BCED4D692C83C95626A1A09AB46EA5205569 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6128,8 +6298,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Awake_m8138BCED4D692C83C956
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:34>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0;
 		L_0 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -6152,40 +6322,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Awake_m8138BCED4D692C83C956
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:36>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
 		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:37>
 		return;
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:40>
 		AudioManager_set_Instance_m6F8BEEDBDA8BADCA733A3B1B697331DCCE5CE33D_inline(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:41>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:42>
 		AudioManager_EnsureSources_m1F81C62094ECEB99578AF458F653D8BF08594225(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:43>
 		String_t* L_6 = __this->___musicOnKey;
 		int32_t L_7;
 		L_7 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_6, 1, NULL);
 		__this->____musicOn = (bool)((((int32_t)L_7) == ((int32_t)1))? 1 : 0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:44>
 		AudioManager_ApplyMusicState_m0610C689A3D6804DF14D6169749345A4EF2400C8(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:45>
 		UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A* L_8 = (UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A*)il2cpp_codegen_object_new(UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A_il2cpp_TypeInfo_var);
 		UnityAction_2__ctor_m0E0C01B7056EB1CB1E6C6F4FC457EBCA3F6B0041(L_8, __this, (intptr_t)((void*)AudioManager_OnSceneLoaded_mBF1C94EE956DE45F0718F9F7F07579DFA90382A8_RuntimeMethod_var), NULL);
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SceneManager_add_sceneLoaded_m14BEBCC5E4A8DD2C806A48D79A4773315CB434C6(L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:46>
 		RuntimeObject* L_9;
 		L_9 = AudioManager_ButtonAutoWireLoop_mA6E6ECD287D221588A91B3144826AAC7519098E3(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_10;
 		L_10 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_9, NULL);
 		__this->____scanRoutine = L_10;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____scanRoutine), (void*)L_10);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 81519
+// Method Definition Index: 81616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnDestroy_m94C77771783976448AE56345E76E7AE6A7C2CD6C (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6199,8 +6379,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnDestroy_m94C7777178397644
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:51>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0;
 		L_0 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -6212,6 +6392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnDestroy_m94C7777178397644
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:53>
 		UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A* L_2 = (UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A*)il2cpp_codegen_object_new(UnityAction_2_t1C08AEB5AA4F72FEFAB7F303E33C8CFFF80A8C3A_il2cpp_TypeInfo_var);
 		UnityAction_2__ctor_m0E0C01B7056EB1CB1E6C6F4FC457EBCA3F6B0041(L_2, __this, (intptr_t)((void*)AudioManager_OnSceneLoaded_mBF1C94EE956DE45F0718F9F7F07579DFA90382A8_RuntimeMethod_var), NULL);
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -6220,10 +6401,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnDestroy_m94C7777178397644
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 81520
+// Method Definition Index: 81617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_EnsureSources_m1F81C62094ECEB99578AF458F653D8BF08594225 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6234,8 +6416,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_EnsureSources_m1F81C62094EC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:59>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___musicSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -6246,6 +6428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_EnsureSources_m1F81C62094EC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:61>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
 		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_2);
@@ -6253,6 +6436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_EnsureSources_m1F81C62094EC
 		L_3 = GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14(L_2, GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
 		__this->___musicSource = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___musicSource), (void*)L_3);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:62>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = __this->___musicSource;
 		NullCheck(L_4);
 		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_4, (bool)0, NULL);
@@ -6260,6 +6444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_EnsureSources_m1F81C62094EC
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:65>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___sfxSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -6270,6 +6455,7 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:67>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
 		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_7);
@@ -6277,6 +6463,7 @@ IL_002b:
 		L_8 = GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14(L_7, GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
 		__this->___sfxSource = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___sfxSource), (void*)L_8);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:68>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = __this->___sfxSource;
 		NullCheck(L_9);
 		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_9, (bool)0, NULL);
@@ -6284,9 +6471,11 @@ IL_002b:
 
 IL_0056:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:71>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = __this->___musicSource;
 		NullCheck(L_10);
 		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_10, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:72>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_11 = __this->___musicLoopClip;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_12;
@@ -6297,6 +6486,7 @@ IL_0056:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:73>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = __this->___musicSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_14 = __this->___musicLoopClip;
 		NullCheck(L_13);
@@ -6305,19 +6495,21 @@ IL_0056:
 
 IL_0081:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 81521
+// Method Definition Index: 81618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnSceneLoaded_mBF1C94EE956DE45F0718F9F7F07579DFA90382A8 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, int32_t ___1_mode, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:78>
 		AudioManager_WireAllButtonsInProject_m300CF6199E3C127D4E0C9BB9E81F014740B9C65D(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 81522
+// Method Definition Index: 81619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioManager_ButtonAutoWireLoop_mA6E6ECD287D221588A91B3144826AAC7519098E3 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6337,7 +6529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioManager_ButtonAutoWireLoo
 		return L_1;
 	}
 }
-// Method Definition Index: 81523
+// Method Definition Index: 81620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_WireAllButtonsInProject_m300CF6199E3C127D4E0C9BB9E81F014740B9C65D (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6352,13 +6544,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_WireAllButtonsInProject_m30
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* V_0 = NULL;
 	int32_t V_1 = 0;
 	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* V_2 = NULL;
 	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:92>
 		bool L_0 = __this->___clicksEnabled;
 		if (!L_0)
 		{
@@ -6378,26 +6570,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_WireAllButtonsInProject_m30
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:93>
 		return;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:94>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_3;
 		L_3 = Resources_FindObjectsOfTypeAll_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m02F67DA15CC443F2F65A7C6894CCA272CDBB729A(Resources_FindObjectsOfTypeAll_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_m02F67DA15CC443F2F65A7C6894CCA272CDBB729A_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:95>
 		V_1 = 0;
 		goto IL_0086;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:97>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_4 = V_0;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
 		int32_t L_6 = L_5;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_2 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:98>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_8 = V_2;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -6408,6 +6605,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:100>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_10 = V_2;
 		NullCheck(L_10);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
@@ -6421,6 +6619,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:102>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_13 = V_2;
 		NullCheck(L_13);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
@@ -6437,6 +6636,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:104>
 		HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41* L_17 = __this->____wiredButtons;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_18 = V_2;
 		NullCheck(L_17);
@@ -6448,11 +6648,13 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:106>
 		HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41* L_20 = __this->____wiredButtons;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_21 = V_2;
 		NullCheck(L_20);
 		bool L_22;
 		L_22 = HashSet_1_Add_mB31DFE3E3E4C545989419040477D4A6A71DFAF23(L_20, L_21, HashSet_1_Add_mB31DFE3E3E4C545989419040477D4A6A71DFAF23_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:107>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_23 = V_2;
 		NullCheck(L_23);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_24;
@@ -6465,12 +6667,14 @@ IL_0021:
 
 IL_0082:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:95>
 		int32_t L_26 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0086:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:95>
 		int32_t L_27 = V_1;
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_28 = V_0;
 		NullCheck(L_28);
@@ -6481,10 +6685,11 @@ IL_0086:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 81524
+// Method Definition Index: 81621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_PlayClick_m15201BA935BE3D0BF9FA8999FD75F5F508945C2E (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6494,8 +6699,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_PlayClick_m15201BA935BE3D0B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:113>
 		bool L_0 = __this->___clicksEnabled;
 		if (L_0)
 		{
@@ -6503,11 +6708,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_PlayClick_m15201BA935BE3D0B
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:114>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:115>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___sfxSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -6518,11 +6725,13 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:116>
 		return;
 	}
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:117>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_3 = __this->___clickClip;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -6533,53 +6742,61 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:118>
 		return;
 	}
 
 IL_0027:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:119>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___sfxSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_6 = __this->___clickClip;
 		NullCheck(L_5);
 		AudioSource_PlayOneShot_m098BCAE084AABB128BB19ED805D2D985E7B75112(L_5, L_6, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:120>
 		return;
 	}
 }
-// Method Definition Index: 81525
+// Method Definition Index: 81622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetMusicEnabled_m5D68E7E39A0D51A96AA6C4A895F29FACA3FD2B5A (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, bool ___0_enabled, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:124>
 		bool L_0 = ___0_enabled;
 		__this->____musicOn = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:125>
 		String_t* L_1 = __this->___musicOnKey;
 		bool L_2 = __this->____musicOn;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_1, ((!(((uint32_t)L_2) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:126>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:127>
 		AudioManager_ApplyMusicState_m0610C689A3D6804DF14D6169749345A4EF2400C8(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:128>
 		return;
 	}
 }
-// Method Definition Index: 81526
+// Method Definition Index: 81623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_ToggleMusic_mD0EACBEBC2046F8D1943A7B7DBB849132AB2CB34 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:132>
 		bool L_0 = __this->____musicOn;
 		AudioManager_SetMusicEnabled_m5D68E7E39A0D51A96AA6C4A895F29FACA3FD2B5A(__this, (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:133>
 		return;
 	}
 }
-// Method Definition Index: 81527
+// Method Definition Index: 81624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioManager_IsMusicEnabled_m008CA85D4F33B55F218DCABB6BEC16F5E5A13CBD (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:137>
 		bool L_0 = __this->____musicOn;
 		return L_0;
 	}
 }
-// Method Definition Index: 81528
+// Method Definition Index: 81625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_ApplyMusicState_m0610C689A3D6804DF14D6169749345A4EF2400C8 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6589,8 +6806,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_ApplyMusicState_m0610C689A3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:142>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___musicSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -6601,14 +6818,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_ApplyMusicState_m0610C689A3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:143>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:144>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2 = __this->___musicSource;
 		NullCheck(L_2);
 		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_2, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:145>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_3 = __this->___musicLoopClip;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -6633,6 +6853,7 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:146>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = __this->___musicSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_10 = __this->___musicLoopClip;
 		NullCheck(L_9);
@@ -6641,6 +6862,7 @@ IL_000f:
 
 IL_0052:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:147>
 		bool L_11 = __this->____musicOn;
 		if (!L_11)
 		{
@@ -6648,6 +6870,7 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:149>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_12 = __this->___musicSource;
 		NullCheck(L_12);
 		bool L_13;
@@ -6671,6 +6894,7 @@ IL_0052:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:150>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_17 = __this->___musicSource;
 		NullCheck(L_17);
 		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_17, NULL);
@@ -6678,6 +6902,7 @@ IL_0052:
 
 IL_0085:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:151>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_18 = __this->___musicSource;
 		NullCheck(L_18);
 		AudioSource_set_mute_m6407E0AEE7F088AC69BD8C1D270C2B2049769B09(L_18, (bool)0, NULL);
@@ -6686,13 +6911,15 @@ IL_0085:
 
 IL_0092:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:155>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = __this->___musicSource;
 		NullCheck(L_19);
 		AudioSource_set_mute_m6407E0AEE7F088AC69BD8C1D270C2B2049769B09(L_19, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:157>
 		return;
 	}
 }
-// Method Definition Index: 81529
+// Method Definition Index: 81626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetMusicClip_m67438428D40C202FA040C1132F6AC0D8ABF6C2D1 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, bool ___1_restart, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6702,11 +6929,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetMusicClip_m67438428D40C2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:161>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_clip;
 		__this->___musicLoopClip = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___musicLoopClip), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:162>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___musicSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -6717,18 +6945,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetMusicClip_m67438428D40C2
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:163>
 		return;
 	}
 
 IL_0016:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:164>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3 = __this->___musicSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_4 = __this->___musicLoopClip;
 		NullCheck(L_3);
 		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_3, L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:165>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___musicSource;
 		NullCheck(L_5);
 		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_5, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:166>
 		bool L_6 = __this->____musicOn;
 		if (!L_6)
 		{
@@ -6746,6 +6978,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:168>
 		bool L_9 = ___1_restart;
 		if (!L_9)
 		{
@@ -6753,6 +6986,7 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:169>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = __this->___musicSource;
 		NullCheck(L_10);
 		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_10, NULL);
@@ -6760,6 +6994,7 @@ IL_0016:
 
 IL_0057:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:170>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_11 = __this->___musicSource;
 		NullCheck(L_11);
 		bool L_12;
@@ -6770,6 +7005,7 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:171>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = __this->___musicSource;
 		NullCheck(L_13);
 		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_13, NULL);
@@ -6777,25 +7013,29 @@ IL_0057:
 
 IL_006f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 81530
+// Method Definition Index: 81627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetClickClip_m79BC40F99430807D54B7BE6B0588F6EB5712E66B (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:177>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_clip;
 		__this->___clickClip = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___clickClip), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:178>
 		HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41* L_1 = __this->____wiredButtons;
 		NullCheck(L_1);
 		HashSet_1_Clear_mE7816E67DFFF0788667C533C1D6DCC0E59B82366(L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:179>
 		AudioManager_WireAllButtonsInProject_m300CF6199E3C127D4E0C9BB9E81F014740B9C65D(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:180>
 		return;
 	}
 }
-// Method Definition Index: 81531
+// Method Definition Index: 81628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager__ctor_mA793A9DF6B975D03690B7C953972EFE41AE4D5E6 (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6806,16 +7046,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager__ctor_mA793A9DF6B975D03690B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral00DA14CF01CFA480765D26678EB540F0C95A255E);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:23>
 		__this->___clicksEnabled = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:25>
 		__this->___buttonScanInterval = (0.75f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:28>
 		__this->___musicOnKey = _stringLiteral00DA14CF01CFA480765D26678EB540F0C95A255E;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___musicOnKey), (void*)_stringLiteral00DA14CF01CFA480765D26678EB540F0C95A255E);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:29>
 		HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41* L_0 = (HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41*)il2cpp_codegen_object_new(HashSet_1_tF168427C45B13CF5D70310549C18B8AB18046A41_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m915925BE87DC24A8CD897473F5B2E1A42C2B1E1A(L_0, HashSet_1__ctor_m915925BE87DC24A8CD897473F5B2E1A42C2B1E1A_RuntimeMethod_var);
 		__this->____wiredButtons = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____wiredButtons), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:30>
 		__this->____musicOn = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -6829,7 +7073,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager__ctor_mA793A9DF6B975D03690B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81532
+// Method Definition Index: 81629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18__ctor_m03F4DE5A0743CE49160881967320B141A0007498 (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6840,7 +7084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18__ctor_m03F
 		return;
 	}
 }
-// Method Definition Index: 81533
+// Method Definition Index: 81630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18_System_IDisposable_Dispose_m1E023ACDA1CDA4621D58125BE0BCDD5223351A7B (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6848,7 +7092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18_System_IDi
 		return;
 	}
 }
-// Method Definition Index: 81534
+// Method Definition Index: 81631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CButtonAutoWireLoopU3Ed__18_MoveNext_mBF26F8C3220509372650BA192D19BD0093C1239D (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6857,7 +7101,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CButtonAutoWireLoopU3Ed__18_MoveNext_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaitForSecondsRealtime_tA8CE0AAB4B0C872B843E7973637037D17682BA01_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* V_1 = NULL;
 	{
@@ -6889,9 +7132,11 @@ IL_0017:
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:85>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_4 = V_1;
 		NullCheck(L_4);
 		AudioManager_WireAllButtonsInProject_m300CF6199E3C127D4E0C9BB9E81F014740B9C65D(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:86>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_5 = V_1;
 		NullCheck(L_5);
 		float L_6 = L_5->___buttonScanInterval;
@@ -6908,10 +7153,11 @@ IL_001e:
 IL_0048:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:83>
 		goto IL_001e;
 	}
 }
-// Method Definition Index: 81535
+// Method Definition Index: 81632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CButtonAutoWireLoopU3Ed__18_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mD36A823EE26E6B974EC66685AE7718FEBE25F376 (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6920,7 +7166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CButtonAutoWireLoopU3Ed__18_
 		return L_0;
 	}
 }
-// Method Definition Index: 81536
+// Method Definition Index: 81633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18_System_Collections_IEnumerator_Reset_m1F1A47FA4774B511D39DF43F91C765BE376C6A17 (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6930,7 +7176,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CButtonAutoWireLoopU3Ed__18_System_Col
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CButtonAutoWireLoopU3Ed__18_System_Collections_IEnumerator_Reset_m1F1A47FA4774B511D39DF43F91C765BE376C6A17_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 81537
+// Method Definition Index: 81634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CButtonAutoWireLoopU3Ed__18_System_Collections_IEnumerator_get_Current_m47FEB416AFE89C7B2E282608CA9DC797529729CA (U3CButtonAutoWireLoopU3Ed__18_tC4D5C9BD40CE6DCDF450B203C9C039009ACB80DE* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6947,7 +7193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CButtonAutoWireLoopU3Ed__18_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81538
+// Method Definition Index: 81635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Awake_m68D97AF9787E9DAAB88C2BA3F9972B7B00FB92DA (BasketTouchController2D_tFE0D621A031881CEB3E189A34A2BA91A245965B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6957,8 +7203,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Awake_m68D97AF97
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:20>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -6969,6 +7215,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Awake_m68D97AF97
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:21>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
 		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___cam = L_2;
@@ -6977,6 +7224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Awake_m68D97AF97
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:22>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
 		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_3);
@@ -6984,10 +7232,11 @@ IL_0019:
 		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
 		float L_5 = L_4.___x;
 		__this->____targetX = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 81539
+// Method Definition Index: 81636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Update_mB2B965E43216D2A953EF7AFB6F3CD78A7CC3B711 (BasketTouchController2D_tFE0D621A031881CEB3E189A34A2BA91A245965B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6997,9 +7246,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Update_mB2B965E4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:27>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_0;
 		L_0 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -7022,12 +7271,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_Update_mB2B965E4
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:28>
 		return;
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:29>
 		BasketTouchController2D_ReadInput_m13CD59AEE1B8D631861098C627C3742EDB511872(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:30>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
 		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_4);
@@ -7043,10 +7295,12 @@ IL_001a:
 		float L_11;
 		L_11 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_6, L_7, ((float)il2cpp_codegen_multiply(L_8, L_10)), NULL);
 		V_0 = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:31>
 		float L_12 = V_0;
 		float L_13;
 		L_13 = BasketTouchController2D_ClampXToCamera_m30A9384204A7001699E932AD3ABCD88A674ACCEB(__this, L_12, NULL);
 		V_0 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:32>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
 		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_15 = V_0;
@@ -7067,10 +7321,11 @@ IL_001a:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_22), L_15, L_18, L_21, NULL);
 		NullCheck(L_14);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_14, L_22, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 81540
+// Method Definition Index: 81637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_ReadInput_m13CD59AEE1B8D631861098C627C3742EDB511872 (BasketTouchController2D_tFE0D621A031881CEB3E189A34A2BA91A245965B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7082,7 +7337,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_ReadInput_m13CD5
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_StaticInit);
-	//<source_info:<no-source>:1>
 	Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* V_0 = NULL;
 	Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* V_1 = NULL;
 	TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* V_2 = NULL;
@@ -7097,6 +7351,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_ReadInput_m13CD5
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
 	memset((&V_8), 0, sizeof(V_8));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:38>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -7107,6 +7362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_ReadInput_m13CD5
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:38>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
 		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___cam = L_2;
@@ -7115,10 +7371,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D_ReadInput_m13CD5
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:40>
 		CHECKED_LOCAL_INIT(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_StaticInit,(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_3;
 		L_3 = Touchscreen_get_current_m6D9CD2446B30224D18E695DF0ECC3A00E4F7B708_inline(NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:41>
 		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_4 = V_0;
 		if (!L_4)
 		{
@@ -7126,11 +7384,13 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:43>
 		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_5 = V_0;
 		NullCheck(L_5);
 		TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* L_6;
 		L_6 = Touchscreen_get_primaryTouch_mABAC4C0F1DBA6A718B83682A91DF40FD3563F413_inline(L_5, NULL);
 		V_2 = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:44>
 		TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* L_7 = V_2;
 		NullCheck(L_7);
 		TouchPressControl_tD5BD68D9FDEAC889591DD7A499864893A43C7CEB* L_8;
@@ -7139,6 +7399,7 @@ IL_0019:
 		bool L_9;
 		L_9 = ButtonControl_get_isPressed_m947621402F6EC1B957C2DE984806A6500D422EA6(L_8, NULL);
 		V_3 = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:46>
 		bool L_10 = V_3;
 		if (!L_10)
 		{
@@ -7153,12 +7414,14 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:47>
 		__this->____drag = (bool)1;
 		goto IL_005e;
 	}
 
 IL_004c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:48>
 		bool L_12 = V_3;
 		if (L_12)
 		{
@@ -7173,11 +7436,13 @@ IL_004c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:49>
 		__this->____drag = (bool)0;
 	}
 
 IL_005e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:51>
 		bool L_14 = __this->____drag;
 		if (!L_14)
 		{
@@ -7185,6 +7450,7 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:53>
 		TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* L_15 = V_2;
 		NullCheck(L_15);
 		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_16;
@@ -7193,6 +7459,7 @@ IL_005e:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
 		L_17 = InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541(L_16, NULL);
 		V_4 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:54>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_18 = __this->___cam;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = V_4;
 		float L_20 = L_19.___x;
@@ -7205,6 +7472,7 @@ IL_005e:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
 		L_24 = Camera_ScreenToWorldPoint_m5EA3148F070985EC72127AAC3448D8D6ABE6E7E5(L_18, L_23, NULL);
 		V_5 = L_24;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:55>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_5;
 		float L_26 = L_25.___x;
 		__this->____targetX = L_26;
@@ -7212,14 +7480,17 @@ IL_005e:
 
 IL_00a5:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:57>
 		return;
 	}
 
 IL_00a6:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:60>
 		Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* L_27;
 		L_27 = Mouse_get_current_m410C1F9ABC5AA77353574E8815F7E63289707986_inline(NULL);
 		V_1 = L_27;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:61>
 		Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* L_28 = V_1;
 		if (!L_28)
 		{
@@ -7227,6 +7498,7 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:63>
 		Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* L_29 = V_1;
 		NullCheck(L_29);
 		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_30;
@@ -7235,6 +7507,7 @@ IL_00a6:
 		bool L_31;
 		L_31 = ButtonControl_get_isPressed_m947621402F6EC1B957C2DE984806A6500D422EA6(L_30, NULL);
 		V_6 = L_31;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:65>
 		bool L_32 = V_6;
 		if (!L_32)
 		{
@@ -7249,12 +7522,14 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:66>
 		__this->____drag = (bool)1;
 		goto IL_00e4;
 	}
 
 IL_00d1:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:67>
 		bool L_34 = V_6;
 		if (L_34)
 		{
@@ -7269,11 +7544,13 @@ IL_00d1:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:68>
 		__this->____drag = (bool)0;
 	}
 
 IL_00e4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:70>
 		bool L_36 = __this->____drag;
 		if (!L_36)
 		{
@@ -7281,6 +7558,7 @@ IL_00e4:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:72>
 		Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* L_37 = V_1;
 		NullCheck(L_37);
 		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_38;
@@ -7289,6 +7567,7 @@ IL_00e4:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_39;
 		L_39 = InputControl_1_ReadValue_m362E05F00FE8CF8FC52F0D673291907EC7FA6541(L_38, NULL);
 		V_7 = L_39;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:73>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_40 = __this->___cam;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_41 = V_7;
 		float L_42 = L_41.___x;
@@ -7301,6 +7580,7 @@ IL_00e4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46;
 		L_46 = Camera_ScreenToWorldPoint_m5EA3148F070985EC72127AAC3448D8D6ABE6E7E5(L_40, L_45, NULL);
 		V_8 = L_46;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:74>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_8;
 		float L_48 = L_47.___x;
 		__this->____targetX = L_48;
@@ -7308,10 +7588,11 @@ IL_00e4:
 
 IL_012b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 81541
+// Method Definition Index: 81638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BasketTouchController2D_ClampXToCamera_m30A9384204A7001699E932AD3ABCD88A674ACCEB (BasketTouchController2D_tFE0D621A031881CEB3E189A34A2BA91A245965B5* __this, float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7321,11 +7602,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BasketTouchController2D_ClampXToCamera_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:84>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -7348,21 +7629,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BasketTouchController2D_ClampXToCamera_
 
 IL_001b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:85>
 		float L_4 = ___0_x;
 		return L_4;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:86>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = __this->___cam;
 		NullCheck(L_5);
 		float L_6;
 		L_6 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:87>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = __this->___cam;
 		NullCheck(L_7);
 		float L_8;
 		L_8 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_7, NULL);
 		V_0 = ((float)il2cpp_codegen_multiply(L_6, L_8));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:88>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9 = __this->___cam;
 		NullCheck(L_9);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
@@ -7374,6 +7659,7 @@ IL_001d:
 		float L_13 = V_0;
 		float L_14 = __this->___edgePadding;
 		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_12, L_13)), L_14));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:89>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_15 = __this->___cam;
 		NullCheck(L_15);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
@@ -7385,6 +7671,7 @@ IL_001d:
 		float L_19 = V_0;
 		float L_20 = __this->___edgePadding;
 		V_2 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_18, L_19)), L_20));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:90>
 		float L_21 = ___0_x;
 		float L_22 = V_1;
 		float L_23 = V_2;
@@ -7393,12 +7680,13 @@ IL_001d:
 		return L_24;
 	}
 }
-// Method Definition Index: 81542
+// Method Definition Index: 81639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D__ctor_mEEF2B7ED7889CE48F878A5DF1A478D4683F832E9 (BasketTouchController2D_tFE0D621A031881CEB3E189A34A2BA91A245965B5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:10>
 		__this->___followSpeed = (25.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BasketTouchController2D.cs:15>
 		__this->___edgePadding = (0.300000012f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -7412,7 +7700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasketTouchController2D__ctor_mEEF2B7ED7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81543
+// Method Definition Index: 81640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Awake_m3E2656347C4D856D8FC9707DDD27C3FB4A45CD70 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7421,17 +7709,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Awake_m3E2656347C4D85
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m7CBAFA50AB995C9F53D6140718FCD31D7BEC7CC8_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:56>
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_0;
 		L_0 = Component_GetComponentInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m7CBAFA50AB995C9F53D6140718FCD31D7BEC7CC8(__this, Component_GetComponentInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m7CBAFA50AB995C9F53D6140718FCD31D7BEC7CC8_RuntimeMethod_var);
 		__this->____rend = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____rend), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:57>
 		BlowerController2D_RecalculateHorizontalBounds_m057B2A46F974A4A3A183D2466809C4E32E2836DE(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 81544
+// Method Definition Index: 81641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_RecalculateHorizontalBounds_m057B2A46F974A4A3A183D2466809C4E32E2836DE (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7441,7 +7731,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_RecalculateHorizontal
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -7452,6 +7741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_RecalculateHorizontal
 	float V_6 = 0.0f;
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B5_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:62>
 		bool L_0 = __this->___autoClampToCamera;
 		if (L_0)
 		{
@@ -7459,15 +7749,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_RecalculateHorizontal
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:64>
 		float L_1 = __this->___manualMinX;
 		__this->____minX = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:65>
 		float L_2 = __this->___manualMaxX;
 		__this->____maxX = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:66>
 		return;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:69>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3 = __this->___clampCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -7493,6 +7787,7 @@ IL_0036:
 IL_003c:
 	{
 		V_0 = G_B5_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:70>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
@@ -7503,15 +7798,19 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:72>
 		float L_9 = __this->___manualMinX;
 		__this->____minX = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:73>
 		float L_10 = __this->___manualMaxX;
 		__this->____maxX = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:74>
 		return;
 	}
 
 IL_005f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:77>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_11 = V_0;
 		NullCheck(L_11);
 		bool L_12;
@@ -7522,15 +7821,19 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:79>
 		float L_13 = __this->___manualMinX;
 		__this->____minX = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:80>
 		float L_14 = __this->___manualMaxX;
 		__this->____maxX = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:81>
 		return;
 	}
 
 IL_0080:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:84>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_15 = V_0;
 		NullCheck(L_15);
 		float L_16;
@@ -7540,6 +7843,7 @@ IL_0080:
 		float L_18;
 		L_18 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_17, NULL);
 		V_1 = ((float)il2cpp_codegen_multiply(L_16, L_18));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:85>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_19 = V_0;
 		NullCheck(L_19);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
@@ -7550,6 +7854,7 @@ IL_0080:
 		float L_22 = L_21.___x;
 		float L_23 = V_1;
 		V_2 = ((float)il2cpp_codegen_subtract(L_22, L_23));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:86>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_24 = V_0;
 		NullCheck(L_24);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25;
@@ -7560,7 +7865,9 @@ IL_0080:
 		float L_27 = L_26.___x;
 		float L_28 = V_1;
 		V_3 = ((float)il2cpp_codegen_add(L_27, L_28));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:87>
 		V_4 = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:88>
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_29 = __this->____rend;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_30;
@@ -7571,6 +7878,7 @@ IL_0080:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:89>
 		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_31 = __this->____rend;
 		NullCheck(L_31);
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_32;
@@ -7584,14 +7892,17 @@ IL_0080:
 
 IL_00e4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:90>
 		float L_35 = V_2;
 		float L_36 = V_4;
 		float L_37 = __this->___screenEdgePadding;
 		__this->____minX = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_35, L_36)), L_37));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:91>
 		float L_38 = V_3;
 		float L_39 = V_4;
 		float L_40 = __this->___screenEdgePadding;
 		__this->____maxX = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_38, L_39)), L_40));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:92>
 		float L_41 = __this->____maxX;
 		float L_42 = __this->____minX;
 		if ((!(((float)L_41) < ((float)L_42))))
@@ -7600,36 +7911,40 @@ IL_00e4:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:94>
 		float L_43 = V_2;
 		float L_44 = V_3;
 		V_6 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_43, L_44)), (0.5f)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:95>
 		float L_45 = V_6;
 		__this->____minX = L_45;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:96>
 		float L_46 = V_6;
 		__this->____maxX = L_46;
 	}
 
 IL_012f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 81545
+// Method Definition Index: 81642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Reset_m058FFB215F70FF17E1D64A70F2C0E9C8E52A1C3E (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:102>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
 		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		__this->___nozzlePoint = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___nozzlePoint), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 81546
+// Method Definition Index: 81643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Update_m35E8F312FE9F6A6805FFAD2FF911062238967F85 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* V_1 = NULL;
@@ -7644,7 +7959,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Update_m35E8F312FE9F6
 	float G_B17_0 = 0.0f;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B17_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:107>
 		BlowerController2D_RecalculateHorizontalBounds_m057B2A46F974A4A3A183D2466809C4E32E2836DE(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:108>
 		bool L_0 = __this->___enableKeyboard;
 		if (!L_0)
 		{
@@ -7652,9 +7969,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Update_m35E8F312FE9F6
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:111>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_1;
 		L_1 = Keyboard_get_current_mDE773B54C9975CEFEAA469AD091C49E150A3FEC3_inline(NULL);
 		V_1 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:112>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_2 = V_1;
 		if (!L_2)
 		{
@@ -7662,6 +7981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_Update_m35E8F312FE9F6
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:114>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_3 = V_1;
 		NullCheck(L_3);
 		KeyControl_t1686D14A78AEC9364B8C7628DD482DE99CC20FE0* L_4;
@@ -7707,6 +8027,7 @@ IL_0042:
 IL_0043:
 	{
 		V_2 = (bool)G_B7_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:115>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_10 = V_1;
 		NullCheck(L_10);
 		KeyControl_t1686D14A78AEC9364B8C7628DD482DE99CC20FE0* L_11;
@@ -7752,6 +8073,7 @@ IL_0069:
 IL_006a:
 	{
 		V_3 = (bool)G_B12_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:117>
 		bool L_17 = V_2;
 		bool L_18 = V_3;
 		if ((!(((uint32_t)L_17) == ((uint32_t)L_18))))
@@ -7760,12 +8082,14 @@ IL_006a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:118>
 		__this->___moveDir = (0.0f);
 		goto IL_0091;
 	}
 
 IL_007c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:120>
 		bool L_19 = V_2;
 		if (L_19)
 		{
@@ -7794,6 +8118,7 @@ IL_008c:
 
 IL_0091:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:122>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_20 = V_1;
 		int32_t L_21 = __this->___pumpKey;
 		NullCheck(L_20);
@@ -7808,11 +8133,13 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:123>
 		BlowerController2D_PumpOnce_mC6D62B9F38186D487C93AC4F388E534B6CF65B74(__this, NULL);
 	}
 
 IL_00aa:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:137>
 		float L_24 = __this->___moveDir;
 		float L_25;
 		L_25 = fabsf(L_24);
@@ -7822,12 +8149,14 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:139>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
 		L_26 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_26);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
 		L_27 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_26, NULL);
 		V_4 = L_27;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:140>
 		float* L_28 = (float*)(&(&V_4)->___x);
 		float* L_29 = L_28;
 		float L_30 = *(L_29);
@@ -7836,6 +8165,7 @@ IL_00aa:
 		float L_33;
 		L_33 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		*(L_29) = ((float)il2cpp_codegen_add(L_30, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_31, L_32)), L_33))));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:141>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = V_4;
 		float L_35 = L_34.___x;
 		float L_36 = __this->____minX;
@@ -7843,6 +8173,7 @@ IL_00aa:
 		float L_38;
 		L_38 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_35, L_36, L_37, NULL);
 		(&V_4)->___x = L_38;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:142>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
 		L_39 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_4;
@@ -7852,12 +8183,14 @@ IL_00aa:
 
 IL_0113:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:145>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
 		L_41 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_41);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42;
 		L_42 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_41, NULL);
 		V_0 = L_42;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:146>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = V_0;
 		float L_44 = L_43.___x;
 		float L_45 = __this->____minX;
@@ -7865,11 +8198,13 @@ IL_0113:
 		float L_47;
 		L_47 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_44, L_45, L_46, NULL);
 		(&V_0)->___x = L_47;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:147>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_48;
 		L_48 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49 = V_0;
 		NullCheck(L_48);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_48, L_49, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:148>
 		float L_50 = __this->____blowActiveTimer;
 		if ((!(((float)L_50) > ((float)(0.0f)))))
 		{
@@ -7877,6 +8212,7 @@ IL_0113:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:149>
 		float L_51 = __this->____blowActiveTimer;
 		float L_52;
 		L_52 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -7887,10 +8223,11 @@ IL_0113:
 
 IL_0172:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:150>
 		return;
 	}
 }
-// Method Definition Index: 81547
+// Method Definition Index: 81644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_FixedUpdate_m1AFBF3005A7A6CD561B57041B5E9F6B7789FA1B1 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7900,7 +8237,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_FixedUpdate_m1AFBF300
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float V_1 = 0.0f;
@@ -7913,6 +8249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_FixedUpdate_m1AFBF300
 	int32_t G_B9_0 = 0;
 	int32_t G_B14_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:154>
 		FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* L_0 = __this->___feather;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -7923,11 +8260,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_FixedUpdate_m1AFBF300
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:155>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:156>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___nozzlePoint;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -7963,6 +8302,7 @@ IL_002e:
 IL_003e:
 	{
 		V_0 = G_B5_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:157>
 		FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* L_10 = __this->___feather;
 		NullCheck(L_10);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
@@ -7972,6 +8312,7 @@ IL_003e:
 		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13;
 		L_13 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_12, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:158>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = L_13;
 		float L_15 = L_14.___x;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = V_0;
@@ -7979,10 +8320,12 @@ IL_003e:
 		float L_18;
 		L_18 = fabsf(((float)il2cpp_codegen_subtract(L_15, L_17)));
 		V_1 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:159>
 		float L_19 = L_14.___y;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_0;
 		float L_21 = L_20.___y;
 		V_2 = ((float)il2cpp_codegen_subtract(L_19, L_21));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:160>
 		float L_22 = V_2;
 		if ((!(((float)L_22) > ((float)(0.0f)))))
 		{
@@ -8011,17 +8354,20 @@ IL_0099:
 
 IL_009a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:161>
 		if (G_B9_0)
 		{
 			goto IL_009d;
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:162>
 		return;
 	}
 
 IL_009d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:163>
 		bool L_27 = __this->____holdBlow;
 		if (L_27)
 		{
@@ -8041,40 +8387,46 @@ IL_00b4:
 
 IL_00b5:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:164>
 		if (G_B14_0)
 		{
 			goto IL_00b8;
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:165>
 		return;
 	}
 
 IL_00b8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:166>
 		float L_29 = __this->___baseLiftForce;
 		V_3 = L_29;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:167>
 		float L_30 = __this->___blowHeight;
 		float L_31 = V_2;
 		float L_32;
 		L_32 = Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline((0.0f), L_30, L_31, NULL);
 		V_4 = L_32;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:168>
 		float L_33 = V_4;
 		float L_34;
 		L_34 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), (0.349999994f), L_33, NULL);
 		V_5 = L_34;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:169>
 		FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* L_35 = __this->___feather;
 		float L_36 = V_3;
 		float L_37 = V_5;
 		NullCheck(L_35);
 		FeatherController2D_AddLift_m341DDEB1A7CF878A4BA711A2FDDA4E9FA2552BB9(L_35, ((float)il2cpp_codegen_multiply(L_36, L_37)), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:170>
 		return;
 	}
 }
-// Method Definition Index: 81548
+// Method Definition Index: 81645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetMoveLeft_m7CD0FE92B40C97E3C24AF753D1D270D381983CB6 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, bool ___0_pressed, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B4_0 = NULL;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B1_0 = NULL;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B3_0 = NULL;
@@ -8082,6 +8434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetMoveLeft_m7CD0FE92
 	float G_B5_0 = 0.0f;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:172>
 		bool L_0 = ___0_pressed;
 		if (L_0)
 		{
@@ -8126,10 +8479,9 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 81549
+// Method Definition Index: 81646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetMoveRight_m0C9C12B47C10FFE74677EC31699241FD36E2111E (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, bool ___0_pressed, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B4_0 = NULL;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B1_0 = NULL;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B3_0 = NULL;
@@ -8137,6 +8489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetMoveRight_m0C9C12B
 	float G_B5_0 = 0.0f;
 	BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* G_B5_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:173>
 		bool L_0 = ___0_pressed;
 		if (L_0)
 		{
@@ -8181,11 +8534,11 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 81550
+// Method Definition Index: 81647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetBlowHeld_mD96C048FE30870DBEB8EF3EA50F6AC2B9EB559B4 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, bool ___0_held, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:176>
 		bool L_0 = __this->___allowHoldToBlow;
 		if (L_0)
 		{
@@ -8193,14 +8546,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_SetBlowHeld_mD96C048F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:178>
 		__this->____holdBlow = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:179>
 		return;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:182>
 		bool L_1 = ___0_held;
 		__this->____holdBlow = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:183>
 		bool L_2 = ___0_held;
 		if (!L_2)
 		{
@@ -8208,6 +8565,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:184>
 		float L_3 = __this->____blowActiveTimer;
 		float L_4 = __this->___pumpActiveSeconds;
 		float L_5;
@@ -8217,33 +8575,37 @@ IL_0010:
 
 IL_0031:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:185>
 		return;
 	}
 }
-// Method Definition Index: 81551
+// Method Definition Index: 81648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_PumpOnce_mC6D62B9F38186D487C93AC4F388E534B6CF65B74 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:189>
 		float L_0 = __this->____blowActiveTimer;
 		float L_1 = __this->___pumpActiveSeconds;
 		float L_2;
 		L_2 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_0, L_1, NULL);
 		__this->____blowActiveTimer = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:190>
 		return;
 	}
 }
-// Method Definition Index: 81552
+// Method Definition Index: 81649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_ResetPump_mA75F459AEBB4C70D53D70CA1280A8ADDB6D3FA45 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:194>
 		__this->____blowActiveTimer = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:195>
 		__this->____holdBlow = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:196>
 		return;
 	}
 }
-// Method Definition Index: 81553
+// Method Definition Index: 81650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_OnDrawGizmosSelected_mC493425D8662AE37E248431DD141040B35497282 (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8253,10 +8615,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D_OnDrawGizmosSelected_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:200>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___nozzlePoint;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8287,9 +8649,11 @@ IL_001a:
 
 IL_0025:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:201>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6;
 		L_6 = Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline(NULL);
 		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_6, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:202>
 		float L_7 = __this->___blowHeight;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
 		memset((&L_8), 0, sizeof(L_8));
@@ -8302,25 +8666,37 @@ IL_0025:
 		memset((&L_12), 0, sizeof(L_12));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), L_10, L_11, (0.0f), NULL);
 		Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B(L_9, L_12, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:203>
 		return;
 	}
 }
-// Method Definition Index: 81554
+// Method Definition Index: 81651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D__ctor_m457372365F920F6B5AC1E17AD01EC5ACFED30A0E (BlowerController2D_tD4950553FCBD24C5D5F2AC8E38FF4C93CE3ECC2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:13>
 		__this->___blowWidth = (2.20000005f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:15>
 		__this->___blowHeight = (5.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:18>
 		__this->___baseLiftForce = (18.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:21>
 		__this->___pumpActiveSeconds = (0.180000007f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:27>
 		__this->___moveSpeed = (6.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:30>
 		__this->___autoClampToCamera = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:32>
 		__this->___screenEdgePadding = (0.100000001f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:36>
 		__this->___manualMinX = (-2.70000005f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:37>
 		__this->___manualMaxX = (2.70000005f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:40>
 		__this->___enableKeyboard = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:42>
 		__this->___keyboardAllowAD = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BlowerController2D.cs:45>
 		__this->___pumpKey = 1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -8334,7 +8710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlowerController2D__ctor_m457372365F920F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81555
+// Method Definition Index: 81652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Awake_m0AD6050C22E0E8B352CCBDB391746BB72E101671 (BonusFeatherPickup_t6A17BA162F132CBCE271447C95BDB2E5BAA7DE86* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8344,8 +8720,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Awake_m0AD6050C22E0E8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:15>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8356,6 +8732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Awake_m0AD6050C22E0E8
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:16>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
 		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___cam = L_2;
@@ -8364,10 +8741,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Awake_m0AD6050C22E0E8
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 81556
+// Method Definition Index: 81653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Update_m9D410E92D2D656C26A5401C4B6FDA2F549A84C7B (BonusFeatherPickup_t6A17BA162F132CBCE271447C95BDB2E5BAA7DE86* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8377,10 +8755,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Update_m9D410E92D2D65
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:21>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8403,16 +8781,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_Update_m9D410E92D2D65
 
 IL_001b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:22>
 		return;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:23>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4 = __this->___cam;
 		NullCheck(L_4);
 		float L_5;
 		L_5 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:24>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6 = __this->___cam;
 		NullCheck(L_6);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
@@ -8424,6 +8805,7 @@ IL_001c:
 		float L_10 = V_0;
 		float L_11 = __this->___bottomPadding;
 		V_1 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_9, L_10)), L_11));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:25>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
 		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_12);
@@ -8437,6 +8819,7 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:26>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
 		L_16 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -8445,10 +8828,11 @@ IL_001c:
 
 IL_0065:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 81557
+// Method Definition Index: 81654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_OnTriggerEnter2D_m20A9AE9F2310954FFB19B959597FEDE7155B4297 (BonusFeatherPickup_t6A17BA162F132CBCE271447C95BDB2E5BAA7DE86* __this, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8458,8 +8842,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_OnTriggerEnter2D_m20A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:31>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = ___0_other;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8470,11 +8854,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup_OnTriggerEnter2D_m20A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:32>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:33>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = ___0_other;
 		String_t* L_3 = __this->___basketTag;
 		NullCheck(L_2);
@@ -8486,11 +8872,13 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:34>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:35>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_5;
 		L_5 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -8502,6 +8890,7 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:36>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_7;
 		L_7 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		NullCheck(L_7);
@@ -8510,14 +8899,16 @@ IL_0019:
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:37>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
 		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 81558
+// Method Definition Index: 81655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup__ctor_mF7A6E8E5912BE543BB7B2A50E638D73AD8ADA5A7 (BonusFeatherPickup_t6A17BA162F132CBCE271447C95BDB2E5BAA7DE86* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8526,10 +8917,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup__ctor_mF7A6E8E5912BE5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral95EFF4CF655F88AA71DBFD7A49371F196C6537B8);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:7>
 		__this->___basketTag = _stringLiteral95EFF4CF655F88AA71DBFD7A49371F196C6537B8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___basketTag), (void*)_stringLiteral95EFF4CF655F88AA71DBFD7A49371F196C6537B8);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusFeatherPickup.cs:12>
 		__this->___bottomPadding = (1.5f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -8543,7 +8935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusFeatherPickup__ctor_mF7A6E8E5912BE5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81559
+// Method Definition Index: 81656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8552,13 +8944,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BonusGameManager_t52DD7EA611030F59AE22CB11A84
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:8>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_0 = ((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 81560
+// Method Definition Index: 81657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_set_Instance_mC6191704CD2A8245EAD7D0F33E9FAEE5C9DB5F4A (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8567,15 +8959,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_set_Instance_mC6191704C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:8>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_0 = ___0_value;
 		((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 81561
+// Method Definition Index: 81658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Awake_m9859CFBD295D5EAFDEFF1D7E2DF4B2AA583C7E6F (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8585,16 +8977,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Awake_m9859CFBD295D5EAF
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:47>
 		BonusGameManager_set_Instance_mC6191704CD2A8245EAD7D0F33E9FAEE5C9DB5F4A_inline(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:48>
 		float L_0 = __this->___roundSeconds;
 		float L_1;
 		L_1 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_0, NULL);
 		__this->____timeLeft = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:49>
 		__this->____ended = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:50>
 		__this->____earnedCoins = 0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:51>
 		__this->____started = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:52>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___winRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -8605,6 +9002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Awake_m9859CFBD295D5EAF
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:53>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___winRoot;
 		NullCheck(L_4);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
@@ -8612,6 +9010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Awake_m9859CFBD295D5EAF
 
 IL_004b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:54>
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_5 = __this->___spawner;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -8622,6 +9021,7 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:55>
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_7 = __this->___spawner;
 		NullCheck(L_7);
 		FeatherRainSpawner_StopSpawning_m79EF839FA9319BFF6F7C3C6FB851C6B01B75977F(L_7, NULL);
@@ -8629,7 +9029,9 @@ IL_004b:
 
 IL_0064:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:56>
 		BonusGameManager_UpdateTimerUI_mAD10EE13B1D776618E5D85EF4D4457F1A84EBA6C(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:57>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_8 = __this->___startCountdownText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -8640,12 +9042,14 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:59>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = __this->___startCountdownText;
 		NullCheck(L_10);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
 		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_10, NULL);
 		NullCheck(L_11);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:60>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_12 = __this->___startCountdownText;
 		int32_t* L_13 = (int32_t*)(&__this->___startCountdownSeconds);
 		String_t* L_14;
@@ -8656,14 +9060,16 @@ IL_0064:
 
 IL_009f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:63>
 		RuntimeObject* L_15;
 		L_15 = BonusGameManager_StartCountdownRoutine_m9215FD7F74A784300CC9DDA9D647137CAB0C8D1D(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_16;
 		L_16 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_15, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 81562
+// Method Definition Index: 81659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BonusGameManager_StartCountdownRoutine_m9215FD7F74A784300CC9DDA9D647137CAB0C8D1D (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8683,11 +9089,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BonusGameManager_StartCountdow
 		return L_1;
 	}
 }
-// Method Definition Index: 81563
+// Method Definition Index: 81660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Update_m90F60359AF11B45977369AF5F0C57550E5B89716 (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:109>
 		bool L_0 = __this->____ended;
 		if (!L_0)
 		{
@@ -8695,11 +9101,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_Update_m90F60359AF11B45
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:110>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:111>
 		bool L_1 = __this->____started;
 		if (L_1)
 		{
@@ -8707,15 +9115,18 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:112>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:113>
 		float L_2 = __this->____timeLeft;
 		float L_3;
 		L_3 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____timeLeft = ((float)il2cpp_codegen_subtract(L_2, L_3));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:114>
 		float L_4 = __this->____timeLeft;
 		if ((!(((float)L_4) < ((float)(0.0f)))))
 		{
@@ -8723,12 +9134,15 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:115>
 		__this->____timeLeft = (0.0f);
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:116>
 		BonusGameManager_UpdateTimerUI_mAD10EE13B1D776618E5D85EF4D4457F1A84EBA6C(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:117>
 		float L_5 = __this->____timeLeft;
 		if ((!(((float)L_5) <= ((float)(0.0f)))))
 		{
@@ -8736,28 +9150,30 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:118>
 		BonusGameManager_EndRound_mD0690F5643D0B7B263E038602746EBF8607266E6(__this, NULL);
 	}
 
 IL_0055:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 81564
+// Method Definition Index: 81661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BonusGameManager_IsEnded_m9BB421F6C9B4F66130FF2484CA054387FDD2EF9D (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:123>
 		bool L_0 = __this->____ended;
 		return L_0;
 	}
 }
-// Method Definition Index: 81565
+// Method Definition Index: 81662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_AddCoinFromFeather_mD69393F2295CA6D81B51FF3E6CEC7DE4E7D756A6 (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:128>
 		bool L_0 = __this->____ended;
 		if (!L_0)
 		{
@@ -8765,17 +9181,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_AddCoinFromFeather_mD69
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:129>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:130>
 		int32_t L_1 = __this->____earnedCoins;
 		__this->____earnedCoins = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:131>
 		return;
 	}
 }
-// Method Definition Index: 81566
+// Method Definition Index: 81663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_EndRound_mD0690F5643D0B7B263E038602746EBF8607266E6 (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8786,9 +9205,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_EndRound_mD0690F5643D0B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:135>
 		bool L_0 = __this->____ended;
 		if (!L_0)
 		{
@@ -8796,12 +9215,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_EndRound_mD0690F5643D0B
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:136>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:137>
 		__this->____ended = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:138>
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_1 = __this->___spawner;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -8812,6 +9234,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:139>
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_3 = __this->___spawner;
 		NullCheck(L_3);
 		FeatherRainSpawner_StopSpawning_m79EF839FA9319BFF6F7C3C6FB851C6B01B75977F(L_3, NULL);
@@ -8819,17 +9242,22 @@ IL_0009:
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:140>
 		String_t* L_4 = __this->___coinsKey;
 		int32_t L_5;
 		L_5 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_4, 0, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:141>
 		int32_t L_6 = V_0;
 		int32_t L_7 = __this->____earnedCoins;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_6, L_7));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:142>
 		String_t* L_8 = __this->___coinsKey;
 		int32_t L_9 = V_0;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_8, L_9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:143>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:144>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = __this->___winCoinsText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_11;
@@ -8840,6 +9268,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:145>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_12 = __this->___winCoinsText;
 		int32_t* L_13 = (int32_t*)(&__this->____earnedCoins);
 		String_t* L_14;
@@ -8852,6 +9281,7 @@ IL_0029:
 
 IL_007e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:146>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = __this->___winRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_17;
@@ -8862,6 +9292,7 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:147>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = __this->___winRoot;
 		NullCheck(L_18);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_18, (bool)1, NULL);
@@ -8869,10 +9300,11 @@ IL_007e:
 
 IL_0098:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 81567
+// Method Definition Index: 81664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_UpdateTimerUI_mAD10EE13B1D776618E5D85EF4D4457F1A84EBA6C (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8883,10 +9315,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_UpdateTimerUI_mAD10EE13
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:152>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___timerText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -8897,17 +9329,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_UpdateTimerUI_mAD10EE13
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:153>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:154>
 		float L_2 = __this->____timeLeft;
 		int32_t L_3;
 		L_3 = Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:155>
 		int32_t L_4 = L_3;
 		V_0 = ((int32_t)(L_4/((int32_t)60)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:156>
 		V_1 = ((int32_t)(L_4%((int32_t)60)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:157>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_5 = __this->___timerText;
 		int32_t L_6 = V_0;
 		int32_t L_7 = L_6;
@@ -8919,10 +9356,11 @@ IL_000f:
 		L_12 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralD3C6FF105F16F36B05CE62DC0895F7A6B90F6ED8, L_8, L_11, NULL);
 		NullCheck(L_5);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_5, L_12);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:158>
 		return;
 	}
 }
-// Method Definition Index: 81568
+// Method Definition Index: 81665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_OnBonusWinClick_m0C11932A572544CA2AD9865CA277F27513109257 (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8935,15 +9373,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_OnBonusWinClick_m0C1193
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int64_t V_1 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:162>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0;
 		L_0 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:163>
 		String_t* L_1 = __this->___bonusLastClickUtcTicksKey;
 		int64_t L_2;
 		L_2 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_0), NULL);
@@ -8951,27 +9390,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager_OnBonusWinClick_m0C1193
 		String_t* L_3;
 		L_3 = Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B((&V_1), NULL);
 		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(L_1, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:164>
 		String_t* L_4 = __this->___bonusLastClickUtcIsoKey;
 		String_t* L_5;
 		L_5 = DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78((&V_0), _stringLiteral10682F3387EA548C626C08591967BD5D821B3ACA, NULL);
 		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(L_4, L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:165>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:166>
 		String_t* L_6 = __this->___mainSceneName;
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_6, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 81569
+// Method Definition Index: 81666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BonusGameManager_IsStarted_m1ABE83A3AD416B00A65C1E05292455828EDE1E26 (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:171>
 		bool L_0 = __this->____started;
 		return L_0;
 	}
 }
-// Method Definition Index: 81570
+// Method Definition Index: 81667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager__ctor_mD40D3F93A7929F5D1B1D158B484F27906AC76CAD (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8984,18 +9427,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager__ctor_mD40D3F93A7929F5D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:12>
 		__this->___roundSeconds = (30.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:19>
 		__this->___startCountdownSeconds = 3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:21>
 		__this->___goLabel = _stringLiteral5526AB99AE19C4CE183650245D0160A96EC112F5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___goLabel), (void*)_stringLiteral5526AB99AE19C4CE183650245D0160A96EC112F5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:29>
 		__this->___coinsKey = _stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___coinsKey), (void*)_stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:32>
 		__this->___bonusLastClickUtcTicksKey = _stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bonusLastClickUtcTicksKey), (void*)_stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:34>
 		__this->___bonusLastClickUtcIsoKey = _stringLiteral13FB4F6AF9CA6EB649A8EE412085CD35DB5C838F;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bonusLastClickUtcIsoKey), (void*)_stringLiteral13FB4F6AF9CA6EB649A8EE412085CD35DB5C838F);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:37>
 		__this->___mainSceneName = _stringLiteral3F86111F44D66C543B732847E04E3C2A5B38BB3D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mainSceneName), (void*)_stringLiteral3F86111F44D66C543B732847E04E3C2A5B38BB3D);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -9010,7 +9459,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BonusGameManager__ctor_mD40D3F93A7929F5D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81571
+// Method Definition Index: 81668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21__ctor_mEE47CBD242426F05B66D87B8B1233EA08DE17A65 (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9021,7 +9470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21__ctor_m
 		return;
 	}
 }
-// Method Definition Index: 81572
+// Method Definition Index: 81669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21_System_IDisposable_Dispose_mF898F8E948C8EBBDC3AEB307A9EFC7218AA62771 (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9029,7 +9478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21_System_
 		return;
 	}
 }
-// Method Definition Index: 81573
+// Method Definition Index: 81670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartCountdownRoutineU3Ed__21_MoveNext_m9747CBF81CBABA614C29152DB69A559FA67A1E6F (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9040,7 +9489,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartCountdownRoutineU3Ed__21_MoveNex
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -9077,6 +9525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartCountdownRoutineU3Ed__21_MoveNex
 IL_0022:
 	{
 		__this->___U3CU3E1__state = (-1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:68>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_3 = V_1;
 		NullCheck(L_3);
 		int32_t L_4 = L_3->___startCountdownSeconds;
@@ -9088,6 +9537,7 @@ IL_0022:
 
 IL_0040:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:71>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_6 = V_1;
 		NullCheck(L_6);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_7 = L_6->___startCountdownText;
@@ -9100,6 +9550,7 @@ IL_0040:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:73>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_9 = V_1;
 		NullCheck(L_9);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_10 = L_9->___startCountdownText;
@@ -9108,6 +9559,7 @@ IL_0040:
 		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_10, NULL);
 		NullCheck(L_11);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:74>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_12 = V_1;
 		NullCheck(L_12);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_13 = L_12->___startCountdownText;
@@ -9120,16 +9572,19 @@ IL_0040:
 
 IL_0075:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:77>
 		__this->___U3CtU3E5__4 = (1.0f);
 		goto IL_00ab;
 	}
 
 IL_0082:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:80>
 		float L_16 = __this->___U3CtU3E5__4;
 		float L_17;
 		L_17 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
 		__this->___U3CtU3E5__4 = ((float)il2cpp_codegen_subtract(L_16, L_17));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:81>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 1;
@@ -9143,6 +9598,7 @@ IL_00a4:
 
 IL_00ab:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:78>
 		float L_18 = __this->___U3CtU3E5__4;
 		if ((((float)L_18) > ((float)(0.0f))))
 		{
@@ -9150,6 +9606,7 @@ IL_00ab:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:84>
 		int32_t L_19 = __this->___U3CsU3E5__2;
 		V_2 = L_19;
 		int32_t L_20 = V_2;
@@ -9158,6 +9615,7 @@ IL_00ab:
 
 IL_00c8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:69>
 		int32_t L_21 = __this->___U3CsU3E5__2;
 		if ((((int32_t)L_21) > ((int32_t)0)))
 		{
@@ -9165,6 +9623,7 @@ IL_00c8:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:87>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_22 = V_1;
 		NullCheck(L_22);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_23 = L_22->___startCountdownText;
@@ -9177,6 +9636,7 @@ IL_00c8:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:89>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_25 = V_1;
 		NullCheck(L_25);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_26 = L_25->___startCountdownText;
@@ -9185,6 +9645,7 @@ IL_00c8:
 		L_27 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_26, NULL);
 		NullCheck(L_27);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_27, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:90>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_28 = V_1;
 		NullCheck(L_28);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_29 = L_28->___startCountdownText;
@@ -9223,16 +9684,19 @@ IL_0113:
 
 IL_0118:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:93>
 		__this->___U3CgoTU3E5__3 = (0.600000024f);
 		goto IL_014e;
 	}
 
 IL_0125:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:96>
 		float L_35 = __this->___U3CgoTU3E5__3;
 		float L_36;
 		L_36 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
 		__this->___U3CgoTU3E5__3 = ((float)il2cpp_codegen_subtract(L_35, L_36));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:97>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
 		__this->___U3CU3E1__state = 2;
@@ -9246,6 +9710,7 @@ IL_0147:
 
 IL_014e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:94>
 		float L_37 = __this->___U3CgoTU3E5__3;
 		if ((((float)L_37) > ((float)(0.0f))))
 		{
@@ -9253,6 +9718,7 @@ IL_014e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:100>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_38 = V_1;
 		NullCheck(L_38);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_39 = L_38->___startCountdownText;
@@ -9265,6 +9731,7 @@ IL_014e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:101>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_41 = V_1;
 		NullCheck(L_41);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_42 = L_41->___startCountdownText;
@@ -9277,9 +9744,11 @@ IL_014e:
 
 IL_017a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:102>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_44 = V_1;
 		NullCheck(L_44);
 		L_44->____started = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:103>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_45 = V_1;
 		NullCheck(L_45);
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_46 = L_45->___spawner;
@@ -9292,6 +9761,7 @@ IL_017a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:104>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_48 = V_1;
 		NullCheck(L_48);
 		FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* L_49 = L_48->___spawner;
@@ -9301,10 +9771,11 @@ IL_017a:
 
 IL_019a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:105>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 81574
+// Method Definition Index: 81671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartCountdownRoutineU3Ed__21_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mABD271B5B07F40E75A40A74A548E8EB1D126A060 (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9313,7 +9784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartCountdownRoutineU3Ed__
 		return L_0;
 	}
 }
-// Method Definition Index: 81575
+// Method Definition Index: 81672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21_System_Collections_IEnumerator_Reset_m2A0B573790E5831DC84DF9772A14A0840D034198 (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9323,7 +9794,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartCountdownRoutineU3Ed__21_System_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CStartCountdownRoutineU3Ed__21_System_Collections_IEnumerator_Reset_m2A0B573790E5831DC84DF9772A14A0840D034198_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 81576
+// Method Definition Index: 81673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartCountdownRoutineU3Ed__21_System_Collections_IEnumerator_get_Current_m08A6021FEB3B6AC4D86DCF88E4376CB3CA0BDECA (U3CStartCountdownRoutineU3Ed__21_tE4932ACE1158C31B31E7D500197DCE70FB8E1958* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9340,7 +9811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartCountdownRoutineU3Ed__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81577
+// Method Definition Index: 81674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Configure_m042253873F25D63F8C4BD13057336D27E5383595 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_sprite, float ___1_minScaleValue, float ___2_maxScaleValue, float ___3_speedValue, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___4_area, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___5_cam, float ___6_verticalPaddingValue, float ___7_edgePaddingValue, bool ___8_loop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9352,29 +9823,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Configure_m042253873F25D63F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:66>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_sprite;
 		__this->___cloudSprite = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cloudSprite), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:67>
 		float L_1 = ___1_minScaleValue;
 		__this->___minScale = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:68>
 		float L_2 = ___2_maxScaleValue;
 		__this->___maxScale = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:69>
 		float L_3 = ___3_speedValue;
 		__this->___speed = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:70>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_4 = ___4_area;
 		__this->___flightArea = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___flightArea), (void*)L_4);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:71>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = ___5_cam;
 		__this->___boundsCamera = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___boundsCamera), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:72>
 		float L_6 = ___6_verticalPaddingValue;
 		__this->___verticalPadding = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:73>
 		float L_7 = ___7_edgePaddingValue;
 		__this->___edgePadding = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:74>
 		bool L_8 = ___8_loop;
 		__this->___loopInsteadOfDestroy = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:75>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_9 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_10;
@@ -9385,10 +9865,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Configure_m042253873F25D63F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:77>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_11;
 		L_11 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_11);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:78>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_12 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_13;
@@ -9399,6 +9881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Configure_m042253873F25D63F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:79>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
 		L_14 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_14);
@@ -9410,6 +9893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Configure_m042253873F25D63F
 
 IL_007e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:82>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_17;
@@ -9420,6 +9904,7 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:83>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_18;
 		L_18 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_18;
@@ -9428,6 +9913,7 @@ IL_007e:
 
 IL_0097:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:84>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_19 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_20;
@@ -9438,6 +9924,7 @@ IL_0097:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:85>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_21 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_22 = __this->___cloudSprite;
 		NullCheck(L_21);
@@ -9446,19 +9933,27 @@ IL_0097:
 
 IL_00b6:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:86>
 		CloudMover2D_EnsureWindTrigger_mBBD30359F0DB9DE53E264A54190F96A4E6FD8C5D(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:87>
 		float L_23 = __this->___speed;
 		__this->____baseSpeed = L_23;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:88>
 		float L_24 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_24;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:89>
 		float L_25 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_25;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:90>
 		CloudMover2D_ApplyDifficultyFromLevel_mEE4E1FE237DE965D64E5756A67F48518653F1E12(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:91>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:92>
 		float L_26 = __this->___initialSpawnDelay;
 		float L_27;
 		L_27 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_26, NULL);
 		__this->____delayLeft = L_27;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:93>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28;
 		L_28 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_28);
@@ -9478,15 +9973,17 @@ IL_00b6:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:94>
 		CloudMover2D_Setup_mDCD8509FD43B8B59E2C37EE098F0A05BD85FEFBA(__this, NULL);
 	}
 
 IL_011e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:95>
 		return;
 	}
 }
-// Method Definition Index: 81578
+// Method Definition Index: 81675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Awake_m7058C5ACDD696EB0093159A6D6277F6DA9A2AF5A (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9498,12 +9995,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Awake_m7058C5ACDD696EB00931
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:99>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0;
 		L_0 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:100>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_1 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -9514,6 +10012,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Awake_m7058C5ACDD696EB00931
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:101>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
 		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_3);
@@ -9525,6 +10024,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Awake_m7058C5ACDD696EB00931
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:102>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -9535,6 +10035,7 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:103>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7;
 		L_7 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_7;
@@ -9543,6 +10044,7 @@ IL_002b:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:104>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_8 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -9553,6 +10055,7 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:105>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_10 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11 = __this->___cloudSprite;
 		NullCheck(L_10);
@@ -9561,22 +10064,29 @@ IL_0044:
 
 IL_0063:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:106>
 		CloudMover2D_EnsureWindTrigger_mBBD30359F0DB9DE53E264A54190F96A4E6FD8C5D(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:107>
 		float L_12 = __this->___speed;
 		__this->____baseSpeed = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:108>
 		float L_13 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:109>
 		float L_14 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:110>
 		CloudMover2D_ApplyDifficultyFromLevel_mEE4E1FE237DE965D64E5756A67F48518653F1E12(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:111>
 		float L_15 = __this->___initialSpawnDelay;
 		float L_16;
 		L_16 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_15, NULL);
 		__this->____delayLeft = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:112>
 		return;
 	}
 }
-// Method Definition Index: 81579
+// Method Definition Index: 81676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_EnsureWindTrigger_mBBD30359F0DB9DE53E264A54190F96A4E6FD8C5D (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9588,8 +10098,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_EnsureWindTrigger_mBBD30359
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:116>
 		bool L_0 = __this->___enableWind;
 		if (L_0)
 		{
@@ -9597,10 +10107,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_EnsureWindTrigger_mBBD30359
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:118>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_1;
 		L_1 = Component_GetComponent_TisCircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786_m1E30A71856359306D1F0E9E59CE75B25210FE16F(__this, Component_GetComponent_TisCircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786_m1E30A71856359306D1F0E9E59CE75B25210FE16F_RuntimeMethod_var);
 		__this->____windTrigger = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____windTrigger), (void*)L_1);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:119>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_2 = __this->____windTrigger;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -9611,6 +10123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_EnsureWindTrigger_mBBD30359
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:120>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_4 = __this->____windTrigger;
 		NullCheck(L_4);
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_4, (bool)0, NULL);
@@ -9618,15 +10131,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_EnsureWindTrigger_mBBD30359
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:121>
 		return;
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:124>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_5;
 		L_5 = Component_GetComponent_TisCircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786_m1E30A71856359306D1F0E9E59CE75B25210FE16F(__this, Component_GetComponent_TisCircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786_m1E30A71856359306D1F0E9E59CE75B25210FE16F_RuntimeMethod_var);
 		__this->____windTrigger = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____windTrigger), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:125>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_6 = __this->____windTrigger;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_7;
@@ -9637,6 +10153,7 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:126>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
 		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_8);
@@ -9648,23 +10165,26 @@ IL_002f:
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:127>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_10 = __this->____windTrigger;
 		NullCheck(L_10);
 		Collider2D_set_isTrigger_m19D5227BAB5D41F212D515C1E2CA433C2FEF7A48(L_10, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:128>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_11 = __this->____windTrigger;
 		float L_12 = __this->___windTriggerRadius;
 		float L_13;
 		L_13 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_12, NULL);
 		NullCheck(L_11);
 		CircleCollider2D_set_radius_m468ECCD06634C48E6837A55B9E8D056BBF15FC52(L_11, L_13, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:129>
 		return;
 	}
 }
-// Method Definition Index: 81580
+// Method Definition Index: 81677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Start_m9FD0FD17D124EDE4B8331112491463A84720C755 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:133>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -9676,11 +10196,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Start_m9FD0FD17D124EDE4B833
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:134>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:135>
 		bool L_2 = __this->____configuredOnce;
 		if (L_2)
 		{
@@ -9688,7 +10210,9 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:137>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:138>
 		bool L_3;
 		L_3 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
 		if (!L_3)
@@ -9697,15 +10221,17 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:139>
 		CloudMover2D_Setup_mDCD8509FD43B8B59E2C37EE098F0A05BD85FEFBA(__this, NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:141>
 		return;
 	}
 }
-// Method Definition Index: 81581
+// Method Definition Index: 81678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C37EE098F0A05BD85FEFBA (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9719,7 +10245,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C3
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -9740,6 +10265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C3
 	float G_B15_1 = 0.0f;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B15_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:145>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -9750,10 +10276,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:147>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_2;
 		L_2 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:148>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_3 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -9764,6 +10292,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:149>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_5);
@@ -9775,6 +10304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Setup_mDCD8509FD43B8B59E2C3
 
 IL_0039:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:152>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_7 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
@@ -9785,6 +10315,7 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:153>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_9 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_10 = __this->___cloudSprite;
 		NullCheck(L_9);
@@ -9793,11 +10324,13 @@ IL_0039:
 
 IL_0058:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:154>
 		float L_11 = __this->___minScale;
 		float L_12 = __this->___maxScale;
 		float L_13;
 		L_13 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_11, L_12, NULL);
 		V_0 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:155>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
 		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_15 = V_0;
@@ -9807,10 +10340,12 @@ IL_0058:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_17), L_15, L_16, (1.0f), NULL);
 		NullCheck(L_14);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_14, L_17, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:156>
 		float L_18 = __this->___speed;
 		float L_19;
 		L_19 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_18, NULL);
 		__this->____speed = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:157>
 		float L_20;
 		L_20 = Random_get_value_m2CEA87FADF5222EF9E13D32695F15E2BA282E24B(NULL);
 		if ((((float)L_20) < ((float)(0.5f))))
@@ -9836,9 +10371,11 @@ IL_00a8:
 	{
 		NullCheck(G_B8_1);
 		G_B8_1->____dir = G_B8_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:158>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_21;
 		L_21 = CloudMover2D_GetAreaRect_m49BB65CA6A75FC583D3140DBE6E2CF34034AF051(__this, NULL);
 		V_1 = L_21;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:159>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_22;
 		L_22 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
@@ -9847,6 +10384,7 @@ IL_00a8:
 		float L_24;
 		L_24 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_22, L_23, NULL);
 		V_2 = L_24;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:160>
 		int32_t L_25 = __this->____dir;
 		if ((((int32_t)L_25) > ((int32_t)0)))
 		{
@@ -9874,6 +10412,7 @@ IL_00e1:
 IL_00ef:
 	{
 		V_3 = G_B11_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:161>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_30;
 		L_30 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_31 = V_3;
@@ -9889,6 +10428,7 @@ IL_00ef:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_36), L_31, L_32, L_35, NULL);
 		NullCheck(L_30);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_30, L_36, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:162>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_37 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_38;
@@ -9899,6 +10439,7 @@ IL_00ef:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:164>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_39 = __this->____sr;
 		NullCheck(L_39);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_40;
@@ -9907,6 +10448,7 @@ IL_00ef:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
 		L_41 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_40, NULL);
 		V_4 = L_41;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:165>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_42 = __this->____sr;
 		NullCheck(L_42);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_43;
@@ -9954,10 +10496,11 @@ IL_015e:
 
 IL_0177:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 81582
+// Method Definition Index: 81679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Update_m13F40BD544927B96A01E48F9B205069A4095DCE4 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9969,7 +10512,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Update_m13F40BD544927B96A01
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
@@ -9998,6 +10540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Update_m13F40BD544927B96A01
 	float G_B23_1 = 0.0f;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B23_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:171>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0;
 		L_0 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -10017,11 +10560,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_Update_m13F40BD544927B96A01
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:172>
 		return;
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:173>
 		float L_3 = __this->____delayLeft;
 		if ((!(((float)L_3) > ((float)(0.0f)))))
 		{
@@ -10029,21 +10574,25 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:175>
 		float L_4 = __this->____delayLeft;
 		float L_5;
 		L_5 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____delayLeft = ((float)il2cpp_codegen_subtract(L_4, L_5));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:176>
 		return;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:179>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
 		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_6);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
 		V_0 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:180>
 		float* L_8 = (float*)(&(&V_0)->___x);
 		float* L_9 = L_8;
 		float L_10 = *(L_9);
@@ -10053,14 +10602,17 @@ IL_003a:
 		float L_14;
 		L_14 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		*(L_9) = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_12, L_13)), L_14))));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:181>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
 		L_15 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_0;
 		NullCheck(L_15);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_15, L_16, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:182>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_17;
 		L_17 = CloudMover2D_GetAreaRect_m49BB65CA6A75FC583D3140DBE6E2CF34034AF051(__this, NULL);
 		V_1 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:183>
 		int32_t L_18 = __this->____dir;
 		if ((((int32_t)L_18) <= ((int32_t)0)))
 		{
@@ -10085,6 +10637,7 @@ IL_0099:
 
 IL_009a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:184>
 		int32_t L_23 = __this->____dir;
 		if ((((int32_t)L_23) >= ((int32_t)0)))
 		{
@@ -10114,6 +10667,7 @@ IL_00bb:
 IL_00bc:
 	{
 		V_2 = (bool)G_B11_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:185>
 		bool L_28 = V_2;
 		if (!((int32_t)(G_B11_1|(int32_t)L_28)))
 		{
@@ -10121,6 +10675,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:187>
 		bool L_29 = __this->___loopInsteadOfDestroy;
 		if (!L_29)
 		{
@@ -10128,6 +10683,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:189>
 		float L_30;
 		L_30 = Random_get_value_m2CEA87FADF5222EF9E13D32695F15E2BA282E24B(NULL);
 		if ((((float)L_30) < ((float)(0.5f))))
@@ -10153,6 +10709,7 @@ IL_00e0:
 	{
 		NullCheck(G_B16_1);
 		G_B16_1->____dir = G_B16_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:190>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_31;
 		L_31 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
@@ -10161,6 +10718,7 @@ IL_00e0:
 		float L_33;
 		L_33 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_31, L_32, NULL);
 		V_3 = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:191>
 		int32_t L_34 = __this->____dir;
 		if ((((int32_t)L_34) > ((int32_t)0)))
 		{
@@ -10188,6 +10746,7 @@ IL_0112:
 IL_0120:
 	{
 		V_4 = G_B19_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:192>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
 		L_39 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_40 = V_4;
@@ -10203,11 +10762,13 @@ IL_0120:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_45), L_40, L_41, L_44, NULL);
 		NullCheck(L_39);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_39, L_45, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:193>
 		float L_46 = __this->___minScale;
 		float L_47 = __this->___maxScale;
 		float L_48;
 		L_48 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_46, L_47, NULL);
 		V_5 = L_48;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:194>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
 		L_49 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_50 = V_5;
@@ -10217,6 +10778,7 @@ IL_0120:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_52), L_50, L_51, (1.0f), NULL);
 		NullCheck(L_49);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_49, L_52, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:195>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_53 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_54;
@@ -10227,6 +10789,7 @@ IL_0120:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:197>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_55 = __this->____sr;
 		NullCheck(L_55);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_56;
@@ -10235,6 +10798,7 @@ IL_0120:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
 		L_57 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_56, NULL);
 		V_6 = L_57;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:198>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_58 = __this->____sr;
 		NullCheck(L_58);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59;
@@ -10282,10 +10846,12 @@ IL_01bd:
 
 IL_01d6:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:201>
 		float L_69 = __this->___speed;
 		float L_70;
 		L_70 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_69, NULL);
 		__this->____speed = L_70;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:202>
 		float L_71 = __this->___respawnDelay;
 		float L_72;
 		L_72 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_71, NULL);
@@ -10295,6 +10861,7 @@ IL_01d6:
 
 IL_0203:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:206>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_73;
 		L_73 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -10303,10 +10870,11 @@ IL_0203:
 
 IL_020e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 81583
+// Method Definition Index: 81680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_ApplyDifficultyFromLevel_mEE4E1FE237DE965D64E5756A67F48518653F1E12 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10316,7 +10884,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_ApplyDifficultyFromLevel_mE
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	int32_t V_2 = 0;
@@ -10326,13 +10893,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_ApplyDifficultyFromLevel_mE
 	int32_t G_B6_0 = 0;
 	CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* G_B6_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:213>
 		String_t* L_0 = __this->___levelPrefsKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 1, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:214>
 		int32_t L_2 = V_0;
 		int32_t L_3 = __this->___showFromLevel;
 		V_1 = (bool)((((int32_t)((((int32_t)L_2) < ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:215>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_4 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_5;
@@ -10343,6 +10913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_ApplyDifficultyFromLevel_mE
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:216>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_6 = __this->____sr;
 		bool L_7 = V_1;
 		NullCheck(L_6);
@@ -10351,8 +10922,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D_ApplyDifficultyFromLevel_mE
 
 IL_0034:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:217>
 		bool L_8 = V_1;
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:218>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_9 = __this->____windTrigger;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_10;
@@ -10363,6 +10936,7 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:219>
 		CircleCollider2D_t5D665D58EACA966EA4033BCF0EE91E198552E786* L_11 = __this->____windTrigger;
 		bool L_12 = V_1;
 		if (!L_12)
@@ -10393,6 +10967,7 @@ IL_005b:
 
 IL_0060:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:220>
 		bool L_14 = V_1;
 		if (L_14)
 		{
@@ -10400,16 +10975,19 @@ IL_0060:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:221>
 		return;
 	}
 
 IL_0064:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:222>
 		int32_t L_15 = V_0;
 		int32_t L_16 = __this->___showFromLevel;
 		int32_t L_17;
 		L_17 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, ((int32_t)il2cpp_codegen_subtract(L_15, L_16)), NULL);
 		V_2 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:223>
 		float L_18 = __this->____baseSpeed;
 		if ((!(((float)L_18) <= ((float)(0.0f)))))
 		{
@@ -10417,12 +10995,14 @@ IL_0064:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:224>
 		float L_19 = __this->___speed;
 		__this->____baseSpeed = L_19;
 	}
 
 IL_008c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:225>
 		float L_20 = __this->____baseSpeed;
 		int32_t L_21 = V_2;
 		float L_22 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_21,NULL));
@@ -10430,7 +11010,9 @@ IL_008c:
 		float L_24;
 		L_24 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), ((float)il2cpp_codegen_add(L_20, ((float)il2cpp_codegen_multiply(L_22, L_23)))), NULL);
 		__this->___speed = L_24;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:226>
 		V_3 = (1.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:227>
 		float L_25 = __this->___delayMulPerLevel;
 		if ((!(((float)L_25) > ((float)(0.0f)))))
 		{
@@ -10438,6 +11020,7 @@ IL_008c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:228>
 		float L_26 = __this->___delayMulPerLevel;
 		int32_t L_27 = V_2;
 		float L_28 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_27,NULL));
@@ -10448,22 +11031,25 @@ IL_008c:
 
 IL_00cd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:229>
 		float L_30 = __this->___minDelaySeconds;
 		float L_31 = __this->____baseInitialDelay;
 		float L_32 = V_3;
 		float L_33;
 		L_33 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_30, ((float)il2cpp_codegen_multiply(L_31, L_32)), NULL);
 		__this->___initialSpawnDelay = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:230>
 		float L_34 = __this->___minDelaySeconds;
 		float L_35 = __this->____baseRespawnDelay;
 		float L_36 = V_3;
 		float L_37;
 		L_37 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_34, ((float)il2cpp_codegen_multiply(L_35, L_36)), NULL);
 		__this->___respawnDelay = L_37;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:231>
 		return;
 	}
 }
-// Method Definition Index: 81584
+// Method Definition Index: 81681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CloudMover2D_GetCurrentWindForceX_m8BD3CE10C24A6AC20BAC1D28673B52D7D11F89F0 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10473,9 +11059,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CloudMover2D_GetCurrentWindForceX_m8BD3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	float G_B10_0 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:235>
 		bool L_0 = __this->___enableWind;
 		if (L_0)
 		{
@@ -10483,11 +11069,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CloudMover2D_GetCurrentWindForceX_m8BD3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:236>
 		return (0.0f);
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:237>
 		bool L_1;
 		L_1 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
 		if (L_1)
@@ -10496,11 +11084,13 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:238>
 		return (0.0f);
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:239>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_2 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -10521,11 +11111,13 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:240>
 		return (0.0f);
 	}
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:241>
 		int32_t L_6 = __this->____dir;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -10544,11 +11136,12 @@ IL_004d:
 
 IL_0052:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:242>
 		float L_7 = __this->___windForceX;
 		return ((float)il2cpp_codegen_multiply(G_B10_0, L_7));
 	}
 }
-// Method Definition Index: 81585
+// Method Definition Index: 81682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D CloudMover2D_GetAreaRect_m49BB65CA6A75FC583D3140DBE6E2CF34034AF051 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10560,7 +11153,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -10583,6 +11175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	float G_B2_0 = 0.0f;
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:247>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = __this->___flightArea;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -10593,28 +11186,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:249>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = __this->___flightArea;
 		NullCheck(L_2);
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_3;
 		L_3 = Collider2D_get_bounds_m74F65CE702BA9D9EED05B870325B4FE3B2401B5E(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:250>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_5 = L_4.___x;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:251>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_7 = L_6.___x;
 		V_2 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:252>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
 		L_8 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_9 = L_8.___y;
 		float L_10 = __this->___verticalPadding;
 		V_3 = ((float)il2cpp_codegen_add(L_9, L_10));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:253>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
 		L_11 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_12 = L_11.___y;
 		float L_13 = __this->___verticalPadding;
 		V_4 = ((float)il2cpp_codegen_subtract(L_12, L_13));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:254>
 		float L_14 = V_4;
 		float L_15 = V_3;
 		if ((!(((float)L_14) < ((float)L_15))))
@@ -10625,16 +11224,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		G_B2_0 = L_5;
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:256>
 		float L_16 = V_3;
 		float L_17 = V_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:257>
 		float L_18 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_16, L_17)), (0.5f)));
 		V_3 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:258>
 		V_4 = L_18;
 		G_B3_0 = G_B2_0;
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:261>
 		float L_19 = V_3;
 		float L_20 = V_2;
 		float L_21 = V_4;
@@ -10646,6 +11249,7 @@ IL_006f:
 
 IL_0079:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:264>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_23 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_24;
@@ -10671,6 +11275,7 @@ IL_008e:
 IL_0094:
 	{
 		V_0 = G_B7_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:265>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_27 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_28;
@@ -10681,6 +11286,7 @@ IL_0094:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:266>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_29;
 		L_29 = Rect_MinMaxRect_m540D2DD8C255D276AD4AE06D9CCA2A667EFA39E5_inline((-5.0f), (-3.0f), (5.0f), (3.0f), NULL);
@@ -10689,6 +11295,7 @@ IL_0094:
 
 IL_00b8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:267>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_30 = V_0;
 		NullCheck(L_30);
 		bool L_31;
@@ -10699,17 +11306,20 @@ IL_00b8:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:269>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_32 = V_0;
 		NullCheck(L_32);
 		float L_33;
 		L_33 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_32, NULL);
 		V_5 = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:270>
 		float L_34 = V_5;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_35 = V_0;
 		NullCheck(L_35);
 		float L_36;
 		L_36 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_35, NULL);
 		V_6 = ((float)il2cpp_codegen_multiply(L_34, L_36));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:271>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_37 = V_0;
 		NullCheck(L_37);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38;
@@ -10717,23 +11327,28 @@ IL_00b8:
 		NullCheck(L_38);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
 		L_39 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_38, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:272>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = L_39;
 		float L_41 = L_40.___x;
 		float L_42 = V_6;
 		V_7 = ((float)il2cpp_codegen_subtract(L_41, L_42));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:273>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = L_40;
 		float L_44 = L_43.___x;
 		float L_45 = V_6;
 		V_8 = ((float)il2cpp_codegen_add(L_44, L_45));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:274>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = L_43;
 		float L_47 = L_46.___y;
 		float L_48 = V_5;
 		float L_49 = __this->___verticalPadding;
 		V_9 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_47, L_48)), L_49));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:275>
 		float L_50 = L_46.___y;
 		float L_51 = V_5;
 		float L_52 = __this->___verticalPadding;
 		V_10 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_50, L_51)), L_52));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:276>
 		float L_53 = V_7;
 		float L_54 = V_9;
 		float L_55 = V_8;
@@ -10746,6 +11361,7 @@ IL_00b8:
 
 IL_0125:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:280>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_58 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_59 = V_0;
 		NullCheck(L_59);
@@ -10757,6 +11373,7 @@ IL_0125:
 		NullCheck(L_58);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62;
 		L_62 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_58, L_61, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:281>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_63 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_64 = V_0;
 		NullCheck(L_64);
@@ -10769,6 +11386,7 @@ IL_0125:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67;
 		L_67 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_63, L_66, NULL);
 		V_11 = L_67;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:282>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68 = L_62;
 		float L_69 = L_68.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_11;
@@ -10776,6 +11394,7 @@ IL_0125:
 		float L_72;
 		L_72 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_69, L_71, NULL);
 		V_12 = L_72;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:283>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = L_68;
 		float L_74 = L_73.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75 = V_11;
@@ -10783,6 +11402,7 @@ IL_0125:
 		float L_77;
 		L_77 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_74, L_76, NULL);
 		V_13 = L_77;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:284>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = L_73;
 		float L_79 = L_78.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_80 = V_11;
@@ -10791,6 +11411,7 @@ IL_0125:
 		L_82 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_79, L_81, NULL);
 		float L_83 = __this->___verticalPadding;
 		V_14 = ((float)il2cpp_codegen_add(L_82, L_83));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:285>
 		float L_84 = L_78.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_85 = V_11;
 		float L_86 = L_85.___y;
@@ -10798,6 +11419,7 @@ IL_0125:
 		L_87 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_84, L_86, NULL);
 		float L_88 = __this->___verticalPadding;
 		V_15 = ((float)il2cpp_codegen_subtract(L_87, L_88));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:286>
 		float L_89 = V_12;
 		float L_90 = V_14;
 		float L_91 = V_13;
@@ -10808,7 +11430,7 @@ IL_0125:
 		return L_93;
 	}
 }
-// Method Definition Index: 81586
+// Method Definition Index: 81683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D__ctor_m4A8CB6695BFEC914A2BE36736041543A2039B996 (CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10817,22 +11439,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D__ctor_m4A8CB6695BFEC914A2BE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:10>
 		__this->___minScale = (0.800000012f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:12>
 		__this->___maxScale = (1.60000002f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:15>
 		__this->___speed = (1.5f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:18>
 		__this->___enableWind = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:20>
 		__this->___windForceX = (0.800000012f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:22>
 		__this->___windTriggerRadius = (1.20000005f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:25>
 		__this->___levelPrefsKey = _stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelPrefsKey), (void*)_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:27>
 		__this->___showFromLevel = 4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:29>
 		__this->___speedAddPerLevel = (0.25f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:31>
 		__this->___delayMulPerLevel = (0.920000017f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:33>
 		__this->___minDelaySeconds = (0.0500000007f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:40>
 		__this->___verticalPadding = (0.200000003f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:46>
 		__this->___edgePadding = (0.5f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CloudMover.cs:49>
 		__this->___loopInsteadOfDestroy = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -10846,7 +11481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudMover2D__ctor_m4A8CB6695BFEC914A2BE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81587
+// Method Definition Index: 81684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater_Update_mD64863F115A4F93FD4AF98B0C3A4BEC502BBF6C1 (CoinsTextUpdater_tAE06729B4EA9FD6EDD60E3CAF71B8AA048858BEE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10856,9 +11491,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater_Update_mD64863F115A4F93
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:12>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___coinsText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -10869,24 +11504,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater_Update_mD64863F115A4F93
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:13>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:14>
 		String_t* L_2 = __this->___coinsKey;
 		int32_t L_3;
 		L_3 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_2, 0, NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:15>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_4 = __this->___coinsText;
 		String_t* L_5;
 		L_5 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
 		NullCheck(L_4);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_4, L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 81588
+// Method Definition Index: 81685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater__ctor_mE7D8AC3D54352ECE403EC9F31FBF9DC71BEE2FF3 (CoinsTextUpdater_tAE06729B4EA9FD6EDD60E3CAF71B8AA048858BEE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10895,8 +11534,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater__ctor_mE7D8AC3D54352ECE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/CoinsTextUpdater.cs:9>
 		__this->___coinsKey = _stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___coinsKey), (void*)_stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -10911,7 +11550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinsTextUpdater__ctor_mE7D8AC3D54352ECE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81589
+// Method Definition Index: 81686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Awake_m5DDD03EA0EB4CE001D483701C9EE2B87AF9AC171 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10923,8 +11562,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Awake_m5DDD03EA0EB4CE001D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:30>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0 = __this->___bonusButton;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -10935,12 +11574,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Awake_m5DDD03EA0EB4CE001D
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:32>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_2 = __this->___bonusButton;
 		NullCheck(L_2);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_3;
 		L_3 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_2, NULL);
 		NullCheck(L_3);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:33>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_4 = __this->___bonusButton;
 		NullCheck(L_4);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_5;
@@ -10953,28 +11594,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Awake_m5DDD03EA0EB4CE001D
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:36>
 		DailyBonusGate_Refresh_m588287AFAA8011E31605551E825AFD23D9A083B5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 81590
+// Method Definition Index: 81687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_OnEnable_m133249C5FB2FFF56152640F24C99CD4E029DC775 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:41>
 		DailyBonusGate_Refresh_m588287AFAA8011E31605551E825AFD23D9A083B5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 81591
+// Method Definition Index: 81688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Update_m3C9330A57577D2F8CFAB657A52F19E4533C62A88 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:46>
 		float L_0 = __this->____tickLeft;
 		float L_1;
 		L_1 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
 		__this->____tickLeft = ((float)il2cpp_codegen_subtract(L_0, L_1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:47>
 		float L_2 = __this->____tickLeft;
 		if ((!(((float)L_2) > ((float)(0.0f)))))
 		{
@@ -10982,17 +11627,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Update_m3C9330A57577D2F8C
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:48>
 		return;
 	}
 
 IL_0020:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:49>
 		__this->____tickLeft = (0.25f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:50>
 		DailyBonusGate_Refresh_m588287AFAA8011E31605551E825AFD23D9A083B5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 81592
+// Method Definition Index: 81689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Refresh_m588287AFAA8011E31605551E825AFD23D9A083B5 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11002,14 +11651,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Refresh_m588287AFAA8011E3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:55>
 		bool L_0;
 		L_0 = DailyBonusGate_IsBonusAvailable_m7B43DEFF0B0638D0FEAAC7E6B4511EF69E2340C1(__this, (&V_1), NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:56>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_1 = __this->___bonusButton;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -11020,6 +11670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Refresh_m588287AFAA8011E3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:57>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_3 = __this->___bonusButton;
 		bool L_4 = V_0;
 		NullCheck(L_3);
@@ -11028,6 +11679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_Refresh_m588287AFAA8011E3
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:58>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_5 = __this->___cooldownText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -11038,6 +11690,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:60>
 		bool L_7 = V_0;
 		if (!L_7)
 		{
@@ -11045,6 +11698,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:62>
 		bool L_8 = __this->___hideTextWhenReady;
 		if (!L_8)
 		{
@@ -11052,6 +11706,7 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:63>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_9 = __this->___cooldownText;
 		NullCheck(L_9);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
@@ -11063,12 +11718,14 @@ IL_0023:
 
 IL_004e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:66>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_11 = __this->___cooldownText;
 		NullCheck(L_11);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12;
 		L_12 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_11, NULL);
 		NullCheck(L_12);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_12, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:67>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_13 = __this->___cooldownText;
 		String_t* L_14 = __this->___readyText;
 		NullCheck(L_13);
@@ -11078,12 +11735,14 @@ IL_004e:
 
 IL_0071:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:72>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_15 = __this->___cooldownText;
 		NullCheck(L_15);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
 		L_16 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_15, NULL);
 		NullCheck(L_16);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_16, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:73>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_17 = __this->___cooldownText;
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_18 = V_1;
 		String_t* L_19;
@@ -11094,10 +11753,11 @@ IL_0071:
 
 IL_0094:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 81593
+// Method Definition Index: 81690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DailyBonusGate_IsBonusAvailable_m7B43DEFF0B0638D0FEAAC7E6B4511EF69E2340C1 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* ___0_remaining, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11110,7 +11770,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DailyBonusGate_IsBonusAvailable_m7B43DEF
 	}
 	CHECKED_LOCAL(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit);
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -11119,13 +11778,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DailyBonusGate_IsBonusAvailable_m7B43DEF
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:80>
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* L_0 = ___0_remaining;
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_1 = ((TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticFields*)il2cpp_codegen_static_fields_for(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var))->___Zero;
 		*(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A*)L_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:81>
 		String_t* L_2 = __this->___bonusLastClickUtcTicksKey;
 		String_t* L_3;
 		L_3 = PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2(L_2, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:82>
 		bool L_4;
 		L_4 = Int64_TryParse_m3FC0128C89CC2331239FC2A0A749BF33455F03D2(L_3, (&V_0), NULL);
 		if (!L_4)
@@ -11144,14 +11806,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DailyBonusGate_IsBonusAvailable_m7B43DEF
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:83>
 		return (bool)1;
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:84>
 		int64_t L_7 = V_0;
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime__ctor_mF724D343E82431D326EF70E1A31B3B3C4295AFFE((&V_1), L_7, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:85>
 		int32_t L_8 = __this->___cooldownHours;
 		int32_t L_9;
 		L_9 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_8, NULL);
@@ -11159,9 +11824,11 @@ IL_002b:
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_11;
 		L_11 = DateTime_AddHours_m99C41C078F2F480BF9965F8A4BAB8C8B75C39C02((&V_1), L_10, NULL);
 		V_2 = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:86>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_12;
 		L_12 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
 		V_3 = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:87>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_13 = V_3;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_14 = V_2;
 		bool L_15;
@@ -11172,11 +11839,13 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:88>
 		return (bool)1;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:89>
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* L_16 = ___0_remaining;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_17 = V_2;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_18 = V_3;
@@ -11184,6 +11853,7 @@ IL_005a:
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_19;
 		L_19 = DateTime_op_Subtraction_m64D26F5ABFAE6E166A7E567093D025F6C69F0123(L_17, L_18, NULL);
 		*(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A*)L_16 = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:90>
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* L_20 = ___0_remaining;
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_21;
@@ -11194,6 +11864,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:91>
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* L_22 = ___0_remaining;
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_23 = ((TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticFields*)il2cpp_codegen_static_fields_for(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var))->___Zero;
@@ -11202,10 +11873,11 @@ IL_005a:
 
 IL_0083:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:92>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 81594
+// Method Definition Index: 81691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DailyBonusGate_FormatRemaining_m934E386E5814034433C748EB008E20CECB72B136 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___0_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11216,11 +11888,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DailyBonusGate_FormatRemaining_m934
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:97>
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_0;
 		L_0 = TimeSpan_get_TotalHours_m753DFC812CEC8F9214EF5F9839C5B4A4DB0D2883((&___0_t), NULL);
@@ -11228,12 +11900,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DailyBonusGate_FormatRemaining_m934
 		int32_t L_2;
 		L_2 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_1, 0, ((int32_t)99), NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:98>
 		int32_t L_3;
 		L_3 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&___0_t), NULL);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:99>
 		int32_t L_4;
 		L_4 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&___0_t), NULL);
 		V_2 = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:100>
 		int32_t L_5 = V_0;
 		int32_t L_6 = L_5;
 		RuntimeObject* L_7 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_6);
@@ -11248,7 +11923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DailyBonusGate_FormatRemaining_m934
 		return L_14;
 	}
 }
-// Method Definition Index: 81595
+// Method Definition Index: 81692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_OnBonusClicked_m4C5AABC43F5FB9507F35FBE8A8D65EA8878C93D9 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11258,10 +11933,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_OnBonusClicked_m4C5AABC43
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:105>
 		bool L_0;
 		L_0 = DailyBonusGate_IsBonusAvailable_m7B43DEFF0B0638D0FEAAC7E6B4511EF69E2340C1(__this, (&V_0), NULL);
 		if (L_0)
@@ -11270,18 +11945,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate_OnBonusClicked_m4C5AABC43
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:106>
 		return;
 	}
 
 IL_000b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:107>
 		String_t* L_1 = __this->___bonusSceneName;
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:108>
 		return;
 	}
 }
-// Method Definition Index: 81596
+// Method Definition Index: 81693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate__ctor_m3D4EF4680BC021A892EEE144765214BD6A436520 (DailyBonusGate_tC467345070375A17AF019755B4BEC8A9F58BA96B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11292,14 +11970,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate__ctor_m3D4EF4680BC021A892
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:15>
 		__this->___bonusSceneName = _stringLiteral177A8A33DB6737718CAB10DEA1BE7865E264D296;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bonusSceneName), (void*)_stringLiteral177A8A33DB6737718CAB10DEA1BE7865E264D296);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:18>
 		__this->___bonusLastClickUtcTicksKey = _stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bonusLastClickUtcTicksKey), (void*)_stringLiteralCE6A7E51106260C24284EDCB46A1B8EF0B7763D5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:21>
 		__this->___cooldownHours = ((int32_t)24);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:24>
 		__this->___hideTextWhenReady = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DailyBonusGate.cs:26>
 		__this->___readyText = _stringLiteral2AE7C56371AB4AD5954B5AECE8FF733ECE07B630;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___readyText), (void*)_stringLiteral2AE7C56371AB4AD5954B5AECE8FF733ECE07B630);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -11314,7 +11996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DailyBonusGate__ctor_m3D4EF4680BC021A892
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81597
+// Method Definition Index: 81694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Configure_mE8CD12E3C639C2BA4D1173E8F3853687A8E94C6E (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_sprite, float ___1_minScaleValue, float ___2_maxScaleValue, float ___3_speedValue, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___4_area, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___5_cam, float ___6_horizontalPaddingValue, float ___7_edgePaddingValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11324,28 +12006,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Configure_mE8CD12E3C6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:57>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_sprite;
 		__this->___cloudSprite = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___cloudSprite), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:58>
 		float L_1 = ___1_minScaleValue;
 		__this->___minScale = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:59>
 		float L_2 = ___2_maxScaleValue;
 		__this->___maxScale = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:60>
 		float L_3 = ___3_speedValue;
 		__this->___speed = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:61>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_4 = ___4_area;
 		__this->___flightArea = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___flightArea), (void*)L_4);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:62>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = ___5_cam;
 		__this->___boundsCamera = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___boundsCamera), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:63>
 		float L_6 = ___6_horizontalPaddingValue;
 		__this->___horizontalPadding = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:64>
 		float L_7 = ___7_edgePaddingValue;
 		__this->___edgePadding = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:65>
 		DarkCloudUpMover2D_EnsureRenderer_mF81BBB94C73793887900937BFA19C1EB472385F6(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:66>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -11356,6 +12047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Configure_mE8CD12E3C6
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:67>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_10;
 		L_10 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_10;
@@ -11364,6 +12056,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Configure_mE8CD12E3C6
 
 IL_005c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:68>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_12;
@@ -11374,6 +12067,7 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:69>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_13 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_14 = __this->___cloudSprite;
 		NullCheck(L_13);
@@ -11382,18 +12076,25 @@ IL_005c:
 
 IL_007b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:70>
 		float L_15 = __this->___speed;
 		__this->____baseSpeed = L_15;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:71>
 		float L_16 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:72>
 		float L_17 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:73>
 		DarkCloudUpMover2D_ApplyDifficultyFromLevel_mB75A90932F9352C7AA1CA951E954CE6D644B1578(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:74>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:75>
 		float L_18 = __this->___initialSpawnDelay;
 		float L_19;
 		L_19 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_18, NULL);
 		__this->____delayLeft = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:76>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
 		L_20 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_20);
@@ -11413,15 +12114,17 @@ IL_007b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:77>
 		DarkCloudUpMover2D_Setup_mE797BCA8083E0841CF2E620ADA74E63A46D6E892(__this, NULL);
 	}
 
 IL_00dd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 81598
+// Method Definition Index: 81695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Awake_mACA89B8031107D5AF61189C86C87B738804433EE (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11431,14 +12134,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Awake_mACA89B8031107D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:82>
 		DarkCloudUpMover2D_EnsureRenderer_mF81BBB94C73793887900937BFA19C1EB472385F6(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:83>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		int32_t L_1 = __this->___cloudLayer;
 		NullCheck(L_0);
 		GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:84>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -11449,6 +12154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Awake_mACA89B8031107D
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:85>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4;
 		L_4 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_4;
@@ -11457,6 +12163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Awake_mACA89B8031107D
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:86>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -11467,6 +12174,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:87>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_7 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_8 = __this->___cloudSprite;
 		NullCheck(L_7);
@@ -11475,25 +12183,31 @@ IL_0030:
 
 IL_004f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:88>
 		float L_9 = __this->___speed;
 		__this->____baseSpeed = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:89>
 		float L_10 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:90>
 		float L_11 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:91>
 		DarkCloudUpMover2D_ApplyDifficultyFromLevel_mB75A90932F9352C7AA1CA951E954CE6D644B1578(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:92>
 		float L_12 = __this->___initialSpawnDelay;
 		float L_13;
 		L_13 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_12, NULL);
 		__this->____delayLeft = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 81599
+// Method Definition Index: 81696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Start_m782EBABEB7535A81BEED606830946B12B8F5E704 (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:97>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -11505,11 +12219,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Start_m782EBABEB7535A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:98>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:99>
 		bool L_2 = __this->____configuredOnce;
 		if (L_2)
 		{
@@ -11517,7 +12233,9 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:101>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:102>
 		bool L_3;
 		L_3 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
 		if (!L_3)
@@ -11526,15 +12244,17 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:103>
 		DarkCloudUpMover2D_Setup_mE797BCA8083E0841CF2E620ADA74E63A46D6E892(__this, NULL);
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:105>
 		return;
 	}
 }
-// Method Definition Index: 81600
+// Method Definition Index: 81697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_EnsureRenderer_mF81BBB94C73793887900937BFA19C1EB472385F6 (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11546,8 +12266,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_EnsureRenderer_mF81BB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:109>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -11558,10 +12278,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_EnsureRenderer_mF81BB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:111>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_2;
 		L_2 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:112>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_3 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -11572,6 +12294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_EnsureRenderer_mF81BB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:113>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_5);
@@ -11583,10 +12306,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_EnsureRenderer_mF81BB
 
 IL_0039:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 81601
+// Method Definition Index: 81698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Setup_mE797BCA8083E0841CF2E620ADA74E63A46D6E892 (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11598,19 +12322,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Setup_mE797BCA8083E08
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	float V_2 = 0.0f;
 	float V_3 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:119>
 		DarkCloudUpMover2D_EnsureRenderer_mF81BBB94C73793887900937BFA19C1EB472385F6(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:120>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		int32_t L_1 = __this->___cloudLayer;
 		NullCheck(L_0);
 		GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0(L_0, L_1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:121>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_2 = __this->___cloudSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -11621,6 +12347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Setup_mE797BCA8083E08
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:122>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_4 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5 = __this->___cloudSprite;
 		NullCheck(L_4);
@@ -11629,11 +12356,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Setup_mE797BCA8083E08
 
 IL_0036:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:123>
 		float L_6 = __this->___minScale;
 		float L_7 = __this->___maxScale;
 		float L_8;
 		L_8 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_6, L_7, NULL);
 		V_0 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:124>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
 		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_10 = V_0;
@@ -11643,13 +12372,16 @@ IL_0036:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), L_10, L_11, (1.0f), NULL);
 		NullCheck(L_9);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_9, L_12, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:125>
 		float L_13 = __this->___speed;
 		float L_14;
 		L_14 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_13, NULL);
 		__this->____speed = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:126>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_15;
 		L_15 = DarkCloudUpMover2D_GetAreaRect_m73AC6F855C04F9BD8D93B349373342190DE3A04A(__this, NULL);
 		V_1 = L_15;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:127>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_16;
 		L_16 = Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline((&V_1), NULL);
@@ -11658,10 +12390,12 @@ IL_0036:
 		float L_18;
 		L_18 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_16, L_17, NULL);
 		V_2 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:128>
 		float L_19;
 		L_19 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
 		float L_20 = __this->___edgePadding;
 		V_3 = ((float)il2cpp_codegen_subtract(L_19, L_20));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:129>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
 		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_22 = V_2;
@@ -11677,10 +12411,11 @@ IL_0036:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_27), L_22, L_23, L_26, NULL);
 		NullCheck(L_21);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_21, L_27, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:130>
 		return;
 	}
 }
-// Method Definition Index: 81602
+// Method Definition Index: 81699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Update_m1086DB1A16C0503D0488EECA90B2A5FBB34D5B17 (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11692,7 +12427,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Update_m1086DB1A16C05
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
@@ -11701,6 +12435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Update_m1086DB1A16C05
 	float V_3 = 0.0f;
 	float V_4 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:134>
 		bool L_0;
 		L_0 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
 		if (L_0)
@@ -11709,11 +12444,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_Update_m1086DB1A16C05
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:135>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:136>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_1;
 		L_1 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -11733,11 +12470,13 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:137>
 		return;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:138>
 		float L_4 = __this->____delayLeft;
 		if ((!(((float)L_4) > ((float)(0.0f)))))
 		{
@@ -11745,21 +12484,25 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:140>
 		float L_5 = __this->____delayLeft;
 		float L_6;
 		L_6 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____delayLeft = ((float)il2cpp_codegen_subtract(L_5, L_6));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:141>
 		return;
 	}
 
 IL_0043:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:144>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
 		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_7);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
 		L_8 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_7, NULL);
 		V_0 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:145>
 		float* L_9 = (float*)(&(&V_0)->___y);
 		float* L_10 = L_9;
 		float L_11 = *(L_10);
@@ -11767,26 +12510,31 @@ IL_0043:
 		float L_13;
 		L_13 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		*(L_10) = ((float)il2cpp_codegen_add(L_11, ((float)il2cpp_codegen_multiply(L_12, L_13))));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:146>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
 		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_0;
 		NullCheck(L_14);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_14, L_15, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:147>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_16;
 		L_16 = DarkCloudUpMover2D_GetAreaRect_m73AC6F855C04F9BD8D93B349373342190DE3A04A(__this, NULL);
 		V_1 = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:148>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_0;
 		float L_18 = L_17.___y;
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_19;
 		L_19 = Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline((&V_1), NULL);
 		float L_20 = __this->___edgePadding;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:149>
 		if (!((((float)L_18) > ((float)((float)il2cpp_codegen_add(L_19, L_20))))? 1 : 0))
 		{
 			goto IL_0131;
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:151>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_21;
 		L_21 = Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline((&V_1), NULL);
@@ -11795,10 +12543,12 @@ IL_0043:
 		float L_23;
 		L_23 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_21, L_22, NULL);
 		V_2 = L_23;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:152>
 		float L_24;
 		L_24 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
 		float L_25 = __this->___edgePadding;
 		V_3 = ((float)il2cpp_codegen_subtract(L_24, L_25));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:153>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
 		L_26 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_27 = V_2;
@@ -11814,11 +12564,13 @@ IL_0043:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_32), L_27, L_28, L_31, NULL);
 		NullCheck(L_26);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_26, L_32, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:154>
 		float L_33 = __this->___minScale;
 		float L_34 = __this->___maxScale;
 		float L_35;
 		L_35 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_33, L_34, NULL);
 		V_4 = L_35;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:155>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_36;
 		L_36 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_37 = V_4;
@@ -11828,10 +12580,12 @@ IL_0043:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_39), L_37, L_38, (1.0f), NULL);
 		NullCheck(L_36);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_36, L_39, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:156>
 		float L_40 = __this->___speed;
 		float L_41;
 		L_41 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_40, NULL);
 		__this->____speed = L_41;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:157>
 		float L_42 = __this->___respawnDelay;
 		float L_43;
 		L_43 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_42, NULL);
@@ -11840,10 +12594,11 @@ IL_0043:
 
 IL_0131:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:159>
 		return;
 	}
 }
-// Method Definition Index: 81603
+// Method Definition Index: 81700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_ApplyDifficultyFromLevel_mB75A90932F9352C7AA1CA951E954CE6D644B1578 (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11853,19 +12608,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_ApplyDifficultyFromLe
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	int32_t V_2 = 0;
 	float V_3 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:163>
 		String_t* L_0 = __this->___levelPrefsKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 1, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:164>
 		int32_t L_2 = V_0;
 		int32_t L_3 = __this->___showFromLevel;
 		V_1 = (bool)((((int32_t)((((int32_t)L_2) < ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:165>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_4 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_5;
@@ -11876,6 +12633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_ApplyDifficultyFromLe
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:166>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_6 = __this->____sr;
 		bool L_7 = V_1;
 		NullCheck(L_6);
@@ -11884,8 +12642,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D_ApplyDifficultyFromLe
 
 IL_0034:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:167>
 		bool L_8 = V_1;
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:168>
 		bool L_9 = V_1;
 		if (L_9)
 		{
@@ -11893,16 +12653,19 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:169>
 		return;
 	}
 
 IL_003f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:170>
 		int32_t L_10 = V_0;
 		int32_t L_11 = __this->___showFromLevel;
 		int32_t L_12;
 		L_12 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, ((int32_t)il2cpp_codegen_subtract(L_10, L_11)), NULL);
 		V_2 = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:171>
 		float L_13 = __this->____baseSpeed;
 		if ((!(((float)L_13) <= ((float)(0.0f)))))
 		{
@@ -11910,12 +12673,14 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:172>
 		float L_14 = __this->___speed;
 		__this->____baseSpeed = L_14;
 	}
 
 IL_0067:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:173>
 		float L_15 = __this->____baseSpeed;
 		int32_t L_16 = V_2;
 		float L_17 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_16,NULL));
@@ -11923,7 +12688,9 @@ IL_0067:
 		float L_19;
 		L_19 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), ((float)il2cpp_codegen_add(L_15, ((float)il2cpp_codegen_multiply(L_17, L_18)))), NULL);
 		__this->___speed = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:174>
 		V_3 = (1.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:175>
 		float L_20 = __this->___delayMulPerLevel;
 		if ((!(((float)L_20) > ((float)(0.0f)))))
 		{
@@ -11931,6 +12698,7 @@ IL_0067:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:176>
 		float L_21 = __this->___delayMulPerLevel;
 		int32_t L_22 = V_2;
 		float L_23 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_22,NULL));
@@ -11941,22 +12709,25 @@ IL_0067:
 
 IL_00a8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:177>
 		float L_25 = __this->___minDelaySeconds;
 		float L_26 = __this->____baseInitialDelay;
 		float L_27 = V_3;
 		float L_28;
 		L_28 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_25, ((float)il2cpp_codegen_multiply(L_26, L_27)), NULL);
 		__this->___initialSpawnDelay = L_28;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:178>
 		float L_29 = __this->___minDelaySeconds;
 		float L_30 = __this->____baseRespawnDelay;
 		float L_31 = V_3;
 		float L_32;
 		L_32 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_29, ((float)il2cpp_codegen_multiply(L_30, L_31)), NULL);
 		__this->___respawnDelay = L_32;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:179>
 		return;
 	}
 }
-// Method Definition Index: 81604
+// Method Definition Index: 81701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D DarkCloudUpMover2D_GetAreaRect_m73AC6F855C04F9BD8D93B349373342190DE3A04A (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11968,7 +12739,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -11990,6 +12760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	float V_16 = 0.0f;
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:183>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = __this->___flightArea;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12000,29 +12771,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:185>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = __this->___flightArea;
 		NullCheck(L_2);
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_3;
 		L_3 = Collider2D_get_bounds_m74F65CE702BA9D9EED05B870325B4FE3B2401B5E(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:186>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_5 = L_4.___x;
 		float L_6 = __this->___horizontalPadding;
 		V_2 = ((float)il2cpp_codegen_add(L_5, L_6));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:187>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_8 = L_7.___x;
 		float L_9 = __this->___horizontalPadding;
 		V_3 = ((float)il2cpp_codegen_subtract(L_8, L_9));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:188>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
 		L_10 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_11 = L_10.___y;
 		V_4 = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:189>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		L_12 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_13 = L_12.___y;
 		V_5 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:190>
 		float L_14 = V_3;
 		float L_15 = V_2;
 		if ((!(((float)L_14) < ((float)L_15))))
@@ -12031,15 +12808,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:192>
 		float L_16 = V_2;
 		float L_17 = V_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:193>
 		float L_18 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_16, L_17)), (0.5f)));
 		V_2 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:194>
 		V_3 = L_18;
 	}
 
 IL_006e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:197>
 		float L_19 = V_2;
 		float L_20 = V_4;
 		float L_21 = V_3;
@@ -12052,6 +12833,7 @@ IL_006e:
 
 IL_007a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:200>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_24 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_25;
@@ -12077,6 +12859,7 @@ IL_008f:
 IL_0095:
 	{
 		V_0 = G_B7_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:201>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_28 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_29;
@@ -12087,6 +12870,7 @@ IL_0095:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:202>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_30;
 		L_30 = Rect_MinMaxRect_m540D2DD8C255D276AD4AE06D9CCA2A667EFA39E5_inline((-5.0f), (-3.0f), (5.0f), (3.0f), NULL);
@@ -12095,6 +12879,7 @@ IL_0095:
 
 IL_00b9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:203>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_31 = V_0;
 		NullCheck(L_31);
 		bool L_32;
@@ -12105,17 +12890,20 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:205>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_33 = V_0;
 		NullCheck(L_33);
 		float L_34;
 		L_34 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_33, NULL);
 		V_6 = L_34;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:206>
 		float L_35 = V_6;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_36 = V_0;
 		NullCheck(L_36);
 		float L_37;
 		L_37 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_36, NULL);
 		V_7 = ((float)il2cpp_codegen_multiply(L_35, L_37));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:207>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_38 = V_0;
 		NullCheck(L_38);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
@@ -12123,23 +12911,28 @@ IL_00b9:
 		NullCheck(L_39);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
 		L_40 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_39, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:208>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = L_40;
 		float L_42 = L_41.___x;
 		float L_43 = V_7;
 		float L_44 = __this->___horizontalPadding;
 		V_8 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_42, L_43)), L_44));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:209>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45 = L_41;
 		float L_46 = L_45.___x;
 		float L_47 = V_7;
 		float L_48 = __this->___horizontalPadding;
 		V_9 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_46, L_47)), L_48));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:210>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49 = L_45;
 		float L_50 = L_49.___y;
 		float L_51 = V_6;
 		V_10 = ((float)il2cpp_codegen_subtract(L_50, L_51));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:211>
 		float L_52 = L_49.___y;
 		float L_53 = V_6;
 		V_11 = ((float)il2cpp_codegen_add(L_52, L_53));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:212>
 		float L_54 = V_8;
 		float L_55 = V_10;
 		float L_56 = V_9;
@@ -12152,6 +12945,7 @@ IL_00b9:
 
 IL_0126:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:216>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_59 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_60 = V_0;
 		NullCheck(L_60);
@@ -12163,6 +12957,7 @@ IL_0126:
 		NullCheck(L_59);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
 		L_63 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_59, L_62, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:217>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_64 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_65 = V_0;
 		NullCheck(L_65);
@@ -12175,6 +12970,7 @@ IL_0126:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68;
 		L_68 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_64, L_67, NULL);
 		V_12 = L_68;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:218>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69 = L_63;
 		float L_70 = L_69.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_71 = V_12;
@@ -12183,6 +12979,7 @@ IL_0126:
 		L_73 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_70, L_72, NULL);
 		float L_74 = __this->___horizontalPadding;
 		V_13 = ((float)il2cpp_codegen_add(L_73, L_74));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:219>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75 = L_69;
 		float L_76 = L_75.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_77 = V_12;
@@ -12191,6 +12988,7 @@ IL_0126:
 		L_79 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_76, L_78, NULL);
 		float L_80 = __this->___horizontalPadding;
 		V_14 = ((float)il2cpp_codegen_subtract(L_79, L_80));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:220>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_81 = L_75;
 		float L_82 = L_81.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_83 = V_12;
@@ -12198,12 +12996,14 @@ IL_0126:
 		float L_85;
 		L_85 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_82, L_84, NULL);
 		V_15 = L_85;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:221>
 		float L_86 = L_81.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_87 = V_12;
 		float L_88 = L_87.___y;
 		float L_89;
 		L_89 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_86, L_88, NULL);
 		V_16 = L_89;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:222>
 		float L_90 = V_13;
 		float L_91 = V_15;
 		float L_92 = V_14;
@@ -12214,7 +13014,7 @@ IL_0126:
 		return L_94;
 	}
 }
-// Method Definition Index: 81605
+// Method Definition Index: 81702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D__ctor_m6CC48B38E811D1D77146E4B342744A4BFA141EFF (DarkCloudUpMover2D_t361AF923268928A9D6BD267FC86C9B74C496B22F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12223,19 +13023,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D__ctor_m6CC48B38E811D1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:10>
 		__this->___minScale = (0.800000012f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:12>
 		__this->___maxScale = (1.60000002f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:15>
 		__this->___speed = (1.20000005f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:18>
 		__this->___levelPrefsKey = _stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelPrefsKey), (void*)_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:20>
 		__this->___showFromLevel = ((int32_t)9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:22>
 		__this->___speedAddPerLevel = (0.200000003f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:24>
 		__this->___delayMulPerLevel = (0.920000017f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:26>
 		__this->___minDelaySeconds = (0.0500000007f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:33>
 		__this->___horizontalPadding = (0.200000003f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:39>
 		__this->___edgePadding = (0.5f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/DarkCloudUpMover2D.cs:47>
 		__this->___cloudLayer = 3;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -12249,7 +13059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DarkCloudUpMover2D__ctor_m6CC48B38E811D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81606
+// Method Definition Index: 81703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_Awake_mCA2B4906C826BB541122D5E02F479C7D67506DD2 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12258,21 +13068,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_Awake_mCA2B4906C826B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_m0712B7A9DBBAE2C319B4B03394E7731B86FACBF2_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:23>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_0;
 		L_0 = Component_GetComponent_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_m0712B7A9DBBAE2C319B4B03394E7731B86FACBF2(__this, Component_GetComponent_TisRigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F_m0712B7A9DBBAE2C319B4B03394E7731B86FACBF2_RuntimeMethod_var);
 		__this->___rb = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___rb), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:24>
 		return;
 	}
 }
-// Method Definition Index: 81607
+// Method Definition Index: 81704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_FixedUpdate_m52BB383FE21452053E99E9484CD0FA1AD4939C6F (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:28>
 		float L_0 = __this->___extraGravity;
 		if ((!(((float)L_0) > ((float)(0.0f)))))
 		{
@@ -12280,6 +13091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_FixedUpdate_m52BB383
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:29>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_1 = __this->___rb;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
 		L_2 = Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493_inline(NULL);
@@ -12292,6 +13104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_FixedUpdate_m52BB383
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:30>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_5 = __this->___rb;
 		NullCheck(L_5);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
@@ -12304,6 +13117,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:31>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_9 = __this->___rb;
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_10 = __this->___rb;
 		NullCheck(L_10);
@@ -12320,12 +13134,14 @@ IL_0029:
 
 IL_0069:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:32>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_15 = __this->___rb;
 		NullCheck(L_15);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
 		L_16 = Rigidbody2D_get_linearVelocity_m0130BA2A5A1A680CD9656EEEBC85939D823E3B9F(L_15, NULL);
 		float L_17 = L_16.___x;
 		V_0 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:33>
 		float L_18 = V_0;
 		float L_19 = __this->___maxSideSpeed;
 		if ((!(((float)L_18) > ((float)L_19))))
@@ -12334,6 +13150,7 @@ IL_0069:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:34>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_20 = __this->___rb;
 		float L_21 = __this->___maxSideSpeed;
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_22 = __this->___rb;
@@ -12351,6 +13168,7 @@ IL_0069:
 
 IL_00aa:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:35>
 		float L_26 = V_0;
 		float L_27 = __this->___maxSideSpeed;
 		if ((!(((float)L_26) < ((float)((-L_27))))))
@@ -12359,6 +13177,7 @@ IL_00aa:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:36>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_28 = __this->___rb;
 		float L_29 = __this->___maxSideSpeed;
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_30 = __this->___rb;
@@ -12375,14 +13194,15 @@ IL_00aa:
 
 IL_00db:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 81608
+// Method Definition Index: 81705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_AddLift_m341DDEB1A7CF878A4BA711A2FDDA4E9FA2552BB9 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, float ___0_liftForce, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:41>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_0 = __this->___rb;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline(NULL);
@@ -12391,14 +13211,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_AddLift_m341DDEB1A7C
 		L_3 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_1, L_2, NULL);
 		NullCheck(L_0);
 		Rigidbody2D_AddForce_mDD5CAE0137A42660C2D585B090D7E24496976E1B(L_0, L_3, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 81609
+// Method Definition Index: 81706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_AddSideWind_mD9FBB3699AFB7A4B93462D91A06CB35A6D73D0CA (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, float ___0_force, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:46>
 		Rigidbody2D_tBEBE9523CF4448544085AF46BF7E10AA499F320F* L_0 = __this->___rb;
 		float L_1 = ___0_force;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
@@ -12406,10 +13227,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_AddSideWind_mD9FBB36
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), L_1, (0.0f), NULL);
 		NullCheck(L_0);
 		Rigidbody2D_AddForce_mDD5CAE0137A42660C2D585B090D7E24496976E1B(L_0, L_2, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 81610
+// Method Definition Index: 81707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerStay2D_mA2883F23DEB6A8659EE1C968B51D89B2CA03E769 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12421,10 +13243,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerStay2D_mA28
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* V_0 = NULL;
 	float V_1 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:51>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = ___0_other;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12435,16 +13257,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerStay2D_mA28
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:52>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:53>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = ___0_other;
 		NullCheck(L_2);
 		CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* L_3;
 		L_3 = Component_GetComponent_TisCloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D_m8CAAC33D82CD16BE865B41025BFBF9882D212356(L_2, Component_GetComponent_TisCloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D_m8CAAC33D82CD16BE865B41025BFBF9882D212356_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:54>
 		CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* L_4 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_5;
@@ -12455,6 +13280,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:55>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_6 = ___0_other;
 		NullCheck(L_6);
 		CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* L_7;
@@ -12464,6 +13290,7 @@ IL_000a:
 
 IL_0021:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:56>
 		CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* L_8 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -12474,16 +13301,19 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:57>
 		return;
 	}
 
 IL_002b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:58>
 		CloudMover2D_t2BED4CD2CB74BE46204ACBCC8649252848ED1A2D* L_10 = V_0;
 		NullCheck(L_10);
 		float L_11;
 		L_11 = CloudMover2D_GetCurrentWindForceX_m8BD3CE10C24A6AC20BAC1D28673B52D7D11F89F0(L_10, NULL);
 		V_1 = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:59>
 		float L_12 = V_1;
 		float L_13;
 		L_13 = fabsf(L_12);
@@ -12493,24 +13323,27 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:60>
 		return;
 	}
 
 IL_0040:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:61>
 		float L_14 = V_1;
 		float L_15 = __this->___cloudWindMultiplier;
 		FeatherController2D_AddSideWind_mD9FBB3699AFB7A4B93462D91A06CB35A6D73D0CA(__this, ((float)il2cpp_codegen_multiply(L_14, L_15)), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 81611
+// Method Definition Index: 81708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FeatherController2D_HasGameOverTag_mDBF79408803C70D2DE776103BCBD392C572C5003 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:66>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___gameOverTags;
 		if (!L_0)
 		{
@@ -12528,23 +13361,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FeatherController2D_HasGameOverTag_mDBF7
 
 IL_0011:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:67>
 		return (bool)0;
 	}
 
 IL_0013:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:68>
 		V_0 = 0;
 		goto IL_0037;
 	}
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:70>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = __this->___gameOverTags;
 		int32_t L_3 = V_0;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		String_t* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_1 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:71>
 		String_t* L_6 = V_1;
 		bool L_7;
 		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
@@ -12565,17 +13402,20 @@ IL_0017:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:72>
 		return (bool)1;
 	}
 
 IL_0033:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:68>
 		int32_t L_11 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0037:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:68>
 		int32_t L_12 = V_0;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = __this->___gameOverTags;
 		NullCheck(L_13);
@@ -12586,10 +13426,11 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:75>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 81612
+// Method Definition Index: 81709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerEnter2D_mEAEB31895588416B7911A902B500093D1F0F0CD1 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12599,8 +13440,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerEnter2D_mEA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:80>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = ___0_other;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12623,15 +13464,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnTriggerEnter2D_mEA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:81>
 		GameManager_TriggerGameOver_mD0A6F15F7E85EB333E199341C53B4B77B00699D8(NULL);
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:82>
 		return;
 	}
 }
-// Method Definition Index: 81613
+// Method Definition Index: 81710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnCollisionEnter2D_m81208576BDFA5754D01CCF8B0D40E7B0FB0EF8B0 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, Collision2D_t81E83212C969FDDE2AB84EBCA31502818EEAB85B* ___0_collision, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12641,8 +13484,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnCollisionEnter2D_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:86>
 		Collision2D_t81E83212C969FDDE2AB84EBCA31502818EEAB85B* L_0 = ___0_collision;
 		if (!L_0)
 		{
@@ -12675,15 +13518,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D_OnCollisionEnter2D_m
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:87>
 		GameManager_TriggerGameOver_mD0A6F15F7E85EB333E199341C53B4B77B00699D8(NULL);
 	}
 
 IL_0024:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 81614
+// Method Definition Index: 81711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D__ctor_m00DC8F58C067527663A572FC2BE5055EAAF8C2C2 (FeatherController2D_t4EAFC971269EA7BFC9D6D4B0645483F2B1D996D2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12695,11 +13540,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D__ctor_m00DC8F58C0675
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDDB91D5B0BDD1824A4CC18C279F4CF0A96D4A900);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:9>
 		__this->___maxFallSpeed = (12.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:11>
 		__this->___cloudWindMultiplier = (1.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:12>
 		__this->___maxSideSpeed = (6.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:14>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:15>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:16>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:17>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:18>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherController2D.cs:19>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		NullCheck(L_1);
@@ -12724,7 +13577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherController2D__ctor_m00DC8F58C0675
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81615
+// Method Definition Index: 81712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Awake_m83AB79419820BA87353F9D4FC777AE1DDE5D3BE5 (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12734,8 +13587,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Awake_m83AB79419820BA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:23>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12746,6 +13599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Awake_m83AB79419820BA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:24>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
 		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___cam = L_2;
@@ -12754,12 +13608,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Awake_m83AB79419820BA
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:25>
 		__this->____t = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:26>
 		__this->____spawningEnabled = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 81616
+// Method Definition Index: 81713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Update_m290FF5D8544747401C1D18738344DC4EE33F1257 (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12769,8 +13626,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Update_m290FF5D854474
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:31>
 		bool L_0 = __this->____spawningEnabled;
 		if (L_0)
 		{
@@ -12778,11 +13635,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_Update_m290FF5D854474
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:32>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:33>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_1;
 		L_1 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -12794,6 +13653,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:35>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_3;
 		L_3 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		NullCheck(L_3);
@@ -12805,11 +13665,13 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:36>
 		return;
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:37>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_5;
 		L_5 = BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline(NULL);
 		NullCheck(L_5);
@@ -12821,15 +13683,18 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:38>
 		return;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:41>
 		float L_7 = __this->____t;
 		float L_8;
 		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____t = ((float)il2cpp_codegen_subtract(L_7, L_8));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:42>
 		float L_9 = __this->____t;
 		if ((!(((float)L_9) > ((float)(0.0f)))))
 		{
@@ -12837,39 +13702,46 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:43>
 		return;
 	}
 
 IL_0050:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:44>
 		float L_10 = __this->___spawnInterval;
 		float L_11;
 		L_11 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0500000007f), L_10, NULL);
 		__this->____t = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:45>
 		FeatherRainSpawner_SpawnOne_m75B3EB5CD93605B7FD1101780310F7E428A26658(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 81617
+// Method Definition Index: 81714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_StopSpawning_m79EF839FA9319BFF6F7C3C6FB851C6B01B75977F (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:50>
 		__this->____spawningEnabled = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 81618
+// Method Definition Index: 81715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_StartSpawning_m67C846CBC0BBD4FF6F8E913B642D246BA8715A98 (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:55>
 		__this->____spawningEnabled = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:56>
 		__this->____t = (0.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 81619
+// Method Definition Index: 81716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_SpawnOne_m75B3EB5CD93605B7FD1101780310F7E428A26658 (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12880,10 +13752,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_SpawnOne_m75B3EB5CD93
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:61>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___featherPrefab;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12894,14 +13766,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner_SpawnOne_m75B3EB5CD93
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:62>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:63>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = FeatherRainSpawner_GetSpawnPosition_m5DC4D671CE16462838A486EB4E931B6F541D8F72(__this, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:64>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___featherPrefab;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5;
@@ -12909,10 +13784,11 @@ IL_000f:
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
 		L_6 = Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4(L_3, L_4, L_5, Object_Instantiate_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m831D2F71DF2AA6C93AFDFEFA04CF2CFC5FBBCDB4_RuntimeMethod_var);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 81620
+// Method Definition Index: 81717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 FeatherRainSpawner_GetSpawnPosition_m5DC4D671CE16462838A486EB4E931B6F541D8F72 (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12922,7 +13798,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float V_1 = 0.0f;
@@ -12932,6 +13807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	memset((&V_4), 0, sizeof(V_4));
 	float V_5 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:69>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = __this->___spawnArea;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -12942,11 +13818,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:71>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = __this->___spawnArea;
 		NullCheck(L_2);
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_3;
 		L_3 = Collider2D_get_bounds_m74F65CE702BA9D9EED05B870325B4FE3B2401B5E(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:72>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_0), NULL);
 		float L_5 = L_4.___x;
@@ -12955,10 +13833,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		float L_7 = L_6.___x;
 		float L_8;
 		L_8 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_5, L_7, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:73>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
 		L_9 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_0), NULL);
 		float L_10 = L_9.___y;
 		V_1 = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:74>
 		float L_11 = V_1;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		memset((&L_12), 0, sizeof(L_12));
@@ -12968,6 +13848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_0050:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:77>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_13 = __this->___cam;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_14;
@@ -12988,17 +13869,20 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:79>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_17 = __this->___cam;
 		NullCheck(L_17);
 		float L_18;
 		L_18 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_17, NULL);
 		V_2 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:80>
 		float L_19 = V_2;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_20 = __this->___cam;
 		NullCheck(L_20);
 		float L_21;
 		L_21 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_20, NULL);
 		V_3 = ((float)il2cpp_codegen_multiply(L_19, L_21));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:81>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_22 = __this->___cam;
 		NullCheck(L_22);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
@@ -13007,6 +13891,7 @@ IL_0050:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
 		L_24 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_23, NULL);
 		V_4 = L_24;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:82>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_4;
 		float L_26 = L_25.___x;
 		float L_27 = V_3;
@@ -13015,11 +13900,13 @@ IL_0050:
 		float L_30 = V_3;
 		float L_31;
 		L_31 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(((float)il2cpp_codegen_subtract(L_26, L_27)), ((float)il2cpp_codegen_add(L_29, L_30)), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:83>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_4;
 		float L_33 = L_32.___y;
 		float L_34 = V_2;
 		float L_35 = __this->___topPadding;
 		V_5 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_33, L_34)), L_35));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:84>
 		float L_36 = V_5;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
 		memset((&L_37), 0, sizeof(L_37));
@@ -13029,18 +13916,20 @@ IL_0050:
 
 IL_00cd:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:87>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38;
 		memset((&L_38), 0, sizeof(L_38));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_38), (0.0f), (5.0f), (0.0f), NULL);
 		return L_38;
 	}
 }
-// Method Definition Index: 81621
+// Method Definition Index: 81718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner__ctor_m8976E5395455A1EDD7570B32387F85E046964B8D (FeatherRainSpawner_tB964DAF13BFCF945F7438D7465BB805A454C670E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:10>
 		__this->___spawnInterval = (0.349999994f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/FeatherRainSpawner.cs:18>
 		__this->___topPadding = (0.5f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -13054,7 +13943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FeatherRainSpawner__ctor_m8976E5395455A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81622
+// Method Definition Index: 81719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13063,13 +13952,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:8>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 81623
+// Method Definition Index: 81720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_set_Instance_mCFE1FA9223DC000B8D5535A9B6576264FA4405EF (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13078,15 +13967,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_set_Instance_mCFE1FA9223DC00
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:8>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0 = ___0_value;
 		((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 81624
+// Method Definition Index: 81721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Awake_m4B6E8E2AF58C95C9A2A0C4637A34AE0892CB637F (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13098,10 +13987,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Awake_m4B6E8E2AF58C95C9A2A0C
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:91>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0;
 		L_0 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -13124,25 +14013,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Awake_m4B6E8E2AF58C95C9A2A0C
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:93>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
 		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:94>
 		return;
 	}
 
 IL_0026:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:97>
 		GameManager_set_Instance_mCFE1FA9223DC000B8D5535A9B6576264FA4405EF_inline(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:98>
 		String_t* L_5 = __this->___levelKey;
 		int32_t L_6;
 		L_6 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_5, 1, NULL);
 		__this->____level = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:99>
 		String_t* L_7 = __this->___levelKey;
 		int32_t L_8 = __this->____level;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_7, L_8, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:100>
 		int32_t L_9 = __this->____level;
 		GameManager_ApplyBackgroundForLevel_mC8D4682DE8EAE7B5B48E9C5E0599BAC7EEE215A9(__this, L_9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:101>
 		String_t* L_10 = __this->___livesKey;
 		bool L_11;
 		L_11 = PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668(L_10, NULL);
@@ -13152,8 +14048,10 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:103>
 		int32_t L_12 = __this->___defaultLives;
 		__this->____lives = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:104>
 		String_t* L_13 = __this->___livesKey;
 		int32_t L_14 = __this->____lives;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_13, L_14, NULL);
@@ -13162,6 +14060,7 @@ IL_0026:
 
 IL_0087:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:108>
 		String_t* L_15 = __this->___livesKey;
 		int32_t L_16 = __this->___defaultLives;
 		int32_t L_17;
@@ -13171,15 +14070,19 @@ IL_0087:
 
 IL_009e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:111>
 		int32_t L_18 = __this->____lives;
 		int32_t L_19 = __this->___maxLives;
 		int32_t L_20;
 		L_20 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_18, 0, L_19, NULL);
 		__this->____lives = L_20;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:112>
 		String_t* L_21 = __this->___livesKey;
 		int32_t L_22 = __this->____lives;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_21, L_22, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:113>
 		GameManager_LoadNextLifeTicks_m9A4EA6738FE6E42704F83D0918754F8615F27502(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:114>
 		int32_t L_23 = __this->____lives;
 		int32_t L_24 = __this->___maxLives;
 		if ((((int32_t)L_23) >= ((int32_t)L_24)))
@@ -13196,6 +14099,7 @@ IL_009e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:116>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_27;
 		L_27 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -13208,23 +14112,34 @@ IL_009e:
 		int64_t L_31;
 		L_31 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_0), NULL);
 		__this->____nextLifeUtcTicks = L_31;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:117>
 		GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28(__this, NULL);
 	}
 
 IL_010d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:120>
 		String_t* L_32 = __this->___coinsKey;
 		int32_t L_33;
 		L_33 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_32, 0, NULL);
 		__this->____coins = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:121>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:122>
 		GameManager_RefreshLevelUI_mB6C8EDC8FBCF360B9432EAE7988ADE55B256B8EC(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:123>
 		GameManager_RefreshCoinsUI_mDBF363F50B702242EA1B800D1F57839DECB68AB2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:124>
 		GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:125>
 		GameManager_ApplyLifeRegenIfNeeded_mC755D1D3CA9ADB2D66107941A3031D5963ECF43A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:126>
 		GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:127>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:128>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:129>
 		int32_t L_34 = __this->____level;
 		int32_t L_35;
 		L_35 = GameManager_GetLevelDurationSeconds_m10080D5ADD005A1DB8BA7565857A62A5095EB94D(__this, L_34, NULL);
@@ -13232,10 +14147,15 @@ IL_010d:
 		float L_37;
 		L_37 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_36, NULL);
 		__this->____levelTimeLeft = L_37;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:130>
 		GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:131>
 		__this->____isPaused = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:132>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:133>
 		__this->____isTutorial = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:134>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = __this->___tutorialRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_39;
@@ -13246,6 +14166,7 @@ IL_010d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:135>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = __this->___tutorialRoot;
 		NullCheck(L_40);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_40, (bool)0, NULL);
@@ -13253,6 +14174,7 @@ IL_010d:
 
 IL_01a2:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:136>
 		int32_t L_41 = __this->____lives;
 		if ((((int32_t)L_41) > ((int32_t)0)))
 		{
@@ -13260,24 +14182,36 @@ IL_01a2:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:138>
 		__this->____isGameOver = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:139>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:140>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:141>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:142>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:143>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
 		return;
 	}
 
 IL_01d8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:147>
 		__this->____isGameOver = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:148>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:149>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:150>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:151>
 		String_t* L_42 = __this->___tutorialSeenKey;
 		int32_t L_43;
 		L_43 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_42, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:152>
 		if (((((int32_t)L_43) == ((int32_t)1))? 1 : 0))
 		{
 			goto IL_0255;
@@ -13294,11 +14228,15 @@ IL_01d8:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:154>
 		__this->____isTutorial = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:155>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_46 = __this->___tutorialRoot;
 		NullCheck(L_46);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_46, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:156>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:157>
 		int32_t L_47 = __this->____level;
 		int32_t L_48;
 		L_48 = GameManager_GetLevelDurationSeconds_m10080D5ADD005A1DB8BA7565857A62A5095EB94D(__this, L_47, NULL);
@@ -13306,26 +14244,31 @@ IL_01d8:
 		float L_50;
 		L_50 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_49, NULL);
 		__this->____levelTimeLeft = L_50;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:158>
 		GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5(__this, NULL);
 	}
 
 IL_0255:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 81625
+// Method Definition Index: 81722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Update_m7F29D8E933B8D21D2E67507979C0F12ACF87BB41 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:165>
 		GameManager_ApplyLifeRegenIfNeeded_mC755D1D3CA9ADB2D66107941A3031D5963ECF43A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:166>
 		GameManager_UpdateOutOfLivesTimerUI_m0181D105AB1D457D943E39204B3EEC1DD360D1D7(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:167>
 		String_t* L_0 = __this->___coinsKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:168>
 		int32_t L_2 = V_0;
 		int32_t L_3 = __this->____coins;
 		if ((((int32_t)L_2) == ((int32_t)L_3)))
@@ -13334,22 +14277,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Update_m7F29D8E933B8D21D2E67
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:170>
 		int32_t L_4 = V_0;
 		__this->____coins = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:171>
 		GameManager_RefreshCoinsUI_mDBF363F50B702242EA1B800D1F57839DECB68AB2(__this, NULL);
 	}
 
 IL_002f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:174>
 		GameManager_TickLevelTimer_m678E199CB93ECB7DC20FFA89B39F2A64B61F956B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:175>
 		return;
 	}
 }
-// Method Definition Index: 81626
+// Method Definition Index: 81723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_OnApplicationFocus_m6681147F48A4C044AE359F6F3C317AC29ABFBB6E (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, bool ___0_hasFocus, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:179>
 		bool L_0 = ___0_hasFocus;
 		if (!L_0)
 		{
@@ -13357,20 +14304,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_OnApplicationFocus_m6681147F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:181>
 		GameManager_ApplyLifeRegenIfNeeded_mC755D1D3CA9ADB2D66107941A3031D5963ECF43A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:182>
 		GameManager_UpdateOutOfLivesTimerUI_m0181D105AB1D457D943E39204B3EEC1DD360D1D7(__this, NULL);
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:184>
 		return;
 	}
 }
-// Method Definition Index: 81627
+// Method Definition Index: 81724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_OnApplicationPause_mE62C52D195AFC9932425A8F55D8206FC4E2424C8 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, bool ___0_pause, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:188>
 		bool L_0 = ___0_pause;
 		if (L_0)
 		{
@@ -13378,16 +14328,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_OnApplicationPause_mE62C52D1
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:190>
 		GameManager_ApplyLifeRegenIfNeeded_mC755D1D3CA9ADB2D66107941A3031D5963ECF43A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:191>
 		GameManager_UpdateOutOfLivesTimerUI_m0181D105AB1D457D943E39204B3EEC1DD360D1D7(__this, NULL);
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:193>
 		return;
 	}
 }
-// Method Definition Index: 81628
+// Method Definition Index: 81725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_CloseTutorial_m34A97259798FB7B15FE15B656B4C8128607171AD (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13397,8 +14350,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_CloseTutorial_m34A97259798FB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:197>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___tutorialRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -13409,6 +14362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_CloseTutorial_m34A97259798FB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:198>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___tutorialRoot;
 		NullCheck(L_2);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
@@ -13416,10 +14370,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_CloseTutorial_m34A97259798FB
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:199>
 		__this->____isTutorial = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:200>
 		String_t* L_3 = __this->___tutorialSeenKey;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_3, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:201>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:202>
 		int32_t L_4 = __this->____lives;
 		if ((((int32_t)L_4) > ((int32_t)0)))
 		{
@@ -13427,11 +14385,13 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:203>
 		return;
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:204>
 		bool L_5 = __this->____isGameOver;
 		if (!L_5)
 		{
@@ -13439,11 +14399,13 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:205>
 		return;
 	}
 
 IL_0045:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:206>
 		bool L_6 = __this->____isWin;
 		if (!L_6)
 		{
@@ -13451,11 +14413,13 @@ IL_0045:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:207>
 		return;
 	}
 
 IL_004e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:208>
 		int32_t L_7 = __this->____level;
 		int32_t L_8;
 		L_8 = GameManager_GetLevelDurationSeconds_m10080D5ADD005A1DB8BA7565857A62A5095EB94D(__this, L_7, NULL);
@@ -13463,7 +14427,9 @@ IL_004e:
 		float L_10;
 		L_10 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_9, NULL);
 		__this->____levelTimeLeft = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:209>
 		GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:210>
 		bool L_11 = __this->____isPaused;
 		if (L_11)
 		{
@@ -13471,15 +14437,17 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:211>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
 	}
 
 IL_0083:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:212>
 		return;
 	}
 }
-// Method Definition Index: 81629
+// Method Definition Index: 81726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLevelUI_mB6C8EDC8FBCF360B9432EAE7988ADE55B256B8EC (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13490,8 +14458,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLevelUI_mB6C8EDC8FBCF
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:216>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___levelText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -13502,6 +14470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLevelUI_mB6C8EDC8FBCF
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:217>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = __this->___levelText;
 		int32_t L_3 = __this->____level;
 		int32_t L_4 = L_3;
@@ -13514,10 +14483,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLevelUI_mB6C8EDC8FBCF
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:218>
 		return;
 	}
 }
-// Method Definition Index: 81630
+// Method Definition Index: 81727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshCoinsUI_mDBF363F50B702242EA1B800D1F57839DECB68AB2 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13527,8 +14497,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshCoinsUI_mDBF363F50B70
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:222>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___coinsText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -13539,6 +14509,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshCoinsUI_mDBF363F50B70
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:223>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = __this->___coinsText;
 		int32_t* L_3 = (int32_t*)(&__this->____coins);
 		String_t* L_4;
@@ -13549,10 +14520,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshCoinsUI_mDBF363F50B70
 
 IL_0024:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:224>
 		return;
 	}
 }
-// Method Definition Index: 81631
+// Method Definition Index: 81728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13562,8 +14534,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLivesUI_m500C19C475C3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:228>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___livesText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -13574,6 +14546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLivesUI_m500C19C475C3
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:229>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_2 = __this->___livesText;
 		int32_t* L_3 = (int32_t*)(&__this->____lives);
 		String_t* L_4;
@@ -13584,45 +14557,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RefreshLivesUI_m500C19C475C3
 
 IL_0024:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 81632
+// Method Definition Index: 81729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameManager_GetCoins_m7CD5AB87C24B2897567390C6DEA1A8106C659876 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:232>
 		String_t* L_0 = __this->___coinsKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 81633
+// Method Definition Index: 81730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetCoins_m23F945B063AC15771826B164F2C3BD754CEC60ED (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:235>
 		int32_t L_0 = ___0_value;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:236>
 		String_t* L_2 = __this->___coinsKey;
 		int32_t L_3 = V_0;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:237>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:238>
 		int32_t L_4 = V_0;
 		__this->____coins = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:239>
 		GameManager_RefreshCoinsUI_mDBF363F50B702242EA1B800D1F57839DECB68AB2(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:240>
 		return;
 	}
 }
-// Method Definition Index: 81634
+// Method Definition Index: 81731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_AddCoins_m01A0C0889789CC9273320D36F651E5E5ECD011AB (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_amount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:244>
 		int32_t L_0 = ___0_amount;
 		if (L_0)
 		{
@@ -13630,23 +14609,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_AddCoins_m01A0C0889789CC9273
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:245>
 		return;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:246>
 		int32_t L_1;
 		L_1 = GameManager_GetCoins_m7CD5AB87C24B2897567390C6DEA1A8106C659876(__this, NULL);
 		int32_t L_2 = ___0_amount;
 		GameManager_SetCoins_m23F945B063AC15771826B164F2C3BD754CEC60ED(__this, ((int32_t)il2cpp_codegen_add(L_1, L_2)), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:247>
 		return;
 	}
 }
-// Method Definition Index: 81635
+// Method Definition Index: 81732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameManager_GetLives_m8704A9EB24B5CD2DF7077823E00298A5D996EE13 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:249>
 		String_t* L_0 = __this->___livesKey;
 		int32_t L_1 = __this->___defaultLives;
 		int32_t L_2;
@@ -13654,7 +14636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameManager_GetLives_m8704A9EB24B5CD2
 		return L_2;
 	}
 }
-// Method Definition Index: 81636
+// Method Definition Index: 81733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetLives_mF99E7DBEBD6C9B0723397F3994C56957AC409D2E (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13665,21 +14647,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetLives_mF99E7DBEBD6C9B0723
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:252>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = __this->___maxLives;
 		int32_t L_2;
 		L_2 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_0, 0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:253>
 		String_t* L_3 = __this->___livesKey;
 		int32_t L_4 = V_0;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_3, L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:254>
 		int32_t L_5 = V_0;
 		__this->____lives = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:255>
 		int32_t L_6 = __this->____lives;
 		int32_t L_7 = __this->___maxLives;
 		if ((((int32_t)L_6) < ((int32_t)L_7)))
@@ -13688,8 +14673,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetLives_mF99E7DBEBD6C9B0723
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:257>
 		int64_t L_8 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		__this->____nextLifeUtcTicks = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:258>
 		String_t* L_9 = __this->___nextLifeTicksKey;
 		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(L_9, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, NULL);
 		goto IL_008b;
@@ -13697,6 +14684,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetLives_mF99E7DBEBD6C9B0723
 
 IL_0049:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:262>
 		int64_t L_10 = __this->____nextLifeUtcTicks;
 		int64_t L_11 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((int64_t)L_10) > ((int64_t)L_11)))
@@ -13705,6 +14693,7 @@ IL_0049:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:264>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_12;
 		L_12 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -13717,6 +14706,7 @@ IL_0049:
 		int64_t L_16;
 		L_16 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_1), NULL);
 		__this->____nextLifeUtcTicks = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:265>
 		String_t* L_17 = __this->___nextLifeTicksKey;
 		int64_t* L_18 = (int64_t*)(&__this->____nextLifeUtcTicks);
 		String_t* L_19;
@@ -13726,9 +14716,13 @@ IL_0049:
 
 IL_008b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:269>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:270>
 		GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:271>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:272>
 		int32_t L_20 = __this->____lives;
 		if ((((int32_t)L_20) > ((int32_t)0)))
 		{
@@ -13736,14 +14730,18 @@ IL_008b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:274>
 		__this->____isGameOver = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:275>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:276>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
 		return;
 	}
 
 IL_00be:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:280>
 		float L_21;
 		L_21 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
 		if ((!(((float)L_21) == ((float)(0.0f)))))
@@ -13766,15 +14764,17 @@ IL_00be:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:281>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
 	}
 
 IL_00e4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:283>
 		return;
 	}
 }
-// Method Definition Index: 81637
+// Method Definition Index: 81734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoseLife_m919FC7154FED76DA1F2256FFE5A8143E7C03536D (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_amount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13784,22 +14784,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoseLife_m919FC7154FED76DA1F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:287>
 		int32_t L_0 = ___0_amount;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:288>
 		int32_t L_2;
 		L_2 = GameManager_GetLives_m8704A9EB24B5CD2DF7077823E00298A5D996EE13(__this, NULL);
 		int32_t L_3 = V_0;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_2, L_3));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:289>
 		int32_t L_4 = V_1;
 		GameManager_SetLives_mF99E7DBEBD6C9B0723397F3994C56957AC409D2E(__this, L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:290>
 		int32_t L_5 = __this->____lives;
 		int32_t L_6 = __this->___maxLives;
 		if ((((int32_t)L_5) >= ((int32_t)L_6)))
@@ -13816,6 +14819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoseLife_m919FC7154FED76DA1F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:292>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_9;
 		L_9 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -13828,53 +14832,62 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoseLife_m919FC7154FED76DA1F
 		int64_t L_13;
 		L_13 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_2), NULL);
 		__this->____nextLifeUtcTicks = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:293>
 		String_t* L_14 = __this->___nextLifeTicksKey;
 		int64_t* L_15 = (int64_t*)(&__this->____nextLifeUtcTicks);
 		String_t* L_16;
 		L_16 = Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B(L_15, NULL);
 		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(L_14, L_16, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:294>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
 	}
 
 IL_006d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:296>
 		return;
 	}
 }
-// Method Definition Index: 81638
+// Method Definition Index: 81735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameManager_GetLevel_mE82392559EB333F363950027B03E080F340D1E48 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:298>
 		String_t* L_0 = __this->___levelKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 1, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 81639
+// Method Definition Index: 81736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetLevel_mBA0A286F9440632ACDDD196D791BCA9FCC905777 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:301>
 		int32_t L_0 = ___0_value;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:302>
 		String_t* L_2 = __this->___levelKey;
 		int32_t L_3 = V_0;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:303>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:304>
 		int32_t L_4 = V_0;
 		__this->____level = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:305>
 		GameManager_RefreshLevelUI_mB6C8EDC8FBCF360B9432EAE7988ADE55B256B8EC(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:306>
 		int32_t L_5 = __this->____level;
 		GameManager_ApplyBackgroundForLevel_mC8D4682DE8EAE7B5B48E9C5E0599BAC7EEE215A9(__this, L_5, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:307>
 		return;
 	}
 }
-// Method Definition Index: 81640
+// Method Definition Index: 81737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_GameOver_mF1BD400E7F84A0B533A58E80ADA7CCB89C964625 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13884,8 +14897,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_GameOver_mF1BD400E7F84A0B533
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:311>
 		bool L_0 = __this->____isGameOver;
 		if (!L_0)
 		{
@@ -13893,12 +14906,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_GameOver_mF1BD400E7F84A0B533
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:312>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:313>
 		__this->____isGameOver = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:314>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___sfxSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -13919,6 +14935,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:315>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___sfxSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_6 = __this->___gameOverClip;
 		NullCheck(L_5);
@@ -13927,13 +14944,17 @@ IL_0009:
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:316>
 		GameManager_LoseLife_m919FC7154FED76DA1F2256FFE5A8143E7C03536D(__this, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:317>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:318>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:319>
 		return;
 	}
 }
-// Method Definition Index: 81641
+// Method Definition Index: 81738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TriggerGameOver_mD0A6F15F7E85EB333E199341C53B4B77B00699D8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13943,8 +14964,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TriggerGameOver_mD0A6F15F7E8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:323>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0;
 		L_0 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -13956,6 +14977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TriggerGameOver_mD0A6F15F7E8
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:324>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_2;
 		L_2 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		NullCheck(L_2);
@@ -13964,19 +14986,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TriggerGameOver_mD0A6F15F7E8
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:325>
 		return;
 	}
 }
-// Method Definition Index: 81642
+// Method Definition Index: 81739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ResetGameOver_m54810C6FA4E6DEDCEC6851D1E98767E50DF22723 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:329>
 		__this->____isGameOver = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:330>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:331>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:332>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:333>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:334>
 		int32_t L_0 = __this->____level;
 		int32_t L_1;
 		L_1 = GameManager_GetLevelDurationSeconds_m10080D5ADD005A1DB8BA7565857A62A5095EB94D(__this, L_0, NULL);
@@ -13984,11 +15012,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ResetGameOver_m54810C6FA4E6D
 		float L_3;
 		L_3 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((1.0f), L_2, NULL);
 		__this->____levelTimeLeft = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:335>
 		GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:336>
 		return;
 	}
 }
-// Method Definition Index: 81643
+// Method Definition Index: 81740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RestartCurrentScene_mC274A0C3524BD3314B62E0DB704815E4F9DED4C6 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14000,17 +15030,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RestartCurrentScene_mC274A0C
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:340>
 		GameManager_ResetGameOver_m54810C6FA4E6DEDCEC6851D1E98767E50DF22723(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:341>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:342>
 		__this->____isPaused = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:343>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:344>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:345>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:346>
 		__this->____isTutorial = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:347>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___tutorialRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14021,6 +15058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RestartCurrentScene_mC274A0C
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:348>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___tutorialRoot;
 		NullCheck(L_2);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
@@ -14028,17 +15066,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_RestartCurrentScene_mC274A0C
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:349>
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_3;
 		L_3 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:350>
 		String_t* L_4;
 		L_4 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_0), NULL);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:351>
 		return;
 	}
 }
-// Method Definition Index: 81644
+// Method Definition Index: 81741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadMainScene_mB203DA85EC2302273AC4E63E9C47EF0FF16F206E (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14051,15 +15092,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadMainScene_mB203DA85EC230
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:355>
 		GameManager_ResetGameOver_m54810C6FA4E6DEDCEC6851D1E98767E50DF22723(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:356>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:357>
 		__this->____isPaused = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:358>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:359>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:360>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:361>
 		__this->____isTutorial = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:362>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___tutorialRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14070,6 +15118,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadMainScene_mB203DA85EC230
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:363>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___tutorialRoot;
 		NullCheck(L_2);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
@@ -14077,12 +15126,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadMainScene_mB203DA85EC230
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:364>
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(_stringLiteral3F86111F44D66C543B732847E04E3C2A5B38BB3D, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:365>
 		return;
 	}
 }
-// Method Definition Index: 81645
+// Method Definition Index: 81742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_NextLevel_m8C788DB3E42A69E16169B855F886F1DB6D43B9A0 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14094,30 +15145,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_NextLevel_m8C788DB3E42A69E16
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:369>
 		int32_t L_0;
 		L_0 = GameManager_GetLevel_mE82392559EB333F363950027B03E080F340D1E48(__this, NULL);
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, ((int32_t)il2cpp_codegen_add(L_0, 1)), NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:370>
 		String_t* L_2 = __this->___levelKey;
 		int32_t L_3 = V_0;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:371>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:372>
 		int32_t L_4 = V_0;
 		GameManager_ApplyBackgroundForLevel_mC8D4682DE8EAE7B5B48E9C5E0599BAC7EEE215A9(__this, L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:373>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:374>
 		__this->____isPaused = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:375>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:376>
 		__this->____isGameOver = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:377>
 		GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:378>
 		__this->____isWin = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:379>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:380>
 		__this->____isTutorial = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:381>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___tutorialRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -14128,6 +15191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_NextLevel_m8C788DB3E42A69E16
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:382>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___tutorialRoot;
 		NullCheck(L_7);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
@@ -14135,21 +15199,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_NextLevel_m8C788DB3E42A69E16
 
 IL_007c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:383>
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_8;
 		L_8 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
 		V_1 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:384>
 		String_t* L_9;
 		L_9 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_1), NULL);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_9, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:385>
 		return;
 	}
 }
-// Method Definition Index: 81646
+// Method Definition Index: 81743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_PauseGame_m71EF0E0188E18168F8B12288BA3363109B0C5D5A (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:389>
 		bool L_0 = __this->____isGameOver;
 		if (!L_0)
 		{
@@ -14157,11 +15224,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_PauseGame_m71EF0E0188E18168F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:390>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:391>
 		bool L_1 = __this->____isPaused;
 		if (!L_1)
 		{
@@ -14169,22 +15238,27 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:392>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:393>
 		__this->____isPaused = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:394>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:395>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:396>
 		return;
 	}
 }
-// Method Definition Index: 81647
+// Method Definition Index: 81744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ResumeGame_m4E9452E3FE77FD421C8178B1BFE541BA22FAC993 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:400>
 		bool L_0 = __this->____isPaused;
 		if (L_0)
 		{
@@ -14192,13 +15266,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ResumeGame_m4E9452E3FE77FD42
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:401>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:402>
 		__this->____isPaused = (bool)0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:403>
 		GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67(__this, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:404>
 		bool L_1 = __this->____isTutorial;
 		if (L_1)
 		{
@@ -14227,19 +15305,21 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:405>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
 	}
 
 IL_0042:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 81648
+// Method Definition Index: 81745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TogglePause_m675581227559303E7A177E1E22AEE8E174AC19F9 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:410>
 		bool L_0 = __this->____isPaused;
 		if (!L_0)
 		{
@@ -14247,17 +15327,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TogglePause_m675581227559303
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:411>
 		GameManager_ResumeGame_m4E9452E3FE77FD421C8178B1BFE541BA22FAC993(__this, NULL);
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:413>
 		GameManager_PauseGame_m71EF0E0188E18168F8B12288BA3363109B0C5D5A(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:414>
 		return;
 	}
 }
-// Method Definition Index: 81649
+// Method Definition Index: 81746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetPauseVisible_m34B051BD2B02CE3275590715ED698E51E7A3FC67 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, bool ___0_visible, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14267,8 +15350,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetPauseVisible_m34B051BD2B0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:418>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___pauseRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14279,6 +15362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetPauseVisible_m34B051BD2B0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:419>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___pauseRoot;
 		bool L_3 = ___0_visible;
 		NullCheck(L_2);
@@ -14287,10 +15371,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetPauseVisible_m34B051BD2B0
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:420>
 		return;
 	}
 }
-// Method Definition Index: 81650
+// Method Definition Index: 81747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverVisible_m75F10B2FBAD94984D9E2842519F53B2BC66D0766 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, bool ___0_visible, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14300,8 +15385,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverVisible_m75F10B2F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:424>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___gameOverRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14312,6 +15397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverVisible_m75F10B2F
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:425>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameOverRoot;
 		bool L_3 = ___0_visible;
 		NullCheck(L_2);
@@ -14320,10 +15406,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverVisible_m75F10B2F
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:426>
 		return;
 	}
 }
-// Method Definition Index: 81651
+// Method Definition Index: 81748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadNextLifeTicks_m9A4EA6738FE6E42704F83D0918754F8615F27502 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14332,9 +15419,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadNextLifeTicks_m9A4EA6738
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:431>
 		String_t* L_0 = __this->___nextLifeTicksKey;
 		String_t* L_1;
 		L_1 = PlayerPrefs_GetString_mE80FED64ACC3134149C8202FDDDE774C29CB0AF2(L_0, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, NULL);
@@ -14346,31 +15433,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_LoadNextLifeTicks_m9A4EA6738
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:432>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_0 = L_3;
 	}
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:433>
 		int64_t L_4 = V_0;
 		__this->____nextLifeUtcTicks = L_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:434>
 		return;
 	}
 }
-// Method Definition Index: 81652
+// Method Definition Index: 81749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:438>
 		String_t* L_0 = __this->___nextLifeTicksKey;
 		int64_t* L_1 = (int64_t*)(&__this->____nextLifeUtcTicks);
 		String_t* L_2;
 		L_2 = Int64_ToString_m284E4E55662818E38654309A41C2B07CD436F36B(L_1, NULL);
 		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(L_0, L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:439>
 		return;
 	}
 }
-// Method Definition Index: 81653
+// Method Definition Index: 81750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyLifeRegenIfNeeded_mC755D1D3CA9ADB2D66107941A3031D5963ECF43A (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14380,7 +15471,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyLifeRegenIfNeeded_mC755
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -14390,16 +15480,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyLifeRegenIfNeeded_mC755
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:443>
 		String_t* L_0 = __this->___livesKey;
 		int32_t L_1 = __this->___defaultLives;
 		int32_t L_2;
 		L_2 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:444>
 		int32_t L_3 = V_0;
 		int32_t L_4 = __this->___maxLives;
 		int32_t L_5;
 		L_5 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_3, 0, L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:445>
 		int32_t L_6 = V_0;
 		int32_t L_7 = __this->____lives;
 		if ((((int32_t)L_6) == ((int32_t)L_7)))
@@ -14408,14 +15501,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyLifeRegenIfNeeded_mC755
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:447>
 		int32_t L_8 = V_0;
 		__this->____lives = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:448>
 		GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841(__this, NULL);
 	}
 
 IL_0036:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:451>
 		GameManager_LoadNextLifeTicks_m9A4EA6738FE6E42704F83D0918754F8615F27502(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:452>
 		int32_t L_9 = __this->____lives;
 		int32_t L_10 = __this->___maxLives;
 		if ((((int32_t)L_9) < ((int32_t)L_10)))
@@ -14424,6 +15521,7 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:454>
 		int64_t L_11 = __this->____nextLifeUtcTicks;
 		if (!L_11)
 		{
@@ -14431,19 +15529,24 @@ IL_0036:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:456>
 		int64_t L_12 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		__this->____nextLifeUtcTicks = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:457>
 		GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:458>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
 	}
 
 IL_0065:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:461>
 		return;
 	}
 
 IL_0066:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:464>
 		int64_t L_13 = __this->____nextLifeUtcTicks;
 		int64_t L_14 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((int64_t)L_13) > ((int64_t)L_14)))
@@ -14452,6 +15555,7 @@ IL_0066:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:466>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_15;
 		L_15 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
@@ -14464,28 +15568,37 @@ IL_0066:
 		int64_t L_19;
 		L_19 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_4), NULL);
 		__this->____nextLifeUtcTicks = L_19;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:467>
 		GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:468>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:469>
 		return;
 	}
 
 IL_00a0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:472>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_20;
 		L_20 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
 		V_1 = L_20;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:473>
 		int64_t L_21 = __this->____nextLifeUtcTicks;
 		DateTime__ctor_mF724D343E82431D326EF70E1A31B3B3C4295AFFE((&V_2), L_21, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:474>
 		V_3 = (bool)0;
 		goto IL_00d7;
 	}
 
 IL_00b8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:477>
 		int32_t L_22 = __this->____lives;
 		__this->____lives = ((int32_t)il2cpp_codegen_add(L_22, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:478>
 		V_3 = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:479>
 		int32_t L_23 = __this->___lifeRegenSeconds;
 		double L_24 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_23,NULL));
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -14496,6 +15609,7 @@ IL_00b8:
 
 IL_00d7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:475>
 		int32_t L_26 = __this->____lives;
 		int32_t L_27 = __this->___maxLives;
 		if ((((int32_t)L_26) >= ((int32_t)L_27)))
@@ -14517,6 +15631,7 @@ IL_00d7:
 
 IL_00ee:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:482>
 		bool L_31 = V_3;
 		if (!L_31)
 		{
@@ -14524,9 +15639,11 @@ IL_00ee:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:484>
 		String_t* L_32 = __this->___livesKey;
 		int32_t L_33 = __this->____lives;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_32, L_33, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:485>
 		int32_t L_34 = __this->____lives;
 		int32_t L_35 = __this->___maxLives;
 		if ((((int32_t)L_34) < ((int32_t)L_35)))
@@ -14535,6 +15652,7 @@ IL_00ee:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:486>
 		int64_t L_36 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		__this->____nextLifeUtcTicks = L_36;
 		goto IL_0127;
@@ -14542,6 +15660,7 @@ IL_00ee:
 
 IL_011a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:488>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int64_t L_37;
 		L_37 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_2), NULL);
@@ -14550,15 +15669,20 @@ IL_011a:
 
 IL_0127:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:489>
 		GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:490>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:491>
 		GameManager_RefreshLivesUI_m500C19C475C365683AC9EE3AC7B72CDA3F379841(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:492>
 		GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B(__this, NULL);
 		return;
 	}
 
 IL_013f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:496>
 		int32_t L_38 = __this->____lives;
 		int32_t L_39 = __this->___maxLives;
 		if ((((int32_t)L_38) >= ((int32_t)L_39)))
@@ -14567,19 +15691,22 @@ IL_013f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:498>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int64_t L_40;
 		L_40 = DateTime_get_Ticks_mC2CF04ED0EAB425C72C2532FFC5743777F3C93A6((&V_2), NULL);
 		__this->____nextLifeUtcTicks = L_40;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:499>
 		GameManager_SaveNextLifeTicks_mD3D493B275A1D966E53DBB197522E3E833BD0D28(__this, NULL);
 	}
 
 IL_0160:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:502>
 		return;
 	}
 }
-// Method Definition Index: 81654
+// Method Definition Index: 81751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverModeForLives_m1F550F9D3A4F9732C21CE4EB97DCBDC67390410B (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14589,11 +15716,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverModeForLives_m1F5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:506>
 		int32_t L_0 = __this->____lives;
 		V_0 = (bool)((((int32_t)((((int32_t)L_0) > ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:507>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___gameOverButtonsRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -14604,6 +15732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverModeForLives_m1F5
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:508>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameOverButtonsRoot;
 		bool L_4 = V_0;
 		NullCheck(L_3);
@@ -14612,6 +15741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetGameOverModeForLives_m1F5
 
 IL_002a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:509>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___outOfLivesTextRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -14622,6 +15752,7 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:510>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___outOfLivesTextRoot;
 		bool L_8 = V_0;
 		NullCheck(L_7);
@@ -14630,6 +15761,7 @@ IL_002a:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:511>
 		bool L_9 = V_0;
 		if (!L_9)
 		{
@@ -14637,15 +15769,17 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:512>
 		GameManager_UpdateOutOfLivesTimerUI_m0181D105AB1D457D943E39204B3EEC1DD360D1D7(__this, NULL);
 	}
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:513>
 		return;
 	}
 }
-// Method Definition Index: 81655
+// Method Definition Index: 81752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateOutOfLivesTimerUI_m0181D105AB1D457D943E39204B3EEC1DD360D1D7 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14661,7 +15795,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateOutOfLivesTimerUI_m018
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
 	CHECKED_LOCAL(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit);
-	//<source_info:<no-source>:1>
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_1;
@@ -14670,6 +15803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateOutOfLivesTimerUI_m018
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:517>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___outOfLivesTimerText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14680,11 +15814,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateOutOfLivesTimerUI_m018
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:518>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:519>
 		int32_t L_2 = __this->____lives;
 		if ((((int32_t)L_2) <= ((int32_t)0)))
 		{
@@ -14692,12 +15828,15 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:520>
 		return;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:521>
 		GameManager_LoadNextLifeTicks_m9A4EA6738FE6E42704F83D0918754F8615F27502(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:522>
 		int64_t L_3 = __this->____nextLifeUtcTicks;
 		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((int64_t)L_3) > ((int64_t)L_4)))
@@ -14706,26 +15845,32 @@ IL_0019:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:524>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_5 = __this->___outOfLivesTimerText;
 		NullCheck(L_5);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_5, _stringLiteralDA4550607643A4F93F43D7312ED8D5B5EDE40559);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:525>
 		return;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:528>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_6;
 		L_6 = DateTime_get_UtcNow_m06B6E9995FE16846A0F71EC9DB23E90BE2C5F9FA(NULL);
 		V_0 = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:529>
 		int64_t L_7 = __this->____nextLifeUtcTicks;
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_8;
 		memset((&L_8), 0, sizeof(L_8));
 		DateTime__ctor_mF724D343E82431D326EF70E1A31B3B3C4295AFFE((&L_8), L_7, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:530>
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_9 = V_0;
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_10;
 		L_10 = DateTime_op_Subtraction_m64D26F5ABFAE6E166A7E567093D025F6C69F0123(L_8, L_9, NULL);
 		V_1 = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:531>
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_11;
 		L_11 = TimeSpan_get_TotalSeconds_mED686E7CECE6A76A7DC38518698B9199DB8CDEA8((&V_1), NULL);
@@ -14735,6 +15880,7 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:532>
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_12 = ((TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticFields*)il2cpp_codegen_static_fields_for(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var))->___Zero;
 		V_1 = L_12;
@@ -14742,6 +15888,7 @@ IL_003a:
 
 IL_006b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:533>
 		CHECKED_LOCAL_INIT(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticInit,(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_13;
 		L_13 = TimeSpan_get_TotalHours_m753DFC812CEC8F9214EF5F9839C5B4A4DB0D2883((&V_1), NULL);
@@ -14749,12 +15896,15 @@ IL_006b:
 		int32_t L_15;
 		L_15 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_14, 0, ((int32_t)99), NULL);
 		V_2 = L_15;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:534>
 		int32_t L_16;
 		L_16 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&V_1), NULL);
 		V_3 = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:535>
 		int32_t L_17;
 		L_17 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&V_1), NULL);
 		V_4 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:536>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_18 = __this->___outOfLivesTimerText;
 		int32_t L_19 = V_2;
 		int32_t L_20 = L_19;
@@ -14769,28 +15919,30 @@ IL_006b:
 		L_28 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralA8239D7D184C3B9CB62A6BDF5686BE90EB8CF240, L_21, L_24, L_27, NULL);
 		NullCheck(L_18);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_18, L_28);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:537>
 		return;
 	}
 }
-// Method Definition Index: 81656
+// Method Definition Index: 81753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameManager_GetLevelDurationSeconds_m10080D5ADD005A1DB8BA7565857A62A5095EB94D (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:541>
 		int32_t L_0 = ___0_level;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:542>
 		int32_t L_2 = __this->___secondsPerLevel;
 		int32_t L_3;
 		L_3 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_2, NULL);
 		return ((int32_t)il2cpp_codegen_multiply(L_1, L_3));
 	}
 }
-// Method Definition Index: 81657
+// Method Definition Index: 81754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TickLevelTimer_m678E199CB93ECB7DC20FFA89B39F2A64B61F956B (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:547>
 		bool L_0 = __this->____isGameOver;
 		if (!L_0)
 		{
@@ -14798,11 +15950,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_TickLevelTimer_m678E199CB93E
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:548>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:549>
 		bool L_1 = __this->____isPaused;
 		if (!L_1)
 		{
@@ -14810,11 +15964,13 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:550>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:551>
 		bool L_2 = __this->____isWin;
 		if (!L_2)
 		{
@@ -14822,11 +15978,13 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:552>
 		return;
 	}
 
 IL_001b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:553>
 		int32_t L_3 = __this->____lives;
 		if ((((int32_t)L_3) > ((int32_t)0)))
 		{
@@ -14834,11 +15992,13 @@ IL_001b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:554>
 		return;
 	}
 
 IL_0025:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:555>
 		bool L_4 = __this->____isTutorial;
 		if (!L_4)
 		{
@@ -14846,11 +16006,13 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:556>
 		return;
 	}
 
 IL_002e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:557>
 		float L_5 = __this->____levelTimeLeft;
 		if ((!(((float)L_5) <= ((float)(0.0f)))))
 		{
@@ -14858,15 +16020,18 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:558>
 		return;
 	}
 
 IL_003c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:559>
 		float L_6 = __this->____levelTimeLeft;
 		float L_7;
 		L_7 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____levelTimeLeft = ((float)il2cpp_codegen_subtract(L_6, L_7));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:560>
 		float L_8 = __this->____levelTimeLeft;
 		if ((!(((float)L_8) < ((float)(0.0f)))))
 		{
@@ -14874,12 +16039,15 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:561>
 		__this->____levelTimeLeft = (0.0f);
 	}
 
 IL_0066:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:562>
 		GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:563>
 		float L_9 = __this->____levelTimeLeft;
 		if ((!(((float)L_9) <= ((float)(0.0f)))))
 		{
@@ -14887,15 +16055,17 @@ IL_0066:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:564>
 		GameManager_Win_mE27BA4E3D708954581584BCD46366C3CDAF87505(__this, NULL);
 	}
 
 IL_007f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:565>
 		return;
 	}
 }
-// Method Definition Index: 81658
+// Method Definition Index: 81755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateLevelTimerUI_mD8641ED1556633D2CCACB82C979204AD94C49FF5 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14906,10 +16076,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateLevelTimerUI_mD8641ED1
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:569>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___levelTimerText;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -14920,19 +16090,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_UpdateLevelTimerUI_mD8641ED1
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:570>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:571>
 		float L_2 = __this->____levelTimeLeft;
 		int32_t L_3;
 		L_3 = Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline(L_2, NULL);
 		int32_t L_4;
 		L_4 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:572>
 		int32_t L_5 = L_4;
 		V_0 = ((int32_t)(L_5/((int32_t)60)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:573>
 		V_1 = ((int32_t)(L_5%((int32_t)60)));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:574>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_6 = __this->___levelTimerText;
 		int32_t L_7 = V_0;
 		int32_t L_8 = L_7;
@@ -14944,10 +16119,11 @@ IL_000f:
 		L_13 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralD3C6FF105F16F36B05CE62DC0895F7A6B90F6ED8, L_9, L_12, NULL);
 		NullCheck(L_6);
 		VirtualActionInvoker1< String_t* >::Invoke(75, L_6, L_13);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:575>
 		return;
 	}
 }
-// Method Definition Index: 81659
+// Method Definition Index: 81756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Win_mE27BA4E3D708954581584BCD46366C3CDAF87505 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14957,8 +16133,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Win_mE27BA4E3D708954581584BC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:579>
 		bool L_0 = __this->____isWin;
 		if (!L_0)
 		{
@@ -14966,12 +16142,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_Win_mE27BA4E3D708954581584BC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:580>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:581>
 		__this->____isWin = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:582>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___sfxSource;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -14992,6 +16171,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:583>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___sfxSource;
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_6 = __this->___winClip;
 		NullCheck(L_5);
@@ -15000,6 +16180,7 @@ IL_0009:
 
 IL_003d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:584>
 		String_t* L_7 = __this->___levelCompletedKeyPrefix;
 		int32_t* L_8 = (int32_t*)(&__this->____level);
 		String_t* L_9;
@@ -15007,15 +16188,20 @@ IL_003d:
 		String_t* L_10;
 		L_10 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_7, L_9, NULL);
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_10, 1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:585>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:586>
 		int32_t L_11 = __this->___winCoinsReward;
 		GameManager_AddCoins_m01A0C0889789CC9273320D36F651E5E5ECD011AB(__this, L_11, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:587>
 		GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC(__this, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:588>
 		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:589>
 		return;
 	}
 }
-// Method Definition Index: 81660
+// Method Definition Index: 81757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetWinVisible_m5355B50B44F195ACF2BB0E004ADFC9F2E50A62FC (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, bool ___0_visible, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15025,8 +16211,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetWinVisible_m5355B50B44F19
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:593>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___winRoot;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -15037,6 +16223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetWinVisible_m5355B50B44F19
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:594>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___winRoot;
 		bool L_3 = ___0_visible;
 		NullCheck(L_2);
@@ -15045,19 +16232,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_SetWinVisible_m5355B50B44F19
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:595>
 		return;
 	}
 }
-// Method Definition Index: 81661
+// Method Definition Index: 81758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameManager_IsLevelCompleted_m61DEBFE18F904DB549CFCB9423EA3D49B00C2114 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:599>
 		int32_t L_0 = ___0_level;
 		int32_t L_1;
 		L_1 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(1, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:600>
 		String_t* L_2 = __this->___levelCompletedKeyPrefix;
 		String_t* L_3;
 		L_3 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
@@ -15068,7 +16257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameManager_IsLevelCompleted_m61DEBFE18F
 		return (bool)((((int32_t)L_5) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 81662
+// Method Definition Index: 81759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyBackgroundForLevel_mC8D4682DE8EAE7B5B48E9C5E0599BAC7EEE215A9 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15078,9 +16267,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyBackgroundForLevel_mC8D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:605>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->___backgroundRenderer;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -15091,11 +16280,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager_ApplyBackgroundForLevel_mC8D
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:606>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:608>
 		int32_t L_2 = ___0_level;
 		if ((((int32_t)L_2) > ((int32_t)4)))
 		{
@@ -15103,6 +16294,7 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:609>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_3 = __this->___backgroundSprite1;
 		V_0 = L_3;
 		goto IL_0030;
@@ -15110,6 +16302,7 @@ IL_000f:
 
 IL_001c:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:610>
 		int32_t L_4 = ___0_level;
 		if ((((int32_t)L_4) > ((int32_t)8)))
 		{
@@ -15117,6 +16310,7 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:611>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5 = __this->___backgroundSprite2;
 		V_0 = L_5;
 		goto IL_0030;
@@ -15124,12 +16318,14 @@ IL_001c:
 
 IL_0029:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:613>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_6 = __this->___backgroundSprite3;
 		V_0 = L_6;
 	}
 
 IL_0030:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:614>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_7 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
@@ -15140,6 +16336,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:615>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_9 = __this->___backgroundRenderer;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_10 = V_0;
 		NullCheck(L_9);
@@ -15148,10 +16345,11 @@ IL_0030:
 
 IL_0045:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:616>
 		return;
 	}
 }
-// Method Definition Index: 81663
+// Method Definition Index: 81760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager__ctor_mF453CED520617BFB65C52405A964E06CF17DB368 (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15165,23 +16363,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager__ctor_mF453CED520617BFB65C52
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC2266E4AA9A26A17A5DEF5AC10BDFA95923790C3);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:43>
 		__this->___secondsPerLevel = ((int32_t)30);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:45>
 		__this->___winCoinsReward = ((int32_t)50);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:60>
 		__this->___tutorialSeenKey = _stringLiteralC2266E4AA9A26A17A5DEF5AC10BDFA95923790C3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___tutorialSeenKey), (void*)_stringLiteralC2266E4AA9A26A17A5DEF5AC10BDFA95923790C3);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:66>
 		__this->___levelKey = _stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelKey), (void*)_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:68>
 		__this->___coinsKey = _stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___coinsKey), (void*)_stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:70>
 		__this->___livesKey = _stringLiteral506A49A5B164020F56BED4FBB89849EF9C53C84C;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___livesKey), (void*)_stringLiteral506A49A5B164020F56BED4FBB89849EF9C53C84C);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:72>
 		__this->___levelCompletedKeyPrefix = _stringLiteral5FA21396A6D652412887CC15FDEABFB535F64909;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelCompletedKeyPrefix), (void*)_stringLiteral5FA21396A6D652412887CC15FDEABFB535F64909);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:75>
 		__this->___defaultLives = 2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:77>
 		__this->___maxLives = 3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:80>
 		__this->___lifeRegenSeconds = ((int32_t)3600);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:82>
 		__this->___nextLifeTicksKey = _stringLiteral35272532C65F7EF6D033958C04250AED894184EA;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___nextLifeTicksKey), (void*)_stringLiteral35272532C65F7EF6D033958C04250AED894184EA);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -15196,13 +16404,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameManager__ctor_mF453CED520617BFB65C52
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81664
+// Method Definition Index: 81761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HoldButton_OnPointerDown_m50F25BBDA30E7920A451488AE0118EA4616E812B (HoldButton_t4CE145E397CBF8E97CD344E60EDA5D933D3F5EE7* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B2_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/HoldButton.cs:9>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___onDown;
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = L_0;
 		if (L_1)
@@ -15223,13 +16431,13 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 81665
+// Method Definition Index: 81762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HoldButton_OnPointerUp_mD425F8CBAC2FBEB86F48711DD4D73593BCFB1343 (HoldButton_t4CE145E397CBF8E97CD344E60EDA5D933D3F5EE7* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B2_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/HoldButton.cs:10>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___onUp;
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = L_0;
 		if (L_1)
@@ -15250,13 +16458,13 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 81666
+// Method Definition Index: 81763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HoldButton_OnPointerExit_mCE59E2982AB38DA6B23B9B71EB77CA237453FD91 (HoldButton_t4CE145E397CBF8E97CD344E60EDA5D933D3F5EE7* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B2_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B1_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/HoldButton.cs:11>
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_0 = __this->___onUp;
 		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = L_0;
 		if (L_1)
@@ -15277,7 +16485,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 81667
+// Method Definition Index: 81764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HoldButton__ctor_m2F9E346204A9DE7EEDBA52E09FFA16E43652B76A (HoldButton_t4CE145E397CBF8E97CD344E60EDA5D933D3F5EE7* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15294,7 +16502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HoldButton__ctor_m2F9E346204A9DE7EEDBA52
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81668
+// Method Definition Index: 81765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_RateUs_mD024FEDA1562979C26477D2DEBBC43D93F1ADB44 (RateAndShare_t9FE4759D89CB482F754995EF1532E5584C757A46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15306,8 +16514,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_RateUs_mD024FEDA1562979C264
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:16>
 		String_t* L_0 = __this->___appStoreId;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
@@ -15317,20 +16525,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_RateUs_mD024FEDA1562979C264
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:17>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:18>
 		String_t* L_2 = __this->___appStoreId;
 		String_t* L_3;
 		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralE13D6A5B2DC3F3E3CBCB7BA6E5580A17F36A678A, L_2, _stringLiteral58B79FDBAB9D7C78106E8E0BEC83463D5179A0D3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:19>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Application_OpenURL_mE748FA4D503715DEE12BCA4BDD8A5305AE41DB89(L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:20>
 		return;
 	}
 }
-// Method Definition Index: 81669
+// Method Definition Index: 81766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_Share_mEDE07CC24656A8E96564ACA944076AC2D1280077 (RateAndShare_t9FE4759D89CB482F754995EF1532E5584C757A46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15339,8 +16551,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_Share_mEDE07CC24656A8E96564
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:24>
 		NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* L_0 = (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B*)il2cpp_codegen_object_new(NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B_il2cpp_TypeInfo_var);
 		NativeShare__ctor_m7808C679AB06B9BE0BFF3FA5FF0F7FD06C51BE6E(L_0, NULL);
 		String_t* L_1 = __this->___shareSubject;
@@ -15353,10 +16565,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_Share_mEDE07CC24656A8E96564
 		L_4 = NativeShare_SetText_mEB89C82F62181F7754C20F3516754B81559DBA13(L_2, L_3, NULL);
 		NullCheck(L_4);
 		NativeShare_Share_m3DB5879D819C16FC4325D124E296F6C6CD9C13DD(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 81670
+// Method Definition Index: 81767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_ShareWithUrl_m7CA4055E14D20BB61C120131F6A20E3E977F5A6D (RateAndShare_t9FE4759D89CB482F754995EF1532E5584C757A46* __this, String_t* ___0_url, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15366,8 +16579,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_ShareWithUrl_m7CA4055E14D20
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral00B28FF06B788B9B67C6B259800F404F9F3761FD);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:29>
 		NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B* L_0 = (NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B*)il2cpp_codegen_object_new(NativeShare_t89B79EA6B0A34E197A0FF3815CEE1B970D30960B_il2cpp_TypeInfo_var);
 		NativeShare__ctor_m7808C679AB06B9BE0BFF3FA5FF0F7FD06C51BE6E(L_0, NULL);
 		String_t* L_1 = __this->___shareSubject;
@@ -15383,10 +16596,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare_ShareWithUrl_m7CA4055E14D20
 		L_6 = NativeShare_SetText_mEB89C82F62181F7754C20F3516754B81559DBA13(L_2, L_5, NULL);
 		NullCheck(L_6);
 		NativeShare_Share_m3DB5879D819C16FC4325D124E296F6C6CD9C13DD(L_6, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:30>
 		return;
 	}
 }
-// Method Definition Index: 81671
+// Method Definition Index: 81768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare__ctor_mC78A71C59EF7813D1C60C94C39E8309F0336C8DE (RateAndShare_t9FE4759D89CB482F754995EF1532E5584C757A46* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15397,12 +16611,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare__ctor_mC78A71C59EF7813D1C60
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC1B7EE0259D18D752352AF47794B44B63A60D8F5);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:7>
 		__this->___appStoreId = _stringLiteral8C4C6C4E493EC2BEEF5F6F6A9C4472C13BED42E8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___appStoreId), (void*)_stringLiteral8C4C6C4E493EC2BEEF5F6F6A9C4472C13BED42E8);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:11>
 		__this->___shareText = _stringLiteralC1B7EE0259D18D752352AF47794B44B63A60D8F5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___shareText), (void*)_stringLiteralC1B7EE0259D18D752352AF47794B44B63A60D8F5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/IosNativeShare.cs:13>
 		__this->___shareSubject = _stringLiteral17204772716879CED914AE8CE2E1093FA8483C57;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___shareSubject), (void*)_stringLiteral17204772716879CED914AE8CE2E1093FA8483C57);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -15417,26 +16633,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RateAndShare__ctor_mC78A71C59EF7813D1C60
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81672
+// Method Definition Index: 81769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_Awake_m049DB01C853D776338893215D2862F0DA81DF3C0 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:25>
 		LevelSelectController_WireButtons_m5B03525A80EEB2D9AC935AB58113F765A0D78FAF(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:26>
 		LevelSelectController_RefreshUI_mFB9518A8D29C145CD938EFC19089DBB2349542E7(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 81673
+// Method Definition Index: 81770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_OnEnable_m04DAECF17B5E9631645D8137F8D57220170895E8 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:31>
 		LevelSelectController_RefreshUI_mFB9518A8D29C145CD938EFC19089DBB2349542E7(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 81674
+// Method Definition Index: 81771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_WireButtons_m5B03525A80EEB2D9AC935AB58113F765A0D78FAF (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15449,11 +16668,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_WireButtons_m5B035
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	U3CU3Ec__DisplayClass8_0_tDC8E21602632BE6EFC3F111E0BA13410A9DFAB40* V_1 = NULL;
 	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* V_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:36>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_0 = __this->___levelButtons;
 		if (L_0)
 		{
@@ -15461,11 +16680,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_WireButtons_m5B035
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:37>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:38>
 		V_0 = 0;
 		goto IL_005b;
 	}
@@ -15479,16 +16700,19 @@ IL_000d:
 		NullCheck(L_2);
 		L_2->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___U3CU3E4__this), (void*)__this);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:40>
 		U3CU3Ec__DisplayClass8_0_tDC8E21602632BE6EFC3F111E0BA13410A9DFAB40* L_3 = V_1;
 		int32_t L_4 = V_0;
 		NullCheck(L_3);
 		L_3->___levelNumber = ((int32_t)il2cpp_codegen_add(L_4, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:41>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_5 = __this->___levelButtons;
 		int32_t L_6 = V_0;
 		NullCheck(L_5);
 		int32_t L_7 = L_6;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
 		V_2 = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:42>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_9 = V_2;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_10;
@@ -15499,12 +16723,14 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:44>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_11 = V_2;
 		NullCheck(L_11);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_12;
 		L_12 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_11, NULL);
 		NullCheck(L_12);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_12, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:45>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_13 = V_2;
 		NullCheck(L_13);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_14;
@@ -15518,12 +16744,14 @@ IL_000d:
 
 IL_0057:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:38>
 		int32_t L_17 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_005b:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:38>
 		int32_t L_18 = V_0;
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_19 = __this->___levelButtons;
 		NullCheck(L_19);
@@ -15534,10 +16762,11 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 81675
+// Method Definition Index: 81772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_RefreshUI_mFB9518A8D29C145CD938EFC19089DBB2349542E7 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15548,7 +16777,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_RefreshUI_mFB9518A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* V_2 = NULL;
@@ -15557,6 +16785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_RefreshUI_mFB9518A
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_5 = NULL;
 	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* V_6 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:51>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_0 = __this->___levelButtons;
 		if (L_0)
 		{
@@ -15564,25 +16793,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_RefreshUI_mFB9518A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:52>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:53>
 		V_0 = 0;
 		goto IL_00b7;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:55>
 		int32_t L_1 = V_0;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:56>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_2 = __this->___levelButtons;
 		int32_t L_3 = V_0;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_2 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:57>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_6 = V_2;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_7;
@@ -15593,10 +16827,12 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:59>
 		int32_t L_8 = V_1;
 		bool L_9;
 		L_9 = LevelSelectController_IsLevelUnlocked_m7C42FF8BAE8B31C8AB70A6A547E39580F34E3538(__this, L_8, NULL);
 		V_3 = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:60>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_10 = V_2;
 		NullCheck(L_10);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
@@ -15606,6 +16842,7 @@ IL_0010:
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
 		L_13 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_11, L_12, NULL);
 		V_4 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:61>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_4;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_15;
@@ -15616,6 +16853,7 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:62>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = V_4;
 		NullCheck(L_16);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17;
@@ -15627,6 +16865,7 @@ IL_0010:
 
 IL_005e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:63>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_19 = V_2;
 		NullCheck(L_19);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
@@ -15636,6 +16875,7 @@ IL_005e:
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22;
 		L_22 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_20, L_21, NULL);
 		V_5 = L_22;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:64>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = V_5;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_24;
@@ -15646,6 +16886,7 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:66>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25 = V_5;
 		NullCheck(L_25);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26;
@@ -15653,6 +16894,7 @@ IL_005e:
 		bool L_27 = V_3;
 		NullCheck(L_26);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_26, L_27, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:67>
 		bool L_28 = V_3;
 		if (!L_28)
 		{
@@ -15660,11 +16902,13 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:69>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_29 = V_5;
 		NullCheck(L_29);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30;
 		L_30 = Component_GetComponent_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mB85C5C0EEF6535E3FC0DBFC14E39FA5A51B6F888(L_29, Component_GetComponent_TisText_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_mB85C5C0EEF6535E3FC0DBFC14E39FA5A51B6F888_RuntimeMethod_var);
 		V_6 = L_30;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:70>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_31 = V_6;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_32;
@@ -15675,6 +16919,7 @@ IL_005e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:71>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_33 = V_6;
 		String_t* L_34;
 		L_34 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
@@ -15684,6 +16929,7 @@ IL_005e:
 
 IL_00ac:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:75>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_35 = V_2;
 		NullCheck(L_35);
 		Selectable_set_interactable_m8DD581C1AD99B2EFA8B3EE9AF69EDDF26688B492(L_35, (bool)1, NULL);
@@ -15691,12 +16937,14 @@ IL_00ac:
 
 IL_00b3:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:53>
 		int32_t L_36 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_00b7:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:53>
 		int32_t L_37 = V_0;
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_38 = __this->___levelButtons;
 		NullCheck(L_38);
@@ -15707,15 +16955,16 @@ IL_00b7:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 81676
+// Method Definition Index: 81773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSelectController_IsLevelUnlocked_m7C42FF8BAE8B31C8AB70A6A547E39580F34E3538 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, int32_t ___0_levelNumber, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:81>
 		int32_t L_0 = ___0_levelNumber;
 		if ((((int32_t)L_0) > ((int32_t)1)))
 		{
@@ -15723,13 +16972,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSelectController_IsLevelUnlocked_m7
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:82>
 		return (bool)1;
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:83>
 		int32_t L_1 = ___0_levelNumber;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:84>
 		String_t* L_2 = __this->___levelCompletedKeyPrefix;
 		String_t* L_3;
 		L_3 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
@@ -15740,7 +16992,7 @@ IL_0006:
 		return (bool)((((int32_t)L_5) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 81677
+// Method Definition Index: 81774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_OnLevelClicked_m8C30406AFCE55B31B0516C77032DF1D65B2D51C5 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, int32_t ___0_levelNumber, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15750,8 +17002,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_OnLevelClicked_m8C
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:89>
 		int32_t L_0 = ___0_levelNumber;
 		bool L_1;
 		L_1 = LevelSelectController_IsLevelUnlocked_m7C42FF8BAE8B31C8AB70A6A547E39580F34E3538(__this, L_0, NULL);
@@ -15761,22 +17013,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController_OnLevelClicked_m8C
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:90>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:91>
 		String_t* L_2 = __this->___levelKey;
 		int32_t L_3 = ___0_levelNumber;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_2, L_3, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:92>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:93>
 		String_t* L_4 = __this->___gameSceneName;
 		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 81678
+// Method Definition Index: 81775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController__ctor_m653937373494BAF085B4BF47AAE4618CB56013A1 (LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15790,19 +17047,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController__ctor_m65393737349
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:9>
 		ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF* L_0 = (ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF*)(ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF*)SZArrayNew(ButtonU5BU5D_t0D512FF2FF5A72DAC04754F2C10182F850328BEF_il2cpp_TypeInfo_var, (uint32_t)((int32_t)12));
 		__this->___levelButtons = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelButtons), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:12>
 		__this->___lockChildName = _stringLiteral7BB4A364AF6F122C72F55215DB2B223E9F1F576E;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___lockChildName), (void*)_stringLiteral7BB4A364AF6F122C72F55215DB2B223E9F1F576E);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:14>
 		__this->___numberChildName = _stringLiteral66222FB3EF9762B6E935EABEF4212B6A1FDFBABE;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___numberChildName), (void*)_stringLiteral66222FB3EF9762B6E935EABEF4212B6A1FDFBABE);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:17>
 		__this->___gameSceneName = _stringLiteral079998E3393B6BDC1FAFFA63A54F724488AE5306;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___gameSceneName), (void*)_stringLiteral079998E3393B6BDC1FAFFA63A54F724488AE5306);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:20>
 		__this->___levelKey = _stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelKey), (void*)_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:22>
 		__this->___levelCompletedKeyPrefix = _stringLiteral5FA21396A6D652412887CC15FDEABFB535F64909;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelCompletedKeyPrefix), (void*)_stringLiteral5FA21396A6D652412887CC15FDEABFB535F64909);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -15817,7 +17079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSelectController__ctor_m65393737349
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81679
+// Method Definition Index: 81776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_m80258E821C8FD6E87F0E6AEAE23B313B87DAF087 (U3CU3Ec__DisplayClass8_0_tDC8E21602632BE6EFC3F111E0BA13410A9DFAB40* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15826,11 +17088,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_m80258E82
 		return;
 	}
 }
-// Method Definition Index: 81680
+// Method Definition Index: 81777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0_U3CWireButtonsU3Eb__0_m70B6CF0700D43659455EFC2035B5688B17D4F579 (U3CU3Ec__DisplayClass8_0_tDC8E21602632BE6EFC3F111E0BA13410A9DFAB40* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/LevelSelectController.cs:45>
 		LevelSelectController_tAEF685FA88AE0345E8D8EF0C5A1D8B01CA0F6D28* L_0 = __this->___U3CU3E4__this;
 		int32_t L_1 = __this->___levelNumber;
 		NullCheck(L_0);
@@ -15846,29 +17108,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0_U3CWireButtonsU
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81681
+// Method Definition Index: 81778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_Start_m1729BDE6D096D9F4C92DBE72B392BA89E9A9ECAD (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:29>
 		MainMenu_ApplyBackgroundByTime_mECBD7DACF02B95F604922439AD50AC7D5DD32532(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:30>
 		return;
 	}
 }
-// Method Definition Index: 81682
+// Method Definition Index: 81779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_OnEnable_mF78AA8ECD5FDD241A5543C46A71E9294CE753202 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:34>
 		MainMenu_ApplyBackgroundByTime_mECBD7DACF02B95F604922439AD50AC7D5DD32532(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 81683
+// Method Definition Index: 81780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_OnApplicationFocus_m238E101F2BA555E627484C24EDAC7B9A07469A74 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, bool ___0_hasFocus, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:39>
 		bool L_0 = ___0_hasFocus;
 		if (!L_0)
 		{
@@ -15876,19 +17140,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_OnApplicationFocus_m238E101F2BA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:40>
 		MainMenu_ApplyBackgroundByTime_mECBD7DACF02B95F604922439AD50AC7D5DD32532(__this, NULL);
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 81684
+// Method Definition Index: 81781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_OnApplicationPause_m818FB96E006DF97DD2BCED2645473A13B6D4EC52 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, bool ___0_pause, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:45>
 		bool L_0 = ___0_pause;
 		if (L_0)
 		{
@@ -15896,15 +17162,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_OnApplicationPause_m818FB96E006
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:46>
 		MainMenu_ApplyBackgroundByTime_mECBD7DACF02B95F604922439AD50AC7D5DD32532(__this, NULL);
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 81685
+// Method Definition Index: 81782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_ApplyBackgroundByTime_mECBD7DACF02B95F604922439AD50AC7D5DD32532 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15916,12 +17184,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_ApplyBackgroundByTime_mECBD7DAC
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_1 = NULL;
 	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:51>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___backgroundImage;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -15932,11 +17200,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu_ApplyBackgroundByTime_mECBD7DAC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:52>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:53>
 		CHECKED_LOCAL_INIT(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticInit,(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2;
 		L_2 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
@@ -15944,10 +17214,12 @@ IL_000f:
 		int32_t L_3;
 		L_3 = DateTime_get_Hour_m350B2AEB6ED8AAD80F0779C1FD37EEE13952A7F3((&V_2), NULL);
 		V_0 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:54>
 		int32_t L_4 = V_0;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5;
 		L_5 = MainMenu_GetSpriteForHour_mBD9BE9F4F832C1DF30DC21F916079387E9AD32B7(__this, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:55>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_6 = V_1;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_7;
@@ -15958,6 +17230,7 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:56>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = __this->___backgroundImage;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_9 = V_1;
 		NullCheck(L_8);
@@ -15966,10 +17239,11 @@ IL_000f:
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 81686
+// Method Definition Index: 81783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* MainMenu_GetSpriteForHour_mBD9BE9F4F832C1DF30DC21F916079387E9AD32B7 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, int32_t ___0_hour, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15979,28 +17253,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:61>
 		int32_t L_0 = ___0_hour;
 		int32_t L_1;
 		L_1 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_0, 0, ((int32_t)23), NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:62>
 		int32_t L_2 = __this->___morningStartHour;
 		int32_t L_3;
 		L_3 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_2, 0, ((int32_t)23), NULL);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:63>
 		int32_t L_4 = __this->___dayStartHour;
 		int32_t L_5;
 		L_5 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_4, 0, ((int32_t)23), NULL);
 		V_2 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:64>
 		int32_t L_6 = __this->___nightStartHour;
 		int32_t L_7;
 		L_7 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_6, 0, ((int32_t)23), NULL);
 		V_3 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:65>
 		int32_t L_8 = V_0;
 		int32_t L_9 = V_3;
 		int32_t L_10 = V_1;
@@ -16012,6 +17290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:66>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_12 = __this->___nightSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_13;
@@ -16050,6 +17329,7 @@ IL_006c:
 
 IL_0073:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:67>
 		int32_t L_19 = V_0;
 		int32_t L_20 = V_1;
 		int32_t L_21 = V_2;
@@ -16061,6 +17341,7 @@ IL_0073:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:68>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_23 = __this->___morningSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_24;
@@ -16099,6 +17380,7 @@ IL_00a8:
 
 IL_00af:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:69>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_30 = __this->___daySprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_31;
@@ -16135,11 +17417,11 @@ IL_00d9:
 		return L_36;
 	}
 }
-// Method Definition Index: 81687
+// Method Definition Index: 81784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MainMenu_IsInRange_m24778750A91638A219DE1D3200B4FBB8423187F6 (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, int32_t ___0_h, int32_t ___1_startInclusive, int32_t ___2_endExclusive, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:74>
 		int32_t L_0 = ___1_startInclusive;
 		int32_t L_1 = ___2_endExclusive;
 		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
@@ -16148,11 +17430,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MainMenu_IsInRange_m24778750A91638A219DE
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:75>
 		return (bool)1;
 	}
 
 IL_0006:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:76>
 		int32_t L_2 = ___1_startInclusive;
 		int32_t L_3 = ___2_endExclusive;
 		if ((((int32_t)L_2) >= ((int32_t)L_3)))
@@ -16161,6 +17445,7 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:77>
 		int32_t L_4 = ___0_h;
 		int32_t L_5 = ___1_startInclusive;
 		if ((((int32_t)L_4) < ((int32_t)L_5)))
@@ -16181,6 +17466,7 @@ IL_0013:
 
 IL_0015:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:78>
 		int32_t L_8 = ___0_h;
 		int32_t L_9 = ___1_startInclusive;
 		if ((((int32_t)L_8) >= ((int32_t)L_9)))
@@ -16199,13 +17485,15 @@ IL_001e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 81688
+// Method Definition Index: 81785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu__ctor_m8209CEC1D907C87A96D777961F4D0536E6E948DD (MainMenu_t5A8A8E4906FD2B24D16567A6BFFDAA6B91DD12DF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:20>
 		__this->___morningStartHour = 6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:23>
 		__this->___dayStartHour = ((int32_t)12);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MainMenu.cs:26>
 		__this->___nightStartHour = ((int32_t)18);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -16219,7 +17507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenu__ctor_m8209CEC1D907C87A96D77796
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81689
+// Method Definition Index: 81786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_Awake_m016D587CF8F47EBCC849204E590731B02C439FBC (MusicToggleButton_tF753F34A84606B156F4B7CE39BC8A003A863D08C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16232,8 +17520,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_Awake_m016D587CF8F47EB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:17>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_0 = __this->___button;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -16244,6 +17532,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_Awake_m016D587CF8F47EB
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:18>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_2;
 		L_2 = Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB(__this, Component_GetComponent_TisButton_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098_mFF8BA4CA5D7158D1D6249559A3289E7A6DF0A2BB_RuntimeMethod_var);
 		__this->___button = L_2;
@@ -16252,6 +17541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_Awake_m016D587CF8F47EB
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:19>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_3 = __this->___button;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -16262,6 +17552,7 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:21>
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_5 = __this->___button;
 		NullCheck(L_5);
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_6;
@@ -16274,19 +17565,21 @@ IL_001a:
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 81690
+// Method Definition Index: 81787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_OnEnable_m197DEB05C2150F6204537F6002412AF40C384EFF (MusicToggleButton_tF753F34A84606B156F4B7CE39BC8A003A863D08C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:27>
 		MusicToggleButton_RefreshIcon_m934F405140E171944C220705FC9000043245D5C0(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 81691
+// Method Definition Index: 81788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_OnToggle_mC48FE43247E813262C52856027086BDA06700E60 (MusicToggleButton_tF753F34A84606B156F4B7CE39BC8A003A863D08C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16296,8 +17589,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_OnToggle_mC48FE43247E8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:32>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0;
 		L_0 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16309,19 +17602,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_OnToggle_mC48FE43247E8
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:34>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_2;
 		L_2 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		NullCheck(L_2);
 		AudioManager_ToggleMusic_mD0EACBEBC2046F8D1943A7B7DBB849132AB2CB34(L_2, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:35>
 		MusicToggleButton_RefreshIcon_m934F405140E171944C220705FC9000043245D5C0(__this, NULL);
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 81692
+// Method Definition Index: 81789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_RefreshIcon_m934F405140E171944C220705FC9000043245D5C0 (MusicToggleButton_tF753F34A84606B156F4B7CE39BC8A003A863D08C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16331,10 +17627,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_RefreshIcon_m934F40514
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_0 = NULL;
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:41>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = __this->___icon;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -16345,11 +17641,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton_RefreshIcon_m934F40514
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:42>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:43>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_2;
 		L_2 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -16361,16 +17659,19 @@ IL_000f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:44>
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:45>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_4;
 		L_4 = AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline(NULL);
 		NullCheck(L_4);
 		bool L_5;
 		L_5 = AudioManager_IsMusicEnabled_m008CA85D4F33B55F218DCABB6BEC16F5E5A13CBD_inline(L_4, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:46>
 		if (L_5)
 		{
 			goto IL_0031;
@@ -16391,6 +17692,7 @@ IL_0031:
 IL_0037:
 	{
 		V_0 = G_B7_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:47>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_8 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_9;
@@ -16401,6 +17703,7 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:48>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = __this->___icon;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11 = V_0;
 		NullCheck(L_10);
@@ -16409,10 +17712,11 @@ IL_0037:
 
 IL_004d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/MusicToggleButton.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 81693
+// Method Definition Index: 81790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton__ctor_mA5CECF0364522E187808EAFC3632343E8C29D8CB (MusicToggleButton_tF753F34A84606B156F4B7CE39BC8A003A863D08C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16429,7 +17733,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicToggleButton__ctor_mA5CECF0364522E1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81694
+// Method Definition Index: 81791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Configure_m8B96ACC5753386B353C1484B94652F2FEC7700DB (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_sprite, float ___1_minScaleValue, float ___2_maxScaleValue, float ___3_speedValue, Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* ___4_area, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___5_cam, float ___6_verticalPaddingValue, float ___7_edgePaddingValue, bool ___8_loop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16442,30 +17746,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Configure_m8B96ACC5753386B35
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:56>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_sprite;
 		__this->___rockSprite = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___rockSprite), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:57>
 		float L_1 = ___1_minScaleValue;
 		__this->___minScale = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:58>
 		float L_2 = ___2_maxScaleValue;
 		__this->___maxScale = L_2;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:59>
 		float L_3 = ___3_speedValue;
 		__this->___speed = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:60>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_4 = ___4_area;
 		__this->___flightArea = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___flightArea), (void*)L_4);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:61>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = ___5_cam;
 		__this->___boundsCamera = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___boundsCamera), (void*)L_5);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:62>
 		float L_6 = ___6_verticalPaddingValue;
 		__this->___verticalPadding = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:63>
 		float L_7 = ___7_edgePaddingValue;
 		__this->___edgePadding = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:64>
 		bool L_8 = ___8_loop;
 		__this->___loopInsteadOfDestroy = L_8;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:65>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_9 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_10;
@@ -16476,10 +17789,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Configure_m8B96ACC5753386B35
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:67>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_11;
 		L_11 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_11);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:68>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_12 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_13;
@@ -16490,6 +17805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Configure_m8B96ACC5753386B35
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:69>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
 		L_14 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_14);
@@ -16504,10 +17820,12 @@ IL_007e:
 	}
 	try
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:74>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16;
 		L_16 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_16);
 		GameObject_set_tag_m0A41528AFD8C83E1CEC5D769921159897CDD2B24(L_16, _stringLiteralDDB91D5B0BDD1824A4CC18C279F4CF0A96D4A900, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:75>
 		goto IL_0094;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -16523,12 +17841,15 @@ IL_007e:
 CATCH_0091:
 	{
 		RuntimeObject* L_17 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:76>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:78>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0094;
 	}
 
 IL_0094:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:80>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_18 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_19;
@@ -16539,6 +17860,7 @@ IL_0094:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:81>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_20;
 		L_20 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_20;
@@ -16547,6 +17869,7 @@ IL_0094:
 
 IL_00ad:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:82>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_21 = __this->___rockSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_22;
@@ -16557,6 +17880,7 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:83>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_23 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_24 = __this->___rockSprite;
 		NullCheck(L_23);
@@ -16565,18 +17889,25 @@ IL_00ad:
 
 IL_00cc:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:84>
 		float L_25 = __this->___speed;
 		__this->____baseSpeed = L_25;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:85>
 		float L_26 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_26;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:86>
 		float L_27 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_27;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:87>
 		RockMover2D_ApplyDifficultyFromLevel_mCCA0673732CE834F363B4AB4E21E6638F668ABC9(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:88>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:89>
 		float L_28 = __this->___initialSpawnDelay;
 		float L_29;
 		L_29 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_28, NULL);
 		__this->____delayLeft = L_29;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:90>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_30;
 		L_30 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_30);
@@ -16588,15 +17919,17 @@ IL_00cc:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:91>
 		RockMover2D_Setup_mE44585C8889820E7730BC83307D8A6D61F66B067(__this, NULL);
 	}
 
 IL_0126:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:92>
 		return;
 	}
 }
-// Method Definition Index: 81695
+// Method Definition Index: 81792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Awake_mB71B6BD12135F5C10932E0BFE361C979C4E684AF (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16609,13 +17942,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Awake_mB71B6BD12135F5C10932E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:96>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0;
 		L_0 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:97>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_1 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -16626,6 +17960,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Awake_mB71B6BD12135F5C10932E
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:98>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
 		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_3);
@@ -16640,10 +17975,12 @@ IL_002b:
 	}
 	try
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:101>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_5);
 		GameObject_set_tag_m0A41528AFD8C83E1CEC5D769921159897CDD2B24(L_5, _stringLiteralDDB91D5B0BDD1824A4CC18C279F4CF0A96D4A900, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:102>
 		goto IL_0041;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -16659,12 +17996,15 @@ IL_002b:
 CATCH_003e:
 	{
 		RuntimeObject* L_6 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:103>
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:105>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0041;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:107>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
@@ -16675,6 +18015,7 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:108>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9;
 		L_9 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
 		__this->___boundsCamera = L_9;
@@ -16683,6 +18024,7 @@ IL_0041:
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:109>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_10 = __this->___rockSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_11;
@@ -16693,6 +18035,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:110>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_12 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_13 = __this->___rockSprite;
 		NullCheck(L_12);
@@ -16701,25 +18044,31 @@ IL_005a:
 
 IL_0079:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:111>
 		float L_14 = __this->___speed;
 		__this->____baseSpeed = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:112>
 		float L_15 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_15;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:113>
 		float L_16 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:114>
 		RockMover2D_ApplyDifficultyFromLevel_mCCA0673732CE834F363B4AB4E21E6638F668ABC9(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:115>
 		float L_17 = __this->___initialSpawnDelay;
 		float L_18;
 		L_18 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_17, NULL);
 		__this->____delayLeft = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 81696
+// Method Definition Index: 81793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Start_m46DD409C2101EB4CEB3D66FAD58A69F8A72FA51B (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:120>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
 		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_0);
@@ -16731,11 +18080,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Start_m46DD409C2101EB4CEB3D6
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:121>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:122>
 		bool L_2 = __this->____configuredOnce;
 		if (L_2)
 		{
@@ -16743,16 +18094,19 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:124>
 		__this->____configuredOnce = (bool)1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:125>
 		RockMover2D_Setup_mE44585C8889820E7730BC83307D8A6D61F66B067(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:127>
 		return;
 	}
 }
-// Method Definition Index: 81697
+// Method Definition Index: 81794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC83307D8A6D61F66B067 (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16766,7 +18120,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -16787,6 +18140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC
 	float G_B17_1 = 0.0f;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B17_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:131>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -16797,10 +18151,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:133>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_2;
 		L_2 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->____sr = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____sr), (void*)L_2);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:134>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_3 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -16811,6 +18167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:135>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
 		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_5);
@@ -16822,6 +18179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Setup_mE44585C8889820E7730BC
 
 IL_0039:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:138>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_7 = __this->___rockSprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_8;
@@ -16832,6 +18190,7 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:139>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_9 = __this->____sr;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_10 = __this->___rockSprite;
 		NullCheck(L_9);
@@ -16840,6 +18199,7 @@ IL_0039:
 
 IL_0058:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:140>
 		bool L_11 = __this->____configuredOnce;
 		if (L_11)
 		{
@@ -16847,16 +18207,19 @@ IL_0058:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:141>
 		__this->____configuredOnce = (bool)1;
 	}
 
 IL_0067:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:142>
 		float L_12 = __this->___minScale;
 		float L_13 = __this->___maxScale;
 		float L_14;
 		L_14 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_12, L_13, NULL);
 		V_0 = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:143>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
 		L_15 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_16 = V_0;
@@ -16866,10 +18229,12 @@ IL_0067:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_18), L_16, L_17, (1.0f), NULL);
 		NullCheck(L_15);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_15, L_18, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:144>
 		float L_19 = __this->___speed;
 		float L_20;
 		L_20 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_19, NULL);
 		__this->____speed = L_20;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:145>
 		float L_21;
 		L_21 = Random_get_value_m2CEA87FADF5222EF9E13D32695F15E2BA282E24B(NULL);
 		if ((((float)L_21) < ((float)(0.5f))))
@@ -16895,9 +18260,11 @@ IL_00b7:
 	{
 		NullCheck(G_B10_1);
 		G_B10_1->____dir = G_B10_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:146>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_22;
 		L_22 = RockMover2D_GetAreaRect_m34DA623E7B9817C4932F6148C9A2F58DCE7E58A3(__this, NULL);
 		V_1 = L_22;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:147>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_23;
 		L_23 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
@@ -16906,6 +18273,7 @@ IL_00b7:
 		float L_25;
 		L_25 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_23, L_24, NULL);
 		V_2 = L_25;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:148>
 		int32_t L_26 = __this->____dir;
 		if ((((int32_t)L_26) > ((int32_t)0)))
 		{
@@ -16933,6 +18301,7 @@ IL_00f0:
 IL_00fe:
 	{
 		V_3 = G_B13_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:149>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
 		L_31 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_32 = V_3;
@@ -16948,6 +18317,7 @@ IL_00fe:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_37), L_32, L_33, L_36, NULL);
 		NullCheck(L_31);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_31, L_37, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:150>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_38 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_39;
@@ -16958,6 +18328,7 @@ IL_00fe:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:152>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_40 = __this->____sr;
 		NullCheck(L_40);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
@@ -16966,6 +18337,7 @@ IL_00fe:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42;
 		L_42 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_41, NULL);
 		V_4 = L_42;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:153>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_43 = __this->____sr;
 		NullCheck(L_43);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_44;
@@ -17013,10 +18385,11 @@ IL_016d:
 
 IL_0186:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:155>
 		return;
 	}
 }
-// Method Definition Index: 81698
+// Method Definition Index: 81795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Update_mC98114CA7410F8D47EB1B944519252A7C9C81DFE (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17028,7 +18401,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Update_mC98114CA7410F8D47EB1
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
@@ -17057,6 +18429,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Update_mC98114CA7410F8D47EB1
 	float G_B23_1 = 0.0f;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B23_2 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:159>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0;
 		L_0 = GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline(NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -17076,11 +18449,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_Update_mC98114CA7410F8D47EB1
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:160>
 		return;
 	}
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:161>
 		float L_3 = __this->____delayLeft;
 		if ((!(((float)L_3) > ((float)(0.0f)))))
 		{
@@ -17088,21 +18463,25 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:163>
 		float L_4 = __this->____delayLeft;
 		float L_5;
 		L_5 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		__this->____delayLeft = ((float)il2cpp_codegen_subtract(L_4, L_5));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:164>
 		return;
 	}
 
 IL_003a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:167>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
 		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_6);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
 		V_0 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:168>
 		float* L_8 = (float*)(&(&V_0)->___x);
 		float* L_9 = L_8;
 		float L_10 = *(L_9);
@@ -17112,14 +18491,17 @@ IL_003a:
 		float L_14;
 		L_14 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
 		*(L_9) = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_12, L_13)), L_14))));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:169>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
 		L_15 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_0;
 		NullCheck(L_15);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_15, L_16, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:170>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_17;
 		L_17 = RockMover2D_GetAreaRect_m34DA623E7B9817C4932F6148C9A2F58DCE7E58A3(__this, NULL);
 		V_1 = L_17;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:171>
 		int32_t L_18 = __this->____dir;
 		if ((((int32_t)L_18) <= ((int32_t)0)))
 		{
@@ -17144,6 +18526,7 @@ IL_0099:
 
 IL_009a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:172>
 		int32_t L_23 = __this->____dir;
 		if ((((int32_t)L_23) >= ((int32_t)0)))
 		{
@@ -17173,6 +18556,7 @@ IL_00bb:
 IL_00bc:
 	{
 		V_2 = (bool)G_B11_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:173>
 		bool L_28 = V_2;
 		if (!((int32_t)(G_B11_1|(int32_t)L_28)))
 		{
@@ -17180,6 +18564,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:175>
 		bool L_29 = __this->___loopInsteadOfDestroy;
 		if (!L_29)
 		{
@@ -17187,6 +18572,7 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:177>
 		float L_30;
 		L_30 = Random_get_value_m2CEA87FADF5222EF9E13D32695F15E2BA282E24B(NULL);
 		if ((((float)L_30) < ((float)(0.5f))))
@@ -17212,6 +18598,7 @@ IL_00e0:
 	{
 		NullCheck(G_B16_1);
 		G_B16_1->____dir = G_B16_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:178>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_31;
 		L_31 = Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline((&V_1), NULL);
@@ -17220,6 +18607,7 @@ IL_00e0:
 		float L_33;
 		L_33 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_31, L_32, NULL);
 		V_3 = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:179>
 		int32_t L_34 = __this->____dir;
 		if ((((int32_t)L_34) > ((int32_t)0)))
 		{
@@ -17247,6 +18635,7 @@ IL_0112:
 IL_0120:
 	{
 		V_4 = G_B19_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:180>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
 		L_39 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_40 = V_4;
@@ -17262,11 +18651,13 @@ IL_0120:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_45), L_40, L_41, L_44, NULL);
 		NullCheck(L_39);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_39, L_45, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:181>
 		float L_46 = __this->___minScale;
 		float L_47 = __this->___maxScale;
 		float L_48;
 		L_48 = Random_Range_m5236C99A7D8AE6AC9190592DC66016652A2D2494(L_46, L_47, NULL);
 		V_5 = L_48;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:182>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
 		L_49 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		float L_50 = V_5;
@@ -17276,6 +18667,7 @@ IL_0120:
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_52), L_50, L_51, (1.0f), NULL);
 		NullCheck(L_49);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_49, L_52, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:183>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_53 = __this->____sr;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_54;
@@ -17286,6 +18678,7 @@ IL_0120:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:185>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_55 = __this->____sr;
 		NullCheck(L_55);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_56;
@@ -17294,6 +18687,7 @@ IL_0120:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
 		L_57 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_56, NULL);
 		V_6 = L_57;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:186>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_58 = __this->____sr;
 		NullCheck(L_58);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59;
@@ -17341,10 +18735,12 @@ IL_01bd:
 
 IL_01d6:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:189>
 		float L_69 = __this->___speed;
 		float L_70;
 		L_70 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_69, NULL);
 		__this->____speed = L_70;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:190>
 		float L_71 = __this->___respawnDelay;
 		float L_72;
 		L_72 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), L_71, NULL);
@@ -17354,6 +18750,7 @@ IL_01d6:
 
 IL_0203:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:194>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_73;
 		L_73 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -17362,21 +18759,23 @@ IL_0203:
 
 IL_020e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:197>
 		return;
 	}
 }
-// Method Definition Index: 81699
+// Method Definition Index: 81796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_ApplyDifficultyFromLevel_mCCA0673732CE834F363B4AB4E21E6638F668ABC9 (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	float V_2 = 0.0f;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:201>
 		String_t* L_0 = __this->___levelPrefsKey;
 		int32_t L_1;
 		L_1 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_0, 1, NULL);
 		V_0 = L_1;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:202>
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) > ((int32_t)1)))
 		{
@@ -17384,19 +18783,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D_ApplyDifficultyFromLevel_mCC
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:204>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
 		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_3);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:205>
 		return;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:208>
 		int32_t L_4 = V_0;
 		int32_t L_5;
 		L_5 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, ((int32_t)il2cpp_codegen_subtract(L_4, 2)), NULL);
 		V_1 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:209>
 		float L_6 = __this->____baseSpeed;
 		if ((!(((float)L_6) <= ((float)(0.0f)))))
 		{
@@ -17404,12 +18807,14 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:210>
 		float L_7 = __this->___speed;
 		__this->____baseSpeed = L_7;
 	}
 
 IL_0041:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:211>
 		float L_8 = __this->____baseInitialDelay;
 		if ((!(((float)L_8) < ((float)(0.0f)))))
 		{
@@ -17417,12 +18822,14 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:212>
 		float L_9 = __this->___initialSpawnDelay;
 		__this->____baseInitialDelay = L_9;
 	}
 
 IL_005a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:213>
 		float L_10 = __this->____baseRespawnDelay;
 		if ((!(((float)L_10) < ((float)(0.0f)))))
 		{
@@ -17430,12 +18837,14 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:214>
 		float L_11 = __this->___respawnDelay;
 		__this->____baseRespawnDelay = L_11;
 	}
 
 IL_0073:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:215>
 		float L_12 = __this->____baseSpeed;
 		int32_t L_13 = V_1;
 		float L_14 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_13,NULL));
@@ -17443,7 +18852,9 @@ IL_0073:
 		float L_16;
 		L_16 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), ((float)il2cpp_codegen_add(L_12, ((float)il2cpp_codegen_multiply(L_14, L_15)))), NULL);
 		__this->___speed = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:216>
 		V_2 = (1.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:217>
 		float L_17 = __this->___delayMulPerLevel;
 		if ((!(((float)L_17) > ((float)(0.0f)))))
 		{
@@ -17451,6 +18862,7 @@ IL_0073:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:218>
 		float L_18 = __this->___delayMulPerLevel;
 		int32_t L_19 = V_1;
 		float L_20 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_19,NULL));
@@ -17461,22 +18873,25 @@ IL_0073:
 
 IL_00b4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:219>
 		float L_22 = __this->___minDelaySeconds;
 		float L_23 = __this->____baseInitialDelay;
 		float L_24 = V_2;
 		float L_25;
 		L_25 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_22, ((float)il2cpp_codegen_multiply(L_23, L_24)), NULL);
 		__this->___initialSpawnDelay = L_25;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:220>
 		float L_26 = __this->___minDelaySeconds;
 		float L_27 = __this->____baseRespawnDelay;
 		float L_28 = V_2;
 		float L_29;
 		L_29 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_26, ((float)il2cpp_codegen_multiply(L_27, L_28)), NULL);
 		__this->___respawnDelay = L_29;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:221>
 		return;
 	}
 }
-// Method Definition Index: 81700
+// Method Definition Index: 81797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D RockMover2D_GetAreaRect_m34DA623E7B9817C4932F6148C9A2F58DCE7E58A3 (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17488,7 +18903,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit);
-	//<source_info:<no-source>:1>
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -17511,6 +18925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 	float G_B2_0 = 0.0f;
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B7_0 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:225>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_0 = __this->___flightArea;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -17521,28 +18936,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:227>
 		Collider2D_t6A17BA7734600EF3F26588E9ED903617D5B8EB52* L_2 = __this->___flightArea;
 		NullCheck(L_2);
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_3;
 		L_3 = Collider2D_get_bounds_m74F65CE702BA9D9EED05B870325B4FE3B2401B5E(L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:228>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_5 = L_4.___x;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:229>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_7 = L_6.___x;
 		V_2 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:230>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
 		L_8 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline((&V_1), NULL);
 		float L_9 = L_8.___y;
 		float L_10 = __this->___verticalPadding;
 		V_3 = ((float)il2cpp_codegen_add(L_9, L_10));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:231>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
 		L_11 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline((&V_1), NULL);
 		float L_12 = L_11.___y;
 		float L_13 = __this->___verticalPadding;
 		V_4 = ((float)il2cpp_codegen_subtract(L_12, L_13));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:232>
 		float L_14 = V_4;
 		float L_15 = V_3;
 		if ((!(((float)L_14) < ((float)L_15))))
@@ -17553,16 +18974,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0
 		G_B2_0 = L_5;
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:234>
 		float L_16 = V_3;
 		float L_17 = V_4;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:235>
 		float L_18 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_16, L_17)), (0.5f)));
 		V_3 = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:236>
 		V_4 = L_18;
 		G_B3_0 = G_B2_0;
 	}
 
 IL_006f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:239>
 		float L_19 = V_3;
 		float L_20 = V_2;
 		float L_21 = V_4;
@@ -17574,6 +18999,7 @@ IL_006f:
 
 IL_0079:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:242>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_23 = __this->___boundsCamera;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_24;
@@ -17599,6 +19025,7 @@ IL_008e:
 IL_0094:
 	{
 		V_0 = G_B7_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:243>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_27 = V_0;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_28;
@@ -17609,6 +19036,7 @@ IL_0094:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:244>
 		CHECKED_LOCAL_INIT(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticInit,(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_29;
 		L_29 = Rect_MinMaxRect_m540D2DD8C255D276AD4AE06D9CCA2A667EFA39E5_inline((-5.0f), (-3.0f), (5.0f), (3.0f), NULL);
@@ -17617,6 +19045,7 @@ IL_0094:
 
 IL_00b8:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:245>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_30 = V_0;
 		NullCheck(L_30);
 		bool L_31;
@@ -17627,17 +19056,20 @@ IL_00b8:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:247>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_32 = V_0;
 		NullCheck(L_32);
 		float L_33;
 		L_33 = Camera_get_orthographicSize_m7950C5627086253E02992A43ADFE59039DB473F8(L_32, NULL);
 		V_5 = L_33;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:248>
 		float L_34 = V_5;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_35 = V_0;
 		NullCheck(L_35);
 		float L_36;
 		L_36 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_35, NULL);
 		V_6 = ((float)il2cpp_codegen_multiply(L_34, L_36));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:249>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_37 = V_0;
 		NullCheck(L_37);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38;
@@ -17645,23 +19077,28 @@ IL_00b8:
 		NullCheck(L_38);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
 		L_39 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_38, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:250>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = L_39;
 		float L_41 = L_40.___x;
 		float L_42 = V_6;
 		V_7 = ((float)il2cpp_codegen_subtract(L_41, L_42));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:251>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = L_40;
 		float L_44 = L_43.___x;
 		float L_45 = V_6;
 		V_8 = ((float)il2cpp_codegen_add(L_44, L_45));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:252>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = L_43;
 		float L_47 = L_46.___y;
 		float L_48 = V_5;
 		float L_49 = __this->___verticalPadding;
 		V_9 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_47, L_48)), L_49));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:253>
 		float L_50 = L_46.___y;
 		float L_51 = V_5;
 		float L_52 = __this->___verticalPadding;
 		V_10 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_50, L_51)), L_52));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:254>
 		float L_53 = V_7;
 		float L_54 = V_9;
 		float L_55 = V_8;
@@ -17674,6 +19111,7 @@ IL_00b8:
 
 IL_0125:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:258>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_58 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_59 = V_0;
 		NullCheck(L_59);
@@ -17685,6 +19123,7 @@ IL_0125:
 		NullCheck(L_58);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62;
 		L_62 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_58, L_61, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:259>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_63 = V_0;
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_64 = V_0;
 		NullCheck(L_64);
@@ -17697,6 +19136,7 @@ IL_0125:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67;
 		L_67 = Camera_ViewportToWorldPoint_m9D76494E8B695ADF7690BAF7953B89B152D96E71(L_63, L_66, NULL);
 		V_11 = L_67;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:260>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68 = L_62;
 		float L_69 = L_68.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_11;
@@ -17704,6 +19144,7 @@ IL_0125:
 		float L_72;
 		L_72 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_69, L_71, NULL);
 		V_12 = L_72;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:261>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = L_68;
 		float L_74 = L_73.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75 = V_11;
@@ -17711,6 +19152,7 @@ IL_0125:
 		float L_77;
 		L_77 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_74, L_76, NULL);
 		V_13 = L_77;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:262>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = L_73;
 		float L_79 = L_78.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_80 = V_11;
@@ -17719,6 +19161,7 @@ IL_0125:
 		L_82 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_79, L_81, NULL);
 		float L_83 = __this->___verticalPadding;
 		V_14 = ((float)il2cpp_codegen_add(L_82, L_83));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:263>
 		float L_84 = L_78.___y;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_85 = V_11;
 		float L_86 = L_85.___y;
@@ -17726,6 +19169,7 @@ IL_0125:
 		L_87 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_84, L_86, NULL);
 		float L_88 = __this->___verticalPadding;
 		V_15 = ((float)il2cpp_codegen_subtract(L_87, L_88));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:264>
 		float L_89 = V_12;
 		float L_90 = V_14;
 		float L_91 = V_13;
@@ -17736,7 +19180,7 @@ IL_0125:
 		return L_93;
 	}
 }
-// Method Definition Index: 81701
+// Method Definition Index: 81798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D__ctor_m0E3DB3AB2DE3DEE8DB64983E726FE9021DF87F1A (RockMover2D_t95F1A0C771C825D5388F806C21BA5067D3B1FB37* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17745,17 +19189,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D__ctor_m0E3DB3AB2DE3DEE8DB649
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:10>
 		__this->___minScale = (0.600000024f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:12>
 		__this->___maxScale = (1.39999998f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:15>
 		__this->___speed = (2.0f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:18>
 		__this->___levelPrefsKey = _stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelPrefsKey), (void*)_stringLiteral9B5D93EBDD41E0250436B5C2FA8A1004ADC41CB9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:20>
 		__this->___speedAddPerLevel = (0.5f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:22>
 		__this->___delayMulPerLevel = (0.899999976f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:24>
 		__this->___minDelaySeconds = (0.0500000007f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:31>
 		__this->___verticalPadding = (0.200000003f);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/RockMover2D.cs:37>
 		__this->___edgePadding = (0.5f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -17769,7 +19221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RockMover2D__ctor_m0E3DB3AB2DE3DEE8DB649
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81702
+// Method Definition Index: 81799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_Awake_mBA4A220F849BA197AC5C27F67C486C740AE1BC39 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17782,10 +19234,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_Awake_mBA4A220F849BA197AC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	U3CU3Ec__DisplayClass10_0_tAD14DA3A73729708CE1DEA91369C316E82403578* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:38>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_0 = __this->___items;
 		if (!L_0)
 		{
@@ -17803,12 +19255,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_Awake_mBA4A220F849BA197AC
 
 IL_0011:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:39>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:40>
 		ShopController_EnsureIds_m51115C0B8EB2A84A4F9DC6FBC19040F64B7D4E8E(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:41>
 		bool L_2 = __this->___defaultItem0Purchased;
 		if (!L_2)
 		{
@@ -17824,6 +19279,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:42>
 		String_t* L_4 = __this->___purchasedPrefix;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_5 = __this->___items;
 		NullCheck(L_5);
@@ -17838,11 +19294,13 @@ IL_0012:
 
 IL_0047:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:43>
 		String_t* L_10 = __this->___selectedKey;
 		int32_t L_11 = __this->___defaultSelectedIndex;
 		int32_t L_12;
 		L_12 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_10, L_11, NULL);
 		__this->____selectedIndex = L_12;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:44>
 		int32_t L_13 = __this->____selectedIndex;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_14 = __this->___items;
 		NullCheck(L_14);
@@ -17850,7 +19308,9 @@ IL_0047:
 		int32_t L_16;
 		L_16 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_13, 0, ((int32_t)il2cpp_codegen_subtract(L_15, 1)), NULL);
 		__this->____selectedIndex = L_16;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:45>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:46>
 		V_0 = 0;
 		goto IL_00f4;
 	}
@@ -17864,10 +19324,12 @@ IL_0083:
 		NullCheck(L_18);
 		L_18->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_18->___U3CU3E4__this), (void*)__this);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:48>
 		U3CU3Ec__DisplayClass10_0_tAD14DA3A73729708CE1DEA91369C316E82403578* L_19 = V_1;
 		int32_t L_20 = V_0;
 		NullCheck(L_19);
 		L_19->___idx = L_20;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:49>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_21 = __this->___items;
 		int32_t L_22 = V_0;
 		NullCheck(L_21);
@@ -17895,6 +19357,7 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:51>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_31 = __this->___items;
 		int32_t L_32 = V_0;
 		NullCheck(L_31);
@@ -17907,6 +19370,7 @@ IL_0083:
 		L_36 = Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline(L_35, NULL);
 		NullCheck(L_36);
 		UnityEventBase_RemoveAllListeners_m6E68297189537543B0C72FE38804646CA204D076(L_36, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:52>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_37 = __this->___items;
 		int32_t L_38 = V_0;
 		NullCheck(L_37);
@@ -17926,12 +19390,14 @@ IL_0083:
 
 IL_00f0:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:46>
 		int32_t L_45 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 	}
 
 IL_00f4:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:46>
 		int32_t L_46 = V_0;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_47 = __this->___items;
 		NullCheck(L_47);
@@ -17942,20 +19408,23 @@ IL_00f4:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:56>
 		ShopController_RefreshUI_m63FB607B35E5E26A95AC6B7A39741BF15D8DCF56(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 81703
+// Method Definition Index: 81800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_OnEnable_m55CFE55266B53A8F661B6CCE6B33F926EC9BAA27 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:61>
 		ShopController_RefreshUI_m63FB607B35E5E26A95AC6B7A39741BF15D8DCF56(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 81704
+// Method Definition Index: 81801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_EnsureIds_m51115C0B8EB2A84A4F9DC6FBC19040F64B7D4E8E (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17964,15 +19433,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_EnsureIds_m51115C0B8EB2A8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0EFA3DF9959717FF8F272F9EC4D6DC4283A0DF08);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:66>
 		V_0 = 0;
 		goto IL_0044;
 	}
 
 IL_0004:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:68>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_0 = __this->___items;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
@@ -17984,6 +19454,7 @@ IL_0004:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:70>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_4 = __this->___items;
 		int32_t L_5 = V_0;
 		NullCheck(L_4);
@@ -17999,6 +19470,7 @@ IL_0004:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:71>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_10 = __this->___items;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
@@ -18015,12 +19487,14 @@ IL_0004:
 
 IL_0040:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:66>
 		int32_t L_16 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0044:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:66>
 		int32_t L_17 = V_0;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_18 = __this->___items;
 		NullCheck(L_18);
@@ -18031,17 +19505,18 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 81705
+// Method Definition Index: 81802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_OnItemClicked_m45E18B0792081E33D2ACC51FFD7EE98A74B474B1 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* V_0 = NULL;
 	bool V_1 = false;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:77>
 		int32_t L_0 = ___0_index;
 		if ((((int32_t)L_0) < ((int32_t)0)))
 		{
@@ -18061,17 +19536,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_OnItemClicked_m45E18B0792
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:78>
 		return;
 	}
 
 IL_0010:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:79>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_4 = __this->___items;
 		int32_t L_5 = ___0_index;
 		NullCheck(L_4);
 		int32_t L_6 = L_5;
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_0 = L_7;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:80>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_8 = V_0;
 		if (L_8)
 		{
@@ -18079,17 +19557,20 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:81>
 		return;
 	}
 
 IL_001d:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:82>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_9 = V_0;
 		NullCheck(L_9);
 		String_t* L_10 = L_9->___itemId;
 		bool L_11;
 		L_11 = ShopController_IsPurchased_m249245E25DE4580DDC47CD2E19161EF45615B16B(__this, L_10, NULL);
 		V_1 = L_11;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:83>
 		bool L_12 = V_1;
 		if (L_12)
 		{
@@ -18097,10 +19578,12 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:85>
 		String_t* L_13 = __this->___coinsKey;
 		int32_t L_14;
 		L_14 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_13, 0, NULL);
 		V_2 = L_14;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:86>
 		int32_t L_15 = V_2;
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_16 = V_0;
 		NullCheck(L_16);
@@ -18111,12 +19594,15 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:88>
 		ShopController_RefreshUI_m63FB607B35E5E26A95AC6B7A39741BF15D8DCF56(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:89>
 		return;
 	}
 
 IL_004a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:92>
 		int32_t L_18 = V_2;
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_19 = V_0;
 		NullCheck(L_19);
@@ -18124,18 +19610,22 @@ IL_004a:
 		int32_t L_21;
 		L_21 = Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline(0, L_20, NULL);
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_18, L_21));
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:93>
 		String_t* L_22 = __this->___coinsKey;
 		int32_t L_23 = V_2;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_22, L_23, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:94>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_24 = V_0;
 		NullCheck(L_24);
 		String_t* L_25 = L_24->___itemId;
 		ShopController_SetPurchased_m45983943026028D87DA63F25A8B5FFA19182E3F7(__this, L_25, (bool)1, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:95>
 		V_1 = (bool)1;
 	}
 
 IL_0074:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:98>
 		bool L_26 = V_1;
 		if (!L_26)
 		{
@@ -18143,21 +19633,26 @@ IL_0074:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:100>
 		int32_t L_27 = ___0_index;
 		__this->____selectedIndex = L_27;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:101>
 		String_t* L_28 = __this->___selectedKey;
 		int32_t L_29 = __this->____selectedIndex;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_28, L_29, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:102>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
 	}
 
 IL_0094:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:105>
 		ShopController_RefreshUI_m63FB607B35E5E26A95AC6B7A39741BF15D8DCF56(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 81706
+// Method Definition Index: 81803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_RefreshUI_m63FB607B35E5E26A95AC6B7A39741BF15D8DCF56 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18168,7 +19663,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_RefreshUI_m63FB607B35E5E2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* V_1 = NULL;
 	bool V_2 = false;
@@ -18177,18 +19671,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_RefreshUI_m63FB607B35E5E2
 	int32_t G_B7_0 = 0;
 	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* G_B7_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:110>
 		V_0 = 0;
 		goto IL_00b9;
 	}
 
 IL_0007:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:112>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_0 = __this->___items;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
 		V_1 = L_3;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:113>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_4 = V_1;
 		if (!L_4)
 		{
@@ -18208,12 +19705,14 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:115>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_8 = V_1;
 		NullCheck(L_8);
 		String_t* L_9 = L_8->___itemId;
 		bool L_10;
 		L_10 = ShopController_IsPurchased_m249245E25DE4580DDC47CD2E19161EF45615B16B(__this, L_9, NULL);
 		V_2 = L_10;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:116>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_11 = V_1;
 		NullCheck(L_11);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_12 = L_11->___button;
@@ -18226,6 +19725,7 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:117>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_14 = V_1;
 		NullCheck(L_14);
 		Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* L_15 = L_14->___button;
@@ -18259,6 +19759,7 @@ IL_005a:
 
 IL_005f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:118>
 		int32_t L_19 = V_0;
 		int32_t L_20 = __this->____selectedIndex;
 		bool L_21 = V_2;
@@ -18268,6 +19769,7 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:120>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_22 = V_1;
 		NullCheck(L_22);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_23 = L_22->___statusText;
@@ -18279,6 +19781,7 @@ IL_005f:
 
 IL_007f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:122>
 		bool L_25 = V_2;
 		if (!L_25)
 		{
@@ -18286,6 +19789,7 @@ IL_007f:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:124>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_26 = V_1;
 		NullCheck(L_26);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_27 = L_26->___statusText;
@@ -18297,6 +19801,7 @@ IL_007f:
 
 IL_0095:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:128>
 		ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* L_29 = V_1;
 		NullCheck(L_29);
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_30 = L_29->___statusText;
@@ -18313,12 +19818,14 @@ IL_0095:
 
 IL_00b5:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:110>
 		int32_t L_35 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
 IL_00b9:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:110>
 		int32_t L_36 = V_0;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_37 = __this->___items;
 		NullCheck(L_37);
@@ -18329,14 +19836,15 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:131>
 		return;
 	}
 }
-// Method Definition Index: 81707
+// Method Definition Index: 81804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShopController_IsPurchased_m249245E25DE4580DDC47CD2E19161EF45615B16B (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, String_t* ___0_itemId, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:135>
 		String_t* L_0 = __this->___purchasedPrefix;
 		String_t* L_1 = ___0_itemId;
 		String_t* L_2;
@@ -18346,26 +19854,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShopController_IsPurchased_m249245E25DE4
 		return (bool)((((int32_t)L_3) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 81708
+// Method Definition Index: 81805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController_SetPurchased_m45983943026028D87DA63F25A8B5FFA19182E3F7 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, String_t* ___0_itemId, bool ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:140>
 		String_t* L_0 = __this->___purchasedPrefix;
 		String_t* L_1 = ___0_itemId;
 		String_t* L_2;
 		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, L_1, NULL);
 		bool L_3 = ___1_value;
 		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(L_2, ((!(((uint32_t)L_3) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:141>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 81709
+// Method Definition Index: 81806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ShopController_GetSelectedIndex_m8ECF30C57B2A87C6BBFECCDC350A3DA6D58129D5 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:146>
 		String_t* L_0 = __this->___selectedKey;
 		int32_t L_1 = __this->___defaultSelectedIndex;
 		int32_t L_2;
@@ -18373,7 +19883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ShopController_GetSelectedIndex_m8ECF
 		return L_2;
 	}
 }
-// Method Definition Index: 81710
+// Method Definition Index: 81807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ShopController_GetSelectedItemId_mF5EF8460EBE9E1FC6B5E9F84FD8668A45CF6730E (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18382,12 +19892,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ShopController_GetSelectedItemId_mF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:151>
 		int32_t L_0;
 		L_0 = ShopController_GetSelectedIndex_m8ECF30C57B2A87C6BBFECCDC350A3DA6D58129D5(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:152>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_1 = __this->___items;
 		if (!L_1)
 		{
@@ -18405,11 +19916,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ShopController_GetSelectedItemId_mF
 
 IL_0018:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:153>
 		return _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 	}
 
 IL_001e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:154>
 		int32_t L_3 = V_0;
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_4 = __this->___items;
 		NullCheck(L_4);
@@ -18417,6 +19930,7 @@ IL_001e:
 		int32_t L_6;
 		L_6 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_3, 0, ((int32_t)il2cpp_codegen_subtract(L_5, 1)), NULL);
 		V_0 = L_6;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:155>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_7 = __this->___items;
 		int32_t L_8 = V_0;
 		NullCheck(L_7);
@@ -18443,11 +19957,11 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 81711
+// Method Definition Index: 81808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShopController_IsItemPurchased_m31127A13E6D0650320EE20B953E7FF3047DC3BBF (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:160>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_0 = __this->___items;
 		if (!L_0)
 		{
@@ -18474,11 +19988,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ShopController_IsItemPurchased_m31127A13
 
 IL_0017:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:161>
 		return (bool)0;
 	}
 
 IL_0019:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:162>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_5 = __this->___items;
 		int32_t L_6 = ___0_index;
 		NullCheck(L_5);
@@ -18491,7 +20007,7 @@ IL_0019:
 		return L_10;
 	}
 }
-// Method Definition Index: 81712
+// Method Definition Index: 81809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController__ctor_mE66E56FB9BD0AB9B873FEB23A025E26018EA1BB6 (ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18505,21 +20021,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController__ctor_mE66E56FB9BD0AB9B87
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6DAB35E4EA4BBD5AF1473155FA1288D974D1DAD9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:17>
 		ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB* L_0 = (ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB*)(ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB*)SZArrayNew(ShopItemU5BU5D_t8462BB5AA92844E5E98795E32E0DC2C100D1DCCB_il2cpp_TypeInfo_var, (uint32_t)4);
 		__this->___items = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___items), (void*)L_0);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:20>
 		__this->___coinsKey = _stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___coinsKey), (void*)_stringLiteral16F64B48CE03AD2C8628DC640D3E60B17532257D);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:22>
 		__this->___selectedKey = _stringLiteral0B7A0E1D33CAF8C191F6C33236457FF0AD62E3C7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___selectedKey), (void*)_stringLiteral0B7A0E1D33CAF8C191F6C33236457FF0AD62E3C7);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:24>
 		__this->___purchasedPrefix = _stringLiteral6729D7A88D42CA14F4FD78685334DF76A7BED852;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___purchasedPrefix), (void*)_stringLiteral6729D7A88D42CA14F4FD78685334DF76A7BED852);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:27>
 		__this->___selectedLabel = _stringLiteral396256B6DE4F53C8F73073E03257868BB10F12DD;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___selectedLabel), (void*)_stringLiteral396256B6DE4F53C8F73073E03257868BB10F12DD);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:29>
 		__this->___purchasedLabel = _stringLiteral6DAB35E4EA4BBD5AF1473155FA1288D974D1DAD9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___purchasedLabel), (void*)_stringLiteral6DAB35E4EA4BBD5AF1473155FA1288D974D1DAD9);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:34>
 		__this->___defaultItem0Purchased = (bool)1;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -18533,7 +20055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopController__ctor_mE66E56FB9BD0AB9B87
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81713
+// Method Definition Index: 81810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopItem__ctor_m35F03A464D92FE958847318AFB007E9759F2E827 (ShopItem_t02C944FC47C1983D886B97824B01134B7BB63286* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18550,7 +20072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopItem__ctor_m35F03A464D92FE958847318A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81714
+// Method Definition Index: 81811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass10_0__ctor_mC93D5F7D466DEF72FC7259D208533D292597E3A9 (U3CU3Ec__DisplayClass10_0_tAD14DA3A73729708CE1DEA91369C316E82403578* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -18559,11 +20081,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass10_0__ctor_mC93D5F7
 		return;
 	}
 }
-// Method Definition Index: 81715
+// Method Definition Index: 81812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass10_0_U3CAwakeU3Eb__0_m29C9761634354A3E2FC090B03CA2BF3D397AEB11 (U3CU3Ec__DisplayClass10_0_tAD14DA3A73729708CE1DEA91369C316E82403578* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopController.cs:52>
 		ShopController_t3F0D11E8E1A751C12C7973534713E5F24D6DAF88* L_0 = __this->___U3CU3E4__this;
 		int32_t L_1 = __this->___idx;
 		NullCheck(L_0);
@@ -18579,7 +20101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass10_0_U3CAwakeU3Eb__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 81716
+// Method Definition Index: 81813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Awake_m71A7327EFE41C50F7F0714AA6D1201173E204B6E (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18590,8 +20112,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Awake_m71A7327
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:19>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->___targetRenderer;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -18602,6 +20124,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Awake_m71A7327
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:20>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_2;
 		L_2 = Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45(__this, Component_GetComponent_TisSpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B_m6181F10C09FC1650DAE0EF2308D344A2F170AA45_RuntimeMethod_var);
 		__this->___targetRenderer = L_2;
@@ -18610,32 +20133,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Awake_m71A7327
 
 IL_001a:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:21>
 		return;
 	}
 }
-// Method Definition Index: 81717
+// Method Definition Index: 81814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Start_mB2DFB04ED5840467FE64ED24E4F90EBB7716D711 (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:25>
 		ShopSelectedSpriteApplier_Apply_mEC6E081532A7BDCA36A438D9B46496707F20B329(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:26>
 		return;
 	}
 }
-// Method Definition Index: 81718
+// Method Definition Index: 81815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_OnEnable_mFEED7A191D731A9BD60785205128E0ADB3306217 (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:30>
 		ShopSelectedSpriteApplier_Apply_mEC6E081532A7BDCA36A438D9B46496707F20B329(__this, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 81719
+// Method Definition Index: 81816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Update_mF6CF3A9C566EEAC978989573AE97B9A2A6E56263 (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:35>
 		bool L_0 = __this->___updateInRealTime;
 		if (L_0)
 		{
@@ -18643,14 +20169,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Update_mF6CF3A
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:36>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:37>
 		String_t* L_1 = __this->___selectedKey;
 		int32_t L_2;
 		L_2 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_1, 0, NULL);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:38>
 		int32_t L_3 = __this->____lastIndex;
 		if ((((int32_t)L_2) == ((int32_t)L_3)))
 		{
@@ -18658,15 +20187,17 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:39>
 		ShopSelectedSpriteApplier_Apply_mEC6E081532A7BDCA36A438D9B46496707F20B329(__this, NULL);
 	}
 
 IL_0023:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 81720
+// Method Definition Index: 81817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Apply_mEC6E081532A7BDCA36A438D9B46496707F20B329 (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18676,10 +20207,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Apply_mEC6E081
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_1 = NULL;
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:44>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = __this->___targetRenderer;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -18690,11 +20221,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier_Apply_mEC6E081
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:45>
 		return;
 	}
 
 IL_000f:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:46>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_2 = __this->___sprites;
 		if (!L_2)
 		{
@@ -18712,15 +20245,18 @@ IL_000f:
 
 IL_0020:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:47>
 		return;
 	}
 
 IL_0021:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:48>
 		String_t* L_4 = __this->___selectedKey;
 		int32_t L_5;
 		L_5 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(L_4, 0, NULL);
 		V_0 = L_5;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:49>
 		int32_t L_6 = V_0;
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_7 = __this->___sprites;
 		NullCheck(L_7);
@@ -18728,12 +20264,14 @@ IL_0021:
 		int32_t L_9;
 		L_9 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(L_6, 0, ((int32_t)il2cpp_codegen_subtract(L_8, 1)), NULL);
 		V_0 = L_9;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:50>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_10 = __this->___sprites;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		int32_t L_12 = L_11;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
 		V_1 = L_13;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:51>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_14 = V_1;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_15;
@@ -18744,6 +20282,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:52>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_16 = __this->___targetRenderer;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_17 = V_1;
 		NullCheck(L_16);
@@ -18752,12 +20291,14 @@ IL_0021:
 
 IL_005e:
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:53>
 		int32_t L_18 = V_0;
 		__this->____lastIndex = L_18;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 81721
+// Method Definition Index: 81818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier__ctor_mBA19B17FF318C06FBCB6A9690AA3922121D4E266 (ShopSelectedSpriteApplier_t5ACDF9BE7DDE49D6CD5C9C4520F0AD2D5405B297* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18766,10 +20307,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier__ctor_mBA19B17
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0B7A0E1D33CAF8C191F6C33236457FF0AD62E3C7);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:12>
 		__this->___selectedKey = _stringLiteral0B7A0E1D33CAF8C191F6C33236457FF0AD62E3C7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___selectedKey), (void*)_stringLiteral0B7A0E1D33CAF8C191F6C33236457FF0AD62E3C7);
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/ShopSelectedSpriteApplier.cs:16>
 		__this->____lastIndex = ((int32_t)-999);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
@@ -18778,41 +20320,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShopSelectedSpriteApplier__ctor_mBA19B17
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 48339
+// Method Definition Index: 48382
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:591>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 75411
+// Method Definition Index: 75503
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UniWebView_SetBackButtonEnabled_m54B61F8106B54F85EA5D6AC80CE0E0F7FB6EED22_inline (UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* __this, bool ___0_enabled, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebView.cs:264>
 		bool L_0 = ___0_enabled;
 		__this->___backButtonEnabled = L_0;
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebView.cs:265>
 		return;
 	}
 }
-// Method Definition Index: 75343
+// Method Definition Index: 75435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* UniWebView_get_EmbeddedToolbar_mC893F8ADABDE8477D2706AE711CC899B49725118_inline (UniWebView_t10DBFF7F8769D77D6CC53EAE58479401D107527C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/UniWebView/Script/UniWebView.UI.cs:21>
 		UniWebViewEmbeddedToolbar_t1602D5B2F6A9071F98A89BEE6BCC5AA6A4C2CEA0* L_0 = __this->___U3CEmbeddedToolbarU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 47098
+// Method Definition Index: 47141
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Inequality_mB5D7316EB50B1DDA9324F4BE6741DFF6A673137D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_lhs, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:279>
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_0 = ___0_lhs;
 		float L_1 = L_0.___m_XMin;
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_2 = ___1_rhs;
@@ -18855,97 +20398,99 @@ IL_003c:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 47084
+// Method Definition Index: 47127
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:151>
 		float L_0 = __this->___m_XMin;
 		return L_0;
 	}
 }
-// Method Definition Index: 47086
+// Method Definition Index: 47129
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:156>
 		float L_0 = __this->___m_YMin;
 		return L_0;
 	}
 }
-// Method Definition Index: 48594
+// Method Definition Index: 48637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 47088
+// Method Definition Index: 47131
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMax_m2339C7D2FCDA98A9B007F815F6E2059BA6BE425F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:161>
 		float L_0 = __this->___m_XMin;
 		float L_1 = __this->___m_Width;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 47090
+// Method Definition Index: 47133
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMax_mBC37BEE1CD632AADD8B9EAF9FE3BA143F79CAF8E_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:166>
 		float L_0 = __this->___m_YMin;
 		float L_1 = __this->___m_Height;
 		return ((float)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 48626
+// Method Definition Index: 48669
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:670>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 81511
+// Method Definition Index: 81608
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_GameScene_mFF212B3C25334962D73E2283A7990280F28018C7_inline (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:26>
 		String_t* L_0 = __this->___gameScene;
 		return L_0;
 	}
 }
-// Method Definition Index: 81512
+// Method Definition Index: 81609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AirFeatherWebSettings_get_PreviewInEditor_m4293688ED8B58307DBF7100FC03C7D5EADB6990F_inline (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:27>
 		bool L_0 = __this->___previewInEditor;
 		return L_0;
 	}
 }
-// Method Definition Index: 81513
+// Method Definition Index: 81610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AirFeatherWebSettings_get_EditorPreviewUrl_mFADB50FF1B38BFB563AA419FF5C69DA26844C73A_inline (AirFeatherWebSettings_t0D3CB015C621B26FCA14D6E0AA4DBB66856085C0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AirFeatherWebSettings.cs:28>
 		String_t* L_0 = __this->___editorPreviewUrl;
 		return L_0;
 	}
 }
-// Method Definition Index: 48561
+// Method Definition Index: 48604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -18964,7 +20509,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 81516
+// Method Definition Index: 81613
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* AudioManager_get_Instance_mE470515848AEDD204D9C8CF0F50D6A9785890211_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18973,13 +20518,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioManager_t4BE66A4A0E184D85AF7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:9>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0 = ((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 81517
+// Method Definition Index: 81614
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioManager_set_Instance_m6F8BEEDBDA8BADCA733A3B1B697331DCCE5CE33D_inline (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18988,24 +20533,24 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioManager_set_Instance_m6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:9>
 		AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* L_0 = ___0_value;
 		((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 71777
+// Method Definition Index: 71851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* Button_get_onClick_m701712A7F7F000CC80D517C4510697E15722C35C_inline (Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/UI/Core/Button.cs:61>
 		ButtonClickedEvent_t8EA72E90B3BD1392FB3B3EF167D5121C23569E4C* L_0 = __this->___m_OnClick;
 		return L_0;
 	}
 }
-// Method Definition Index: 81559
+// Method Definition Index: 81656
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* BonusGameManager_get_Instance_m77BBA9281F12CB2371ED4FDDB5B2F39AD928EF17_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19014,26 +20559,26 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BonusGameManager_t52DD7EA611030F5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:8>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_0 = ((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 81564
+// Method Definition Index: 81661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BonusGameManager_IsEnded_m9BB421F6C9B4F66130FF2484CA054387FDD2EF9D_inline (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:123>
 		bool L_0 = __this->____ended;
 		return L_0;
 	}
 }
-// Method Definition Index: 48578
+// Method Definition Index: 48621
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:308>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		float L_2 = ___0_a;
@@ -19043,21 +20588,24 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
 	}
 }
-// Method Definition Index: 48457
+// Method Definition Index: 48500
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 30857
+// Method Definition Index: 30897
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* Touchscreen_get_current_m6D9CD2446B30224D18E695DF0ECC3A00E4F7B708_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19067,41 +20615,41 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Touchscreen_t5A3B494C10A53A822AED
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Touchscreen.cs:521>
 		CHECKED_LOCAL_INIT(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_StaticInit,(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* L_0 = ((Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_StaticFields*)il2cpp_codegen_static_fields_for(Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE_il2cpp_TypeInfo_var))->___U3CcurrentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 30851
+// Method Definition Index: 30891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* Touchscreen_get_primaryTouch_mABAC4C0F1DBA6A718B83682A91DF40FD3563F413_inline (Touchscreen_t5A3B494C10A53A822AEDB3508093860D142D84CE* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Touchscreen.cs:492>
 		TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* L_0 = __this->___U3CprimaryTouchU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33423
+// Method Definition Index: 33463
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TouchPressControl_tD5BD68D9FDEAC889591DD7A499864893A43C7CEB* TouchControl_get_press_mFE6656905CFF085E99AE78F24FF71C0CA5DC5E81_inline (TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Controls/TouchControl.cs:36>
 		TouchPressControl_tD5BD68D9FDEAC889591DD7A499864893A43C7CEB* L_0 = __this->___U3CpressU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 33429
+// Method Definition Index: 33469
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* TouchControl_get_position_m362565B94CA1CF45F79F7EAB5FE75B9BCB1ACAAF_inline (TouchControl_t3A64A795FF61A8B27E5EBD61632F23AFCC725079* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Controls/TouchControl.cs:64>
 		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_0 = __this->___U3CpositionU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 30143
+// Method Definition Index: 30183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* Mouse_get_current_m410C1F9ABC5AA77353574E8815F7E63289707986_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19110,35 +20658,35 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Mouse_t9A9CC4636FA9CDBAD7FB7A02DB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Mouse.cs:258>
 		Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* L_0 = ((Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F_StaticFields*)il2cpp_codegen_static_fields_for(Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F_il2cpp_TypeInfo_var))->___U3CcurrentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 30131
+// Method Definition Index: 30171
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* Mouse_get_leftButton_m1015BCBE6BE30B1D1D2702736A4E64120F6B5DFB_inline (Mouse_t9A9CC4636FA9CDBAD7FB7A02DB0D6395EDCC338F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Mouse.cs:217>
 		ButtonControl_t85949109B98AAF5B7ADC0285F0EC98A61EC88ECF* L_0 = __this->___U3CleftButtonU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 30180
+// Method Definition Index: 30220
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* Pointer_get_position_m4286004169788483EEDA6AF833CEFDB04FEDF3D8_inline (Pointer_t800EF2832B62E889AC9C182E3B18098AF220E32A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Pointer.cs:84>
 		Vector2Control_t8D1B4021A1D82671AF916D3C0A476AA94E46A432* L_0 = __this->___U3CpositionU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 48575
+// Method Definition Index: 48618
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:287>
 		float L_0 = ___0_value;
 		float L_1 = ___1_min;
 		if ((((float)L_0) < ((float)L_1)))
@@ -19171,16 +20719,16 @@ IL_000c:
 		return L_6;
 	}
 }
-// Method Definition Index: 47010
+// Method Definition Index: 47054
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:85>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Extents;
 		return L_0;
 	}
 }
-// Method Definition Index: 30116
+// Method Definition Index: 30156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* Keyboard_get_current_mDE773B54C9975CEFEAA469AD091C49E150A3FEC3_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19189,19 +20737,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Keyboard_t015BD1A6508137D20B43952
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Devices/Keyboard.cs:2389>
 		Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43* L_0 = ((Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43_StaticFields*)il2cpp_codegen_static_fields_for(Keyboard_t015BD1A6508137D20B4395295F6E002773FAAF43_il2cpp_TypeInfo_var))->___U3CcurrentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 48624
+// Method Definition Index: 48667
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:653>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -19213,11 +20761,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 48583
+// Method Definition Index: 48626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline (float ___0_a, float ___1_b, float ___2_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:482>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((!(((float)L_0) == ((float)L_1))))
@@ -19240,24 +20788,24 @@ IL_000a:
 		return L_6;
 	}
 }
-// Method Definition Index: 48342
+// Method Definition Index: 48385
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:633>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (1.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 48491
+// Method Definition Index: 48534
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -19278,7 +20826,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 81560
+// Method Definition Index: 81657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BonusGameManager_set_Instance_mC6191704CD2A8245EAD7D0F33E9FAEE5C9DB5F4A_inline (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19287,15 +20835,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BonusGameManager_set_Instanc
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:8>
 		BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* L_0 = ___0_value;
 		((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_StaticFields*)il2cpp_codegen_static_fields_for(BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 48571
+// Method Definition Index: 48614
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19305,8 +20853,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F42
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:242>
 		float L_0 = ___0_f;
 		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19316,11 +20864,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F42
 		return L_3;
 	}
 }
-// Method Definition Index: 48562
+// Method Definition Index: 48605
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:171>
 		int32_t L_0 = ___0_a;
 		int32_t L_1 = ___1_b;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -19339,7 +20887,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 81622
+// Method Definition Index: 81719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* GameManager_get_Instance_m076FE4D98E785B5AEE0B4C360C7857F824E7FBD0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19348,19 +20896,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameManager_tFE129A0017AF5BBD30FD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:8>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0 = ((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 47012
+// Method Definition Index: 47056
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:92>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
 		float L_1 = L_0->___x;
@@ -19381,13 +20929,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 47014
+// Method Definition Index: 47058
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:99>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
 		float L_1 = L_0->___x;
@@ -19408,13 +20956,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 47066
+// Method Definition Index: 47109
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D Rect_MinMaxRect_m540D2DD8C255D276AD4AE06D9CCA2A667EFA39E5_inline (float ___0_xmin, float ___1_ymin, float ___2_xmax, float ___3_ymax, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Geometry/Rect.cs:84>
 		il2cpp_codegen_initobj((&V_0), sizeof(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D));
 		float L_0 = ___0_xmin;
 		(&V_0)->___m_XMin = L_0;
@@ -19430,11 +20978,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8
 		return L_6;
 	}
 }
-// Method Definition Index: 48559
+// Method Definition Index: 48602
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:102>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) < ((float)L_1)))
@@ -19453,11 +21001,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 48576
+// Method Definition Index: 48619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:296>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = ___1_min;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -19490,22 +21038,22 @@ IL_000c:
 		return L_6;
 	}
 }
-// Method Definition Index: 48629
+// Method Definition Index: 48672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_down_m7672D87B9C778FB2AEF7BB79758142D01166B493_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:676>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___downVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 48619
+// Method Definition Index: 48662
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:574>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -19519,34 +21067,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 48628
+// Method Definition Index: 48671
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:674>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___upVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 81569
+// Method Definition Index: 81666
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BonusGameManager_IsStarted_m1ABE83A3AD416B00A65C1E05292455828EDE1E26_inline (BonusGameManager_t52DD7EA611030F59AE22CB11A84FBA5A9FD8EF2E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/BonusGameManager.cs:171>
 		bool L_0 = __this->____started;
 		return L_0;
 	}
 }
-// Method Definition Index: 48518
+// Method Definition Index: 48561
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:76>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
 		return L_0;
 	}
 }
-// Method Definition Index: 81623
+// Method Definition Index: 81720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GameManager_set_Instance_mCFE1FA9223DC000B8D5535A9B6576264FA4405EF_inline (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19555,44 +21103,48 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GameManager_set_Instance_mCF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/GameManager.cs:8>
 		GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* L_0 = ___0_value;
 		((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_StaticFields*)il2cpp_codegen_static_fields_for(GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 81527
+// Method Definition Index: 81624
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AudioManager_IsMusicEnabled_m008CA85D4F33B55F218DCABB6BEC16F5E5A13CBD_inline (AudioManager_t4BE66A4A0E184D85AF74C37BC93BFBEC52953C7B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/x/Desktop/WORK/ASOLAB/White Apps/AirFeather/AirFeather(Remote)/Assets/Scripts/AudioManager.cs:137>
 		bool L_0 = __this->____musicOn;
 		return L_0;
 	}
 }
-// Method Definition Index: 48317
+// Method Definition Index: 48360
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 48577
+// Method Definition Index: 48620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
 		float L_0 = ___0_value;
 		if ((((float)L_0) < ((float)(0.0f))))
 		{
